@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/30 * * * *"   # every 30 minutes (UTC)
   workflow_dispatch:          # lets you run it by hand from the Actions tab
+    inputs:
+      catchup:
+        description: "Post the latest incidents to Arattai now (catch-up)"
+        type: boolean
+        default: false
   push:                       # runs right away when the bot's code is updated
     branches: [main]
     paths: ["cyber_alert.py", ".github/workflows/cyber-alert.yml"]
@@ -32,6 +37,7 @@ jobs:
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
           WHATSAPP_PHONE_OT: ${{ secrets.WHATSAPP_PHONE_OT }}
           CALLMEBOT_APIKEY_OT: ${{ secrets.CALLMEBOT_APIKEY_OT }}
+          CATCHUP: ${{ inputs.catchup }}
         run: python cyber_alert.py
 
       - name: Save memory of sent alerts

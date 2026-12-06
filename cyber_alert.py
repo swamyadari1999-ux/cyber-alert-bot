@@ -206,7 +206,14 @@ def has_any(text, words):
     return any(re.search(r"(?<![\w-])" + re.escape(w) + r"(?![\w-])", t) for w in words)
 
 
+# Headlines with these words are crime/violence news, not cyber incidents
+NOT_CYBER_WORDS = ["hacked to death", "machete", "murder", "murdered", "stabbed",
+                   "knife", "sickle", "axe", "beheaded"]
+
+
 def is_incident(item):
+    if has_any(item["title"], NOT_CYBER_WORDS):
+        return False
     return (not ONLY_INCIDENTS) or has_any(item["title"], INCIDENT_WORDS)
 
 
@@ -305,7 +312,7 @@ def collect():
 
 
 def is_india(item):
-    return item.get("india") or has_any(item["title"] + " " + item.get("summary", ""), INDIA_WORDS)
+    return has_any(item["title"], INDIA_WORDS)
 
 
 def build_messages(items, header):
@@ -414,7 +421,10 @@ def digest_section(items):
     lines = []
     for it in items[:DIGEST_MAX_PER_GROUP]:
         flag = "🇮🇳 " if is_india(it) else ""
-        lines.append(f"• {flag}{it['title']} ({it['source']})\n  {it['link']}")
+        link = it.get("link") or ""
+        # Google News links are very long; show only short, direct links
+        tail = f"\n  {link}" if link and len(link) <= 150 else ""
+        lines.append(f"• {flag}{it['title']} ({it['source']}){tail}")
     extra = len(items) - DIGEST_MAX_PER_GROUP
     if extra > 0:
         lines.append(f"…and {extra} more.")
@@ -522,6 +532,15 @@ def post_catchup(all_items):
     text = ("💻 IT INCIDENTS\n\n" + digest_section(it_items)
             + "\n\n━━━━━━━━━━\n\n🏭 OT / INDUSTRIAL INCIDENTS\n\n" + digest_section(ot_items))
     link = (it_items or ot_items or [{"link": "https://github.com"}])[0]["link"]
+    # replace any earlier catch-up post that IFTTT hasn't picked up yet
+    try:
+        with open(DAILY_HISTORY, encoding="utf-8") as f:
+            hist = json.load(f)
+        hist = [e for e in hist if not e["title"].startswith("📋")]
+        with open(DAILY_HISTORY, "w", encoding="utf-8") as f:
+            json.dump(hist, f, ensure_ascii=False, indent=0)
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
     add_daily_entry(title, text, link)
     print(f"Posted catch-up: {len(it_items)} IT, {len(ot_items)} OT.")
     print(title)

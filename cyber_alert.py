@@ -1,5 +1,5 @@
 """
-Cyber Incident WhatsApp Alert Bot  (IT and OT sent separately)
+Cyber Incident Alert Bot for WhatsApp and Arattai (IT and OT sent separately)
 ---------------------------------------------------------------
 Checks trusted cyber-security news feeds, finds NEW incident stories,
 sorts each one into:
@@ -240,7 +240,8 @@ def send_whatsapp(text, group="IT"):
         phone = os.environ["WHATSAPP_PHONE_OT"].strip()
         apikey = os.environ.get("CALLMEBOT_APIKEY_OT", "").strip()
     if not phone or not apikey:
-        sys.exit("Missing WhatsApp phone number or CallMeBot API key secret.")
+        print(f"WhatsApp not set up (no secrets) - skipping [{group}] WhatsApp message.")
+        return False
     url = "https://api.callmebot.com/whatsapp.php?" + urllib.parse.urlencode(
         {"phone": phone, "text": text, "apikey": apikey}
     )
@@ -328,6 +329,69 @@ def build_messages(items, header):
 
 
 # ---------------------------------------------------------------
+# ARATTAI: the bot also publishes two news feeds in this repository:
+#   feeds/it.xml  and  feeds/ot.xml
+# IFTTT (free) watches these feeds and posts each new alert into
+# your Arattai group/channel. See README "Arattai setup".
+# ---------------------------------------------------------------
+FEED_DIR = "feeds"
+FEED_HISTORY = os.path.join(FEED_DIR, "history.json")
+FEED_KEEP = 30
+
+
+def _xml(text):
+    return (text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+                .replace('"', "&quot;"))
+
+
+def arattai_text(items):
+    if INDIA_FIRST:
+        items = sorted(items, key=lambda it: 0 if is_india(it) else 1)
+    extra = len(items) - MAX_ALERTS_PER_GROUP
+    lines = []
+    for it in items[:MAX_ALERTS_PER_GROUP]:
+        flag = "🇮🇳 " if is_india(it) else ""
+        lines.append(f"• {flag}{it['title']} ({it['source']})\n  {it['link']}")
+    if extra > 0:
+        lines.append(f"…and {extra} more.")
+    return "\n\n".join(lines)
+
+
+def publish_arattai_feeds(new_entries):
+    """new_entries: list of (group, title, text, link)."""
+    os.makedirs(FEED_DIR, exist_ok=True)
+    try:
+        with open(FEED_HISTORY, encoding="utf-8") as f:
+            history = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        history = {"IT": [], "OT": []}
+    now = time.gmtime()
+    stamp = time.strftime("%a, %d %b %Y %H:%M:%S +0000", now)
+    ist = time.strftime("%d %b %H:%M", time.gmtime(time.time() + 5.5 * 3600)) + " IST"
+    for group, title, text, link in new_entries:
+        history.setdefault(group, []).insert(0, {
+            "guid": f"{group}-{int(time.time())}-{len(history[group])}",
+            "title": f"{title} - {ist}", "text": text, "link": link, "date": stamp,
+        })
+        history[group] = history[group][:FEED_KEEP]
+    with open(FEED_HISTORY, "w", encoding="utf-8") as f:
+        json.dump(history, f, ensure_ascii=False, indent=0)
+    for group in ("IT", "OT"):
+        items_xml = "".join(
+            f"<item><title>{_xml(e['title'])}</title><link>{_xml(e['link'])}</link>"
+            f"<description>{_xml(e['text'])}</description>"
+            f"<guid isPermaLink=\"false\">{_xml(e['guid'])}</guid>"
+            f"<pubDate>{e['date']}</pubDate></item>"
+            for e in history.get(group, []))
+        xml = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
+               f"<title>Cyber Alerts {group}</title><link>https://github.com</link>"
+               f"<description>{group} cyber incident alerts</description>"
+               f"{items_xml}</channel></rss>")
+        with open(os.path.join(FEED_DIR, f"{group.lower()}.xml"), "w", encoding="utf-8") as f:
+            f.write(xml)
+
+
+# ---------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------
 def main():
@@ -355,6 +419,12 @@ def main():
         if os.environ.get("WHATSAPP_PHONE_OT", "").strip():
             send_whatsapp("✅ *Cyber Alert Bot is active.*\n"
                           "This number will receive 🏭 *OT* incidents.", "OT")
+        publish_arattai_feeds([
+            ("IT", "✅ Cyber Alert Bot is active (IT)",
+             "You'll get 💻 IT cyber incidents from around the world here.", "https://github.com"),
+            ("OT", "✅ Cyber Alert Bot is active (OT)",
+             "You'll get 🏭 OT / industrial cyber incidents from around the world here.", "https://github.com"),
+        ])
         print(f"First run: stored {len(seen)} existing stories.")
         return
 
@@ -364,6 +434,19 @@ def main():
         outbox += [("OT", m) for m in build_messages(groups["OT"], "🏭 *OT / Industrial Cyber Alert*")]
     if groups["IT"]:
         outbox += [("IT", m) for m in build_messages(groups["IT"], "💻 *IT Cyber Incident Alert*")]
+
+    feed_entries = []
+    if groups["OT"]:
+        feed_entries.append(("OT", f"🏭 OT / Industrial Cyber Alert ({len(groups['OT'])} new)",
+                             arattai_text(groups["OT"]), groups["OT"][0]["link"]))
+    if groups["IT"]:
+        feed_entries.append(("IT", f"💻 IT Cyber Incident Alert ({len(groups['IT'])} new)",
+                             arattai_text(groups["IT"]), groups["IT"][0]["link"]))
+    if feed_entries:
+        publish_arattai_feeds(feed_entries)
+
+    if not os.environ.get("WHATSAPP_PHONE") and not os.environ.get("DRY_RUN"):
+        outbox = []  # Arattai-only mode: no WhatsApp secrets set
 
     for i, (group, msg) in enumerate(outbox):
         send_whatsapp(msg, group)

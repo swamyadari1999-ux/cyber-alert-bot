@@ -468,7 +468,10 @@ def update_daily_digest(groups):
 
     ist_now = time.gmtime(time.time() + 5.5 * 3600)
     today = time.strftime("%Y-%m-%d", ist_now)
-    if ist_now.tm_hour >= DIGEST_HOUR_IST and pending.get("last_digest") != today:
+    # No digest on Sundays: Sunday's news comes in Monday's digest. This keeps
+    # IFTTT's free plan (1,000 credits, 35 per post) within its monthly limit.
+    if (ist_now.tm_hour >= DIGEST_HOUR_IST and ist_now.tm_wday != 6
+            and pending.get("last_digest") != today):
         it_items, ot_items = pending["IT"], pending["OT"]
         title = (f"🛡️ Daily Cyber Incident Digest - {time.strftime('%d %b %Y', ist_now)} "
                  f"({len(it_items)} IT, {len(ot_items)} OT)")

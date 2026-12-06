@@ -1,0 +1,377 @@
+"""
+Cyber Incident WhatsApp Alert Bot  (IT and OT sent separately)
+---------------------------------------------------------------
+Checks trusted cyber-security news feeds, finds NEW incident stories,
+sorts each one into:
+   🏭 OT  - industrial / operational technology (SCADA, ICS, PLC,
+            power, water, oil & gas, factories, Siemens, Rockwell ...)
+   💻 IT  - everything else (corporate networks, cloud, apps, data ...)
+and sends each group as its OWN WhatsApp message via the free
+CallMeBot API.
+
+Uses only Python's standard library - nothing to install.
+
+Settings come from environment variables (GitHub Secrets):
+  WHATSAPP_PHONE      your number with country code, e.g. +919876543210
+  CALLMEBOT_APIKEY    the API key CallMeBot sent you on WhatsApp
+Optional - send OT alerts to a DIFFERENT WhatsApp number:
+  WHATSAPP_PHONE_OT   and   CALLMEBOT_APIKEY_OT
+Optional:
+  DRY_RUN=1           print messages instead of sending them
+"""
+
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from html import unescape
+
+# ---------------------------------------------------------------
+# 1. NEWS SOURCES  (name, url, type)
+#    type "general" -> sorted into IT or OT by keywords
+#    type "ot"      -> OT news site, always counted as OT
+#    type "ot_adv"  -> official ICS advisories, always OT, always sent
+# ---------------------------------------------------------------
+FEEDS = [
+    ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews", "general"),
+    ("BleepingComputer", "https://www.bleepingcomputer.com/feed/", "general"),
+    ("SecurityWeek", "https://www.securityweek.com/feed/", "general"),
+    ("Krebs on Security", "https://krebsonsecurity.com/feed/", "general"),
+    ("CISA Advisories", "https://www.cisa.gov/cybersecurity-advisories/all.xml", "general"),
+    ("Dark Reading", "https://www.darkreading.com/rss.xml", "general"),
+    ("The Record", "https://therecord.media/feed", "general"),
+    ("Security Affairs", "https://securityaffairs.com/feed", "general"),
+    ("Infosecurity Magazine", "https://www.infosecurity-magazine.com/rss/news/", "general"),
+    ("UK NCSC", "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml", "general"),
+    # --- OT / industrial sources ---
+    ("SecurityWeek ICS/OT", "https://www.securityweek.com/category/ics-ot/feed/", "ot"),
+    ("Industrial Cyber", "https://industrialcyber.co/feed/", "ot"),
+    ("CISA ICS Advisories", "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml", "ot_adv"),
+]
+
+# ---------------------------------------------------------------
+# 1b. INDIA SOURCES - Google News (India edition) searches.
+#     Covers CERT-In alerts, ET CISO, Times of India, The Hindu,
+#     Moneycontrol, etc. Every story from here is tagged 🇮🇳.
+#     Add your own: (name, search words, type)
+# ---------------------------------------------------------------
+INDIA_SEARCHES = [
+    ("India cyber news",
+     '(cyberattack OR "cyber attack" OR ransomware OR "data breach" OR hacked OR "data leak") India',
+     "general"),
+    ("CERT-In", '"CERT-In" (advisory OR alert OR vulnerability OR warns)', "general"),
+    ("ET CISO", "site:ciso.economictimes.indiatimes.com", "general"),
+    ("India OT/Infra",
+     '(SCADA OR "power grid" OR "critical infrastructure" OR NCIIPC OR "power plant" OR refinery OR port) '
+     '(cyberattack OR "cyber attack" OR ransomware OR hacked OR malware) India',
+     "ot"),
+]
+# WORLDWIDE Google News searches (all countries, all newspapers)
+WORLD_SEARCHES = [
+    ("World cyber news",
+     '(cyberattack OR "cyber attack" OR ransomware OR "data breach" OR hacked OR "zero-day")',
+     "general"),
+    ("World OT/Infra",
+     '(SCADA OR "power grid" OR "critical infrastructure" OR "water utility" OR "industrial control") '
+     '(cyberattack OR "cyber attack" OR ransomware OR hacked OR malware)',
+     "ot"),
+]
+for _name, _query, _type in WORLD_SEARCHES:
+    FEEDS.append((
+        _name,
+        "https://news.google.com/rss/search?"
+        + urllib.parse.urlencode({"q": _query + " when:1d", "hl": "en-US",
+                                  "gl": "US", "ceid": "US:en"}),
+        _type,
+        False,          # not India-specific
+        True,           # Google News: split " - Publisher" from title
+    ))
+
+for _name, _query, _type in INDIA_SEARCHES:
+    FEEDS.append((
+        _name,
+        "https://news.google.com/rss/search?"
+        + urllib.parse.urlencode({"q": _query + " when:2d", "hl": "en-IN",
+                                  "gl": "IN", "ceid": "IN:en"}),
+        _type,
+        True,  # India source
+    ))
+
+# Stories mentioning these are tagged 🇮🇳 and shown first
+INDIA_WORDS = [
+    "india", "indian", "cert-in", "nciipc", "rbi", "sebi", "npci", "upi",
+    "aadhaar", "aiims", "irctc", "isro", "drdo", "meity", "delhi", "mumbai",
+    "bengaluru", "bangalore", "hyderabad", "chennai", "kolkata", "pune",
+    "ahmedabad", "gujarat", "maharashtra", "karnataka", "tamil nadu", "kerala",
+]
+
+# CISA's list of vulnerabilities that attackers are actively exploiting
+CISA_KEV_URL = (
+    "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+)
+
+# Set False if CISA ICS advisories (~10 a week) are too many for you
+SEND_ALL_ICS_ADVISORIES = True
+
+# ---------------------------------------------------------------
+# 2. INCIDENT FILTER - only stories containing one of these words
+#    are sent. Set ONLY_INCIDENTS = False to receive every story.
+# ---------------------------------------------------------------
+ONLY_INCIDENTS = True
+INCIDENT_WORDS = [
+    "breach", "hacked", "hack", "hackers", "ransomware", "attack", "attacks",
+    "leak", "leaked", "zero-day", "0-day", "exploited", "exploit", "ddos",
+    "malware", "compromised", "stolen", "outage", "espionage", "apt",
+    "phishing", "backdoor", "wiper", "extortion", "sabotage", "intrusion",
+    "critical vulnerability", "vulnerability", "vulnerabilities", "flaw", "flaws",
+]
+
+# ---------------------------------------------------------------
+# 3. OT DETECTION - a story mentioning any of these is sent as OT
+# ---------------------------------------------------------------
+OT_WORDS = [
+    "ot", "ics", "scada", "plc", "plcs", "hmi", "dcs", "rtu", "modbus", "dnp3",
+    "opc ua", "operational technology", "industrial", "industrial control",
+    "critical infrastructure", "power grid", "electric grid", "substation",
+    "power plant", "nuclear", "utility", "utilities", "water", "wastewater",
+    "water treatment", "pipeline", "oil", "gas", "oil and gas", "energy",
+    "refinery", "plant", "plants", "automaker", "manufacturing", "factory", "factories", "railway", "rail",
+    "maritime", "shipping", "airport", "smart grid", "building automation",
+    "siemens", "schneider electric", "rockwell", "abb", "honeywell", "emerson",
+    "yokogawa", "mitsubishi electric", "ge vernova", "hitachi energy",
+    "phoenix contact", "omron", "delta electronics", "moxa", "aveva",
+    "johnson controls", "wago", "beckhoff", "codesys", "unitronics",
+]
+
+STATE_FILE = "seen.json"        # remembers what was already sent
+MAX_ALERTS_PER_GROUP = 15       # per run (every 30 min), for IT and OT separately
+INDIA_FIRST = True              # False = no special order, world news mixed equally
+MAX_MESSAGE_CHARS = 900         # CallMeBot works best with short texts
+USER_AGENT = "Mozilla/5.0 (CyberAlertBot; +https://github.com)"
+
+
+# ---------------------------------------------------------------
+# Helpers
+# ---------------------------------------------------------------
+def fetch(url, timeout=25):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read()
+
+
+def clean(text):
+    text = unescape(re.sub(r"<[^>]+>", " ", text or ""))
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def local(tag):
+    return tag.rsplit("}", 1)[-1]
+
+
+def child_text(node, name):
+    for c in node:
+        if local(c.tag) == name:
+            return (c.text or "").strip()
+    return ""
+
+
+def parse_feed(xml_bytes):
+    """Return a list of {id, title, link, summary} from an RSS or Atom feed."""
+    items = []
+    root = ET.fromstring(xml_bytes)
+    for node in root.iter():
+        if local(node.tag) not in ("item", "entry"):
+            continue
+        title = clean(child_text(node, "title"))
+        link = child_text(node, "link")
+        if not link:  # Atom style: <link href="..."/>
+            for c in node:
+                if local(c.tag) == "link" and c.get("href"):
+                    link = c.get("href")
+                    break
+        summary = clean(child_text(node, "description") or child_text(node, "summary"))
+        uid = child_text(node, "guid") or child_text(node, "id") or link or title
+        if title:
+            items.append({"id": uid, "title": title, "link": link.strip(),
+                          "summary": summary[:400]})
+    return items
+
+
+def has_any(text, words):
+    t = text.lower()
+    return any(re.search(r"(?<![\w-])" + re.escape(w) + r"(?![\w-])", t) for w in words)
+
+
+def is_incident(item):
+    return (not ONLY_INCIDENTS) or has_any(item["title"], INCIDENT_WORDS)
+
+
+def category(item):
+    """Return 'OT' or 'IT'."""
+    if item.get("feed_type") in ("ot", "ot_adv"):
+        return "OT"
+    return "OT" if has_any(item["title"] + " " + item.get("summary", ""), OT_WORDS) else "IT"
+
+
+def load_state():
+    try:
+        with open(STATE_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return None  # first run
+
+
+def save_state(seen_ids):
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump({"seen": seen_ids[-6000:]}, f, indent=0)
+
+
+def send_whatsapp(text, group="IT"):
+    if os.environ.get("DRY_RUN"):
+        print(f"---- (dry run) WhatsApp message [{group}] ----\n{text}\n")
+        return True
+    phone = os.environ.get("WHATSAPP_PHONE", "").strip()
+    apikey = os.environ.get("CALLMEBOT_APIKEY", "").strip()
+    if group == "OT" and os.environ.get("WHATSAPP_PHONE_OT", "").strip():
+        phone = os.environ["WHATSAPP_PHONE_OT"].strip()
+        apikey = os.environ.get("CALLMEBOT_APIKEY_OT", "").strip()
+    if not phone or not apikey:
+        sys.exit("Missing WhatsApp phone number or CallMeBot API key secret.")
+    url = "https://api.callmebot.com/whatsapp.php?" + urllib.parse.urlencode(
+        {"phone": phone, "text": text, "apikey": apikey}
+    )
+    try:
+        body = fetch(url, timeout=40).decode("utf-8", "ignore")
+        ok = "error" not in body.lower()
+        print(f"CallMeBot [{group}]:", "sent" if ok else body[:300])
+        return ok
+    except Exception as e:
+        print(f"CallMeBot [{group}] request failed:", e)
+        return False
+
+
+# ---------------------------------------------------------------
+# Collect news
+# ---------------------------------------------------------------
+def collect():
+    found = []
+    for feed in FEEDS:
+        source, url, ftype = feed[:3]
+        india_src = len(feed) > 3 and feed[3]
+        google_news = "news.google.com" in url
+        try:
+            for it in parse_feed(fetch(url)):
+                it["source"] = source
+                it["feed_type"] = ftype
+                if india_src:
+                    it["india"] = True
+                if google_news:
+                    # Google News titles end with " - Publisher": show it as source
+                    if " - " in it["title"]:
+                        it["title"], pub = it["title"].rsplit(" - ", 1)
+                        it["source"] = pub.strip()
+                if ftype == "ot_adv" and SEND_ALL_ICS_ADVISORIES:
+                    it["always"] = True
+                found.append(it)
+            print(f"OK   {source}")
+        except Exception as e:
+            print(f"SKIP {source}: {e}")
+
+    try:
+        kev = json.loads(fetch(CISA_KEV_URL))
+        vulns = sorted(kev.get("vulnerabilities", []),
+                       key=lambda v: v.get("dateAdded", ""), reverse=True)[:30]
+        for v in vulns:
+            found.append({
+                "id": "KEV-" + v.get("cveID", ""),
+                "title": (f"Actively exploited: {v.get('vendorProject','')} "
+                          f"{v.get('product','')} ({v.get('cveID','')}) - "
+                          f"{v.get('vulnerabilityName','')}"),
+                "summary": v.get("shortDescription", ""),
+                "link": "https://nvd.nist.gov/vuln/detail/" + v.get("cveID", ""),
+                "source": "CISA KEV",
+                "feed_type": "general",
+                "always": True,
+            })
+        print("OK   CISA KEV")
+    except Exception as e:
+        print("SKIP CISA KEV:", e)
+    return found
+
+
+def is_india(item):
+    return item.get("india") or has_any(item["title"] + " " + item.get("summary", ""), INDIA_WORDS)
+
+
+def build_messages(items, header):
+    # India stories first
+    if INDIA_FIRST:
+        items = sorted(items, key=lambda it: 0 if is_india(it) else 1)
+    extra = len(items) - MAX_ALERTS_PER_GROUP
+    items = items[:MAX_ALERTS_PER_GROUP]
+    messages, current = [], header + "\n"
+    for it in items:
+        flag = "🇮🇳 " if is_india(it) else ""
+        block = f"\n• {flag}*{it['title']}*\n  _{it['source']}_ {it['link']}\n"
+        if len(current) + len(block) > MAX_MESSAGE_CHARS:
+            messages.append(current)
+            current = header + " (cont.)\n"
+        current += block
+    if extra > 0:
+        current += f"\n…and {extra} more. Check the sources for details."
+    messages.append(current)
+    return messages
+
+
+# ---------------------------------------------------------------
+# Main
+# ---------------------------------------------------------------
+def main():
+    state = load_state()
+    first_run = state is None
+    seen = list(state["seen"]) if state else []
+    seen_set = set(seen)
+
+    groups = {"OT": [], "IT": []}
+    for it in collect():
+        # same story from several newspapers -> send once
+        title_key = "T:" + re.sub(r"[^a-z0-9]", "", it["title"].lower())[:70]
+        if it["id"] in seen_set or title_key in seen_set:
+            continue
+        seen += [it["id"], title_key]
+        seen_set.update([it["id"], title_key])
+        if it.get("always") or is_incident(it):
+            groups[category(it)].append(it)
+
+    if first_run:
+        save_state(seen)
+        send_whatsapp("✅ *Cyber Alert Bot is active.*\n"
+                      "You'll get 🏭 *OT* and 💻 *IT* incidents from around the world as separate messages. 🇮🇳 India stories come first.",
+                      "IT")
+        if os.environ.get("WHATSAPP_PHONE_OT", "").strip():
+            send_whatsapp("✅ *Cyber Alert Bot is active.*\n"
+                          "This number will receive 🏭 *OT* incidents.", "OT")
+        print(f"First run: stored {len(seen)} existing stories.")
+        return
+
+    print(f"New: {len(groups['OT'])} OT, {len(groups['IT'])} IT.")
+    outbox = []
+    if groups["OT"]:
+        outbox += [("OT", m) for m in build_messages(groups["OT"], "🏭 *OT / Industrial Cyber Alert*")]
+    if groups["IT"]:
+        outbox += [("IT", m) for m in build_messages(groups["IT"], "💻 *IT Cyber Incident Alert*")]
+
+    for i, (group, msg) in enumerate(outbox):
+        send_whatsapp(msg, group)
+        if i < len(outbox) - 1:
+            time.sleep(10)  # be gentle with the free API
+
+    save_state(seen)
+
+
+if __name__ == "__main__":
+    main()

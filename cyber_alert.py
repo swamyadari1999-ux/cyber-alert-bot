@@ -486,6 +486,48 @@ def update_daily_digest(groups):
         json.dump(pending, f, ensure_ascii=False, indent=0)
 
 
+def round_robin(items):
+    """Mix items from different sources so one site doesn't fill the list."""
+    by_src, order = {}, []
+    for it in items:
+        if it["source"] not in by_src:
+            by_src[it["source"]] = []
+            order.append(it["source"])
+        by_src[it["source"]].append(it)
+    out = []
+    while any(by_src.values()):
+        for src in order:
+            if by_src[src]:
+                out.append(by_src[src].pop(0))
+    return out
+
+
+def post_catchup(all_items):
+    """Run by hand (Actions > Run workflow > catch-up): posts the latest
+    incidents that are in the news feeds right now, as one Arattai post."""
+    groups, keys = {"IT": [], "OT": []}, set()
+    for it in all_items:
+        key = re.sub(r"[^a-z0-9]", "", it["title"].lower())[:70]
+        if key in keys:
+            continue
+        keys.add(key)
+        if it.get("always") and it.get("source") == "CISA KEV":
+            continue  # old exploited-vulnerability list, not news
+        if it.get("always") or is_incident(it):
+            groups[category(it)].append(it)
+    it_items, ot_items = round_robin(groups["IT"]), round_robin(groups["OT"])
+    ist_now = time.gmtime(time.time() + 5.5 * 3600)
+    title = (f"📋 Latest Cyber Incidents (catch-up) - {time.strftime('%d %b %Y %H:%M', ist_now)} IST "
+             f"({len(it_items)} IT, {len(ot_items)} OT)")
+    text = ("💻 IT INCIDENTS\n\n" + digest_section(it_items)
+            + "\n\n━━━━━━━━━━\n\n🏭 OT / INDUSTRIAL INCIDENTS\n\n" + digest_section(ot_items))
+    link = (it_items or ot_items or [{"link": "https://github.com"}])[0]["link"]
+    add_daily_entry(title, text, link)
+    print(f"Posted catch-up: {len(it_items)} IT, {len(ot_items)} OT.")
+    print(title)
+    print(text)
+
+
 # ---------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------
@@ -496,7 +538,10 @@ def main():
     seen_set = set(seen)
 
     groups = {"OT": [], "IT": []}
-    for it in collect():
+    all_items = collect()
+    if os.environ.get("CATCHUP", "").lower() == "true":
+        post_catchup(all_items)
+    for it in all_items:
         # same story from several newspapers -> send once
         title_key = "T:" + re.sub(r"[^a-z0-9]", "", it["title"].lower())[:70]
         if it["id"] in seen_set or title_key in seen_set:

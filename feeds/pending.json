@@ -27,8 +27,37 @@
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdjh5R2ZDMFlJY2lKQ2dqZkRiQUNjVk9DTFNmTnZWdzlTWTk0b2hlVWZIc01EdXB1VWNMUzFXMWliY0k4eC1hZDM1STc2OGtPNWg2RFdua05udWMySzRqZjR6WExlNHhqUTBvdGpPODJHR241XzNkM1dnLTl2dEZZZzNhRk5jMy1hYllxRlBEeUpld1BuWl95Q0xobmNTWUw3?oc=5",
 "summary": "Hong Kong Baptist Hospital data breach under health department probe China Labour Bulletin",
 "india": null
+},
+{
+"title": "Liberty Mutual investigates data breach after hackers email customers",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+"summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+"india": null
+},
+{
+"title": "CMU's Niloofar Mireshghallah: No Personal AI Agent Offers Zero-Day Retention, and That's the Real Privacy Crisis",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00LUpZWVpvRGZsN1BWUWtKYWI4ZXIwX0pfRlVsM3FkNkpHaHM2MHp5d05BSmcyakR3QmlsQ1FDVWpQbEJsTE1wb2FwdUtBdkQwOWFaMUoxVEw4ekU?oc=5",
+"summary": "CMU's Niloofar Mireshghallah: No Personal AI Agent Offers Zero-Day Retention, and That's the Real Privacy Crisis BigGo Finance",
+"india": null
+},
+{
+"title": "ChristianDatingForFree Data Breach Hit Member Profiles",
+"source": "openclassactions.com",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTEtDSHhFa21xdUgzd1BtYzIwTUpVMDhMTFlaU1U1U2xESDhpaktLalFlbGFoeHlscFBJRXhCaTc1d09WYVFjYmxYQUMzYlp2T1MzN055aERkOWVsRjBudWRrMHZGMDdEa3NUNFloenVGclE3NC01dXhmQ0NweTdnd1pFX3dkRUVIZzRQajN1ZkJoclFsbWpTWnY4NG5renM?oc=5",
+"summary": "ChristianDatingForFree Data Breach Hit Member Profiles openclassactions.com",
+"india": null
 }
 ],
-"OT": [],
+"OT": [
+{
+"title": "Transnet declares force majeure as malware disrupts five container terminals",
+"source": "Digg",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWRFZyaWg3d0JDR2dTRkpEN1hweTdWX0hkNFhjQ3VIRVk0d3I4aGR0NW5TTVFtSzJLa01ELXJVdi1qVHZSV0JHOWRDbzZlWW5CMkE?oc=5",
+"summary": "Transnet declares force majeure as malware disrupts five container terminals Digg",
+"india": true
+}
+],
 "last_digest": ""
 }

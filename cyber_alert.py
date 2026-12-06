@@ -392,6 +392,98 @@ def publish_arattai_feeds(new_entries):
 
 
 # ---------------------------------------------------------------
+# ARATTAI DAILY DIGEST: new alerts are collected all day and published
+# once a day (after DIGEST_HOUR_IST) as ONE item in feeds/daily.xml,
+# with separate IT and OT sections. One post a day keeps IFTTT's free
+# plan within its monthly credits.
+# ---------------------------------------------------------------
+DIGEST_HOUR_IST = 8             # 8 AM India time
+DIGEST_MAX_PER_GROUP = 10
+PENDING_FILE = os.path.join(FEED_DIR, "pending.json")
+DAILY_FEED = os.path.join(FEED_DIR, "daily.xml")
+DAILY_HISTORY = os.path.join(FEED_DIR, "daily_history.json")
+
+
+def _slim(it):
+    return {k: it.get(k) for k in ("title", "source", "link", "summary", "india")}
+
+
+def digest_section(items):
+    if INDIA_FIRST:
+        items = sorted(items, key=lambda it: 0 if is_india(it) else 1)
+    lines = []
+    for it in items[:DIGEST_MAX_PER_GROUP]:
+        flag = "🇮🇳 " if is_india(it) else ""
+        lines.append(f"• {flag}{it['title']} ({it['source']})\n  {it['link']}")
+    extra = len(items) - DIGEST_MAX_PER_GROUP
+    if extra > 0:
+        lines.append(f"…and {extra} more.")
+    return "\n\n".join(lines) if lines else "No new incidents."
+
+
+def write_daily_feed(entries):
+    items_xml = "".join(
+        f"<item><title>{_xml(e['title'])}</title><link>{_xml(e['link'])}</link>"
+        f"<description>{_xml(e['text'])}</description>"
+        f"<guid isPermaLink=\"false\">{_xml(e['guid'])}</guid>"
+        f"<pubDate>{e['date']}</pubDate></item>" for e in entries)
+    xml = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
+           "<title>Cyber Alerts Daily</title><link>https://github.com</link>"
+           "<description>Daily cyber incident digest</description>"
+           f"{items_xml}</channel></rss>")
+    with open(DAILY_FEED, "w", encoding="utf-8") as f:
+        f.write(xml)
+
+
+def add_daily_entry(title, text, link):
+    os.makedirs(FEED_DIR, exist_ok=True)
+    try:
+        with open(DAILY_HISTORY, encoding="utf-8") as f:
+            hist = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        hist = []
+    hist.insert(0, {"guid": f"daily-{int(time.time())}", "title": title, "text": text,
+                    "link": link, "date": time.strftime("%a, %d %b %Y %H:%M:%S +0000", time.gmtime())})
+    hist = hist[:15]
+    with open(DAILY_HISTORY, "w", encoding="utf-8") as f:
+        json.dump(hist, f, ensure_ascii=False, indent=0)
+    write_daily_feed(hist)
+
+
+def update_daily_digest(groups):
+    os.makedirs(FEED_DIR, exist_ok=True)
+    if not os.path.exists(DAILY_FEED):
+        add_daily_entry("✅ Cyber Alert Bot is active",
+                        "You'll get one daily digest here every morning at 8 AM IST, "
+                        "with 💻 IT and 🏭 OT cyber incidents from around the world. "
+                        "🇮🇳 India stories come first.", "https://github.com")
+    try:
+        with open(PENDING_FILE, encoding="utf-8") as f:
+            pending = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        pending = {"IT": [], "OT": [], "last_digest": ""}
+    for g in ("IT", "OT"):
+        pending.setdefault(g, [])
+        pending[g] = (pending[g] + [_slim(it) for it in groups.get(g, [])])[-200:]
+
+    ist_now = time.gmtime(time.time() + 5.5 * 3600)
+    today = time.strftime("%Y-%m-%d", ist_now)
+    if ist_now.tm_hour >= DIGEST_HOUR_IST and pending.get("last_digest") != today:
+        it_items, ot_items = pending["IT"], pending["OT"]
+        title = (f"🛡️ Daily Cyber Incident Digest - {time.strftime('%d %b %Y', ist_now)} "
+                 f"({len(it_items)} IT, {len(ot_items)} OT)")
+        text = ("💻 IT INCIDENTS\n\n" + digest_section(it_items)
+                + "\n\n━━━━━━━━━━\n\n🏭 OT / INDUSTRIAL INCIDENTS\n\n" + digest_section(ot_items))
+        link = (it_items or ot_items or [{"link": "https://github.com"}])[0]["link"]
+        add_daily_entry(title, text, link)
+        pending = {"IT": [], "OT": [], "last_digest": today}
+        print(f"Published daily digest: {len(it_items)} IT, {len(ot_items)} OT.")
+
+    with open(PENDING_FILE, "w", encoding="utf-8") as f:
+        json.dump(pending, f, ensure_ascii=False, indent=0)
+
+
+# ---------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------
 def main():
@@ -425,6 +517,7 @@ def main():
             ("OT", "✅ Cyber Alert Bot is active (OT)",
              "You'll get 🏭 OT / industrial cyber incidents from around the world here.", "https://github.com"),
         ])
+        update_daily_digest({})
         print(f"First run: stored {len(seen)} existing stories.")
         return
 
@@ -444,6 +537,7 @@ def main():
                              arattai_text(groups["IT"]), groups["IT"][0]["link"]))
     if feed_entries:
         publish_arattai_feeds(feed_entries)
+    update_daily_digest(groups)
 
     if not os.environ.get("WHATSAPP_PHONE") and not os.environ.get("DRY_RUN"):
         outbox = []  # Arattai-only mode: no WhatsApp secrets set

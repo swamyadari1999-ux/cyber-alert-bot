@@ -1,4 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (16 new) - 07 Dec 16:15 IST</title><link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/</link><description>• 🇮🇳 CERT-In flags multiple security flaws in Android 17, asks users to install December patch (Moneycontrol.com)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (9 new) - 07 Dec 17:23 IST</title><link>https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/</link><description>• 🇮🇳 India's CERT-In warns of 85 Android 17 QPR2 vulnerabilities (NewsBytes)
+  https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZzRKZlM2U1IteVZNZlNhUGVMRWluSjNvcGZRRW9YOWcxaTZ3blNLdUFRSDI0NkZZTUJMcERncUF1YXgtM3ExUGRYdFc4elZvZm9DZ1JadTdiTGVPODVWem5EUGxGQk9YMm1QbHpmbGFsQzBsVTltUU05Z2tZeGFFQ09qZVNVamJ5bEZUUGVvSS1sSmlPV3FWSUFSLVQ2ZUc1dE5DMHhGRHg?oc=5
+
+• 🇮🇳 Your Android 17 Phone At Risk? CERT-In Issues Warning Over 85 Security Flaws (News18)
+  https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3ktNUJ6ckNHcXR1UWJHWlpzRk5nZmg0OHhPRTYwc1hKOWduOE5pOS0tNlI3Y0N1Z2NrSFFpRmhXLUYya3doRTRYQjFMU0JBc1F3RmNCVG9oWnM5XzR1UldQWWxtam1IakZzODFsaXdsWXg1aEpJeGZXQzdZdzI0UVJCZ0VObFhnZGhYa0VrSFNxTW5DY0VlTWh4cDZycUJtbFZyTFhNakxMN2t6dVFYZzdGblBKQlVsRnZROGQ0Y9IBxAFBVV95cUxPbVYzR1J4YnJLUXNUbVl3Wm9hWlExcFY1U3Fwek9NYl8wQXR0X2R5b0dFOEdVbkFwd3R3a3BOVU5zaGhZVTQ5eXRnTm5hN0tyRHoyTFozWHhMZGo2Z1lyWlJtVnd2ZEFCZUYyeFQydnlyVHJCcVJGOTFHOFlQUnkzZ09lSk8tTlQxakZBNldocHhhV0RkVDFFck5tcDJCVEY3Wm83WVR4aWpNbnA5aWo4dTN0aXdPZktmeS1tMjRmTTdwWHpH?oc=5
+
+• CISA Adds Exploited Azure API Management Vulnerability to KEV (SecurityWeek)
+  https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/
+
+• Critical PingIDM Vulnerabilities Exploited in Attacks (SecurityWeek)
+  https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/
+
+• Microsoft warns of actively exploited Exchange Server zero-day vulnerability (Security Affairs)
+  https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html
+
+• Paramount Hit With Class Action Over Employee Data Breach (TV News Check)
+  https://news.google.com/rss/articles/CBMioAFBVV95cUxPRGNCQlBFczdYVlI2VnlQR3F1TDZ6TjN1MnoyZUhqOWdXQklqVGJHc2hwMWRGTnpHd2ZPOUZLdW5fNEhhQmVzX2RjQnJfZ0o2V0dnNVY3S29OWkkxSU5xUWNVeE5WU09aUlo2NDEyN2xBQ3lkaHA3UU1HSDNjMWR4SUV5ZjFFZmtwaXRVeGRib1dIcGsxVWRYemdQLUhSZ1A4?oc=5
+
+• Microsoft Urges Mitigation For Exchange Server Zero Day Vulnerability (Infosecurity Magazine)
+  https://news.google.com/rss/articles/CBMieEFVX3lxTE54ZEp5ZW1YR1hxczVNQXNrUjNHQmw0bTQ4bFBycDc2YzU3RjJES2o0cF82eVpBcE1uZ01kQkl1OTRSTDdobHFvZV9wS1NabGNjRkFNb1A5VWZidXE1bGxYcDlQaUVMRWI4TVQ5Ul9hYVFXbXpfcFZaNA?oc=5
+
+• Seibu Holdings Reports Data Breach Affecting 2.86 Million Hotel Members in Japan After Unauthorized Access Exposes Names, Addresses (BigGo Finance)
+  https://news.google.com/rss/articles/CBMidkFVX3lxTFBRcjVtamhIeVJPemdXVTk3QmZ2d3VpUVlpbG5iUHBOZkZhUnRKVWNOOVZ0TlZiM0t5UGV6QzkxazR5WE5Ta3VnLVAxendNdHFkUzhDS3VscnV0ZnpONlE3QlFYWUV4dHQyYnp0RUJGOUNLUUcwc3c?oc=5
+
+• DoorDash Data Breach: AI Tools Used to Access User Data (Techloy)
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpc1NjdzFkTElCZkcySE5rZ0Q0RmdjTlNjUklsdWNVN2xIOEFaRE1HSGpvTUdIR1pNNGJwaU5kOEwzcHN4Z0N0ZXA2RDJERlpqWTZJaUtlczZURDI1RDNfWWp2dUg?oc=5</description><guid isPermaLink="false">IT-1796644401-15</guid><pubDate>Mon, 07 Dec 2026 11:53:21 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (16 new) - 07 Dec 16:15 IST</title><link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/</link><description>• 🇮🇳 CERT-In flags multiple security flaws in Android 17, asks users to install December patch (Moneycontrol.com)
   https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVmJlaGRiMGFSaGRack9iYjBXVmE0alZWUXVXSHg3X3RQMnM1OGRMbmp4TktlMVhaQ2d4dmUxbExuU1h0QUl0dDhLbE1DWnJTVTNPRTNfanFZRlFYRVp6OWZ0VXdHTWtnaTdkMmc0WjVUdG9qNzJrMzU4ZmQ4RGF5UV9HX1FUSm03QlB3SkJiNXg3MmdiWFFyMVhqNVFTMUZ3al84Y2cxZ1FYNm9fcElmb0xzSEpVVlN4eERxQ1phWlVIVTdYRlpoRExpMHVVdWsxX3Joc3QtdmxxM3BGcC1MQjN1OG7SAeoBQVVfeXFMUHdhb2xoQ0FnMHI0emxhOEpHR1NmbjA0S0RxbHRNdWVNUEFDMnZrQVEybjlWVzNVV3YyZFc0S2l1c29ubEZacGJaRlgxZE5xUk1SeExXTDQwYkIwQWp5d3dzRm5CeFdrTFdnX1FoTERDMklzNGdsa3VkS1hZb0NidU0xMU9KZnRNZng3V1JxRXNvMUc4bUtPd1RNdE5aWTBpdUJiT1ZGUVYyampBZlZtRXlaTXNocWppMm84WTFQTWYzQ2VpRjdwRFhBSkh2b0NJRnZ0bkhKNHdRZGl3N202WGFYamJLSzllamlR?oc=5
 
 • CISA warns of actively exploited Microsoft Azure vulnerability (BleepingComputer)

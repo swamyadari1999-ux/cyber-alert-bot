@@ -300,6 +300,69 @@
 "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYzhZNkE2dDhrQlM5OTM5SEprbEt3NDVFRFJ4ejhqa3pUSGJta2htRVh3bmVmLVh4MkdYZEFWM29pZGh5TkhvdDE2YWw5ZEZWQ2k4QXlpQk0teksxQnBQLUI3VHBKaGpTMGZCTmZwWDdManhaN1JqWkdFN1pDSHVxNzJzM1c5S3dValROOERoVW5uQkpMejRScV9IWmo5MDAzTENubTctZFRhZjZuc0RxUmZHdTlCcHNHSFlMNHpQcVlqYlI0ZkpTUGFuZjZUeGJlZ0hjeGlKbmNyNWPSAeABQVVfeXFMUE5fRVBZQmU4QVBMOWZleGYwY2hZNVNfdW83eDlWOU9KOWJQTUdJMjQ4QVFrNDFpRk5fdHhKdlg0aUEyT2J0cFBDTGtnU2pHMTgwQlhQZkN5LXNaWThFbHJMY1IwSXl4TUFybDV2SFd0cTBHUUxKSnhJQk8wWGZlVW1JN1QwbGJ1R3M1WWlSTjl0Y2NKZ212ZDU4TlB4cEl3Z2IwS0FxeTJCV3ZFSkxjV0t4NC0yQ3BRMFg2TmVGbTFILUdmS3NIbEI2aTBzaXVjQjZNcHNKMzhOaWo4c3I0aUc?oc=5",
 "summary": "Woolworths faces data breach as hackers expose 14 million customers' personal information online ET CISO",
 "india": true
+},
+{
+"title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+"summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+"summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
+"summary": "Microsoft warns of an exploited Exchange Server zero-day (CVE-2026-145693) and urges admins to re-enable its emergency mitigation. Microsoft confirmed on Sunday that threat actors are exploiting a new zero-day in Outlook Web Access, the webmail interface of on-premises Exchange Server. The Microsoft advisory provides few details about the attacks. Microsoft sums up the situation in […]",
+"india": null
+},
+{
+"title": "Paramount Hit With Class Action Over Employee Data Breach",
+"source": "TV News Check",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRGNCQlBFczdYVlI2VnlQR3F1TDZ6TjN1MnoyZUhqOWdXQklqVGJHc2hwMWRGTnpHd2ZPOUZLdW5fNEhhQmVzX2RjQnJfZ0o2V0dnNVY3S29OWkkxSU5xUWNVeE5WU09aUlo2NDEyN2xBQ3lkaHA3UU1HSDNjMWR4SUV5ZjFFZmtwaXRVeGRib1dIcGsxVWRYemdQLUhSZ1A4?oc=5",
+"summary": "Paramount Hit With Class Action Over Employee Data Breach TV News Check",
+"india": null
+},
+{
+"title": "Microsoft Urges Mitigation For Exchange Server Zero Day Vulnerability",
+"source": "Infosecurity Magazine",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54ZEp5ZW1YR1hxczVNQXNrUjNHQmw0bTQ4bFBycDc2YzU3RjJES2o0cF82eVpBcE1uZ01kQkl1OTRSTDdobHFvZV9wS1NabGNjRkFNb1A5VWZidXE1bGxYcDlQaUVMRWI4TVQ5Ul9hYVFXbXpfcFZaNA?oc=5",
+"summary": "Microsoft Urges Mitigation For Exchange Server Zero Day Vulnerability Infosecurity Magazine",
+"india": null
+},
+{
+"title": "Seibu Holdings Reports Data Breach Affecting 2.86 Million Hotel Members in Japan After Unauthorized Access Exposes Names, Addresses",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRcjVtamhIeVJPemdXVTk3QmZ2d3VpUVlpbG5iUHBOZkZhUnRKVWNOOVZ0TlZiM0t5UGV6QzkxazR5WE5Ta3VnLVAxendNdHFkUzhDS3VscnV0ZnpONlE3QlFYWUV4dHQyYnp0RUJGOUNLUUcwc3c?oc=5",
+"summary": "Seibu Holdings Reports Data Breach Affecting 2.86 Million Hotel Members in Japan After Unauthorized Access Exposes Names, Addresses BigGo Finance",
+"india": null
+},
+{
+"title": "DoorDash Data Breach: AI Tools Used to Access User Data",
+"source": "Techloy",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpc1NjdzFkTElCZkcySE5rZ0Q0RmdjTlNjUklsdWNVN2xIOEFaRE1HSGpvTUdIR1pNNGJwaU5kOEwzcHN4Z0N0ZXA2RDJERlpqWTZJaUtlczZURDI1RDNfWWp2dUg?oc=5",
+"summary": "DoorDash Data Breach: AI Tools Used to Access User Data Techloy",
+"india": true
+},
+{
+"title": "India's CERT-In warns of 85 Android 17 QPR2 vulnerabilities",
+"source": "NewsBytes",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZzRKZlM2U1IteVZNZlNhUGVMRWluSjNvcGZRRW9YOWcxaTZ3blNLdUFRSDI0NkZZTUJMcERncUF1YXgtM3ExUGRYdFc4elZvZm9DZ1JadTdiTGVPODVWem5EUGxGQk9YMm1QbHpmbGFsQzBsVTltUU05Z2tZeGFFQ09qZVNVamJ5bEZUUGVvSS1sSmlPV3FWSUFSLVQ2ZUc1dE5DMHhGRHg?oc=5",
+"summary": "India's CERT-In warns of 85 Android 17 QPR2 vulnerabilities NewsBytes",
+"india": true
+},
+{
+"title": "Your Android 17 Phone At Risk? CERT-In Issues Warning Over 85 Security Flaws",
+"source": "News18",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3ktNUJ6ckNHcXR1UWJHWlpzRk5nZmg0OHhPRTYwc1hKOWduOE5pOS0tNlI3Y0N1Z2NrSFFpRmhXLUYya3doRTRYQjFMU0JBc1F3RmNCVG9oWnM5XzR1UldQWWxtam1IakZzODFsaXdsWXg1aEpJeGZXQzdZdzI0UVJCZ0VObFhnZGhYa0VrSFNxTW5DY0VlTWh4cDZycUJtbFZyTFhNakxMN2t6dVFYZzdGblBKQlVsRnZROGQ0Y9IBxAFBVV95cUxPbVYzR1J4YnJLUXNUbVl3Wm9hWlExcFY1U3Fwek9NYl8wQXR0X2R5b0dFOEdVbkFwd3R3a3BOVU5zaGhZVTQ5eXRnTm5hN0tyRHoyTFozWHhMZGo2Z1lyWlJtVnd2ZEFCZUYyeFQydnlyVHJCcVJGOTFHOFlQUnkzZ09lSk8tTlQxakZBNldocHhhV0RkVDFFck5tcDJCVEY3Wm83WVR4aWpNbnA5aWo4dTN0aXdPZktmeS1tMjRmTTdwWHpH?oc=5",
+"summary": "Your Android 17 Phone At Risk? CERT-In Issues Warning Over 85 Security Flaws News18",
+"india": true
 }
 ],
 "OT": [
@@ -378,6 +441,34 @@
 "source": "SecurityBrief UK",
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVnQyRHJwMTdVRDVZeU5aNXNNd0ZTN2tFdldseXhGRTU3Z0dFLW1rVEdFSS1Cd0NGS1kyWC1URTYtUWVpdFNvaEFUalROYkRXMGY3Y3d0UjlHVFVmMF9WVXg3eklBdVZ4ZFlJUDVUZXF0LUo1dXJiTkVLdm1Ib09KU0ZQNnVkeHZjYnItVUx4MmU?oc=5",
 "summary": "AI makes cyber attacks easier to launch, KnowBe4 warns SecurityBrief UK",
+"india": null
+},
+{
+"title": "NRG Energy discloses data breach exposing customer information",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+"summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+"india": null
+},
+{
+"title": "UK to Ban Ransomware Payments for Public Sector and Critical Infrastructure, Mandate Incident Reporting",
+"source": "CPO Magazine",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNb0JncXFzWFlodEVtV1NMMnNjZHNUWTBVM194M2pBbUc4TjRrU1YtaHdCOUVyd3NHOFpOS19nSjJYcXZVdExTc1pFamJ1YzEtS3FYb1ViOHpreGZ6R0hsOGZabldPcUxPWXBMVkZxTXJjOXFHTUdZTi1GLW5sa0hwWHVVSTNIeHlUdzdxdkx6S3hYa3ROc3lyWmJVeFJYbWREVllJWVBqWnZ6Ulg2R3VWV0MzTVFpVFpzbTltZEx3U0ZSTHFJcFBOcFhYcGlnZG4yaE5rVnNOaU1faDlCRktv?oc=5",
+"summary": "UK to Ban Ransomware Payments for Public Sector and Critical Infrastructure, Mandate Incident Reporting CPO Magazine",
+"india": null
+},
+{
+"title": "Cyberattacks Force LG Energy Outage, Foil Largest Japan IPO",
+"source": "Bloomberg",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUJ5aDBfZndBdjdOT21yYWxvYlhKNVpJZ3NEVWhfejBZVm5OZWtudDhPYzNJR2d2TU5jWUtaeWo3MkpfR2o1aGswVy1VWEZncDdTU1NxU0FjdDJ0MGt2eUFXZjBaVDhCTnNUelpYbDRWdVM1eXI2TVZmbkhLMUtTTExWb2ozRGxoTDhBclVYV2N1ZHB3QVFTVm51SDROQnNabVY0Q0tZTnVJSm1YOVVKaENVQQ?oc=5",
+"summary": "Cyberattacks Force LG Energy Outage, Foil Largest Japan IPO Bloomberg",
+"india": null
+},
+{
+"title": "A Cyberattack Halts a Battery Giant, Exposing the Vulnerability of Global Manufacturing",
+"source": "Koreabizwire",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd0xBMm54UFV4cHpudElLVXZFNG1iTmI0YTBCRS1aVzJ0UG1fRHdQNkMtTEtCQzZ4cWx1dVFpOEFYVktMT01ES1Fhc2hjMFhzcHNqUmhNN1dqbW9MWm83ekczTUFLWXVVdGVRamhSbFI2MGdHMDBEWHdNLUc2Q2YzaUNtemZINjA3NjRFRnRNZmp3RGpXOW41amlzQ1IyRUVlSmMxU3UzTjBudWJQTkZRd2pNYXdNWFl5?oc=5",
+"summary": "A Cyberattack Halts a Battery Giant, Exposing the Vulnerability of Global Manufacturing Koreabizwire",
 "india": null
 }
 ],

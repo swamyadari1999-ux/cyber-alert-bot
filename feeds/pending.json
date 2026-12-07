@@ -776,6 +776,167 @@
 "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0ybzZYVk1Wek1oRDNKTUMwQ0s0TEVFekdZanJaM0IzZFBWWWY4SjZieU05UjN6RE4zWDdV?oc=5",
 "summary": "Wockhardt announces cybersecurity incident involving ransomware attack | EquityBulls Howl.Link",
 "india": true
+},
+{
+"title": "HashiCorp GitHub breach exposes keys used to publish software",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+"summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+"india": null
+},
+{
+"title": "U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+"summary": "U.S. CISA adds Microsoft Exchange Server vulnerability CVE-2026-145693 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Microsoft Exchange Server flaw, tracked as CVE-2026-145693 (CVSS score of 9.3), to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft confirmed on Sunday that threat actors are exploiting a new zero",
+"india": null
+},
+{
+"title": "Spine Institute of Central Florida Data Breach? Attorneys Investigate",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYndFbjhwLVd2eThJVy1qaFlidTN6dFk4SGtLTzhsZWxVLVJIVk9pMlRCbTRQa1d4NFBqUnctaURaVUxXLUdkck56eGVaVjhxZ1gzVzF0S09iaXR0akxoR1hHUWJmME4tdVB1RVJzblRWemgxSGktTTFVZzZ0STlpWUVrWmFlSndGN2ZPamNWWUltQy1pVTRfUmJOQXQ3Zw?oc=5",
+"summary": "Spine Institute of Central Florida Data Breach? Attorneys Investigate ClassAction.org",
+"india": null
+},
+{
+"title": "UK Pensions Ministry Restores More Systems After AI Cyber Attack",
+"source": "Bloomberg",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0hHM2swSzB6UVUxLTZKeXhQa241MnBwd2pwQmNFUmw0cmRZRzNpNUdhdkRPbGR3Z1NlNGlmcEJjMDlMVlE5TEFyc2o1Y29hMTkwQlBlR3RpdXZtX2pFZ1VpeU5JdkoxblFKT0FTUTFHbW5HTy1MR01ZenM1WHp1QXpSSjhnN0JWUkdFOHNLNDFnRUR0RDdIY3d6bktBSVRrRG1OX0NTNVBiMHcwckZfNDZaS3cyUQ?oc=5",
+"summary": "UK Pensions Ministry Restores More Systems After AI Cyber Attack Bloomberg",
+"india": null
+},
+{
+"title": "Microsoft Warns of Exchange Server Zero-Day Under Active Attack",
+"source": "Redmondmag.com",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN0c2MXFLem5FemRzMjhmdmYzeFQzbVFMdWtGcXhPNjA3TURNRkdxYW9QemFiMzdjbEI2MzFic0h3RXVaZkw2UlpFRXVRUU5lWVMwU3FDc1ZyQm5IUTFmaUhOcjJvNnZJU090ZW96cFRRMjNIWEtMRXBFVFREMXptME1YZzdWeW14dDYxMG5Lb2dGdDJNRWU3cmFBVERFaXhKSlU5NGVQaC1pUV9RVzRnY0RR?oc=5",
+"summary": "Microsoft Warns of Exchange Server Zero-Day Under Active Attack Redmondmag.com",
+"india": null
+},
+{
+"title": "Last Week's DoorDash Data Breach Reportedly Impacted More Than 273 Million People",
+"source": "Engadget",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWpxYy1vVGtDQWFLWEJsRDlwXzMzMHFyLUtZeGlGS2FtY2V1eEI3MDZhc3lvUWJxYm5PUXNZc0oxV1BJQzFmUURsbHBvZzJnd2V6VUJnaFBLTW5lM2V3d1Brc0pnNTlwanZITFEzakJUWmYtelpmMTJCclJFLVhmTFFGQlBSLVcwRG5IM2dCVmlBSEdsZ3FZWldRTWl6WkxzSGtSYjJFVjNyLWZxU21ISTNkMDI?oc=5",
+"summary": "Last Week's DoorDash Data Breach Reportedly Impacted More Than 273 Million People Engadget",
+"india": null
+},
+{
+"title": "TLC Data Breach Exposes Protected Health Information",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oeTM0bVp3bHRKUzNyY0VwaVVMQWl4MTF5bnZUMlVVZXA4cnVUQWU0dVVqeHRJYzFxU1A1QjNsM1FaOGdqaE5PZFRWZExQemJYVFFkaVR0V2I3d1FGM0xBOVptb1JGWGxnenFGWg?oc=5",
+"summary": "TLC Data Breach Exposes Protected Health Information Claim Depot",
+"india": null
+},
+{
+"title": "Margaret Mary Health Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZlhqZG1JVDBqdVFiY0UyVGNvd2xSVEs1cXU0azNvM1JQZGd2Wl9aV3Y3OC1zOEh1LTdWOVJxVDMwUEJkeXNZMVRGbjNTcGwyQ0lTOGhCSDNnUkU4TGJyb0JrZm02Q2RiVzdJaXR1UE1VM3dBd3pxa3M2bzV6ay0wd1l3My1BZw?oc=5",
+"summary": "Margaret Mary Health Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Dynamic Protection Group Data Breach Exposes SSNs and Government IDs",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmcHc2NlBpNlJSWWI2aDZOWnhOdjcxSmRNMHQ2LWhhLVkxbXdmNENUS010Y3hOMVU0N1lKc3h3RTFrYmpJUTh1bGVuaE1NdXR6ZkktdzNYNnNlc01OU0Eya1p4dGVIQkEyWDFwSE5UVHpfOFJfbXh0dENKTQ?oc=5",
+"summary": "Dynamic Protection Group Data Breach Exposes SSNs and Government IDs Claim Depot",
+"india": null
+},
+{
+"title": "TLC Perinatal Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sbzBpT05ZN0ZKQUdFVVNRdzExRm02MDl0eHFDNEdxX0FnbVE4aWNEcG9HTmJYanBOSm9EaTVGZUEtRk9aUDg1OXVCSFVKX1FRa0R6VE9TSDlSQnNac2E0WUk1anNFUnI3X003YlFNa3BTeGprWWNqNTI3TnE?oc=5",
+"summary": "TLC Perinatal Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Harris Education Solutions Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVowcDZaUEpDeDhMN1FhREI5S0ctc2VQeUh0WVBVbWQwZnZwczljelFCWm1jYVdQSTlRcHdLdXZWUXRZcVM4WnRDdmtfVWhnNDhtRWJkai1MMnVuamhJWG0xRDdXNmdDY0V6blMtcEppNjdWdjhZc1gyaUxqRmpITWF0QjFzTGRPTi1ySjBn?oc=5",
+"summary": "Harris Education Solutions Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Hoag Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhcEhiX1R2bVlIeU5vUnZoNVdLQXVtQmJtbGlrajdWVjFDYV9UR0NzbWdqaE9ZbGJiWkFlajdpdEtKUDBWWG9lT3pFYTRJWmR4UFYyenBldXJCdjhNeWI4OG9nTERNY2cyZHpDWFYxcHg?oc=5",
+"summary": "Hoag Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Dynamic Protection Group Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQThmOHNXVGxPeUJfcjhPckZtbWJycDN1LTk4bVFZRlVLd0kzWmtPRmZBUFIxbDBXeEVKSzBYQ2dLTWh5Z0FwOTVsbG1EbkswTU9pbngxMTQ1Zzh3WFp2YWdaQXNEZ3hfcmRMZ3lvdTZnRTdnSXEzbVlUeHJUbjVEQWs1Wm9nc0lvcDd3?oc=5",
+"summary": "Dynamic Protection Group Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Hoag Memorial Hospital Presbyterian Data Breach: PHI and PII Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXU2R6M1J0RVpLRGZ3bTJkeDd4bjNKcTlYTndxcGFweTBOWENiRXNhVlp1N2hmeFNIV3AydHlpTm9uRmNlb3BSb1g4Qk45T1VkYnVHZldHOXFLOFRzczhndg?oc=5",
+"summary": "Hoag Memorial Hospital Presbyterian Data Breach: PHI and PII Exposed Claim Depot",
+"india": null
+},
+{
+"title": "American Public Life Insurance Data Breach: PHI Potentially Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94U3lla2xQb19uR1hHVU1xUTRCdGZaaG83T292R2RYa3lGQXVBODRfVVQxX1I2Q2FxdE85V2owa2NCS1hBeWZ2dElOZ1FCeUNvTks3cll1NTlsdFZEeGhkNDVaTFhGOTd0STVWTzdDaW1rbXA4ZnZDX2JWcw?oc=5",
+"summary": "American Public Life Insurance Data Breach: PHI Potentially Exposed Claim Depot",
+"india": null
+},
+{
+"title": "Acu-Chiropractic Wellness Center Data Breach Affects 14,597",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWhUdndOV2ZGNWRvNUpvUnhYVFRkT19jWmhRbDFYcWtfTTA4TUlOeWZ2aWJ2UlNIR3llRVRVV21VX3FiUVVWX0FoX0hCTVNYZm5aZlBnTlhXRTdrYzZpME8tNGNqcDlZQmlHQjk3aVA3aWdLM09jZkYtZTZLZXdfRWtQZzVTUQ?oc=5",
+"summary": "Acu-Chiropractic Wellness Center Data Breach Affects 14,597 Claim Depot",
+"india": null
+},
+{
+"title": "American Public Life (APL) Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSU41dXF0LXV1SmgxRjBKS2EtWk90YTNNRDhOdHhxMmR4TC01QmJRMU1MRF9hSUsyMHM3Rm9Fd29IME1OTWZDRUpUdE1ROGxReW1wZEt6Tmd3eEYxdFB3NnhYSkFYNWhYZlp1U3F5azgzXzV2SGUwQkpFYURCY1F1WW5yNW5KMHgtRGFV?oc=5",
+"summary": "American Public Life (APL) Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Acu-Chiropractic Wellness Center Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0VFc1R2b3QzLXR6dTcxX001TmtIRUpjRk1oU29IMlNjTUFIMXZQTl8yZEg2WXpSc3pRd2xVOTBOQjhabzVUNHlSRk53MXhmakNFUXBXQm9FZ3VZLUVkMDJLZDU1Y21fUEtkQjVqTkVqOW1XbWV2NjdRbldpcnZfOTdZWlhZYk1Tb29LRXV6Q3JxMUYxT1E?oc=5",
+"summary": "Acu-Chiropractic Wellness Center Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Nestle Investigates Possible Cyber Attack In New Swiss Incident - Bloomberg News",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGlKcnM5R3RXOUc3S3lxOXBxWk1XVkM5NjJsOWkxNFRxNEgxVTNwUW1kZmJQR3VNQUF3OWVsU0NoVG5hWWJMZEpfODk0c2d3a2I3bERlV2JoYmhwY2QxUHhsR2cwdTdUZFpwZnllWjlUUGxlMU9YOE9WTE1zZE9nV1h2T0IwWDBuQXZLRE5fcVVwTEJWX3A4djZNRkM2dXpERzJLaXZVNXp5dTVOYmplNHFUS28tWU5EX3d2dTUyRTl5M2hrbXZpMGY5cnc1ODhGLUppUmVmdnByeEdQckVHSW13?oc=5",
+"summary": "Nestle Investigates Possible Cyber Attack In New Swiss Incident - Bloomberg News TradingView",
+"india": null
+},
+{
+"title": "WARNING❗️Microsoft Exchange Webmail Zero-Day Actively Exploited",
+"source": "LinkedIn",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ1NzRXBlSG5UMzVWYnlheXZnZWpuVlphaGd0OC1DbUpiM3BCajRpaEprVkZtYUNVVUdYNGFwSjI1Zkt4ZFNMbUN6T0RiVW1TZnJyVHdJVXhyRi0xMUtVcWpmM01vSEIyYXVJaTBPaEg0SVRaUmZOTGxIRkE1cVh5TUpfUTU2WXRra1cxYnNvU1Bhdw?oc=5",
+"summary": "WARNING❗️Microsoft Exchange Webmail Zero-Day Actively Exploited LinkedIn",
+"india": null
+},
+{
+"title": "DoorDash Reports AI Data Breach",
+"source": "App Developer Magazine",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZX3I1QXc0NGhDX1lwTWxaUldSSFE2anY2aVBQYWZGOXZYb0JMYjh2QU9SVzF4aGZIUm9UeTJ2ZGZRNUtlLS1yRmV6eFd3dk1LeFoxX3RpSVhGSkZ1Nk16TlA0NllaaGdrbWlZQnNKQ0c2SWs?oc=5",
+"summary": "DoorDash Reports AI Data Breach App Developer Magazine",
+"india": null
+},
+{
+"title": "Privacy commissioner finds genetic data breach at 23andMe put over 42,000 Albertans at risk",
+"source": "Western Standard",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSEhmS2FFa3NIdjZSYWZ4cDZKbWM1X21jMUgza3NGQWtCclJpeVc4Z29OcWtlUUx2RWpyY2RYaGd1Zm5oYVpfYVg5RGVqUGkwdkZfVXQyNEsteEhxSERrclYxM3p0dE95MTRhMkwwY2Y0SjViZWR3YXJrSWFTdGlXb1lfeER6Uk1tMmtnRDZUd2Z4aTBwd2ZhN0J2M3FZcnhZR05EVUhhN1ZhcGtJZDVJd1BwelJOX2FiSzVYTW5uWHFpcWhRQ3hiUUNidU5maEk?oc=5",
+"summary": "Privacy commissioner finds genetic data breach at 23andMe put over 42,000 Albertans at risk Western Standard",
+"india": true
+},
+{
+"title": "Actively exploited: Microsoft Exchange Server (CVE-2026-145693) - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+"summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+"india": null
 }
 ],
 "OT": [

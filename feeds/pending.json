@@ -1,5 +1,70 @@
 {
-"IT": [],
-"OT": [],
+"IT": [
+{
+"title": "Chinese-linked hackers said to have hacked several US agencies, NYT reports",
+"source": "Red Lake Nation News",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSEhteWxLenhrcVhSOHpzYnBpZnpQOFlsM0JsOFVQdndsakJRdEhqUHVKU3JqQkhaTU9NeUE2Q2hYUlY4TkhjZVM1aFZlcHpXVWRIVV9GLTM3OTQ5Y1RZT0pWd25PRS1jVE9zN3ZxTHVmUWZkbC1CSnRlbkdPVnhRb0RmVjRub2FiTjdjR1NiQmpaazhuNlNQWi1CSkh1R3NSNWF5RjRGYks4Qmkxb3FmOGFGQlhQQUk3RDNCdDZ2cHNzNXRPTUUxWURtOEdVUG92OW54M3Z6YlZaZw?oc=5",
+"summary": "Chinese-linked hackers said to have hacked several US agencies, NYT reports Red Lake Nation News",
+"india": null
+},
+{
+"title": "Russian hacker claims responsibility for Woolworths data breach",
+"source": "Capital Brief",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUXBoV1c5M3BDZGEyUmJNWm5maGdVUUcxeW1lRnduOUFvTDhraHpoVmZlcFBwdkVEa3d6MDdaTEp1TFBlaWZSMmRmemF5UmFfQVZ3Tm15Wjc2OWlWVzBKZTI3dXhud3pmZkhQS2ZwSFBFWlMtOTJ1dDFWNV83V0UwdXhqWWlkRWFBM05jYWpKU3V3YnNiMG1JN1c3WlhwdjIxYmlxbVJTUWFyb0V1QXllUjZhSi1WeEpILWJtLVJqVmhTbUlSMVdKX0lVdzRtTkNDVVgzTlBn?oc=5",
+"summary": "Russian hacker claims responsibility for Woolworths data breach Capital Brief",
+"india": null
+},
+{
+"title": "NHN Cloud confirms cyberattack that exploited Nvidia GPU driver flaw",
+"source": "Crypto Briefing",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NSWFtbDRnRXpGVGEwcE9LLXZ5NzNteGxPZWpBR0xXTjJvUUNYbG9fZGVGRWUzWEJQVktRd25UUlB3SVZ4cTFMRHQyZmh2UVZPQUpRWGpvWkZ1ei13MTNlbl9vcEQ0VEZPYXBlRVNrbjdORjA?oc=5",
+"summary": "NHN Cloud confirms cyberattack that exploited Nvidia GPU driver flaw Crypto Briefing",
+"india": null
+},
+{
+"title": "Woolworths Data Breach: 10.3 Million Customer Records Listed for Sale on Dark Web",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sR3JWankxT2N6Q2NQdU9ZZDBPZVdZQzZBWGR5dURXc2xybzdlMDFpV0c0ejFGbTFic2Vld3VvZlgtZUFxVGtXVlF4dW0zOGtaVExETE4zOF8zUVR5UEpmbk0zd3Ywd0kxeDltOUNGLVpmUEtmc3c?oc=5",
+"summary": "Woolworths Data Breach: 10.3 Million Customer Records Listed for Sale on Dark Web BigGo Finance",
+"india": null
+},
+{
+"title": "Microsoft Exchange OWA Zero-Day Exploited With No Exchange SE Patch Yet",
+"source": "MLQ.ai",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZXpCbnRKbkJTdzlGcVN2ZXNFY2plaHJlbUVlT3VZYlZiMk04QkppdWtHYnpzTGpsUmUzdFloRXl4dnI2M2pSR0k5cHRWN3dMS2ZaSVJUd1NDR2s3ekJWRUpmb1NzRlpLN0Rjc05qRXh0Q1lWbDk1WDg3blg5M2JLWTVMWGt0cEhoWDMwY3Q3MHZLTDdZS3hF?oc=5",
+"summary": "Microsoft Exchange OWA Zero-Day Exploited With No Exchange SE Patch Yet MLQ.ai",
+"india": null
+},
+{
+"title": "Major Aussie fashion house caught up in new cyber hack",
+"source": "The Courier Mail",
+"link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOS18xY0JiTi1TbnVnaTJtdFB6dW82MW5zTVZRSGlpLWR5OVRBaTVZeFVoMUhaLXotUTk0RnlkOGF4WXdzd1VBS1dLOTNCYkJDU18yMDdLOHgxMHI3T3I5SEZoZnNXQl92Zy1WV1p1M2FYZFZCYXZhRnBnVURoNUlFYUVHNGtNUUkwM09tU3FPQU5kXzRnRmdxdXcxTFRXM1htY3V1QUtmMjdLb2ppUWpPbUcxOWVoOEJHLUJBc3pfdXlja2QwQUxpWFBMdWlSdmRQT09lR1ZIY3NLakNpVHhUeHFRTVNzeVM5SnFxWFppTE9RWUM4SkVpTHM2S25iTTNvazhRWjlRa1pORm8xV3luaVlCRHNQWEIzaFdV?oc=5",
+"summary": "Major Aussie fashion house caught up in new cyber hack The Courier Mail",
+"india": null
+},
+{
+"title": "Standard Chartered restores mobile banking after global outage",
+"source": "Gulf News",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkl5MWg5V3hGVlhGLXZZbDY0M3MtTjNtaVNoWDBkRmZJamxWQkg1WHM0V3pvYkxYem1BNlowVTB2NmpYeXJKeUExMmVQNE9mRlBPVUNBalAtNzhpcUpPOGFZeXlva0VJSG1rWDA5TUF5VTM5c1hHeUhDRXJ5eVBGVHhQdVkxUl9Pb1AwMGNfd3ROTUlFYjNpcTZ5cDY4OENUeXF3M0dXSkdRTHNGQ25NQmV30gHEAUFVX3lxTFBicEd2M2NQSVZVM09GVnlQdEFvXzl4THlZWjYwc2FfUmtrTWtuellGaHBQUENBVHhXdm5JQ1BPY29xR2ZLUkZPbGVON1hIX3JyTVAxOXcweU4zQUliUk9qT01nYlZKaXdRMWlNM1F1TkFTX0UzNF82ZWthRnFXa05KSS04emJRMnI5RTlDaDU5Y0h1QVNDMXE1TFM5c0QtMXozS3lyNktBMjVHa0pWZXk1SlpwWjN3RGxhZUR3MGM1NzhaNGQ?oc=5",
+"summary": "Standard Chartered restores mobile banking after global outage Gulf News",
+"india": true
+}
+],
+"OT": [
+{
+"title": "LG Energy Solution halts battery production at every plant worldwide after suspected ransomware attack",
+"source": "Dealroom",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc2poQ2dzUXpxZGZEQ0hnSFJ1MzlkYnVlaThEaklMMTZPeVh0WV9WWG84bXUxYUxtYjBuYm5tQm1nSk9GdXhONXVSakwxcGtEOXlEa21HOG54cVBidGNWTzhOaGNwSjFEc3ZQQzdWUWxXdGRrTFhWOHo3VC1oX3FqZWpxMFRpQnhvRk83aGZLYXhmdVlidVh5OHBfZlBsM0N1djg1MlYwMjBfWVBDd3FPWFVGMDYzNzRKR0dRbDFFNlkyVGV6alhJQ2MyNXdMZ2Y3RkE?oc=5",
+"summary": "LG Energy Solution halts battery production at every plant worldwide after suspected ransomware attack Dealroom",
+"india": null
+},
+{
+"title": "\"Not A Cyber Attack\" Western Leaders Says As Nearly All Critical Infrastructure Goes Offline At Some Point This Month",
+"source": "The Betoota Advocate",
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU0NZWUpvMXRiQjV4bE5GSjNNcmJMc2w5WkxmN0stZlVDN2x4SXhpUHhGZVAteUc3eWJseWw1d0xJN3JOVmwyT0ZHR2hyQjhWZlI2TkJhUFN4LTVBSExRYi15MEhtQ0NPYTBsQ2Z1Mm9pY2F5T1N6VkJzdWdUcXBXdGpXS3JCOEp4SjJNZE1jbHNGT2N2RnZadkd2Z2xFVndRRWxOZ2JTX0sydEJ0ZTFhdnRObW1DUW9uMTNLd1VpcmVoVXJBV0tGZ0I3ZXlza09NME9LVkNjbC1pRE1iMWRGWU9B?oc=5",
+"summary": "\"Not A Cyber Attack\" Western Leaders Says As Nearly All Critical Infrastructure Goes Offline At Some Point This Month The Betoota Advocate",
+"india": null
+}
+],
 "last_digest": "2026-12-07"
 }

@@ -97,6 +97,55 @@
 "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVWctMmJoU0lqa2NlYmx0SEI4WXZmcGwxOEtyUFFhN3pQdEktTS1HWVh3X0hXamdQX0FYZUhqUTdnempxR0xUcGpTa1JQXzU2T3FrV01pWGwycl9sSE1CbTdwd1gxa3BjbnQ3dUlDbkFjYzBJdG91OWhteTF1cjlDcU5LTWc3Vk8tLUE2U1VyX0pVdVVqVW9Tc0pScFhYcE5wV0gzQjZuY2llQWRueUtpbEdXWE5vcWtNZ0VMSDNPXzI1TnU5MlFSYXJWaVJ0NG5iUjJZcDdqTUg1RXUwUTQxS2F4TklrTE4xWDdZdHpVZDl4UGd0b1JUUE9NQWo1bFh1OVFXYUZB0gGLAkFVX3lxTE04S29DUEhOZXJVV0szVDV5NW5kU0FEYU1hUDgyYXJuYlNYM0xpOHF6WG9qZVNHSVlkMnlQV2NLSkExbGZiRkd3ZVJ1UjY2RFRxWkoxRXh4WG80Y1pRSUxPUWJqMHFKaF9RdnNMdWpoWDMtaHk1Wl94UkZHc29kcTgtQzBCcUF1YVkyYW9LUEZKZTZYaW80VVl5UjROV2xJQkhLNkRuazkyVkNybWI0am1jT0Nzck1JZDBnRG1BWlBXZFQ2QTg1SDJXZ2ppamNQeVdqbmRQajZNeU1PRExPS3pvbEpVWFBjbmlyYnBfSTJCYXZKMDNCY1RyOW9iR0NtdXdHb1gycUh5TjV6OA?oc=5",
 "summary": "Aussie fashion brand stung in data breach News.com.au",
 "india": null
+},
+{
+"title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+"summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+"india": null
+},
+{
+"title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+"summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+"india": null
+},
+{
+"title": "South Korea's LF Mall Reports Data Breach Affecting 150,000+ Members After External Hack",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoZ3g4TnhFYTUtTTRHYVRCazI1VWhsTHFRWU0ydm4zU3pMT21sV2I3OU9RQnlWS2x4d3JlQ1JPSEZkNXAxcXAwN09aNmxVYUh2a3l0MlZ6LTA0YmhCbk1UdmwzSVhKQmliRXJwQ2RXbEpaYlU5SHc?oc=5",
+"summary": "South Korea's LF Mall Reports Data Breach Affecting 150,000+ Members After External Hack BigGo Finance",
+"india": null
+},
+{
+"title": "Real-Time Enterprise Data Breach Tracker & Notification Ledger",
+"source": "homeland411.com",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWc4M3c3Z0VNRXlzdmRXZElObGxybHJTOWlOZHRnYXpyRWg0Y0lmZXRROXdvOUlQUklWaGpzNGdhelNfbEVtVnBBdV94WFBialdwSjA4QkFDOGdIZTBBSjRXZWQ1NVVRN1A2dkNvNkNocUtzOG9CaXlzd0FXX0lWdA?oc=5",
+"summary": "Real-Time Enterprise Data Breach Tracker & Notification Ledger homeland411.com",
+"india": null
+},
+{
+"title": "Standard Chartered outage: Internet banking in India down for more than 24 hours",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdHNIaDJpUHJnZ1V3VDlmcTk5Q20zTWdJdnlXaEtvcHdtZUhBd2kzN2RoVzgzYzZGaVVRR1o0Ul9KaWdXUmFHY2kxZXJqQTFfSFBXQlpncFJaQUd3bW1sRnh4Zm9adzhWYzZMbnlNQzczMGpDcHg5OTRqSzBMN2U1djQwZXJxZHpKUzlXLW5DcERuZ2xTcVp4ZTBTRVVCblFPZ2h2Q0lKYXktNTlNN3EweTNXanZPQ3ptbXhTb3pORl9FczlreFhWVVlBamNVSHdJbmFKNExhdDFKT2xVekHSAd4BQVVfeXFMTnRzSGgyaVByZ2dVd1Q5ZnE5OUNtM01nSXZ5V2hLb3B3bWVIQXdpMzdkaFc4M2M2RmlVUUdaNFJfSmlnV1JhR2NpMWVyakExX0hQV0JaZ3BSWkFHd21tbEZ4eGZvWnc4VmM2TG55TUM3MzBqQ3B4OTk0akswTDdlNXY0MGVycWR6SlM5Vy1uQ3BEbmdsU3FaeGUwU0VVQm5RT2dodkNJSmF5LTU5TTdxMHkzV2p2T0N6bW14U296TkZfRXM5a3hYVlVZQWpjVUh3SW5hSjRMYXQxSk9sVXpB?oc=5",
+"summary": "Standard Chartered outage: Internet banking in India down for more than 24 hours India Today",
+"india": true
+},
+{
+"title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
+"source": "Firstpost",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR2NGbUx1WVptUVlKSGJsRTlubE01bjF2VmE2WEdtdWhTQm9rS3k1a3pKNHJoakk1aEY5QXgxNW1XV012RW5LdmUzT25MNllrd1htYm5MWmRnYVNWVlpTcHpTSXdTVVZPdGl5VWNQVDRIRHRqam0wUXRpanFuOHJFaW5felJFRVJqQXJBcEt3d2ZnU1JlRjBIdjJDVlFZNUVXd3BVOFgyZEotaTJ2WTEyREtpR3o2TktIdUlzVmtuVVhsd9IBwgFBVV95cUxOR2NGbUx1WVptUVlKSGJsRTlubE01bjF2VmE2WEdtdWhTQm9rS3k1a3pKNHJoakk1aEY5QXgxNW1XV012RW5LdmUzT25MNllrd1htYm5MWmRnYVNWVlpTcHpTSXdTVVZPdGl5VWNQVDRIRHRqam0wUXRpanFuOHJFaW5felJFRVJqQXJBcEt3d2ZnU1JlRjBIdjJDVlFZNUVXd3BVOFgyZEotaTJ2WTEyREtpR3o2TktIdUlzVmtuVVhsdw?oc=5",
+"summary": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware Firstpost",
+"india": true
+},
+{
+"title": "5 signs that shows your WhatsApp is hacked",
+"source": "The Hans India",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSV9hd3dmSHQzYjdOcUdJNThneE1pQXRwaHg5Y25JbE1Cc2F2aV9IQ1Itb1g3UjZRTnFJX3cyYmlfS0hqOE1sNHVZNnF1UWRfX0F5RGc2a19zR2FvNFJIOXpXRGVSLW1KVnBBel9TMVEtWTFTVTFTR2x0NW9GNXNnYU1seklIR1RYRnRMU1phRUNqYmQxZUxNT2J6VdIBmwFBVV95cUxNSV9hd3dmSHQzYjdOcUdJNThneE1pQXRwaHg5Y25JbE1Cc2F2aV9IQ1Itb1g3UjZRTnFJX3cyYmlfS0hqOE1sNHVZNnF1UWRfX0F5RGc2a19zR2FvNFJIOXpXRGVSLW1KVnBBel9TMVEtWTFTVTFTR2x0NW9GNXNnYU1seklIR1RYRnRMU1phRUNqYmQxZUxNT2J6VQ?oc=5",
+"summary": "5 signs that shows your WhatsApp is hacked The Hans India",
+"india": true
 }
 ],
 "OT": [
@@ -126,6 +175,20 @@
 "source": "eKathimerini.com",
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWxhNFo3bWlFZVg2LU5UQWhtNnZCQl9FajZGUWluNms0VlBwdzQ3RzJuNzhkLXotdk5HcXZyR09BUmJ1SXZtMktvNmZrNlRMdWl0aENBSU5kNGNBT1N5R1FUUzFkcEZ5SnVweW5oWXhUMU1HNGg1U2tWeTJMOGNCZ1ZscEN4LXh5M1NQcFFuZFdnZ0h3SklrSA?oc=5",
 "summary": "New breed hackers are not human eKathimerini.com",
+"india": null
+},
+{
+"title": "Mirai botnet, command injection and decade-old flaws drive attacks on industrial IoT devices, Zscaler finds",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/reports/mirai-botnet-command-injection-and-decade-old-flaws-drive-attacks-on-industrial-iot-devices-zscaler-finds/",
+"summary": "Data from Zscaler’s ThreatLabz research team reported blocking more than 7.4 million internet of things (IoT) malware transactions... The post Mirai botnet, command injection and decade-old flaws drive attacks on industrial IoT devices, Zscaler finds appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "Adaptive malware, supply chain compromises and removable media attacks expose OT security weaknesses, SANS finds",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/reports/adaptive-malware-supply-chain-compromises-and-removable-media-attacks-expose-ot-security-weaknesses-sans-finds/",
+"summary": "A SANS Institute survey of industrial control system professionals has found that 58% of respondents observed adaptive malware... The post Adaptive malware, supply chain compromises and removable media attacks expose OT security weaknesses, SANS finds appeared first on Industrial Cyber .",
 "india": null
 }
 ],

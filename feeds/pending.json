@@ -146,6 +146,48 @@
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSV9hd3dmSHQzYjdOcUdJNThneE1pQXRwaHg5Y25JbE1Cc2F2aV9IQ1Itb1g3UjZRTnFJX3cyYmlfS0hqOE1sNHVZNnF1UWRfX0F5RGc2a19zR2FvNFJIOXpXRGVSLW1KVnBBel9TMVEtWTFTVTFTR2x0NW9GNXNnYU1seklIR1RYRnRMU1phRUNqYmQxZUxNT2J6VdIBmwFBVV95cUxNSV9hd3dmSHQzYjdOcUdJNThneE1pQXRwaHg5Y25JbE1Cc2F2aV9IQ1Itb1g3UjZRTnFJX3cyYmlfS0hqOE1sNHVZNnF1UWRfX0F5RGc2a19zR2FvNFJIOXpXRGVSLW1KVnBBel9TMVEtWTFTVTFTR2x0NW9GNXNnYU1seklIR1RYRnRMU1phRUNqYmQxZUxNT2J6VQ?oc=5",
 "summary": "5 signs that shows your WhatsApp is hacked The Hans India",
 "india": true
+},
+{
+"title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+"summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+"india": null
+},
+{
+"title": "Microsoft Warns of Exploited Exchange Zero-Day",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+"summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "11Street Data Breach Affects 7,485 People, Mostly Sellers",
+"source": "THE ELEC, Korea Electronics Industry Media",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pLWhMRzBiZDdqQkhtcUQxUmJEbHNnRW92ZFdUeEp6ZFFhcDhIQ1ZDdjZwYU5JTTVuNDdHX0xEOEZVRTFGQ0hYV3J5WHZDLXJkUGJKY0NvZ1RVemJNOVRPVXlGN2hISFU?oc=5",
+"summary": "11Street Data Breach Affects 7,485 People, Mostly Sellers THE ELEC, Korea Electronics Industry Media",
+"india": null
+},
+{
+"title": "LG halts global battery production after cyberattack, suspects a wider breach",
+"source": "Android Authority",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xZ0RHMXRrUTNycUwyM2RJVFM0N1dlcm5hM0Z3cnc2V0pDSnhwVzl0cWhOVHFsU1hNeEFrd08wQ1BOSnEtMHRoV0RiNmJSRG1YemptLU1aSzJwZE10ODRwbFNOZnhJeEE?oc=5",
+"summary": "LG halts global battery production after cyberattack, suspects a wider breach Android Authority",
+"india": null
+},
+{
+"title": "Woolworths customer data sample published online after cyber attack",
+"source": "Retail Insight Network",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZk1ES19ZRnBDZkpRbm91NTAyVVRnUVpIRUNTY2s4cVNRemxIRGlZWjBfRXhhUXF6dXRsSGN6MkMyM1FoMzlYT1oyOVR1cTZMeFJwbTdGcHFIV3QtTktGcU9NaXZDUU9RRGhxYWVpNzEzQmxJOEV1bkc0Z014QTU2RFVGZDRSV0ZoTHBGSDYta3NfMzRFOVNXMQ?oc=5",
+"summary": "Woolworths customer data sample published online after cyber attack Retail Insight Network",
+"india": null
+},
+{
+"title": "Woolworths Data Breach: Hackers Put 10.3 Million Customer Records Up for Sale",
+"source": "Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnhSckRKbzB0QlRBbUpETzFtN1pQWlRnSmI3NC1BYWVkUDRPMUUxbFBDR01BamtrVzNNOHBsdHVtakRpcFl0SExPdUtGQVRzOF9zZ1VaQkJqRXVmSmZkaGlUX3p6VEpfXzA1YzRyR1pmdzFtU19SaVNtXzIxLWxHMUctbmxHWkQzTGgwMGduQ2VGaGl5bl9GcUdvWGwwbklNaHRpeWdLcw?oc=5",
+"summary": "Woolworths Data Breach: Hackers Put 10.3 Million Customer Records Up for Sale Coinpaper",
+"india": null
 }
 ],
 "OT": [
@@ -189,6 +231,27 @@
 "source": "Industrial Cyber",
 "link": "https://industrialcyber.co/reports/adaptive-malware-supply-chain-compromises-and-removable-media-attacks-expose-ot-security-weaknesses-sans-finds/",
 "summary": "A SANS Institute survey of industrial control system professionals has found that 58% of respondents observed adaptive malware... The post Adaptive malware, supply chain compromises and removable media attacks expose OT security weaknesses, SANS finds appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+"summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+"india": null
+},
+{
+"title": "National Office of Investigation Opens Probe Into LG Energy Solution Cyber Attack",
+"source": "조선일보",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXJhdTlMR3pkMDh2TE81Z1VmRnluYU5rZjIyUmdQUG1iNVpod3NFVkhWRXNHc0xDT05SaFlxVHpyNXNlQ3VyT1JHNkxzeV82OVNGam5kR0l5S0ctRGU3MnlPS0tLbUlZajZTZFRhNWRQenpnWml5NGJPN0RqSnJQU3Jqc2F1Qlky?oc=5",
+"summary": "National Office of Investigation Opens Probe Into LG Energy Solution Cyber Attack 조선일보",
+"india": null
+},
+{
+"title": "Transnet cyber attack underscores Kaspersky warning on South Africa's cyber readiness",
+"source": "IOL",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlBkeDZJSVgycllUS0d4MDlqTmQ4bXdpLVJiT1p2ZUtpV2FNTFg1S0JKYUVWemRZRGNFMWdPYUg5OGFFMjluNFA5QmdHM3BqaW4zc0V4V2JSMVFtN2FOSWd1ZTFLbDFaLUMxSnl4MVNGdTJKV1ZPMHpERUdFY1IxUE4xZ3dSN3dqVDNJeHhYSGloaHRTUnFiSEhMT09TNFl0VDBkWERqNERNZ2tTNmVhU2JtQXlVcHRtV0FSc1B2b1puU28?oc=5",
+"summary": "Transnet cyber attack underscores Kaspersky warning on South Africa's cyber readiness IOL",
 "india": null
 }
 ],

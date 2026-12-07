@@ -580,6 +580,90 @@
 "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4tMFZleXdTS1FXa1pSSXluQ3lac1hPdlYzakxNZmxUdW5pTWd5RS1iLTJZbUZnZkctTUhv?oc=5",
 "summary": "DoorDash data breach leaks over 273M users' addresses | TechCrunch Howl.Link",
 "india": null
+},
+{
+"title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+"summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+"india": null
+},
+{
+"title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+"summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+"india": null
+},
+{
+"title": "UN Refugee Agency says 660,000 impacted by data breach",
+"source": "The Record",
+"link": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+"summary": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
+"india": null
+},
+{
+"title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+"summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
+"india": null
+},
+{
+"title": "Minnesota authorizes disaster aid to help county recoup from pair of ransomware attacks",
+"source": "StateScoop",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2RfOVNNWDFNc3N1U0JnMmZsd0VGOEd1eXp5MUdnYkRJVWwyNVh3Mk5iSEo0cUN1QzJXaktFZmllcUlwS2dhdEtlcnNaM0Q4QWk2cWx4ZEhBX0VFVjFOVnhkblpranlfbjdybnRYUm1NQlRoSWFGYTBTV3JfU05qSHpTLW9KajJVUDU0dFU4YUJYRkRfN0ZqR2dWQnhBOWE0SS1XMWdTeTF1TDNyQWZDOA?oc=5",
+"summary": "Minnesota authorizes disaster aid to help county recoup from pair of ransomware attacks StateScoop",
+"india": null
+},
+{
+"title": "US companies face rise in cyber attacks",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNby11dll1bWRkQ3hneVVZbHVPRzBfRjNBRTA0THpwU0htX1dBLTgzdVRtdUY0QjJoRkdKVU9RVzBIcmcxMi1JOXpSMVR0SVRscE04aXBnWHBmNlJyQVdSMXJjSlhESVF3VUlrNjJvRGhtY0JBV3laY3JFRk9uTngtbDdvUzZ1bTZVbWVGSldHdVo3dVE?oc=5",
+"summary": "US companies face rise in cyber attacks Reuters",
+"india": null
+},
+{
+"title": "Delta Air Lines sued over data breach involving nearly 139,000 passport numbers",
+"source": "95.5 WSB",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ192enlDY3NMYnpOWEFqakFLbmFrbld1d3ltNVc0WWZNSW5fcFFOTnpYQmx2cDBXbXRpWVNISEJGYzJrNTFaLWw0YUZibHVxUHpkMnBzeEg4ZEp3RWFWR0Nfa3ZlQ1ZYWnY4M1JrRFNsTi1oM3NLaTdMX3lSbnNBanNHckRmWUxyXzRUcXF5SHBPZWNSbVUyWHBQSGZteThQWW1TVmxGa0gyaUhMQTJzMWo4TVgwZTc5NVBqSTd6eFRiRDJYeXlZRWtfX3MyN2NHWjlNSUl0TXJYQdIB7gFBVV95cUxNVmFVM0pEdzh4ODd2T3JBQ2ZsRmhRZzJ5OGFQbHFhdzdFZUFyWVE4a3NybzRsR1ZRT2c3NEliWVpJWGo3YndySnFadWNFV3JwVmpacTE0blVwZXlLSzR6UmtFZENHbGc2cmc4Y1JPYm1ZY3d0U2oxSEstUUR3NFRtOVV3UHJBODFGdE5hYzE3UWxjUEwwakk1NW5SbllmT25QVVBsdHQ2Y1FfYXhCUF9rWWZ3MzhtRXEzeHBaeG1LVGt0Nk43bVM1a0NwUHBTVDFxV3pqYmZuelJyLWY1d0VMdks1dE9tWG9kaVlfLUVn?oc=5",
+"summary": "Delta Air Lines sued over data breach involving nearly 139,000 passport numbers 95.5 WSB",
+"india": null
+},
+{
+"title": "Cybersecurity authority denies website link to government data breach",
+"source": "eKathimerini.com",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbkc2ZTluRDBITWc3OE9FTHQzUGJwc1RlUWNUdWNmNmgyQndvY2lHOFg2S0dHX1hFR2NueTNLTlJvYkhLZUJaV1BqWVBZUGVTSVFCMm40bEZWU3ZPaDRQZVlBSEJZb09OUkU1V0RtdkN2aVlrSmdkYU8yOWhPV0REd011dWxiZlhRNHRSZ2FiS3BtcnVWT0RscTdIUkY2R1hNUlZQdFo3NFhVNF9OMDI0NmFB?oc=5",
+"summary": "Cybersecurity authority denies website link to government data breach eKathimerini.com",
+"india": null
+},
+{
+"title": "Levin Furniture Data Breach Exposes SSNs: 12K People Impacted",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sUXJFcGlrR3dOQUJ5OTVWOTQ4ZXBiUHR3dkN4dDZvMG9rNEpoS1h0UTZwcERCVWNWQnFmRXZGUFFRZmdwaHcyUWhsZ2RWSGpVTFdhNmFQSnZpUkdZcVd4ZC1wZGhMbkkyR2U0aW5mQQ?oc=5",
+"summary": "Levin Furniture Data Breach Exposes SSNs: 12K People Impacted Claim Depot",
+"india": null
+},
+{
+"title": "John Tyler ASAP Data Breach Exposes Data of 20,000+ People",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBubTY5S25feW1hRTVIOEk1SlViMXE4TjBQSm9YXzZxVl9rYkV5aUt1Q1RHOXBxeXdmWi1DUEpBLU94ekhTV3psUFFabTlXMjRNZzVGSWNzOVFvWE1tNFBhekI1eUloaHZTcEVFb3JMNA?oc=5",
+"summary": "John Tyler ASAP Data Breach Exposes Data of 20,000+ People Claim Depot",
+"india": null
+},
+{
+"title": "VNA of Texas Data Breach Class Action Settlement",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wN1pBa3llWlRPV0lwY3lVaFRfckRDY3hzaXRZYmwyVnVaRHhITW5VRWQxUkRjUlQ5UkVfVjQ0a0J0Z3ctbWVsSnliMjRFVW1CNEozTkg5Mi14T0lva3RrY0hjUWhycV9ndElSOVdsZ0NoRGp1anc?oc=5",
+"summary": "VNA of Texas Data Breach Class Action Settlement Claim Depot",
+"india": null
+},
+{
+"title": "Join Midge Ure This Week on a New Episode of FLOOD FM’s “Hacked”",
+"source": "FLOOD Magazine",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CMTQycENCTDdNdnBWT0drVzRORWZVTHNEZTItXzRFelZJTlYybkJ5dVU4a3VocjY1N25oUmo4OXY5TlpmOW1VdTBzQ29TSHNtTUd1MXctQUUzXy1sZXh4d1l5aGtaZERYQkg5VVFTR1Zjdw?oc=5",
+"summary": "Join Midge Ure This Week on a New Episode of FLOOD FM’s “Hacked” FLOOD Magazine",
+"india": null
 }
 ],
 "OT": [
@@ -736,6 +820,13 @@
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUlzLVNYR2M0V1dDdjFCeVNZWFMzVndsNnlvMFlSS1dqMGVDbXUwQllLcmNSckgxd1I5VHgxQVFNY1h6WENsdUVTZVhLNDJhU3k3S0NISUs0MkpVSU1PS0lsZ2NscUUzUk5PeG5RMFRnT0xFaE5TVWlRS3NRNDBTVllSdUM1VU53eXhF?oc=5",
 "summary": "Transnet restores NAVIS system after malware attack Port Technology",
 "india": true
+},
+{
+"title": "NRG Energy discloses data breach involving customer information",
+"source": "Intelligent CISO",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTjgycUw5ejhaWU9SZ0tkU1lhTUdZS3REaEltNVI5Y2xEZ1lhdWExUzBaaGxYZGRDV2dxUTB5Y25lU1A2MU00d1RxS2VEVG1qWDVmOGdCRTI4ZkRGd0wwZDNnYjdrMExhbUdYRUMzb09jNXh2R1dUcmhwY3VMdXRpdGNXeDhYbVhXMUxYVWpvTkdFTHVzTWxBb08zdzdDTWg2M0VkR2ZvQTNQdzQ?oc=5",
+"summary": "NRG Energy discloses data breach involving customer information Intelligent CISO",
+"india": null
 }
 ],
 "last_digest": "2026-12-07"

@@ -384,6 +384,125 @@
 "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTHhsTHVJdkZIMnBGN2cxcU84Wm91ZG9jZC1HMXNHSzlFMDJKM2doc0JKYXhaUkNraDdzUklVaDRfemRmUGcwWFN2R3h0UXRmUDh2SHZHbGRmdU9oMG5mbkxMQlZrSEd1N25UV2EyUk50aHhhWGM1SGFFSWJvQTY0OFB5cHFXMUlkTmYxZlpiQmpUVno5dTM5Q01nLTFOV1NyNFRiOXVUTXBhZ1p2TmJUcWZnZ2N1cGJocExOZmJVVk5kb1hHVkVjaG9PYnZLV2M0Y3VJ0gHTAUFVX3lxTE5MeGxMdUl2RkgycEY3ZzFxTzhab3Vkb2NkLUcxc0dLOUUwMkozZ2hzQkpheFpSQ2toN3NSSVVoNF96ZGZQZzBYU3ZHeHRRdGZQOHZIdkdsZGZ1T2gwbmZuTExCVmtIR3U3blRXYTJSTnRoeGFYYzVIYUVJYm9BNjQ4UHlwcVcxSWROZjFmWmJCalRWejl1MzlDTWctMU5XU3I0VGI5dVRNcGFnWnZOYlRxZmdnY3VwYmhwTE5mYlVWTmRvWEdWRWNob09idktXYzRjdUk?oc=5",
 "summary": "Govt warns Android 17 users, says hackers can compromise your device and access sensitive data Digit",
 "india": true
+},
+{
+"title": "CVE-2026-145693: Microsoft Exchange Zero-Day Exploited in Active Attacks",
+"source": "SOC Prime",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR004VlhLSUk0LS03dmt6ZUsxM2lic3NmeWVpUFR1dmFaZklWLV9kby14Z3cwZDdYTlZoZURBVDZubS1yMUNlWF9kbWRZWjU2cm9jbEJ0aEhDYVNZSjhNYmh1NjdCVFNKdTdSdy0zeHVTS25CeFc3TUJRekZ0VW1yLXdnUlZmVkhxRXhnbEVieGVTRDRiWGp6V2o5NGRkRUU?oc=5",
+"summary": "CVE-2026-145693: Microsoft Exchange Zero-Day Exploited in Active Attacks SOC Prime",
+"india": null
+},
+{
+"title": "DoorDash data breach leaks over 273M users’ addresses",
+"source": "TechCrunch",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV3RhNktILWJVZUJUdkVMMWFSWndMVXFPSjRPNVhkTjR1ZkJJa2pLcENIVHRpYkVMQzhzTFJEVGJ3QmEwV1NjVXhNWFRqWWFwNkR2azFqX2JxbjhYVFZUaXY0ajdxWU9abTlpNG84S0hVdmxVZEp3UHZlQlB3RENLWE1YMlhqLS0zSl85dy1Jelc?oc=5",
+"summary": "DoorDash data breach leaks over 273M users’ addresses TechCrunch",
+"india": null
+},
+{
+"title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+"source": "Help Net Security",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGdhLTdZTWdiUnFkV2k1UGtTLUVWd0lfVTBVUWg0U1VIOVdnZjJaRTZDeFFIbDA0cG5hUmdGbC1DSWFnbEVtRGdRZy1KdHFlT1QzLVpHTkNqUzN4aHQzTDFzMS1WTDR5Ym10dVpYN3poZnJRd3N5Q1dmZHJFa01aRjBnMHRoU3M1V1lINWU2eWZfNTlBMUVlVjdR?oc=5",
+"summary": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693) Help Net Security",
+"india": null
+},
+{
+"title": "DoorDash Discloses AI-Enabled Data Breach",
+"source": "Program Business",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeHoxYW9mUklaZGVaOUY4b1UtNUU2c20xaV9EenRhS1BGeFk5Y2VkdDI4eThRY1NkZUw0QU16LWFuUEg2RUJycEhrZWNwTGxCcHYtdEp4QTdidnlPYmpscTVLUGJDTHdDWGYzXy1mM2tmM0l2NG1pQW5MX0FoMXEtMA?oc=5",
+"summary": "DoorDash Discloses AI-Enabled Data Breach Program Business",
+"india": null
+},
+{
+"title": "Exchange Server Zero-Day Targets OWA Sessions",
+"source": "Petri IT Knowledgebase",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43eEdoRGZRYmVIRWtiZDBlVzNtZjRHWU1ISFpGaVh6TDdWa1lXWUp5ODNubEtsbnRzNE55Mjk4TVpNLUJpd18yOWE1Y2Z0SGN2UHh4ZlFoZHRWWkVaYzY2VEppRTJ5QWc?oc=5",
+"summary": "Exchange Server Zero-Day Targets OWA Sessions Petri IT Knowledgebase",
+"india": null
+},
+{
+"title": "Liberty Mutual investigates data breach involving third-party vendor",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ3FQRm42ZjEwMmN4M2p3VTRuTmt4aXNzYkdTSDhjRVdVNkFLQW9EakdHYkVkcmw2VDVRVHpZamkxd240VTRsbnk4aGlxQWI2N0swQkxxMHpzUlRQOU9JdDJWcFFqVEhnay1oRENtRlpKVWVGQ3ZpcXpBT0trbXlCYXM2c3Q2bjd3c1BOZFRxZGZscGFrS2FNQXBySm9va0U?oc=5",
+"summary": "Liberty Mutual investigates data breach involving third-party vendor SC Media",
+"india": null
+},
+{
+"title": "Port of Rotterdam Data Breach: 4 Data Types Exposed",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEk4OV9hOWR0N2IySkVtbTVNcXcwZmVOelFUVG00V2NwbjczaTR5NmtaNXVvSDVoUTUtdUtsQ0JMWGZORlVLd29hcHpneTQ5NzM3U084RVZ4UG9SU09YX2ZSdmVTdjUwX3lvbmMtQkNNdmlrWVJVTnViOVVnaTZjblVleUxLVjEwRy1ZV3JXdy1sZzh1d2pudFVIWWdMQ3R1OGZxdg?oc=5",
+"summary": "Port of Rotterdam Data Breach: 4 Data Types Exposed shattered.io",
+"india": null
+},
+{
+"title": "DoorDash data breach exposes customers' delivery addresses, phone numbers",
+"source": "CT Insider",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSmZ4MW1fTWQzNUZyOWlpTURKb3ZEY044a1BpRFdFTFVoWHRaYzBpaGVvRnBMdEtiS0plWlJNbmdaNUQyTWhwOFZDb0hMWVhiTkRZNVdyUlZwaGRVTWEtUnBYOWIwQmFrWERZbUNfQ3pxbndwX1luQUUwNlJoRG5scnY3WlZjNjMtMHE4VUFqNGp0Z0k?oc=5",
+"summary": "DoorDash data breach exposes customers' delivery addresses, phone numbers CT Insider",
+"india": null
+},
+{
+"title": "Wockhardt Identifies Cybersecurity Incident Involving Ransomware Attack",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbnhzcFVNVzVFTEU1NVhzQWFoaEs1cVRzUGxpcnFiU2RYOFZtenRidVBGYnBfdkJZdTh4MnNpazNPalFrMFNlOF96cHRzYkxlUWpuR2lkYkROSzhUZldfZ2FYZ2ZqUGpLcFZKM092d2VWVUo5dGtQMUhuRnhwWkZqWkEydV9Ia0FCblhnaXNBdmtIN2VIQnlueGlZZzVUV2pLNV8yRkpxSVBleW9vZFZlbUNjcUtTanJKVHpHYTA5Vk55a0NEeVRoejJMRzJTZFlwNF9qT25TblI?oc=5",
+"summary": "Wockhardt Identifies Cybersecurity Incident Involving Ransomware Attack TradingView",
+"india": null
+},
+{
+"title": "Microsoft Sounds Alarm on CVSS 9.3 Exchange Zero-Day With No Patch in Sight",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RME96d3lMdkFHamhpZWZ0eklibVlDamV2YUJIWUpYS3Y3dTUxZkxodDNXdHU4dWJqWWxPbktCcEZ2VkFFWmhOazl2ME53Q1B2VnB3OWZEMTUwR1p5NmlCcnNPbWdMSmd5R1MxUzFXT2N2dUZ2ZlE?oc=5",
+"summary": "Microsoft Sounds Alarm on CVSS 9.3 Exchange Zero-Day With No Patch in Sight BigGo Finance",
+"india": null
+},
+{
+"title": "G.SKILL website hacked, with software download links hijacked to deliver malware",
+"source": "TechRadar",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNVVxOUZINzR3SXAyaEtXU1ZhVWQtN3pUbW4zRktja0dSV0FXYWVQd1dvWEZNbzdSZ0hMUFYtV2l4cmJrWTlINmhHSTBxMklQb0p5RnhYYkFQd2dBb0ZGM3pSNl81OEpCeXluRU1jMVlwRWdRQlJtQnhvaFNlRHdFemF4eEo3LVFGem9EdDAteHNTSHM2WDZBMl9OVFRrbGJzV3NXc1d2ZFk3cFQxZTFjSzhGN015a3BmZXc?oc=5",
+"summary": "G.SKILL website hacked, with software download links hijacked to deliver malware TechRadar",
+"india": null
+},
+{
+"title": "Who hacked US agencies? China-linked group suspected in AI-assisted intrusions",
+"source": "Baltimore Sun",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR201R2lrZERaemp1YTAtcVBHdmNfZXlyQng0cmM2a19ld3RrcFdmOXBLUUdxSlhsQTM3QlhOak56LTFxVUJQVWZQd1FwOGs4WVk3Y09qUHBJT2hoeDVlbVdDclRhMEI1Vmw3VGhLT2phajVuOHZmYXBvaDRrT3VDUlZhSkwyeHN6UlgwTVZLRE96U1o4TUxiQmFKbVNHRkFBNmVhT3RaQjJIM3JJTmpKUTR6Xy1nR2dpcGc?oc=5",
+"summary": "Who hacked US agencies? China-linked group suspected in AI-assisted intrusions Baltimore Sun",
+"india": null
+},
+{
+"title": "News - E Dating For Free suffers data breach exposing 3.8 million users’ information",
+"source": "teiss",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmstZlFHN3pfQ1pETHZ1MFpUUndrNmZWaDlFbE85dVNoTFVnWVdHT1lrTjRqS05rLUlLdVVvd3NDWnczaDlJOGNPeFZuSVdTRVJDNjE4QVdoajBMOEYyanMyQzJXTWdTOWJBMjRqc21KaWh3bXRJSV9Qb3BNRk9MTnREVEFDVlloX3RkQVctTXhiTmpJSlJrWmUzVjJvMXlxMEExNUZibzlicktxUFdF?oc=5",
+"summary": "News - E Dating For Free suffers data breach exposing 3.8 million users’ information teiss",
+"india": null
+},
+{
+"title": "Microsoft warns of CVSS 9.3 Exchange zero-day CVE-2026-145693",
+"source": "Notebookcheck",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemd1Rm5YZENnMXBpVVd5QkFYYWVWeFl0NWgxOTV2S2hVX0ZudEZzWTFsSXlGcWlrSmpZS0pRaDRQc3dvWVZOaV9Tdy1zZk1GUjAtS2UwdXdNYU9LdS0zQ3pBejZIdHlaa1BFUm5POTBFTGl6ZmJ4SC1iZElLUTZMeTRxT3UwYUZHZUlMZXlFaDJsY1liWk5kSXdtOTRvaHRxX0dENXpTaE1Ddw?oc=5",
+"summary": "Microsoft warns of CVSS 9.3 Exchange zero-day CVE-2026-145693 Notebookcheck",
+"india": null
+},
+{
+"title": "Wockhardt hit by ransomware, moves ahead with Zaynich India launch",
+"source": "NewsBytes",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNckctZExVMk9Nbm5fZENKX18tNlpwd0JmZHFMZ2V5TVNoekZHWEJTZ1Q0cFpOa3ZqNm95d1k4Wk1ORktNOGVHbVJnN1NoY0hWdFFNbHFVZkl0OHptOG9kOV9fcE5Ibkh5N3kyUEdtNm00X1owam9Ja3FObXRUTUs0Wm95Q1VsNjRaN2lNZXpveFVHOFJVZDFwWFFxZWRicDU3Y3FKMnNQbkhycEpTc2t2S1VKQQ?oc=5",
+"summary": "Wockhardt hit by ransomware, moves ahead with Zaynich India launch NewsBytes",
+"india": true
+},
+{
+"title": "Ransomware attack hits Wockhardt: Pharma major activates cyber response as investigation begins",
+"source": "Business Upturn",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPODg4R3RwQTM1MXNQclRwbW5PcWQwNmEzVFpjQ3BxMlpaS01pYVduMnQtekp3bkl5TWRpTTRldC1VSzR4NG4ta1k5SDhMQUQyTWFRTnAzNjhhckRoSV82dHZnSTBpZ2dKZnpTVUhZd01rZmw0bThNd1IxLVhQczYxWVhFRHhxcGVJQWlkWjlKbTZDOGVQQVV6bk15NTRwNnE3eHRPVGhaMzl6SS1SdG1vVVFGcHFyS25MUFdCV1BMTDBWTG1nQ3E5dC1Hdw?oc=5",
+"summary": "Ransomware attack hits Wockhardt: Pharma major activates cyber response as investigation begins Business Upturn",
+"india": true
+},
+{
+"title": "MDA Hack: Meerut Website Defaced With Pro-Pakistan Messages",
+"source": "The Cyber Express",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zTl9Dc3oxMGVJX2hySGg3Z1lqd3NWLWlUeTJSelFleU9DQWRKS2VpQ3h4SjV4WTRiQml1UmF5NGU3eExXWEtQTkt5Q185aS1mYnk4aWVkOG9PTEVJcDlBZXdjZTJjUzBsUWRxZDBCTXJFemZm0gF6QVVfeXFMTktTMVZ2OGtCYTh3eXROV19YMFgzTmJpbjIxaVRMUXlrLVZ2SjR6cjFpbnNoZG80UHNQMkZ1Q2ZMMUtQN1NIM2NCaEVBLWQ4cEl6Z1doX0p0RWI3RVZJSVlZU3NwbUlxWUZxWGN4eVdkU2NJQTZ2ZVNyLVE?oc=5",
+"summary": "MDA Hack: Meerut Website Defaced With Pro-Pakistan Messages The Cyber Express",
+"india": true
 }
 ],
 "OT": [
@@ -525,6 +644,13 @@
 "source": "Aju Press",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLN205ZTMtSWo4OFVXRU9fZjd4czlsaG1pVHNBRkZLenRFSmU3djBUNE0xTjdNbkN5MnkzYWJHb0RuWTdKZlQ0SU4zYm9FamVodzRIMVYyX1ZFdW8?oc=5",
 "summary": "Police Launch Investigation into Cyber Attack on LG Energy Solution Aju Press",
+"india": null
+},
+{
+"title": "Transnet declares force majeure after malware disrupts South African container terminals",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2NuTjhhXzlmY01pUDRySldEeGpXdTlLZXRXdldWQ29sZWE3VWZkWDF5aElXcmZyTTVHVk15UlhEZ2pVYlJQV1VwWHpyTjlpUmkzd2plRGVvcUdINVpLVTVzMVpFek1obXNrVEpqLUFJSWkwVEt4Ui00dFlva1M5SWNPcEZJY2FVMXBjbDhBVkd1OEc1eEoybXRWV0FkZEpqbFlxcWVrVXdXZUl1V0FYV2o4dW5CSnZSTlE?oc=5",
+"summary": "Transnet declares force majeure after malware disrupts South African container terminals SC Media",
 "india": null
 }
 ],

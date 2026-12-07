@@ -937,6 +937,34 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
 "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
 "india": null
+},
+{
+"title": "Comptroller Levine Statement on NYCERS Cyber Attack",
+"source": "NYC.gov",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcGpVa1ZMaS1ha19XZU1GU2F6bk5qZ3ZKbEMxZ1Q0dXFQZ2IyOWZwZlNuZHp2ZnVMVnNkLUpoSlJGOVZmZHNpZ05pZE4xa0EzNHVtbDYwVkFxUHhsdTMtb1FLS0VMUldlS1lLclFnbnBGNjZsMnVGZmNxazhramVzVGVyOU83RDEtc3pwcFU1NWhGN0E?oc=5",
+"summary": "Comptroller Levine Statement on NYCERS Cyber Attack NYC.gov",
+"india": null
+},
+{
+"title": "Major financial data breach hits 3.3M people",
+"source": "Fox News",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb2VxR2p0VVVFMjR4VXFvbHhRWkhrRWRMTnRlSXhGUGwxb1dwcGlSci1ZNGp1RGxGcnlZS2hxRzduT3g1OVREaG5LYmloQzBkcmRxRjBabGppWFZsREtaNzJ3MksyTjRZN1YyQm5sTzR1SlhXUUYxYXhsTkV3QdIBgwFBVV95cUxPT3g4TmFzcTN5enpSaERoUzV3X21CeTEtb0FDZ2VsRXRtd3RQU2thazVsMm1RSXRPNzJIY1RrVWJyLXRjZGFSc1ExWWptSmhleDYxREJLX3Z4UGtCcnU2ZUZkNTlWNG5IbmhGcmZhMlBKOUFBUFpjbGNWRFpCVXdPNWg2Yw?oc=5",
+"summary": "Major financial data breach hits 3.3M people Fox News",
+"india": null
+},
+{
+"title": "Nestlé investigates cyberattack as hackers demand $80 mn ransom",
+"source": "Beinsure",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGRjLUtUQ2RpYmY0bEZuak1JZUZpUDlhQzNMMkpCTGVVQWhJbXVFaThfYjFMSjlfczJoeEd5X0xJdGZWaFh4Xy1EUl81dVZSX3lOaWxtZEI4T0N6bVFRMFRlaFhLUW5wWXF3dFpTV0R4eTVDUkMzcFRMWm1pNmdDWHRLNFU?oc=5",
+"summary": "Nestlé investigates cyberattack as hackers demand $80 mn ransom Beinsure",
+"india": null
+},
+{
+"title": "Nestle Investigates Potential Breach, Hackers Demand $80M BTC Or XMR",
+"source": "The Crypto Times",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjl5S1UtcEhnQ2VnQnJhYzJQQWxLV1hKcDhlM2tzOXpUcDJXZWZHcWZ3aUwzZWxOelM0YUhqMm1mZHpFSV92MXEwb2plREJ4TzdjUnZfMG9ISklKYVBEa3NvUHNzYmEtOV83VU9PeDJleDFRRjd1b3A3SHBmbHVVWGZRdmhqNmRVa2k3T21uX1FsM2dSWEt5Znh4Ym5ER1JJaThGdzBvRGE?oc=5",
+"summary": "Nestle Investigates Potential Breach, Hackers Demand $80M BTC Or XMR The Crypto Times",
+"india": true
 }
 ],
 "OT": [

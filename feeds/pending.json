@@ -503,6 +503,83 @@
 "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zTl9Dc3oxMGVJX2hySGg3Z1lqd3NWLWlUeTJSelFleU9DQWRKS2VpQ3h4SjV4WTRiQml1UmF5NGU3eExXWEtQTkt5Q185aS1mYnk4aWVkOG9PTEVJcDlBZXdjZTJjUzBsUWRxZDBCTXJFemZm0gF6QVVfeXFMTktTMVZ2OGtCYTh3eXROV19YMFgzTmJpbjIxaVRMUXlrLVZ2SjR6cjFpbnNoZG80UHNQMkZ1Q2ZMMUtQN1NIM2NCaEVBLWQ4cEl6Z1doX0p0RWI3RVZJSVlZU3NwbUlxWUZxWGN4eVdkU2NJQTZ2ZVNyLVE?oc=5",
 "summary": "MDA Hack: Meerut Website Defaced With Pro-Pakistan Messages The Cyber Express",
 "india": true
+},
+{
+"title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+"summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
+"india": null
+},
+{
+"title": "DoorDash hack allegedly exposed 274 million email addresses",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+"summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+"india": null
+},
+{
+"title": "The UK Bans Ransomware Payments for Public Entities",
+"source": "PaymentsJournal",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNG0yMHZVbGtoZFlGT2p4c2VFSHh2WXRpNE1xYS1QV01MUTIwTmlhMVV0RktHcUxvMHZ4Ukw5aFpTSlBqeGVnVzVnXzJfcVF5WjZiS2xmWXlYTUZkTWZLcHBZWmwzVi1ldkhGTlJyRVNXZnNmSGM5dUN2ZUcxUVB6Vnp6MVNUY3V2SnNBYdIBkgFBVV95cUxNU09VZ2ZvZ0NhSU1PRW9KQUlMNVBld2ptNy1MekRCbkJaVEhwWjcxTGdWb25TM0Uya3pnenJJYTRlWGFBc1I5dzdQbVJOeU92YU5kZDhkMWRsX25xSGtZT0tnb0Jtdld2RS0xX0NkTnFCM3pKOV96VGZSMzVQeW5zaUY5RW1ua1gyTDlRUkthRllhdw?oc=5",
+"summary": "The UK Bans Ransomware Payments for Public Entities PaymentsJournal",
+"india": null
+},
+{
+"title": "easyDNS data breach exposes customer AWS keys and personal information",
+"source": "MSSP Alert",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzdsWE01d2RTQl9hWnV0aXg5RmI2cjd2QjJZZ2MtSVNWem52YUp6TENPTTlxRWpGVFRYaVNKMWZVbEw0SzAtX3dvR28tUExjV1ZMaThhYnhRNW9nZnpEQzVpQmY5NzgtelpxS0k4TDZZTUhuRDJ6VTF3a0U0cHo5RHZCcHpQR1BaTzI1UWdOSlFOMnlIeEYtcWs2b3lPcXpiMUtYRQ?oc=5",
+"summary": "easyDNS data breach exposes customer AWS keys and personal information MSSP Alert",
+"india": null
+},
+{
+"title": "IBM: Data Breach Costs Rise, Healthcare Hit Hard",
+"source": "Briefs Finance",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSmt3NFgtVG1Ja1hReXJjbzFObUg2R2xZTThlMXJWTWxNT3JYclB2STl6by0tcVhfQmxxM3dENFV2UUZRaHpva1dKakF5V0NlYVhET3FVZkVnVG1JZDNCeDlXTXhtMW9DVHozMXRtd1ItRE9UY0NOdXhOOEZiNzEtdWhubTNidTg3RC1IcV9YaDB2UQ?oc=5",
+"summary": "IBM: Data Breach Costs Rise, Healthcare Hit Hard Briefs Finance",
+"india": null
+},
+{
+"title": "Microsoft Exchange OWA Zero-Day Lets Attackers Read and Send Mail as Users: Mitigate Now",
+"source": "Rescana",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU0dpYzBVYnlST09XZ2tDZWFBTVFteV9hNGRrQVZ3c042NG5QdUh4Q1l4X0FOS09oZ01xQVh6Q1ZMRFpRSTNHUFpDa2FySzdKdk5nR1NabkxKYkdVQ2kzelV0a1plQVZwcjV4QndzTUk1ZTZYVHZrME5ZNXIza3FXNmJJcG1OSmFBdmttT1hHYXFTcDRNb1Bnd1RpWTNvblV5TEljUXh3RUgwYzdwMVY5eXNVNHBKMHg3cWI5ZDlKS0VUYnp4ZXExNVpIT2w?oc=5",
+"summary": "Microsoft Exchange OWA Zero-Day Lets Attackers Read and Send Mail as Users: Mitigate Now Rescana",
+"india": null
+},
+{
+"title": "Editorial: Cyber Attack Shuts Down Production Lines, New Security Framework Needed",
+"source": "조선일보",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVjZuMGFNUFRXbC00ZkM5cDFlbnI3MnNFVWlYTnBLM05iVVh2OEdqTTVMb2hVNzVKbDVUZW5VR0k3SWJlM2NFRldpRGZ5dU0xNldwRUR2SzFhSXhoeTJMY3ZlMUlRS2FQZERCeDliNHM3WDZWbHFnODV3YmdHQ2h6TUV3S3RTdkU?oc=5",
+"summary": "Editorial: Cyber Attack Shuts Down Production Lines, New Security Framework Needed 조선일보",
+"india": null
+},
+{
+"title": "DoorDash AI attack exposed customers' addresses, names and email addresses",
+"source": "FOX 5 DC",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmY5cldKME9iOWpYc2V5eWRXVS1Iek1GMnY2Y0NrakFYaktuRjE5ZExVRFpTRU53TENXdllSTHBsbzUxQW5aR3h0YW9tV2NXdUFnWk10RXg0c0I4cGVqaG1sekpTZ1dLbUVlTHdrTTBLVDctSU9CMEloc05oNXF5NkZFcU54a3d3XzdkMzNPNzd1MW5lX1JDWFBoZXM?oc=5",
+"summary": "DoorDash AI attack exposed customers' addresses, names and email addresses FOX 5 DC",
+"india": null
+},
+{
+"title": "DoorDash Data Breach Exposes Personal Information of 273 Million Users; AI-Abused Attack Also Compromised Addresses",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiRTd6X2JNU1g0NTBPWmZ5SXRUdUVSLUNCQnFGSEQzenA3V01uVElCWHpYUmJHc0hPU2Vvbm41aGVkVDQyRlB1Q1pKWjI5ZVAtd3lBT1RwUm1vdDZjVFdmVmlkOHF5cVpUWWJldTg0VjZjVDVPdUE?oc=5",
+"summary": "DoorDash Data Breach Exposes Personal Information of 273 Million Users; AI-Abused Attack Also Compromised Addresses BigGo Finance",
+"india": null
+},
+{
+"title": "DoorDash data breach exposes over 273 million users’ personal details",
+"source": "Cryptonews.net",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxN091RVdrRHFIckJOcTBfMmI2eWJ0VWlCZlRaZGpkQTM0Z2hFR2RqRmJ6anBGX2twRHFKYzZCbndNTjFLSDEtN3pUX01KeEY4ME5HNjJ1VW5UZw?oc=5",
+"summary": "DoorDash data breach exposes over 273 million users’ personal details Cryptonews.net",
+"india": null
+},
+{
+"title": "DoorDash data breach leaks over 273M users' addresses | TechCrunch",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4tMFZleXdTS1FXa1pSSXluQ3lac1hPdlYzakxNZmxUdW5pTWd5RS1iLTJZbUZnZkctTUhv?oc=5",
+"summary": "DoorDash data breach leaks over 273M users' addresses | TechCrunch Howl.Link",
+"india": null
 }
 ],
 "OT": [
@@ -652,6 +729,13 @@
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2NuTjhhXzlmY01pUDRySldEeGpXdTlLZXRXdldWQ29sZWE3VWZkWDF5aElXcmZyTTVHVk15UlhEZ2pVYlJQV1VwWHpyTjlpUmkzd2plRGVvcUdINVpLVTVzMVpFek1obXNrVEpqLUFJSWkwVEt4Ui00dFlva1M5SWNPcEZJY2FVMXBjbDhBVkd1OEc1eEoybXRWV0FkZEpqbFlxcWVrVXdXZUl1V0FYV2o4dW5CSnZSTlE?oc=5",
 "summary": "Transnet declares force majeure after malware disrupts South African container terminals SC Media",
 "india": null
+},
+{
+"title": "Transnet restores NAVIS system after malware attack",
+"source": "Port Technology",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUlzLVNYR2M0V1dDdjFCeVNZWFMzVndsNnlvMFlSS1dqMGVDbXUwQllLcmNSckgxd1I5VHgxQVFNY1h6WENsdUVTZVhLNDJhU3k3S0NISUs0MkpVSU1PS0lsZ2NscUUzUk5PeG5RMFRnT0xFaE5TVWlRS3NRNDBTVllSdUM1VU53eXhF?oc=5",
+"summary": "Transnet restores NAVIS system after malware attack Port Technology",
+"india": true
 }
 ],
 "last_digest": "2026-12-07"

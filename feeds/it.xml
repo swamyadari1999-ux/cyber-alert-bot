@@ -1,4 +1,44 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (8 new) - 08 Dec 14:28 IST</title><link>https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html</link><description>• CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts (The Hacker News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (14 new) - 08 Dec 15:42 IST</title><link>https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</link><description>• HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack (The Hacker News)
+  https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html
+
+• Australia Post discloses data breach affecting 5 million customers (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/
+
+• South African Port Giant Transnet Reboots After Malware Incident (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/
+
+• South Korea's Hyundai Card suffers data breach following cyberattack -reports (Reuters)
+  https://news.google.com/rss/articles/CBMixwFBVV95cUxNZmVYVEtCdlBXMndtZThLN1Z0WmthLTBneTQ4WWI5VzF4YXVDNmJlRTZWWTZyYlNlNnVZOWp2Umx5cnpYQkZ4TXRQb3FQcWVzZWhUdmdrVE9jVzJ5d09TVGt4NjEwZDFwQW8yOTJyeGhkNTRpMUduZWpTNDhoSFdtWmhWd0x1Tk9sSGhZWGN3aDZfWHN4WU1uUkFDMDFETFhDQ1dQR1JQVk0zZGR2LUNIN3F0UXo0bnVoZ2duZkVjM1pDcTFBbjZv?oc=5
+
+• Ponderings by Doug: The night Bethlehem hacked the devil’s plans (Lincoln Parish Journal)
+  https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTzF5MXBYUVcwbUNpQllXVGthdDltY1RhODVoZWh3aDRmTXducHgyN2xxRjhaN0hNSHVXX2stZlJjbzhVbEd5UllfR2VRcFVPNUowWENqc2ZrNU5mOUlGdVNGZW5LaE5jWDNpUmoxd21tbWRNYXFMRDdMUjZHdnVYcDIxX1B3SFRadDdRV2FRWHBxYlBodXJGUVhoYUhNSUt5b0NhZE83eWwtVGM?oc=5
+
+• Cybersecurity: When a zero-day hits public bodies (Open Access Government)
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxNT3piQUp2eTg4TkRfWlAtRW9SLW9TYThwTUwxd2o3Y0RhSmw5dF9rRHJjN2RvdWJsN0oxamZYM3VqMFNVM3RzeERGUjF2MXFWc1UtZHVNN2J4ZHdSZFI3Z0V0U1N0T1BUejhzSDk1Q0xjVlMtNzNoanhIZDdzY0xzaHBMOS1QSnFqaDFqckM1cVJzNzJYWmpMdg?oc=5
+
+• Ransomware ban turns cyber cover into a proof-of-compliance test (Insurance Business)
+  https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZTRtOUVxa0RUT2RCaGUxRFF1NE84VmlhbHNjaEwtLUJQWVVSQ290VS1wRjQ1X1ExU2NCUDF6YWt6RUdDZlFzXy1zeUZXc0J6VWZtRmhpdzFJOEk4WlZmM2ZOdnJFU1lRMF9oQmRtcGpPZDNSdi01LWhwdVJGWndoQmJsMUV0cGdtUXRnOEMxT0dDbjV0YUFhNEcxRFpsbk5Sd2RBOFd2bXY1TERpdzR6WlFfNVRvUERmTFNFaVZmSTBQUEU?oc=5
+
+• Cyberattack on Nestlé: hackers reportedly demanded $80 million (RetailDetail EU)
+  https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFYwaTdwVzU3alMtNkhRU0QyNFNlS1pfWi1SUEJIQ1hHcnZFVmViNy1iS1NHQlZ4Q2lvRXZGOHZXR200bzVJdnh6NGFQVWdXNEtIYW5sT2h4bzhLMVdId1lsNDlienh1dE1FZlhpb2xuR3V4R25WZFd4WVlkT0VkY3ZSZXVZdEZhbHpDV0FmWlJVNXpFWV9QMFFZbEhyOElE?oc=5
+
+• More South Korean firms targeted by ransomware attacks (Aju Press)
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjY0lxRDQtb2pNRGdIc0N4OTBWMTBCVl9vYjBsWmc2NzlXMU50T3k5MVNjcmJwSDZsWGpLSzRLSWR4YURER1I5WmNEc1RhT2FxbHpUdGM2VGZNa0U?oc=5
+
+• Korea Securities Depository Hacked After Exchange and Association Breaches (조선일보)
+  https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDRkN2RxWWpWZFg0WTZxUFFPaFd6UzFXN2lzLTNobTlpQ0U4N1Q4ZmdudEl1eXJTRDhQNEJzUGY1Z3A1b1hyQTRUdWRiTmVDXzYxXzhoUkRqbEozWFJ2SFA5blUzZXdCNGVBQmNnUDJqbXNRSjR4ZFctUnJfdDBFejdmTjAyWEQyUDlYSVVB?oc=5
+
+• Hyundai Card Reports Data Breach Affecting 800,000 Merchants (조선일보)
+  https://news.google.com/rss/articles/CBMijgFBVV95cUxNV28zWHppTjV3ak1kcENXQ1UxdE51YW5fR0lrb3hGNWpmbnluUlY0bWNvd19uR2NWX3Z4ak9ITTdnalNSREY0dFZOaDk1bzVKR2JVTXFiWTVGMW5qWHFMd2txT2M5aEJXVG5mVzV6c0dDX3FObDFRc3RuT0t5a3Fxb3E4QTBtdlVYUUtRT2hB?oc=5
+
+• Intellect Design Arena flags cyber attack on internal IT assets (TradingView)
+  https://news.google.com/rss/articles/CBMivAFBVV95cUxPT0N5SFIyY2gxMXRxb21zTE1seHlQenVjQWpGalVRQ2hsSW93U1pkeHdnS09ZbkFyTUhHTE1WNGRCRkZXM2tpMjNHVzg2RkdhcmlScUhjcUFVNlJoOXRzWGw5ZFM3RllLOGYxM0JQek53aFlicGpXb01QMy1NeHdLWG5rMUZueGJIemZWVk0zOXM4YjBIaXlKdFp6VXYwOUVLWDYzSHh6TEtjNUF3SDhRcXg5ckJsaEQ0R0dUYg?oc=5
+
+• Australia Post cyber attack hits over five million people (Ticker News)
+  https://news.google.com/rss/articles/CBMihgFBVV95cUxPeEZSeUh3RVhWTUdWdWlsZVpuV09lU3BIRGpxdi1iMEZuT2l0M0pJSDdqb0xiWnU4ZERhVlQyQjNKRndmYk53alczbl80RDlWbHVDVnk0enUxZlBYMmJ5QmtLS0ExQ25ESlJSeHpTb1NlZGFCSllXMUdERUF6aGlUSFBTLXExQQ?oc=5
+
+• Standard Chartered Online Banking Outage Tops 45 Hours; Cyberattack Suspected, Firewall Defenses Questioned (BigGo Finance)
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE1hMWlVdVFibVNhY0Y1c3BxX1FacmJTTVBEblNmT2R3c3I2QXRQZVh2eXc1VzVFckkzUDdPMFV1aW5DOXNRbEpQMERPZVVaVTlIeUFrNmpMUmZOTTRlbU9Hbm5KX3Jxc3EzNGhHOXlrZTZGcmtzdmc?oc=5</description><guid isPermaLink="false">IT-1796724723-30</guid><pubDate>Tue, 08 Dec 2026 10:12:03 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (8 new) - 08 Dec 14:28 IST</title><link>https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html</link><description>• CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts (The Hacker News)
   https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html
 
 • Woolworths shuts down website, online shopping after new breach (BleepingComputer)
@@ -605,11 +645,4 @@
   https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUVuY2RFUlFjUHo2WE8tX29rNWNiWV80UU85VFJwNWZoOHFTb1NYZEF6TDBVT1E0bzNXWDRPMGJXV3A2ZnlfNkd4T1dZa05vTzlmVmI4LXU2VllrcGtRcTE1dXRTcDIwdlBoS0ZNSFJoektCcjQ0M2ZtLTU2UGc2WjdFMjYtdldVSGIyOS1qOE9YaTM0aTdJTTVfZ09QVEhBaGVPT2xGeV8tQdIBrwFBVV95cUxNclZicWRWMzU4U2V3b1JmaWFqTkVia0lleWU2eURVRnUwWlFHTFl1a1RoelBxOTRISWViWUJkU1RQZU41bEtMb3pXelhiQzZ5eThtRVNVdzY4SEJUenl6aDU3MXlxcnFobHpuazFsbW91UlFSOXlyaTh6YXRPUnZISUFMa0w1LTIxTDFTWGE5aXRqYmxMTTk5NEhXU1ozZ05OWW1nVUd3WG5UYl9lMy13?oc=5
 
 • China-linked hackers use AI to breach CIA, FBI networks: Report (Rediff.com)
-  https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1Fjak9OVEl5NG1uRDRNaFVxMUtDM2pjb01nRURZMzAwcjhaT2ExekhJYjZtMnBtdzBxUC1rMVpnamFXOXFmQTgtdVVLMmk4ZGo2SU4zS3J6alZtT2NXZGFXcVE5djFKUlhrRWpnVVYwN3lKMUxDV0pIMmlhVEJmN3JqbHZVMGhyWDJDaXlXTlo0cFFHTzlQZGN0cE5ySE5PWHZYYXRud2ZSak4xajFUONIBsAFBVV95cUxQS1Fjak9OVEl5NG1uRDRNaFVxMUtDM2pjb01nRURZMzAwcjhaT2ExekhJYjZtMnBtdzBxUC1rMVpnamFXOXFmQTgtdVVLMmk4ZGo2SU4zS3J6alZtT2NXZGFXcVE5djFKUlhrRWpnVVYwN3lKMUxDV0pIMmlhVEJmN3JqbHZVMGhyWDJDaXlXTlo0cFFHTzlQZGN0cE5ySE5PWHZYYXRud2ZSak4xajFUOA?oc=5</description><guid isPermaLink="false">IT-1796595520-5</guid><pubDate>Sun, 06 Dec 2026 22:18:40 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (3 new) - 07 Dec 02:50 IST</title><link>https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/</link><description>• Liberty Mutual investigates data breach after hackers email customers (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
-
-• CMU's Niloofar Mireshghallah: No Personal AI Agent Offers Zero-Day Retention, and That's the Real Privacy Crisis (BigGo Finance)
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTE00LUpZWVpvRGZsN1BWUWtKYWI4ZXIwX0pfRlVsM3FkNkpHaHM2MHp5d05BSmcyakR3QmlsQ1FDVWpQbEJsTE1wb2FwdUtBdkQwOWFaMUoxVEw4ekU?oc=5
-
-• ChristianDatingForFree Data Breach Hit Member Profiles (openclassactions.com)
-  https://news.google.com/rss/articles/CBMinwFBVV95cUxQTEtDSHhFa21xdUgzd1BtYzIwTUpVMDhMTFlaU1U1U2xESDhpaktLalFlbGFoeHlscFBJRXhCaTc1d09WYVFjYmxYQUMzYlp2T1MzN055aERkOWVsRjBudWRrMHZGMDdEa3NUNFloenVGclE3NC01dXhmQ0NweTdnd1pFX3dkRUVIZzRQajN1ZkJoclFsbWpTWnY4NG5renM?oc=5</description><guid isPermaLink="false">IT-1796592015-4</guid><pubDate>Sun, 06 Dec 2026 21:20:15 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1Fjak9OVEl5NG1uRDRNaFVxMUtDM2pjb01nRURZMzAwcjhaT2ExekhJYjZtMnBtdzBxUC1rMVpnamFXOXFmQTgtdVVLMmk4ZGo2SU4zS3J6alZtT2NXZGFXcVE5djFKUlhrRWpnVVYwN3lKMUxDV0pIMmlhVEJmN3JqbHZVMGhyWDJDaXlXTlo0cFFHTzlQZGN0cE5ySE5PWHZYYXRud2ZSak4xajFUONIBsAFBVV95cUxQS1Fjak9OVEl5NG1uRDRNaFVxMUtDM2pjb01nRURZMzAwcjhaT2ExekhJYjZtMnBtdzBxUC1rMVpnamFXOXFmQTgtdVVLMmk4ZGo2SU4zS3J6alZtT2NXZGFXcVE5djFKUlhrRWpnVVYwN3lKMUxDV0pIMmlhVEJmN3JqbHZVMGhyWDJDaXlXTlo0cFFHTzlQZGN0cE5ySE5PWHZYYXRud2ZSak4xajFUOA?oc=5</description><guid isPermaLink="false">IT-1796595520-5</guid><pubDate>Sun, 06 Dec 2026 22:18:40 +0000</pubDate></item></channel></rss>

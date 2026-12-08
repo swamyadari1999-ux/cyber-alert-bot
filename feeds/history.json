@@ -1,6 +1,13 @@
 {
 "IT": [
 {
+"guid": "IT-1796697440-28",
+"title": "💻 IT Cyber Incident Alert (2 new) - 08 Dec 08:07 IST",
+"text": "• Microsoft Exchange Server zero-day (Security Affairs)\n  https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeGxHb0ktbS1vZ2xBRXdGR3kyazRHbjEtdEFFZHEyQlZCYVJwTFBoMUdhUnVyRndScWRPNmRVR3gxeFNxX0tqTEV4eGZhbWdNeXVhZ29QOXhFa0wxRWt1aWtZOERqa2FMdGFQRkxTSkludzJlYnRWZHpVbXNnNGFjS2J0S3k3dUVDNjU3SEVUM2M5QmhROTJiRHBWcEl2eE9BalIyTDkxUmNIVFdYaG5GSGJGaFI4b21lMU8xbk9KMUlsLW55dlk4ZFV1RFpWV09NNmRlNEptSHdzQVFIRjhlOA?oc=5\n\n• Little Marco Hit by Stunning Cyber Attack (The Daily Beast)\n  https://news.google.com/rss/articles/CBMie0FVX3lxTE9XaXloTEVyVnBSc0RLWVpOUnlYT0JOVklUQ01yVldEaUVFWWhEOWh2QWFxMXFxSFozWmZpcmV1dTc0RlQ1My1aNWd0b3ZQSXg5UGxDQTRJcFQ1VGtJMlRVSlVVRGg0LU1QdkpsMnhSYUxIdmNZREk1aTVTQQ?oc=5",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeGxHb0ktbS1vZ2xBRXdGR3kyazRHbjEtdEFFZHEyQlZCYVJwTFBoMUdhUnVyRndScWRPNmRVR3gxeFNxX0tqTEV4eGZhbWdNeXVhZ29QOXhFa0wxRWt1aWtZOERqa2FMdGFQRkxTSkludzJlYnRWZHpVbXNnNGFjS2J0S3k3dUVDNjU3SEVUM2M5QmhROTJiRHBWcEl2eE9BalIyTDkxUmNIVFdYaG5GSGJGaFI4b21lMU8xbk9KMUlsLW55dlk4ZFV1RFpWV09NNmRlNEptSHdzQVFIRjhlOA?oc=5",
+"date": "Tue, 08 Dec 2026 02:37:20 +0000"
+},
+{
 "guid": "IT-1796695380-27",
 "title": "💻 IT Cyber Incident Alert (3 new) - 08 Dec 07:33 IST",
 "text": "• 🇮🇳 CERT-In issues critical warning for Android 17 QPR2 devices over 85 flaws (TechGig)\n  https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVmJHakFLRWtwWm1YT3Y1UWRPc2VpNXVBZDNya25VQzRKS1lyeHZ6WTlEek5WNGtSLTJjaS1fcUo2ellGZnRKVC04cXdRUU14UEFFQ0tmbDFKYXg4a3hOMUNab0g0UTRPdmhTeUk4Z1FrRmdGb044U09GZDIyTDJSZ3JpX3Vrc2FQS3c3Sk5pOF9hc2xKMWVQaTh2YUMzdkMzUUhXX3VZWEkzMTdGd0pQOXlsNXAzd2ZJSjd0TEo0N3J6My0ydWFzTDFuc054ZkM0Nl82RDhnTEk2NXhHYXZ2VjR2U1VqeEVxWl9VclVaNTVTUWh50gHEAUFVX3lxTE9vQ09TSWpUNzdPdTJBbjRtWUZ0aHZqdXlfc2NYRThsbVpZMkN0NnZOdk9qSEZNb00ycGRkVUpla2RRRXVpZThYRjR4WHA5WTN2MVUzZzBYcjBWdy1TajN5TGRPRUMwcTNEa1IybXhuNVhvblp0ZHRkWmZqaE5VdFBkRnpwbW9pMnBCR3lmX1YyQ2h5dEI0c2xxeUZVYkczOXhkMC1hMDNfdWp0ejFUb0xyWlBPTy16YWNZN1lodmZmVXhLWUg?oc=5\n\n• Cook County cyberattack news: Ransomware attack raises questions about Cook County court system cybersecurity, recovery timeline (ABC7 Chicago)\n  https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWk45R2RIVjZZYzdGd2ptZTdrNHlUX2NoWkx3V1ljZXdndTUxWk5VZ2N3eGZIVlc2aTdWa3c5clBaM2s2VFdQZjhvM2ZDdHpNNmp2UXVGOG11LV9GMHIwdUNNRTBWUnFTT014bFBQb0JMRWNBMnNHQW5KZHdMdlhSNTlIMDU1OGxMODc3V3N3TWtaN2tRSWotOWhwMXVzNGtQbjNEVmg3WE9BTHA5NnJJajBLV1NZRnN5THMzMzFXUzFnWVNoWmxQcFRPN2lMeW5tYmZJVTI1RzRyTENsZXVYRtIB5gFBVV95cUxPbDZEZi1MRjVEQlJ0Wlg5TE1FNWRZY3BpT3A1QWV4aGt1QUY4bzRQOHVNT3BTU1NIUWRCeHBKdEFlYXQ3OGtBX2dPZUZoS2EzaXBtdlFBQjNRY3hLaHhwVi1waHg5NFFrbnhiLW5XejRUSkZtVjFXbDk2QUwtVWtMM3RWd0JuWHJwZmpYTzBDUXh1ZzI0Q29zTU9LTWVsVXY4cHFUTXppdGpjTGgzNlBWc2c4T2xtMUpVYWpNemY4WUV1NDk3d0VKWmtZWTNXTVBUakRjQ2l4ZGZwLXpxT1RkYkJlMks1UQ?oc=5\n\n• Your Money: Keeping yourself safe from a cyber attack (Yahoo Finance)\n  https://news.google.com/rss/articles/CBMimgFBVV95cUxNLWt5Wnp1LUNfOWdMVFBFX3dnSTIzOS1IZnNmVkVLS1dsNVF0YldPaGtickhNWms1eUFLTEd5UHFsUVBwSnBwVVlCN190bUZhMDRrdmpyb3YwQ2J1UEMxUlFwRWUzZzlhTkpYOFpPeEcwRGtaSGFqR0RndjRQRjREUzZrMzZGUTF0VFEyc3dHMHUwLXJ1c2hLQWFn?oc=5",
@@ -198,6 +205,13 @@
 }
 ],
 "OT": [
+{
+"guid": "OT-1796697440-17",
+"title": "🏭 OT / Industrial Cyber Alert (1 new) - 08 Dec 08:07 IST",
+"text": "• Global Ransomware Attacks on Industry Surge 71%, Putting Manufacturers on Alert (Seoul Economic Daily)\n  https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDVCT1pvUHg3RHlNQkN6TjhmOU9rM2hJTlZwODRoeWZwSk1PVWsyNjhDcldFMUZ6ZkxROHFLTU1FdXJKVklwSXJQdU1WdlpLRkZybm9zdmlfV0s4RGUtVV9TQkVnbnN6c1IwbmtQUU0wQnZvMUsxdXJ1TU1vMVN6UW9nSklUMllSNGEyc0JDUnlid2FCUHFJbFJB?oc=5",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDVCT1pvUHg3RHlNQkN6TjhmOU9rM2hJTlZwODRoeWZwSk1PVWsyNjhDcldFMUZ6ZkxROHFLTU1FdXJKVklwSXJQdU1WdlpLRkZybm9zdmlfV0s4RGUtVV9TQkVnbnN6c1IwbmtQUU0wQnZvMUsxdXJ1TU1vMVN6UW9nSklUMllSNGEyc0JDUnlid2FCUHFJbFJB?oc=5",
+"date": "Tue, 08 Dec 2026 02:37:20 +0000"
+},
 {
 "guid": "OT-1796692235-16",
 "title": "🏭 OT / Industrial Cyber Alert (1 new) - 08 Dec 06:40 IST",

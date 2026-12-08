@@ -431,6 +431,103 @@ def digest_section(items):
     return "\n\n".join(lines) if lines else "No new incidents."
 
 
+# Words too common to tell two stories apart
+CLUSTER_STOP = set("""a an the and or of to in on at for from by with after amid over into as is are
+was were be its it this that new says said say report reports reported hit hits hits struck
+cyber cyberattack cyberattacks attack attacks attacked hacker hackers hack hacked hacking
+ransomware breach breaches data security incident incidents malware global company firm
+suspected confirms confirmed amid following halt halts halted shuts shut down systems system
+production operations network networks major giant warns warning probe investigation
+claims claim stolen leak leaked exposes exposed affected impact update updated breaking
+news week day today latest more than how why what who
+exploit exploits exploited exploiting exposing expose discloses disclose disclosed
+restores restore restored warn warns warned customer customers user users people
+million millions email emails addresses information personal records details
+vulnerability vulnerabilities flaw flaws zero patch patched active actively critical
+involving cybersecurity under no yet now could may""".split())
+
+
+def _tokens(title):
+    return {w for w in re.findall(r"[a-z0-9]+", title.lower())
+            if len(w) >= 2 and w not in CLUSTER_STOP and not w.isdigit()}
+
+
+GEO_WORDS = set("""us usa uk eu india indian china chinese russia russian korea korean south north
+japan japanese australia australian iran iranian israel german germany french france swiss
+african africa american europe european asia asian global world worldwide""".split())
+
+
+def _lead(title, n=3):
+    """First few meaningful words - headlines usually start with the victim's name."""
+    words = [w for w in re.findall(r"[a-z0-9]+", title.lower())
+             if len(w) >= 2 and w not in CLUSTER_STOP and not w.isdigit()]
+    return set(words[:n])
+
+
+def cluster(items):
+    """Group reports of the same story. Biggest stories (most sources) first."""
+    df = {}
+    for it in items:
+        for t in _tokens(it["title"]):
+            df[t] = df.get(t, 0) + 1
+    clusters = []
+    for it in items:
+        tk, lead = _tokens(it["title"]), _lead(it["title"])
+        for c in clusters:
+            same_name = {t for t in (lead & c["lead"])
+                         if t not in GEO_WORDS and len(t) >= 2 and df.get(t, 0) <= 15}
+            if len(tk & c["seed"]) >= 2 or same_name:
+                c["items"].append(it)
+                break
+        else:
+            clusters.append({"seed": tk, "lead": lead, "items": [it]})
+    for c in clusters:
+        c["sources"] = len({i["source"] for i in c["items"]})
+        # prefer a report with a short, direct link as the one we show
+        c["best"] = sorted(c["items"], key=lambda i: (len(i.get("link") or "") > 150,))[0]
+        c["india"] = any(is_india(i) for i in c["items"])
+        ot = sum(1 for i in c["items"] if i.get("grp") == "OT")
+        c["grp"] = "OT" if ot and ot * 2 >= len(c["items"]) else "IT"
+    clusters.sort(key=lambda c: (-c["sources"], 0 if (INDIA_FIRST and c["india"]) else 1))
+    return clusters
+
+
+def _line(c, tag=""):
+    it = c["best"]
+    flag = "🇮🇳 " if c["india"] else ""
+    link = it.get("link") or ""
+    tail = f"\n  {link}" if link and len(link) <= 150 else ""
+    n = f" - 📰 {c['sources']} reports" if c["sources"] > 1 else ""
+    return f"• {tag}{flag}{it['title']} ({it['source']}){n}{tail}"
+
+
+TOP_STORIES = 5
+IT_LINES = 8
+OT_LINES = 6
+
+
+def digest_text(it_items, ot_items):
+    items = [dict(i, grp="IT") for i in it_items] + [dict(i, grp="OT") for i in ot_items]
+    allc = cluster(items)
+    top = [c for c in allc if c["sources"] >= 3][:TOP_STORIES]
+    rest = [c for c in allc if c not in top]
+    rest_it = [c for c in rest if c["grp"] == "IT"]
+    rest_ot = [c for c in rest if c["grp"] == "OT"]
+    parts = []
+    if top:
+        parts.append("🔥 TOP STORIES (most reported)\n\n" + "\n\n".join(
+            _line(c, "🏭 " if c["grp"] == "OT" else "💻 ") for c in top))
+
+    def section(head, cl, n):
+        lines = [_line(c) for c in cl[:n]] or ["No new incidents."]
+        if len(cl) > n:
+            lines.append(f"…and {len(cl) - n} more stories.")
+        return head + "\n\n" + "\n\n".join(lines)
+    parts.append(section("💻 IT INCIDENTS", rest_it, IT_LINES))
+    parts.append(section("🏭 OT / INDUSTRIAL INCIDENTS", rest_ot, OT_LINES))
+    return "\n\n━━━━━━━━━━\n\n".join(parts)
+
+
 def write_daily_feed(entries):
     items_xml = "".join(
         f"<item><title>{_xml(e['title'])}</title><link>{_xml(e['link'])}</link>"
@@ -485,8 +582,7 @@ def update_daily_digest(groups):
         it_items, ot_items = pending["IT"], pending["OT"]
         title = (f"🛡️ Daily Cyber Incident Digest - {time.strftime('%d %b %Y', ist_now)} "
                  f"({len(it_items)} IT, {len(ot_items)} OT)")
-        text = ("💻 IT INCIDENTS\n\n" + digest_section(it_items)
-                + "\n\n━━━━━━━━━━\n\n🏭 OT / INDUSTRIAL INCIDENTS\n\n" + digest_section(ot_items))
+        text = digest_text(it_items, ot_items)
         link = (it_items or ot_items or [{"link": "https://github.com"}])[0]["link"]
         add_daily_entry(title, text, link)
         pending = {"IT": [], "OT": [], "last_digest": today}
@@ -529,8 +625,7 @@ def post_catchup(all_items):
     ist_now = time.gmtime(time.time() + 5.5 * 3600)
     title = (f"📋 Latest Cyber Incidents (catch-up) - {time.strftime('%d %b %Y %H:%M', ist_now)} IST "
              f"({len(it_items)} IT, {len(ot_items)} OT)")
-    text = ("💻 IT INCIDENTS\n\n" + digest_section(it_items)
-            + "\n\n━━━━━━━━━━\n\n🏭 OT / INDUSTRIAL INCIDENTS\n\n" + digest_section(ot_items))
+    text = digest_text(it_items, ot_items)
     link = (it_items or ot_items or [{"link": "https://github.com"}])[0]["link"]
     # replace any earlier catch-up post that IFTTT hasn't picked up yet
     try:

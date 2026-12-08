@@ -1,6 +1,13 @@
 {
 "IT": [
 {
+"guid": "IT-1796774085-30",
+"title": "💻 IT Cyber Incident Alert (2 new) - 09 Dec 05:24 IST",
+"text": "• South Korean police restore 6.27 million ransomware files (upi)\n  https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUk5d0lKRGFlVEEwbzVZODNMczdnTno4R3lfTm56MXZvNl9WMkg3Vm43cmZVdnZaOTZtVElFV3p4dnhoRU5OX3ZZWm1nTW13bjRQczNWZmlCcTVEeF9sV0hPZDFxaTllLWZSNmpxNnQ2SHZpcWxLVHY2VkJYLVhrMFBkbmR5MzgwTHlSRXJSeHfSAZYBQVVfeXFMTkJQQWgtMVQ1WGRPYkhOU3NMSDIyRWxyYjNIaWlFQjlLY0ZqeEFrU0djdDVBaDN2M1hvLUk5bDA0VWNMVWt4cDJHc0JybGxDYlRSZ1ZoVmVoQ1dvQlJiS0pnUkRiV2tSX1pXSWRabXFTaXpGUkpkTjI1YnVzNGU1SEstYTgweEZMQ0d6NV9TUU1IYmM1dHBR?oc=5\n\n• WorldLeaks Ransomware Group: Victims, Leak Site, TTPs & IOCs (SOCRadar)\n  https://news.google.com/rss/articles/CBMifEFVX3lxTE95Y191OFd1RFRtVjA0ZDV6M0hHcnRPeXgwRHBjenpIbkMwYTB2TnppMEdLZ0VHeHFhNTQ2RmpjZG5rSFRhX3VmX2wzdF8ydFhGZ3RRYUFiNzRsdzUxdGFWYk1Ib1gyVVVVT1F1enhGRExBX3NJX0JtQTVMek8?oc=5",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUk5d0lKRGFlVEEwbzVZODNMczdnTno4R3lfTm56MXZvNl9WMkg3Vm43cmZVdnZaOTZtVElFV3p4dnhoRU5OX3ZZWm1nTW13bjRQczNWZmlCcTVEeF9sV0hPZDFxaTllLWZSNmpxNnQ2SHZpcWxLVHY2VkJYLVhrMFBkbmR5MzgwTHlSRXJSeHfSAZYBQVVfeXFMTkJQQWgtMVQ1WGRPYkhOU3NMSDIyRWxyYjNIaWlFQjlLY0ZqeEFrU0djdDVBaDN2M1hvLUk5bDA0VWNMVWt4cDJHc0JybGxDYlRSZ1ZoVmVoQ1dvQlJiS0pnUkRiV2tSX1pXSWRabXFTaXpGUkpkTjI1YnVzNGU1SEstYTgweEZMQ0d6NV9TUU1IYmM1dHBR?oc=5",
+"date": "Tue, 08 Dec 2026 23:54:45 +0000"
+},
+{
 "guid": "IT-1796770424-30",
 "title": "💻 IT Cyber Incident Alert (6 new) - 09 Dec 04:23 IST",
 "text": "• AI-assisted hackers stole auth secrets in Apereo CAS attacks (BleepingComputer)\n  https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/\n\n• When Personal Data is Hacked, Take Immediate Action, MET Cybersecurity Director Recommends (Boston University)\n  https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnpNYmo1cnNZR3Qzc1lPNnBnWlVac3hhSllSZDB3ZUpMYXFNeWk1am9BTUpsYmtRdE03b0NkeGlfRkxYdUZxeHkzMGFmZFpsLVVuRG9FOGxNUEdWdmMtWGJzdWJoMklid0xfZER2anFuRmxsWldwT0xmenhncEVWWUJMTmt3bmQzOUpzYmRISERfX014M1JCZlAyOXlidXZhbkprWkR6V0l4YzdnNHdSbmtKTzhyb3VO?oc=5\n\n• What was the extent of the DoorDash data breach? (KTAR News 92.3 FM)\n  https://news.google.com/rss/articles/CBMitAFBVV95cUxPYTFzMWNuNFEtN1VoRmNMX0pFZjdpYy1iOWM2dm5NVTFya29XNVBvU291Z0NGZkRNTVo1ck1vWlBUMEZsNlBCQkg5YlZiR3dCRGc1TFJuRjNKUWRjX3lfV0prek84aEFLRU5sRHVBV1VMQTBXRGhBdFBHaE96UE1sbzFhN0pUYjZGWV9aZkthS2VOcEE5RmpmdjFJT1FIdjJDNEtvMnhnX1VKdWpkVEVUX3dONWI?oc=5\n\n• Harley-Davidson Ex-Worker Dismisses Cl0p Ransomware Class Action (Bloomberg Law News)\n  https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd09vWkcxb0JrUXUyd2RBcjdNeHNjU2hma21sdnlZRHk4b2xYUW9aZUhJMWdXWWw0QnBfTFZGRGlSVlB4NDZJQXdUdXpWQkRicXJUSmJJQVhsb2Z5VE1Ddmg0MGRTMkNBRnF5amxodU5yRktoaXpOdklJNWhZY085S0hsNkhZU285ZHJfUW1tUFdzWXlFTFZ5ZmxLdkhGTE9ST3B3bjgyWU4?oc=5\n\n• Delta Air Lines data breach — 430K Customer Records Exposed in Cyber Attack (The Korea Daily)\n  https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xcXpoZW5kekZzZUsxcTFhOXc3WkwxNzBIRTd1NmFwU2lzeW1qekpDNGJqSHhrcjRPdGRIQ2xUMmRDMmFpaF9Ucy0wRllmRFFhOVU3dENUbzlqcFJvT1Exd1Z5Njc?oc=5\n\n• Texas unemployment site outage sparks data breach fears (Temple Daily Telegram)\n  https://news.google.com/rss/articles/CBMingFBVV95cUxQa01VblJGT1llSEwxbjhXTmp1RzRKLXNFT2xNOHZmNjJGOVg0dzlDWnlkaHdfUjlVMFBGSFRBRWhOZThSVzZyZzBITnVSTHdvOHZET2NQOHNqbkJ5TjJUdGVDTkx3T2d4bC1oa0ZfbnZaSklBUFBJNmxwX2RJR3VvcU1sUWZFZGZCUktJTXdlRmhSVkt2akxiVTZuSkZ5dw?oc=5",
@@ -202,16 +209,16 @@
 "text": "• Woolworths data breach: 10.3 mn customer records for sale on the dark web (Beinsure)\n  https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnZtS1F1M1Fvb3hIb3h3WXdsRDJzaGZBVHpFMlp2SGhrZUx4MEdJNDhfZnRBWTdGU2lJZ0NsQWdueUFLM0c5dDhyb0R3MnluTjVBNG1ZLUZVZ0ZyQW1kX2Z0SDBIU3ZwM2RyOXdMZlROQk1ESlRxM0JGbm1ra3o2c1U2SS0zSHU4bkZ5eGF5TC1KVWlUdkE?oc=5\n\n• America’s largest food delivery platform becomes latest company to be ‘AI hacked’: What makes this incident ‘more dangerous’ than recent ones (The Times of India)\n  https://news.google.com/rss/articles/CBMivwJBVV95cUxQZU5MVl94cGNxREtwWDVmb1VlMVhfMENJUUhqTTY1ZFA3TEZLN2VhbXZSWjVUVV9rcUdPcG4tUXF4cjNEVlJxbVlFRzNKU1lQcjlQV0pna2o2MDFRY01RdUw3Um1hZHZva1hmUERiYTNBSU83cmxPcnZhU29ZdV9QeVpGYy1jUEN5V2JnZmgtWm8tbDFaWk9aQXBmeURFYmJBRUc5ZlVOV1lQcVRBdG91U2Jfcm5odTczQjNFZGxDajVMOVV4cy1raXZ1d3FUYjVFc3JIb3BqdkJnc1hTT3VsX1NBZEplNWJHYjRsaWlWaWdwMDhMX2RYdWg1SWFaS3NfTV9NU3dsRWdmUHQ0TmtwZXY2RldPYlhNbEsxWTJiaFlWc2x2SFRtRVNQOVdLUXJzMUdXTmI2R3lLX2x1aFV3?oc=5\n\n• Govt warns Android 17 users, says hackers can compromise your device and access sensitive data (Digit)\n  https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTHhsTHVJdkZIMnBGN2cxcU84Wm91ZG9jZC1HMXNHSzlFMDJKM2doc0JKYXhaUkNraDdzUklVaDRfemRmUGcwWFN2R3h0UXRmUDh2SHZHbGRmdU9oMG5mbkxMQlZrSEd1N25UV2EyUk50aHhhWGM1SGFFSWJvQTY0OFB5cHFXMUlkTmYxZlpiQmpUVno5dTM5Q01nLTFOV1NyNFRiOXVUTXBhZ1p2TmJUcWZnZ2N1cGJocExOZmJVVk5kb1hHVkVjaG9PYnZLV2M0Y3VJ0gHTAUFVX3lxTE5MeGxMdUl2RkgycEY3ZzFxTzhab3Vkb2NkLUcxc0dLOUUwMkozZ2hzQkpheFpSQ2toN3NSSVVoNF96ZGZQZzBYU3ZHeHRRdGZQOHZIdkdsZGZ1T2gwbmZuTExCVmtIR3U3blRXYTJSTnRoeGFYYzVIYUVJYm9BNjQ4UHlwcVcxSWROZjFmWmJCalRWejl1MzlDTWctMU5XU3I0VGI5dVRNcGFnWnZOYlRxZmdnY3VwYmhwTE5mYlVWTmRvWEdWRWNob09idktXYzRjdUk?oc=5",
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnZtS1F1M1Fvb3hIb3h3WXdsRDJzaGZBVHpFMlp2SGhrZUx4MEdJNDhfZnRBWTdGU2lJZ0NsQWdueUFLM0c5dDhyb0R3MnluTjVBNG1ZLUZVZ0ZyQW1kX2Z0SDBIU3ZwM2RyOXdMZlROQk1ESlRxM0JGbm1ra3o2c1U2SS0zSHU4bkZ5eGF5TC1KVWlUdkE?oc=5",
 "date": "Mon, 07 Dec 2026 13:06:15 +0000"
-},
-{
-"guid": "IT-1796644401-15",
-"title": "💻 IT Cyber Incident Alert (9 new) - 07 Dec 17:23 IST",
-"text": "• 🇮🇳 India's CERT-In warns of 85 Android 17 QPR2 vulnerabilities (NewsBytes)\n  https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZzRKZlM2U1IteVZNZlNhUGVMRWluSjNvcGZRRW9YOWcxaTZ3blNLdUFRSDI0NkZZTUJMcERncUF1YXgtM3ExUGRYdFc4elZvZm9DZ1JadTdiTGVPODVWem5EUGxGQk9YMm1QbHpmbGFsQzBsVTltUU05Z2tZeGFFQ09qZVNVamJ5bEZUUGVvSS1sSmlPV3FWSUFSLVQ2ZUc1dE5DMHhGRHg?oc=5\n\n• 🇮🇳 Your Android 17 Phone At Risk? CERT-In Issues Warning Over 85 Security Flaws (News18)\n  https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3ktNUJ6ckNHcXR1UWJHWlpzRk5nZmg0OHhPRTYwc1hKOWduOE5pOS0tNlI3Y0N1Z2NrSFFpRmhXLUYya3doRTRYQjFMU0JBc1F3RmNCVG9oWnM5XzR1UldQWWxtam1IakZzODFsaXdsWXg1aEpJeGZXQzdZdzI0UVJCZ0VObFhnZGhYa0VrSFNxTW5DY0VlTWh4cDZycUJtbFZyTFhNakxMN2t6dVFYZzdGblBKQlVsRnZROGQ0Y9IBxAFBVV95cUxPbVYzR1J4YnJLUXNUbVl3Wm9hWlExcFY1U3Fwek9NYl8wQXR0X2R5b0dFOEdVbkFwd3R3a3BOVU5zaGhZVTQ5eXRnTm5hN0tyRHoyTFozWHhMZGo2Z1lyWlJtVnd2ZEFCZUYyeFQydnlyVHJCcVJGOTFHOFlQUnkzZ09lSk8tTlQxakZBNldocHhhV0RkVDFFck5tcDJCVEY3Wm83WVR4aWpNbnA5aWo4dTN0aXdPZktmeS1tMjRmTTdwWHpH?oc=5\n\n• CISA Adds Exploited Azure API Management Vulnerability to KEV (SecurityWeek)\n  https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/\n\n• Critical PingIDM Vulnerabilities Exploited in Attacks (SecurityWeek)\n  https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/\n\n• Microsoft warns of actively exploited Exchange Server zero-day vulnerability (Security Affairs)\n  https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html\n\n• Paramount Hit With Class Action Over Employee Data Breach (TV News Check)\n  https://news.google.com/rss/articles/CBMioAFBVV95cUxPRGNCQlBFczdYVlI2VnlQR3F1TDZ6TjN1MnoyZUhqOWdXQklqVGJHc2hwMWRGTnpHd2ZPOUZLdW5fNEhhQmVzX2RjQnJfZ0o2V0dnNVY3S29OWkkxSU5xUWNVeE5WU09aUlo2NDEyN2xBQ3lkaHA3UU1HSDNjMWR4SUV5ZjFFZmtwaXRVeGRib1dIcGsxVWRYemdQLUhSZ1A4?oc=5\n\n• Microsoft Urges Mitigation For Exchange Server Zero Day Vulnerability (Infosecurity Magazine)\n  https://news.google.com/rss/articles/CBMieEFVX3lxTE54ZEp5ZW1YR1hxczVNQXNrUjNHQmw0bTQ4bFBycDc2YzU3RjJES2o0cF82eVpBcE1uZ01kQkl1OTRSTDdobHFvZV9wS1NabGNjRkFNb1A5VWZidXE1bGxYcDlQaUVMRWI4TVQ5Ul9hYVFXbXpfcFZaNA?oc=5\n\n• Seibu Holdings Reports Data Breach Affecting 2.86 Million Hotel Members in Japan After Unauthorized Access Exposes Names, Addresses (BigGo Finance)\n  https://news.google.com/rss/articles/CBMidkFVX3lxTFBRcjVtamhIeVJPemdXVTk3QmZ2d3VpUVlpbG5iUHBOZkZhUnRKVWNOOVZ0TlZiM0t5UGV6QzkxazR5WE5Ta3VnLVAxendNdHFkUzhDS3VscnV0ZnpONlE3QlFYWUV4dHQyYnp0RUJGOUNLUUcwc3c?oc=5\n\n• DoorDash Data Breach: AI Tools Used to Access User Data (Techloy)\n  https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpc1NjdzFkTElCZkcySE5rZ0Q0RmdjTlNjUklsdWNVN2xIOEFaRE1HSGpvTUdIR1pNNGJwaU5kOEwzcHN4Z0N0ZXA2RDJERlpqWTZJaUtlczZURDI1RDNfWWp2dUg?oc=5",
-"link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-"date": "Mon, 07 Dec 2026 11:53:21 +0000"
 }
 ],
 "OT": [
+{
+"guid": "OT-1796774085-30",
+"title": "🏭 OT / Industrial Cyber Alert (1 new) - 09 Dec 05:24 IST",
+"text": "• Nestle probing possible cyberattack after hackers demand $80 million (varindia)\n  https://news.google.com/rss/articles/CBMingFBVV95cUxNVkNpNnJicnQ2M0NJRzZlMVFCdVpyTE5WYnhsUVExVk1TMmNzWFVFM3BMSjV1QWxwd2ppRzRxOFBHWkdrQUFFQ0UtMUc3QnlXMU5xVzk3UE5uX2dSalJUUUpTT0V0WkxWazdfWmNoRmFQamNJZ3pRYjlxb1BEdUpjdWdZV2JnZUFoTmc2R0pkZW5rejBNenlKQVZXN2FyQQ?oc=5",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVkNpNnJicnQ2M0NJRzZlMVFCdVpyTE5WYnhsUVExVk1TMmNzWFVFM3BMSjV1QWxwd2ppRzRxOFBHWkdrQUFFQ0UtMUc3QnlXMU5xVzk3UE5uX2dSalJUUUpTT0V0WkxWazdfWmNoRmFQamNJZ3pRYjlxb1BEdUpjdWdZV2JnZUFoTmc2R0pkZW5rejBNenlKQVZXN2FyQQ?oc=5",
+"date": "Tue, 08 Dec 2026 23:54:45 +0000"
+},
 {
 "guid": "OT-1796770424-29",
 "title": "🏭 OT / Industrial Cyber Alert (1 new) - 09 Dec 04:23 IST",
@@ -414,13 +421,6 @@
 "text": "• Transnet declares force majeure as malware disrupts five container terminals (Digg)\n  https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWRFZyaWg3d0JDR2dTRkpEN1hweTdWX0hkNFhjQ3VIRVk0d3I4aGR0NW5TTVFtSzJLa01ELXJVdi1qVHZSV0JHOWRDbzZlWW5CMkE?oc=5",
 "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWRFZyaWg3d0JDR2dTRkpEN1hweTdWX0hkNFhjQ3VIRVk0d3I4aGR0NW5TTVFtSzJLa01ELXJVdi1qVHZSV0JHOWRDbzZlWW5CMkE?oc=5",
 "date": "Sun, 06 Dec 2026 21:20:15 +0000"
-},
-{
-"guid": "OT-1796588365-0",
-"title": "✅ Cyber Alert Bot is active (OT) - 07 Dec 01:49 IST",
-"text": "You'll get 🏭 OT / industrial cyber incidents from around the world here.",
-"link": "https://github.com",
-"date": "Sun, 06 Dec 2026 20:19:25 +0000"
 }
 ]
 }

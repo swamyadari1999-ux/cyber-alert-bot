@@ -657,6 +657,125 @@
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZGZBb1ZsbWgwNFFYNFZWZFZITmc5Z1JWVGVPcjNXM0M2b3NJOVNjeEJCUjRmYTMyQ21VbWlmTmZwMWl0U1VLRGxPenlfSXVWeXF6NFphanUybVFxUEdvb1hZWHpjcFRGaDhmWmtTcy1XZGRDM0lmdHZldm5ZdE9mTDc3SUVPRG5tZVFlcWNBdndpNWs2TjllQUdXMXVlMVnSAZ8BQVVfeXFMTmRmQW9WbG1oMDRRWDRWVmRWSE5nOWdSVlRlT3IzVzNDNm9zSTlTY3hCQlI0ZmEzMkNtVW1pZk5mcDFpdFNVS0RsT3p5X0l1VnlxejRaYWp1Mm1RcVBHb29YWVh6Y3BURmg4ZlprU3MtV2RkQzNJZnR2ZXZuWXRPZkw3N0lFT0RubWVRZXFjQXZ3aTVrNk45ZUFHVzF1ZTFZ?oc=5",
 "summary": "Nestlé Cyberattack: Hackers Demand Rs 740 Crore Ransom The Hans India",
 "india": true
+},
+{
+"title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+"summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+"india": null
+},
+{
+"title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+"summary": "The software maker has released 38 new and updated security notes and advisories addressing 58 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+"source": "The Record",
+"link": "https://therecord.media/munich-re-cyber-insurance-offline",
+"summary": "Munich Re said it detected and managed cyberattacks targeting “several group entities” last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
+"india": null
+},
+{
+"title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+"source": "The Record",
+"link": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
+"summary": "Clinique Bizet said in a notice to patients that all surgeries scheduled for Monday and Tuesday had been canceled. Reports said ransomware was the cause.",
+"india": null
+},
+{
+"title": "LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/",
+"summary": "Jamf found Mac malware posing as TradingView that can secretly drive a victim's logged-in browser",
+"india": null
+},
+{
+"title": "Australia Post Breach Hits Five Million Customers and Staff",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+"summary": "Australia Post said details on about five million customers and 335,000 staff were accessed",
+"india": null
+},
+{
+"title": "US State Department payment system hacked",
+"source": "Finextra Research",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYThxNTJEWWhlU2FIQ1dsU3lNQ19fYWRPTkk1VVhzampLSzE1S1dIX1cyckJ1ckU3Rk8yQlVFdlpjdDVxUkFJbV9WcGI4TGpXUmhnMEdnWEJzbGxxcG1RbXZ4czBOS2VDcEVuWVVQTExrNUxpaVgtTUlta0Y4MWJCS3BYZDJZX0ZPSVFEcA?oc=5",
+"summary": "US State Department payment system hacked Finextra Research",
+"india": null
+},
+{
+"title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+"source": "DataBreaches.Net",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUNTTXJUWFRhMXJtNkg3QlRjdDcwSEpwajBUVnJKMUpnOXpHR19hQm9oOG0yVUN1RkxQM2JNYVdhZTFqRklVSnNfWTN1c1FlT3NHMFBSZXVXN0E1TlE2MGJud2FlOXloSzRIZUd6dVJta2xZbVhiNTZURHhmX0dCcWkwVmxucDlYeVB5aWN3MTllOWs4SHdiODRZQ1VpM2Y4ME0xV0ZzbWVnUVIzZEgwbm9BSUFlOERKLW4w?oc=5",
+"summary": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations DataBreaches.Net",
+"india": null
+},
+{
+"title": "DoorDash didn’t tell me I’d been hacked. Someone else did",
+"source": "PCWorld",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeWYwRU8xYXB4dWJFYm1aVzFaR1VOWmRSbWc3TFRUWl9pVFlrbXZ5dE0xdnM2V1ZZSnRsRUk5TnlqZ2FDRjNlaFRjLTljcllheXFFdUlzSjh3dTQzbldLbGdNZ1Y2Vy1TRHNrWWFlVkRlU3FEMC1FOGtzVENiWHcwd2E5U0NPZDgwR2V1aHlLQnJZYXRTQkh4NWh5Zm83N2RN?oc=5",
+"summary": "DoorDash didn’t tell me I’d been hacked. Someone else did PCWorld",
+"india": null
+},
+{
+"title": "DoorDash suffers massive data breach, with 270 million customers affected",
+"source": "Mashable SEA",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcjk0Z0RpZHJPQzNxbXFPRVdaZmFMQ08yRmtpem5OLWxKcnlJem5mT0FfZk9Zcl93Zl92NFB2TUlRNnhHbmpHMks3X0gydkpyQ3VyXzFQRF9ra1lJRFlQSDBMOElvMnVlQWlpclZxa2g3ekdzYVByYktTaG9adXBHbFN0UU9ybkxybmg4QVAyVV85RC12RTBkTDlaUnFJdzRUSGdsV3QwZ2Zkekt3?oc=5",
+"summary": "DoorDash suffers massive data breach, with 270 million customers affected Mashable SEA",
+"india": null
+},
+{
+"title": "Microsoft Exchange Zero-Day Lets Hackers Hijack Email And There's No Patch",
+"source": "HotHardware",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBZalRHV0ZlSmE3am5XUkdwUVlBaUNPeThrdG9rWEpFbWVMMG9nelRUeGE4QjVJMEc2NVdxUmR0R3dwMENESEJmLU1Id1Z3THA1S0lEeVB4T2NDTmRHelVWQ2tLbDZjblZCSjR3X2pqN1Q2ZEdXMi1sSGU1enB2SFZfaTNlSWJtSnEtZ3VsQlZrTXRxWm45THpXLWZTTWdrSmcyVw?oc=5",
+"summary": "Microsoft Exchange Zero-Day Lets Hackers Hijack Email And There's No Patch HotHardware",
+"india": null
+},
+{
+"title": "WHI Holdings IPO Canceled After Data Breach: Compromised Login Lacked Multi-Factor Authentication",
+"source": "Tech Times",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUWNlNkZkajJscFgzNGJvZ3VEVk1IbEMxb2pwVXFoQl8tU21QdWt5ajVMX0hnMWR3VEdzd3hVUkxrb3lkX2dfckhuWGw5emFuLW9RWldOSEtGZ1NPQlVBZ3hJXzlpNGQ5bUR6LWJiSFY1SzVlWng0WWQ0NnBPVllsUUFmclJaRW5YVE9EWXJkcHpwYnNzVzhmSG1ucHhLOG8zakFNOEdIUUVNaWZhSDFvbGxocGh0a0FDWVlIdk44Q25tSjhORzhlUGh0bEVBcDhvbGdCeHdKOVFQZktJdW9FSnN4UUpudw?oc=5",
+"summary": "WHI Holdings IPO Canceled After Data Breach: Compromised Login Lacked Multi-Factor Authentication Tech Times",
+"india": null
+},
+{
+"title": "Cielo Data Breach: Social Security Numbers Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01a0dJUW9lMFJ0OEl4V1plNk9XdllZejFmOGducWF0cTlDSXlONUJTMm5LRnRTZzhHM3VSMF9hZnRwWmVVMWx0aXA1c1RRTl9HNlBFT0l2bnFJTHVITGR0TTdR?oc=5",
+"summary": "Cielo Data Breach: Social Security Numbers Exposed Claim Depot",
+"india": null
+},
+{
+"title": "Onbe Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfUTlUOTNjaGxXZTU3c1NBWWdIemphWkdIVlRKdzN6a3p4TUltem5ER0VEZGtmdzJzVHpnOVVKUnI2ejFPa2pfRUtOQ2R0aTROUjZUNmptTzVELTI3aEVJbHlkOUVBMEdKclZwS1o3YjQ?oc=5",
+"summary": "Onbe Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Cielo Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5Sk81UWd0UW16enYzVzVMQ1pTUkpLdmxPeFR3TWdZZlNRLUJSRlotaWEzZHg0ekc4a0pubTBxTURwM1dJZE1Ud2lvZXZHYWZkZUtSV2IwS3lJY0RxUm1nY3VOejNPcl9PQlpwbWUwbU1aUQ?oc=5",
+"summary": "Cielo Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Onbe Data Breach Exposes Social Security Numbers",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44RjlTSy1CUnA2eXRBNU5hSUtTTEtyMHpfelBiUmtIcnJWNUdBd3hFbENEcnZTZnFDQlZZbE96d1MwWVRyUFFpcGNjYjhRLVRmZ0dCbTljWkVnTVRDUEpTMQ?oc=5",
+"summary": "Onbe Data Breach Exposes Social Security Numbers Claim Depot",
+"india": null
+},
+{
+"title": "U.S. Department of State says global payment platform hacked",
+"source": "Peoples Gazette Nigeria",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONEFKS0gwUHJTalY3LTQ5Sk04bkdGTTZIQmFVRkExQ2xaaXNFZEE0dElEMWRLZ3RhQ0ZNdzJWWUtPd0ZFS0FOZUVPeVQ5dE1OVXYzUTZ5NTNXWFhnR25GZVNURTB2QkUtQVZRSFgzRmVqZS1qMnp2YWJYVUZXd1I5NXViNF9HbzdEVHRR?oc=5",
+"summary": "U.S. Department of State says global payment platform hacked Peoples Gazette Nigeria",
+"india": null
 }
 ],
 "OT": [
@@ -805,6 +924,13 @@
 "source": "The Daily Telegraph",
 "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTHB6Z3M5Mk1ldHlJeUNYaVZhamMzOFo2MzkyU2llWGlwODN4NnlYNVpzdl9Vb044cWhkWlE3N08xREpQcFRkYTRheGJYbkR5ZnZPZ2RYOWdnS19Vcmc1NXBpTjdZRGpGVjdUcXNmd0RTTUVaNVBDSkt1anN4MFBpVXFnM0p3Q3Q5OXVfVVVmUGktMlY2Z0c4c21qN1k5VTJHanpvVXR5WDBJb2VvYWpBZmlfejk0RnNHZ3lGVWlna29XRm5BTVNtT25wZGZSQ05FTnZseC1Eb3FQaFp2NXJfS0RCcnN3MFU1aVhoNS1hVnR6dDVaRjJfZ1NHSlU?oc=5",
 "summary": "172,000 orders, $30m a day in peril: Woolies shuts down online shopping amid attack The Daily Telegraph",
+"india": null
+},
+{
+"title": "Switzerland sees record number of reported cyber attacks in November",
+"source": "The Mighty 790 KFGO",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTFdtcHhiSHVidzRiYTdCeEZBcXlvQ1liekNYSVpDdVlUM0xRU0JlaWx5LTNzRzJaa0FuYXhFVktRX1JzczdiQlhxVGk4LW1QYW0tYU9wNUw1azdXMWlFdUNOdTladVJTSE5PNm1VWlNJeWVmOVRuWEFYN2RlSlRTMlYwOGh4VmhLd0dsVXRqeElPTXlqQTY1NmwweHZsQQ?oc=5",
+"summary": "Switzerland sees record number of reported cyber attacks in November The Mighty 790 KFGO",
 "india": null
 }
 ],

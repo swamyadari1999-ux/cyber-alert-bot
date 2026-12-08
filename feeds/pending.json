@@ -195,6 +195,62 @@
 "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWk1aV0xDRTNjbHZwYnhQUVR5X3NyUkJUVG5zelRja3hwNzBwc0gza01WXzVEa1A4N2RLRk01UVRYNi1odjNXSEpldjJCVGpIUzVrMFRsdmstLTRCMnZWLUJ1dElzR2NnVnhJRUlkTmdLNy1PcDh3SUVCbGlobDNvQjd3UVJpcUpQV3paaFBQSEVqWXZwY0RVOE91RWZzQ2EwMjNqRVZGYXB2ZklySVFDamJEeGIxMjBMb2VUM19oQlVkRUFia1hDaExfX25MWVBwTUxj0gHYAUFVX3lxTE1RUWFtODBXZmpLU3pWalU5b0pZVVZYRjBiWXltVnhfNi1ZZG1obkRoWmhzLVlxUWlwUDlPSXduamVDQWNhUVdreGRKT2hmTlkyVGpXbzNTZHppVFI0S0xKWVpHSHZEMkRDQjNrQlhpbDJYUFh0XzE4eEZsUnhtcW1IXzM5SnMzbWZPRWxOWVBqWW5OQVdSTU1Na1hzTFlZaTRGa2NPMnpnLXoyMTI3d0FSV0tnUHF6XzFpbGhNdDJ0OHQxZ3VwVk93Q0lWd1VqU1l0akh0STRiNg?oc=5",
 "summary": "Wockhardt Reports Ransomware Attack, Initiates Cybersecurity Measures To Restore Affected Systems Lokmat Times",
 "india": true
+},
+{
+"title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
+"india": null
+},
+{
+"title": "Woolworths shuts down website, online shopping after new breach",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+"summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+"india": null
+},
+{
+"title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+"summary": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Australia’s Monash IVF finds cyberattack compromised sensitive information",
+"source": "SRN News",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZklEVGY1VDJibHVkWXZ6dTVhNXVwUVJ2NG1ZNDV3dEk5YVNzaW4tMW9YMXJUOUpjWHhYVmZKZWE0QlZ0UnRmTGlKYXMxcV8yZXRJNUxkbm81ZlVoR25rUEE5dVc1NGhYU2ZTWE5RSHNjRDlyMnNrZ3gzcFhSNndJdmp1aFpUeGRrY3hNaWlXUjQwQnB3XzNGNHhR?oc=5",
+"summary": "Australia’s Monash IVF finds cyberattack compromised sensitive information SRN News",
+"india": null
+},
+{
+"title": "212,000 Microsoft Exchange Webmail Sites Found Online Amid Active Zero-Day Attacks",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wMk1ZRjJKZkNBSGQyVW1HbkxOTGRCTnVnT19DWndJcDBSM3dvWjdNVXdPWmE1UkFjbG9YU2tCVGR5MzFQVFZxb2dMUEJjVDBkdVhfN1JmRkVPRUhYdjhKNm5OcHVJYndjMUxaWVJsWkQtdXdKbTFr0gF8QVVfeXFMUHgxdUZRWE1wbTZ2VExFdm9zRVZiQWd6aHR3cmZuUFdCMkhPTXNVdlJTY091cS1uQlg3dzdwZUUyVlRQc0Zad1p3dUhJX2FyMlk3T3llQ2NhUFBIVllDMm54NmItanJmWXNHdUFzTkZuMHVNaE1jZHExSFJCaw?oc=5",
+"summary": "212,000 Microsoft Exchange Webmail Sites Found Online Amid Active Zero-Day Attacks CyberSecurityNews",
+"india": null
+},
+{
+"title": "Nestlé Investigates Cyberattack as Hackers Demand $80 Million Ransom Over Alleged Data Theft",
+"source": "Cyber Press",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91T0VRM1phLWVEUG1yelpkc191cnVpbGdRa25ERmJ2azg4dHRiX01Md1lkU0IxYVJPODE3U2luTENTNW9nSzQ0am1fSlpEb3RiRWdSd3Z6eGFlUnh0TkhSdlllYjJOQdIBZkFVX3lxTE91T0VRM1phLWVEUG1yelpkc191cnVpbGdRa25ERmJ2azg4dHRiX01Md1lkU0IxYVJPODE3U2luTENTNW9nSzQ0am1fSlpEb3RiRWdSd3Z6eGFlUnh0TkhSdlllYjJOQQ?oc=5",
+"summary": "Nestlé Investigates Cyberattack as Hackers Demand $80 Million Ransom Over Alleged Data Theft Cyber Press",
+"india": null
+},
+{
+"title": "DoorDash data breach: Hackers used AI tools to access user names, addresses",
+"source": "Business Standard",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaF9Lc183eW9kWHM0QlVvQU5IaE0wcFNWNHIyMnd4NXlqQzRDOEl6UDFFS3g1M3RTSWo2V01iMEIwbGQ0aUk4dGRjOXItYkJJRUVRdjBmTmlzYUc1ajdPWkJJNU5paDExbTQ2c0FPTE41WDB0aVY2VHJZblFkZFR6OXk2R0hITGJwOGpYazdQZEdTcFFRRkRxQWdtWmhOcW9IS0kyMW55eVRiYWhFYzlHTDJHVW5keDRDeGYwcDBxbjJZU0R6cjd4dzZB0gHPAUFVX3lxTE9aem1Zald0bGxwcVdqMW5UcEhRbjNrVHo0ZmJlWTdscXpjT3FzN0NPUE83S0tMNGJPeG16d0oyUlNGWXRrOURvNkVxamNUN3VfMWJaWVU5aUpwMUtZaEtTaFJJazlEWlRXdWVzTFBZVnRoTkdyMWllR3lkSVUxdXdzN0wxb1B0OUQ1YVJVM1ZTNXBQTC1GSklxOUJONVFJbXl6YXFVbjFOZ2tZRHNWUC0yd25hY2dlREc1SXNsTWxQYkZQeWtKcnBmMzY4QzhjUQ?oc=5",
+"summary": "DoorDash data breach: Hackers used AI tools to access user names, addresses Business Standard",
+"india": null
+},
+{
+"title": "Woolworths investigates dark web sale of millions of customer records after major data breach",
+"source": "The News International",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa192c29BcFQyUVdOQWlQNzY3aDN3RlBhbF90eWxJWVhFNThwbTZEY01ITzduYzRmaHRadHRHbEQwaUpqOXFrZ0pZQXoybkRETWZPVFd5RzBWaWtGYWg0czJ2OUU4Zkp1OS1FRUMtMHNxbjNaNVVveWhTT1BRLWFjVXF1WXZVY3hLeWVXcE45OWtJSldHVXBsMHh3azNYZzZXdnJWU3VHUjdCbG96bEI2ZExLblJTZTljOVdEY2dXai11eG1ZbFRKSHE5VHlja3ZS0gHMAUFVX3lxTE5ZSGxnaHBoX2xkWjRkQThTNk9ZZjY3cHhqRWh1cWVDSVdWX1Jza2x5YkpCZkotM0NQUm14TlkxUDEtXy1Xcm5rekJkSWVna1VzNG9Hek5sMVE0RVNQdV9qSERmNjZwWDJGNXhhQTlLa28xd3RMUXl5aGszRDFRYmQtZm90M1Y0ZjJyaHZpdjVyY0RkckhrRTBTQUltWXd1dE92NS0wSlpPSDJSMzV6NW9VUnBPV1hUc1FMTV83clF2Zm1jajJVeXFBalFVNg?oc=5",
+"summary": "Woolworths investigates dark web sale of millions of customer records after major data breach The News International",
+"india": true
 }
 ],
 "OT": [
@@ -259,6 +315,27 @@
 "source": "The Korea Times",
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDZTZWxma2FlZklramNBV205NnFqOUNjWXgtekh3QmRIMGRfRzV0UmMydjZOUkZ1cFQwREpUNEVrd1lWYTZSYVpDcEYxRW9fT3ZLaEJUUnEtOW5KX2RBcU1qT2JLUHhOczh4TDRBcDlRaFRSSG9CZ1dWeThuaWZna0ZIc2J0NnFHbVBQZEVfVE5YdDdYZzdQUUd3M1QtalJhUE1OdWpyV1kyRkJTSHVFaWFmaWvSAboBQVVfeXFMTlQ4d05YNV80V0VHMF9FRnBRUW5BbkFtX1lvV0laUjNxRHI4R2lTdzc3RnUzSU5VdENsNWtZMU1MWC1NLUZUNHNVdDBZUUJXWnJuWGJXUi01NmVoVkt0enc3RzllUUZEMmVmS1ZxYjFQWlQzbU96MmpkdlNRb3Rqa3NsU29CMkhpeFVxSGYwbjlEM0xTWF85eU12aVd1U3R2bFFMREFxQUhBRE12Smd0VU9fa1FBN1JRZEtB?oc=5",
 "summary": "AI era exposes vulnerabilities in manufacturing sector The Korea Times",
+"india": null
+},
+{
+"title": "Ransomware attacks on shipping surge 224%",
+"source": "Seatrade Maritime News",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjIyLXdGUjczeVF2UWFOeG52QWFSWjF2ZkY1R2JEaWxHQXlBdnR4THVMUWtnMVpTM2FoWjBLNW9XV2ZDanRwWVJJZ3pBTUlZQ3dWWENSQVFYR3drVkY0S1NUaTVvZ0lNWENOWGRody1VSjQzQktJd3RYUmhqNktCMXZNLXFZNFE3bzhILWJTWXVuWmtoT19xM2FXYw?oc=5",
+"summary": "Ransomware attacks on shipping surge 224% Seatrade Maritime News",
+"india": null
+},
+{
+"title": "Ransomware attacks on shipping lines, ports and shipyards soar 224%",
+"source": "Splash247",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkdBX2h5SEhRa3Y3Z2U5X25TMVhvNnRqV3A0Tk9wMEw2eDZLTFZveG5OODlka3dQMHVqRjd2dlg4a3ByNzl3TFZtS3JzbXRHWlRidzBVMTFrYzJoTkNKa3Npc3l4QXVTOFl6a0ZHVHpCRDJJUW9Mb1JQSTZGNE1nSHYxNk1UdlRsSDJqSGRQUlp0dw?oc=5",
+"summary": "Ransomware attacks on shipping lines, ports and shipyards soar 224% Splash247",
+"india": null
+},
+{
+"title": "SplashTech latest: Maritime ransomware attacks more than treble",
+"source": "Splash247",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT0MxTmtUUE1wb05idmx1X0lQYnNWZmZVR2xmY05YTklaQjM1eEJEaTVfajl2SjVUWEN0dkM2SzAyVEN6MlZtbHhrVXRCVEw1V04xNVlRUHVCVDY3UDROUjhYYWdyUm9McWRpekxqZFZZa0luMzJHWlRWVUcxTWEwcGQ3UDlkUUNBMkU3NUt3?oc=5",
+"summary": "SplashTech latest: Maritime ransomware attacks more than treble Splash247",
 "india": null
 }
 ],

@@ -1,4 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (14 new) - 08 Dec 15:42 IST</title><link>https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</link><description>• HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack (The Hacker News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (13 new) - 08 Dec 16:58 IST</title><link>https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</link><description>• Researcher Earns $75,000 for Google.com Vulnerability (SecurityWeek)
+  https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/
+
+• Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft (SecurityWeek)
+  https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/
+
+• TeamViewer fixes maximum-severity vulnerability chain allowing remote code execution (Security Affairs)
+  https://securityaffairs.com/204955/security/teamviewer-fixes-maximum-severity-vulnerability-chain-allowing-remote-code-execution.html
+
+• DoorDash might not have alerted you about its latest data breach. Here's how to check if you were affected. (Business Insider)
+  https://news.google.com/rss/articles/CBMilAFBVV95cUxPZnk1S3F1c0tzWXFlV3dCbnBEcXVEOFVkLTg3MTdBODZlcy1TNWZJSU9IcmJfLWR0QkFnbU5uS2IxV2dpMG9KUlU0ajRuSmZobURMY0F5TEo2N2VSeHdQZ2ZEa3M5ZU1iYXMxWHk0VlZYbjNYc2h4N2ZXODByVjRWU2dOMjlZN213bXY3NTJCMXlWeUt0?oc=5
+
+• DoorDash data breach: Was your information exposed? What to know (Democrat and Chronicle)
+  https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmh3V3hmLTVrcW5Jbm5rbXJaMUMtVWN4WXlRc0QzSG5SRGhCNDNFMGFpRlE1a2hqQmxxeklCdnhhdVVFb3Rlc1pMYmxhZGk4YlpsNjdLeHJqRnFsRFhnVUZVVHhjZmNLb3JYLTROVTFRY2RwY25DSVZmMlBWbm9IOUhwYVM0c1FoWUYxVkp2LWdNVG1QZEM5Z2hrb2t5V1Q3c191MklCNk1VcmhGN2hxVHNNaHZRRDQ3?oc=5
+
+• Inside Infrastructure: AI, cyber risk and resilience – what the ransomware crackdown means for infrastructure investors (Freshfields)
+  https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZjNJRDVGOTJmcW5Kd1VXS0lpdEpvVXZSLTRYN3BrQnd4d19Rb2ZKWkd0QjhIMmhCM2dNR0lnMFhUVU83MWhMUDRGRVRmZUtkU0VBNWZPbnRlNVVCQ3pxbWpabzFsSUJpWVFVaU9STlhoYmNGQzkweDFjQzFyM0FEbVJKSDJNTzZCQnJQelNGREcyR3VNYXV1U01rTEYwUEJDMGpoUjF0akhZU05BSE9PQVR1djJweEFVYzY1VVNIUXhDS1k5cnVrRUoxMjhheGpkWkQ5YkE1SERmRWtFT2hieUxB?oc=5
+
+• Ransomware attacks on ports and shipyards more than triple (Port Technology)
+  https://news.google.com/rss/articles/CBMimgFBVV95cUxORFg1QU1SMW05X1BKUUlycV93YzhfUDRrbUZDWFVIdk1yR2VHVUU2U3NkWGNjVzRxc0hlenVFdEZpaHVmZmkwVUEwMHVQYkdoX25hZUV1MmY4WG4xaExZUEt3UVVHVkFDN2JDSUNJN1pXVEFzdjdlTjhXS3Y4cDlnMnpocTBabnIwM1RwS2szMjZrUlZQOWVBdVJ3?oc=5
+
+• Hortgro warns cyber attack threatens South Africa’s fruit exports (Fruitnet)
+  https://news.google.com/rss/articles/CBMitAFBVV95cUxQYUh0dDJNcVhpTmxrY05yUzNzYW84Mm9faUdfQW5Mbmx6ajN6b0FXTThOeDEwRHQ1aklvb3BRdnFGTnZISjhYSW5CRHRxWDNvX2ljSUZ4SU9lMWFfLVZUa0dRTGk1Q21aelhJSVhBSnhaQkVVUm5LczdUeDA1ejNDWVhnbkpTeVZ6cVhrd080ZHZySVgxbEZ5Q1IxVXlhNWFreGdRUkdEOTVfbENlZHlzV012TWg?oc=5
+
+• South Korea's Hyundai Card says data breach affects about 800,000 merchants (TradingView)
+  https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVzIzcVcxQ0pQTzliSUVGQmoyaTlxeVlWOGhWUHRGdDlaUUQ2VEJBUmhNMS1TTVpWTnExMXhzQ3VKSjJQZzcwUUlWUE9feXE4aTVUUlROeHVhUGFWVkl5MFNmaV9sMjk3M1ZMNkQtUEpwZkM5bnBwXzNXYnF1YkxhU01qZ2dINEZtbW1yV0ptMkNvTzJWTm11QWJpVm00aVcxemsxaWNwa0tFNzc3c1FnTTc0SVR4Y2RzOUYxd2lBWWlQZmFGaEM3M3AyS2lGX1FubXlUSTBWcTZJa2dGNEE?oc=5
+
+• Nestlé investigating potential cyber attack (Retail Systems)
+  https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2dHTngtZkVWZC1BRWltc21ranRJT2tGYTg4bjZfOGJXOHdRTHVhRkpmbzJYZ2laUXZnMEM2SWlmOEF1d1g1QXc3UWdUVHBVXzhYc01VWjBERUg4Q0lwZFkxdXZwN3V3SWQtUzhQTXNCb1FIOWhvV0xQZ3NhZGRmcjNqdw?oc=5
+
+• How to protect yourself against large-scale data breaches like the Woolworths hack (ABC News &amp; Headlines – Australian Broadcasting Corporation)
+  https://news.google.com/rss/articles/CBMiogFBVV95cUxNSG5hUGNWQkFvT2pScndGN0t2aUFLS2JWMVlySlZ5MXhWQ3FJaVJrT01JV1FCcmhDVGZ2V1NkU0lIOUlPUS10Q0d5V19qdkFTRER6Z01NaEdPVmdTQjNMaG5MbWhMY2szclI0WE1qOE1xRThWZlZRcHpIdDlveWxJNjV3UEJvQUsyMTJ0R2NBRzV0T210c0xsUTBaM1VSYzRSaGc?oc=5
+
+• Hyundai Card Reports Data Breach Affecting 800,000 Merchants to South Korean Authorities Two Days After Detection (finance.biggo.com)
+  https://news.google.com/rss/articles/CBMidkFVX3lxTFA3Ym13RmlBZEVZME5lS3ZSMklBQVhiUDFCcGFvUzZKbFFHQ2NMdDh3b091LTNUTDVjVUVPOWp2TnpIaXE3U3NldXpvU2pxall2b1U4OTN6eUd2THBFX1U0dkwzOUc0NTUtbkFVTURvbm1PRWtlRFE?oc=5
+
+• Nestlé investigates cyberattack as ransomware gang demands $80M (Food Manufacture)
+  https://news.google.com/rss/articles/CBMiswFBVV95cUxQQkZ4dUJzQ1pJcjNXRVNLbFFzSmFXR3BJR2pvVUsyZ2hxUDRYVG9EcnBPZ0E3NUJzOFVWaDU3NFJvSmtHUkZqSVh3VDc5d19ONG9lWG1QUV8wdHU2bXhwN3Z2VmZrZWZ4RENPcEtVZG1tZGx3X2dXY2lGQ25EeGFmcXZWRnlCVHJLOUsxUlNqa05jYmZpV0FnNHR5R09QNGdQQ2RHN2NPSkpRUlJZNzhyV1h4QQ?oc=5</description><guid isPermaLink="false">IT-1796729308-30</guid><pubDate>Tue, 08 Dec 2026 11:28:28 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (14 new) - 08 Dec 15:42 IST</title><link>https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</link><description>• HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack (The Hacker News)
   https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html
 
 • Australia Post discloses data breach affecting 5 million customers (BleepingComputer)
@@ -635,14 +672,4 @@
 
 • Darwin fertility patients warned sensitive health data exposed in cyber breach (NT News)
   https://news.google.com/rss/articles/CBMipAJBVV95cUxNWkVDQkNydFpwblVEVGkteUctdlcySXNFaFV2dmt4cXVwV1FKNWxHeVdLTnNoOVI1aEduVXpiX3UyZXRwbmVkMDJJeVZGcGRjVjB3QmVCVWQ0RF9EMGNwUm5sWEFZdkNpRUpydEJUdzVKbXotbFNlRVBqWHJ2YkVSb2paVlg5dzRadE9OM1hjZ0JsNUctUUdHRlZLaEROTXh6M1cwN2tQUXdhQXBUeXduRkRzRV9OVHNQeUlSVFZnNDRTZC1hWGxMX3pJSWxnVWdmS3RUbU5zc21hS3VfUmllaW1zZUo1NkVHOHV0TEVBVU5sZmFUeWZUNUNpdHBsX09jZjNhTlFmdC1CXzBxcExXSXY0Sklpb0wwaG44MnBBSFhCRGlv?oc=5</description><guid isPermaLink="false">IT-1796602584-7</guid><pubDate>Mon, 07 Dec 2026 00:16:24 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (1 new) - 07 Dec 04:44 IST</title><link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HSUYxcW0teVdLTl9JcHZpT3l5SGtZV0NZUXdfeFhrdEN5bVRIekJDdEJ6TE5BMk1VcC1R?oc=5</link><description>• Monash IVF Says Hackers Stole Patients’ Health and Fertility Data · cyber.hendryadrian.com (Howl.Link)
-  https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HSUYxcW0teVdLTl9JcHZpT3l5SGtZV0NZUXdfeFhrdEN5bVRIekJDdEJ6TE5BMk1VcC1R?oc=5</description><guid isPermaLink="false">IT-1796598866-6</guid><pubDate>Sun, 06 Dec 2026 23:14:26 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (4 new) - 07 Dec 03:48 IST</title><link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link><description>• ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
-
-• Researcher Discloses SignDrop Windows Zero-Day (Wisevoter)
-  https://news.google.com/rss/articles/CBMigAFBVV95cUxNckV1aXE5VmlDSnRpczBqOWFXOW9tVTc0blFKQmRHajNFREZmTXMyRzhPbWhXVkpCdWhBQUNKdU5DTWoxZG5NMjM4ZjlXdkRvcndqcDhRZGxGb0xSY0lsQ3VhemU3ZHlJVXRFdXN6SDNPWDBwenpoalU2aEUtRHpZOA?oc=5
-
-• Preston North End’s streaming provider StreamAMG hit by cyber attack (Blog Preston)
-  https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUVuY2RFUlFjUHo2WE8tX29rNWNiWV80UU85VFJwNWZoOHFTb1NYZEF6TDBVT1E0bzNXWDRPMGJXV3A2ZnlfNkd4T1dZa05vTzlmVmI4LXU2VllrcGtRcTE1dXRTcDIwdlBoS0ZNSFJoektCcjQ0M2ZtLTU2UGc2WjdFMjYtdldVSGIyOS1qOE9YaTM0aTdJTTVfZ09QVEhBaGVPT2xGeV8tQdIBrwFBVV95cUxNclZicWRWMzU4U2V3b1JmaWFqTkVia0lleWU2eURVRnUwWlFHTFl1a1RoelBxOTRISWViWUJkU1RQZU41bEtMb3pXelhiQzZ5eThtRVNVdzY4SEJUenl6aDU3MXlxcnFobHpuazFsbW91UlFSOXlyaTh6YXRPUnZISUFMa0w1LTIxTDFTWGE5aXRqYmxMTTk5NEhXU1ozZ05OWW1nVUd3WG5UYl9lMy13?oc=5
-
-• China-linked hackers use AI to breach CIA, FBI networks: Report (Rediff.com)
-  https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1Fjak9OVEl5NG1uRDRNaFVxMUtDM2pjb01nRURZMzAwcjhaT2ExekhJYjZtMnBtdzBxUC1rMVpnamFXOXFmQTgtdVVLMmk4ZGo2SU4zS3J6alZtT2NXZGFXcVE5djFKUlhrRWpnVVYwN3lKMUxDV0pIMmlhVEJmN3JqbHZVMGhyWDJDaXlXTlo0cFFHTzlQZGN0cE5ySE5PWHZYYXRud2ZSak4xajFUONIBsAFBVV95cUxQS1Fjak9OVEl5NG1uRDRNaFVxMUtDM2pjb01nRURZMzAwcjhaT2ExekhJYjZtMnBtdzBxUC1rMVpnamFXOXFmQTgtdVVLMmk4ZGo2SU4zS3J6alZtT2NXZGFXcVE5djFKUlhrRWpnVVYwN3lKMUxDV0pIMmlhVEJmN3JqbHZVMGhyWDJDaXlXTlo0cFFHTzlQZGN0cE5ySE5PWHZYYXRud2ZSak4xajFUOA?oc=5</description><guid isPermaLink="false">IT-1796595520-5</guid><pubDate>Sun, 06 Dec 2026 22:18:40 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HSUYxcW0teVdLTl9JcHZpT3l5SGtZV0NZUXdfeFhrdEN5bVRIekJDdEJ6TE5BMk1VcC1R?oc=5</description><guid isPermaLink="false">IT-1796598866-6</guid><pubDate>Sun, 06 Dec 2026 23:14:26 +0000</pubDate></item></channel></rss>

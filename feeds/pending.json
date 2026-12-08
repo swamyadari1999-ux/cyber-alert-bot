@@ -1,5 +1,48 @@
 {
-"IT": [],
+"IT": [
+{
+"title": "U.S. State Department payment system hacked, shut down: NBC",
+"source": "CNBC",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZ29tYk9pX3VMM09aYVprZWRiNEpvUzlTOUhVYUhZQjIya090M3lkajRCVFV3anlMZUs2TG9sN3dmeTFwM1YxVUppbUVRSWg3b2g3bHVQenVDUldiWGFXdlNaV3NNZ295RlVmZGFkTHFBRXg0T1N4Zk5TZHbSAYIBQVVfeXFMTXhBLXJoUEl0QXZSSWpIUWNKUHMwdFlMN3RXbG5fd0NHWFJpTUxJSzBrWnFHbEozT3VFZDBsQm85ajdUSFlpZlF3VlYxQll3UnVRM1BCdC1jSldtNDN6N0k5VUlWRFoyZTZ6djQ4VGdXRXV4bVhzdkUzSTVwc3ducDlGdw?oc=5",
+"summary": "U.S. State Department payment system hacked, shut down: NBC CNBC",
+"india": null
+},
+{
+"title": "AI fueling Singapore's data breach wave surge",
+"source": "China Daily",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pejIzeGVQbTh0ZGJiMmRYbEZ4SF9WNWpqM0FHLWlMc290WDY5OHdpRlRhRDM2Y01LZkk1NGkxSWJmZC1IekJyUWluUlpRNEZWWkJMM1FjUHRTcVZnc0hlTVZ5dnlRbm9aNmFyd0ZQWWZNb0ZxdlMyZ1dFWHlvQQ?oc=5",
+"summary": "AI fueling Singapore's data breach wave surge China Daily",
+"india": null
+},
+{
+"title": "Interac says no sensitive data was affected in AI-assisted data breach",
+"source": "CBC",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuNFdUNEIzRW9Kc3M2cEtrT0NINlk4VE4xWWNFODFaYkJhbTZ6Tm9DNlhqT3E2YkRYTkVPQVNkc0p4eHBtWk1tZ3RuWUVqOEEwTFpBWDkwZ0l4UQ?oc=5",
+"summary": "Interac says no sensitive data was affected in AI-assisted data breach CBC",
+"india": null
+},
+{
+"title": "US State Department's payment system hacked",
+"source": "Inshorts",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVUlMMTRrZWgyR1F0emxudXVaMi10Z3lkUVdwTUZXNjZfSGtmUnk3TWN4RTRhaXlyQ1pXeXdreF8yY1RMMy1WS2JJSVNscmx1MDZfNW41OHR1Q0ZoZVU2M01tcm9YeUJCRXJCaHIzWjdKVWJsWG1Wa245cmE3NDl2LXVpeWlmajBmU204NWMyOA?oc=5",
+"summary": "US State Department's payment system hacked Inshorts",
+"india": true
+},
+{
+"title": "Nestle Probes Suspected Cyberattack As Hackers Demand $80 Million Ransom",
+"source": "NDTV",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN0p0TXpLOTl6dC1wMnVGTzh1VDdmT3BvUDRUd180dFFpb0lOSmNoUTJGSDA2MEltc2lmSGpzVVRjVmtOM2NxVkpsbnpnQ3A2WkxFTlZFRFlpd0I1R2lrNk5XMjhlYng4V2NUZEcyRnJsRkt6N003b3JVRnBiTFJSSF8tbWFjNHdqVGVTazFpc3R2TGFyWkxTam5jckZzR3NtTFhTcFZiVlFkcEhzcU1EUm9n0gG6AUFVX3lxTFBIUFZ3LUJqak43b2tna2xvelVXUWJxWHBmaHBzM0lUb1RJWjlQaXNZZ1lmQzVLMmhsNUcxcmJNUEI0eGVpekxabUJDQnV6Ymw2QUx5S3BWandubzlZamFOcEFBQzZkUEszZFBXZTZWUkZyb1ZKWmg2MU5MUDZNRmRER2hyQUU3a1NkXzhhX2RYUktidEtMb2pmRjcybEM0OTVHLVBGREViZ1dJM2Ruc3hpYkhmQ3ZZTVZtQQ?oc=5",
+"summary": "Nestle Probes Suspected Cyberattack As Hackers Demand $80 Million Ransom NDTV",
+"india": true
+},
+{
+"title": "Wockhardt Limited Reports Ransomware Cybersecurity Incident",
+"source": "Multibagg AI",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFNPd3NsRkowUVZyR2dxZVR5d3BoRjVQYndWUlNQYmNKYkxCRVpneFlDOWlLcGJhanBpWGZoZjZqMm1SMVF6dWtyWG5jdHB4TDIxdXhkejNIckIxSlhmSEZZV0lNM2NNV3hyYWltODFvM2JRN1VjV0RJVTVHSmpSbUpyaGhuOHg2UTVEVWFnNEVBemVSdUppNkNicUxtRFpuWXRFOTJNZlJyaWZSdVlTME1mR21Hd0E?oc=5",
+"summary": "Wockhardt Limited Reports Ransomware Cybersecurity Incident Multibagg AI",
+"india": true
+}
+],
 "OT": [],
 "last_digest": "2026-12-08"
 }

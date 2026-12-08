@@ -1,4 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (13 new) - 08 Dec 16:58 IST</title><link>https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</link><description>• Researcher Earns $75,000 for Google.com Vulnerability (SecurityWeek)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (13 new) - 08 Dec 18:06 IST</title><link>https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</link><description>• 5 AI Attacks of 2026: What to Test on Your Website Now (The Hacker News)
+  https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html
+
+• Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw (The Hacker News)
+  https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
+
+• Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec (The Hacker News)
+  https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html
+
+• CISA orders feds to mitigate exploited Exchange flaw by Thursday (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/
+
+• State Department Payment System Hacked Amid String Of Cyberattacks Targeting Federal Agencies (Forbes)
+  https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzIyQ1F1ZzVjS3JCOFB2VU54eWMyOW5ZWVRod1kwWFprdEhCSDBVeVZ1MkF2TUZ6c2J1WXZyd0xnMkV5eEVXVVdWZExHVElmdXp1bkc0RTRDWDZwRElFTmhDSFptQmlCdU0zZnNkNlVjc1ZtMXRXVDdwbk9rSVVBMGFoMkI1cTZDNWVZaWQ4VmlsTV84VnppWElUSlYyajJuNm1KazdXY0lOVDVZbHN6b3hydEc?oc=5
+
+• KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’ (The Guardian)
+  https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGg1TDd1UHpscFRfa2xxWktkSExPMlFXd3VRR2Jsd3dTOWpqSW01bXZIelh4UXhUZGF6S2tDbWNkaHVXRmpvX3lsc3laZklOWEctUWs4bTFIZlNlSHBPTGZSdmhzYVJZMGVtUmVpR2V6TE1EaGlTd3RxNV9IaFNjWHE2V0RKNGdlZnF5ZUx1dEZ5LUhBZkRXYWhDcXlnYm9XQm5OX2VPdFAxTzdqLUF0Vkl4cWUtYVk?oc=5
+
+• State Department Cyber Attack and the Law on State-Sponsored Hacking (Diplomacy and Law)
+  https://news.google.com/rss/articles/CBMidEFVX3lxTFBheHBfQVlJT1BiZ1kxMnI0NGFHMFFDc05BNzY1YTZLOUtlM2ctVFBMakxfZGhNQ1Z5Y2N5RmE1Nkk3ekJaLXFPdTA3a2VJd0FoMmNxdEtlNEhEU0dxa2pobkh6VW5LbHFLcE10d2w1QTIyQVNl?oc=5
+
+• BYOD Ransomware is Schooling Universities, Infecting Health Centers: Superna Offers Incident Readiness Assessment to Help Organizations Protect Data Where It Lives (Yahoo Finance)
+  https://news.google.com/rss/articles/CBMisgFBVV95cUxPVnRnSHN3eWkxb29BRFpvWlRvZXdBUnprbTBPMzktUHVKY2JRS2ZFdnM4TDNlVi1tRkNoa05HVnp1NEplT2M1U3RZYXVzOVdpRGxqV0U5YXNiVWN5ZDRrcERaV1dtLW1Ecnk2SlEyWHBJbzhydkd4XzV4QW95bGZwUlJqNTVjR1FoZmxwVzRxMVBnbHZDcUlYV0gtUDgyUWpXcHZKSXR5eUd1ZlAzUERXaHJR?oc=5
+
+• NHN PAYCO Data Breach Affects 6.06 Million Users, NHN Techorus Also Hacked (www.thelec.net)
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6NmFvbjZHSWM2MFNycGZmdDBEUlc3dHdmQlVDWjZNSFpoNjhpS1JBaWhNaHZ2SVI5bklzT2FIcXRqYlpnY3N2US1Jc2lQMWg0RGw2MVYtTTdfVEhHMXg3MmNXSi1pOEk?oc=5
+
+• Five million customers caught up in Australia Post cyber attack (The Independent)
+  https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmZnYkRZYmZhMnQ3LWd4R2t6eWVfeTB1SUN4bjZ4TWhsbE9kZVlFOUQ2OUVNcGZyaUkwcExzdVBJcnRQRk40RElMdTQ1MzlxOXJoSENiMHRuU1NNQVdvSGRIR3BENm5rSjlFT2lSXzFzd0tHcjR4T2R2RkZLNGhTM25HT0phTHBUWEtqU0lmVzV4TVEydnBvRGpFejBSdmVyQXdMeVRrUXhZeUZ4TXQyZDZn?oc=5
+
+• East Midlands Ambulance Service investigates data breach following cybersecurity incident (Intelligent CISO)
+  https://news.google.com/rss/articles/CBMizgFBVV95cUxNaGp5Z1lLeU1WUGsxMkRGQ0laMkw3S0F4NThwQkpRNkZ4dGhBYVZjdjVwcFoyWWlPQ1F3VmFTaEhjcUFNdDJuTzdBYmtMZzQ3eUJxaTZ2WFBzQnJGR3JCS0VRci03QXBmX01seGlMTVk4NDRuS1ZFT096UEUxWldGaXNfSkF1QnRBbEFhdGg0djU5ZkRpb0lvVmhNTTAxU1R4emF5R0RFaUZVdlNEZXhHX3hneVF4RDBTMTVUYW5EaVR1YnVDd1YzcXJacjlHQQ?oc=5
+
+• Australia Post Data Breach Exposes Personal Information of Over 5 Million Australians (GBHackers News)
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNT0kyek5keHY2akJhdnpIVHNDTldOcG1xcDc4Q2RPZEVFWFB3OTNIdnBIZTlqWm1WdmNocVh1bFRYSVM1b2xRYWk1TGFvbm1DM0hOVHhUbE1UV0N5MFHSAWNBVV95cUxPYlVXbkMzdGJ1T0UwSGxfcEdIbjFMWkVRN0VpeFdoZk1PMTdPUEczc0Zma1Z6YnZpMXlaaVZjeGU3VVFSWEItNElLT0tZMDNjTWM4aXVtcFVWQklxUUs2c2tVM0U?oc=5
+
+• Australia Post Hacked: Personal Information Of 5 Million Customers And 3.35 Lakh Staff Accessed (Lokmat Times)
+  https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRHhJcHhkbG9IakRhd2VLVkJ5a3FIQ1NNV2U4djlaSFNXM3BXakZtSG0wUGFjTDRUUl9DU1U5b2x2eWlpR094VmhTWFQ0VjNrakdjTm9idXdDMlh2SHNDLVV2MHp2MkZJNDlRdk82aDFnWFkyWEFfS1F6TWthS0pGZnVYcTFQRXpBb0REd2c2MTRqYkJrTzFGcHcwNkJhNWxqZ1NMRC0tQ3Z6Zk5mUzRmUXhJZEh4UnJNQUFpTGlyUFgtRVczY0lYSUlGRmJ1S2llZ2VYM3k2YTbSAd4BQVVfeXFMT1hHOENNNGRJMmptUy1xdzlvWmZKX1NlWW15c0FYYThjeEdlUF9ab0I4eURBOXlnenNoNjdOZ1d0ODhmSzBlbGdIVzhVLUVXZ0xPaEhDY01fQTlKWWZOMTdzaG9IYkNKai1zeHVqb082aThEeTlsUFdhVk51a0JWa3RNMjBhWTVYQzBrUEtNNC12TXcyM2tpd3A3M082alVjc1RSSXQ4MHM5NW9qSHE4Y0NpQnRPYlRRQmtMOGZTMHJuaFZ3NzF5a1VkdlBiUGRIQ3RnZGZ6MlZuaG51LXVB?oc=5</description><guid isPermaLink="false">IT-1796733419-30</guid><pubDate>Tue, 08 Dec 2026 12:36:59 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (13 new) - 08 Dec 16:58 IST</title><link>https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</link><description>• Researcher Earns $75,000 for Google.com Vulnerability (SecurityWeek)
   https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/
 
 • Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft (SecurityWeek)
@@ -671,5 +708,4 @@
   https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzeXBqZjVZSk1sYlQ2QzEwS21PVW94V3FMbXdwenlmUF9SczB4eTV6a2s2YXNnYlVhYmZDVy1MbnIycE9jSWtMUWxfbUhGZkVzZWlwN3ZMZnlWVl9tSHlLVlB6NFJEcC01?oc=5
 
 • Darwin fertility patients warned sensitive health data exposed in cyber breach (NT News)
-  https://news.google.com/rss/articles/CBMipAJBVV95cUxNWkVDQkNydFpwblVEVGkteUctdlcySXNFaFV2dmt4cXVwV1FKNWxHeVdLTnNoOVI1aEduVXpiX3UyZXRwbmVkMDJJeVZGcGRjVjB3QmVCVWQ0RF9EMGNwUm5sWEFZdkNpRUpydEJUdzVKbXotbFNlRVBqWHJ2YkVSb2paVlg5dzRadE9OM1hjZ0JsNUctUUdHRlZLaEROTXh6M1cwN2tQUXdhQXBUeXduRkRzRV9OVHNQeUlSVFZnNDRTZC1hWGxMX3pJSWxnVWdmS3RUbU5zc21hS3VfUmllaW1zZUo1NkVHOHV0TEVBVU5sZmFUeWZUNUNpdHBsX09jZjNhTlFmdC1CXzBxcExXSXY0Sklpb0wwaG44MnBBSFhCRGlv?oc=5</description><guid isPermaLink="false">IT-1796602584-7</guid><pubDate>Mon, 07 Dec 2026 00:16:24 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (1 new) - 07 Dec 04:44 IST</title><link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HSUYxcW0teVdLTl9JcHZpT3l5SGtZV0NZUXdfeFhrdEN5bVRIekJDdEJ6TE5BMk1VcC1R?oc=5</link><description>• Monash IVF Says Hackers Stole Patients’ Health and Fertility Data · cyber.hendryadrian.com (Howl.Link)
-  https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HSUYxcW0teVdLTl9JcHZpT3l5SGtZV0NZUXdfeFhrdEN5bVRIekJDdEJ6TE5BMk1VcC1R?oc=5</description><guid isPermaLink="false">IT-1796598866-6</guid><pubDate>Sun, 06 Dec 2026 23:14:26 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMipAJBVV95cUxNWkVDQkNydFpwblVEVGkteUctdlcySXNFaFV2dmt4cXVwV1FKNWxHeVdLTnNoOVI1aEduVXpiX3UyZXRwbmVkMDJJeVZGcGRjVjB3QmVCVWQ0RF9EMGNwUm5sWEFZdkNpRUpydEJUdzVKbXotbFNlRVBqWHJ2YkVSb2paVlg5dzRadE9OM1hjZ0JsNUctUUdHRlZLaEROTXh6M1cwN2tQUXdhQXBUeXduRkRzRV9OVHNQeUlSVFZnNDRTZC1hWGxMX3pJSWxnVWdmS3RUbU5zc21hS3VfUmllaW1zZUo1NkVHOHV0TEVBVU5sZmFUeWZUNUNpdHBsX09jZjNhTlFmdC1CXzBxcExXSXY0Sklpb0wwaG44MnBBSFhCRGlv?oc=5</description><guid isPermaLink="false">IT-1796602584-7</guid><pubDate>Mon, 07 Dec 2026 00:16:24 +0000</pubDate></item></channel></rss>

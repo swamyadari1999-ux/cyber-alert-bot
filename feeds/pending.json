@@ -440,6 +440,97 @@
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQkZ4dUJzQ1pJcjNXRVNLbFFzSmFXR3BJR2pvVUsyZ2hxUDRYVG9EcnBPZ0E3NUJzOFVWaDU3NFJvSmtHUkZqSVh3VDc5d19ONG9lWG1QUV8wdHU2bXhwN3Z2VmZrZWZ4RENPcEtVZG1tZGx3X2dXY2lGQ25EeGFmcXZWRnlCVHJLOUsxUlNqa05jYmZpV0FnNHR5R09QNGdQQ2RHN2NPSkpRUlJZNzhyV1h4QQ?oc=5",
 "summary": "Nestlé investigates cyberattack as ransomware gang demands $80M Food Manufacture",
 "india": null
+},
+{
+"title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+"summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+"india": null
+},
+{
+"title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+"summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+"india": null
+},
+{
+"title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+"summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+"india": null
+},
+{
+"title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+"summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+"india": null
+},
+{
+"title": "State Department Payment System Hacked Amid String Of Cyberattacks Targeting Federal Agencies",
+"source": "Forbes",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzIyQ1F1ZzVjS3JCOFB2VU54eWMyOW5ZWVRod1kwWFprdEhCSDBVeVZ1MkF2TUZ6c2J1WXZyd0xnMkV5eEVXVVdWZExHVElmdXp1bkc0RTRDWDZwRElFTmhDSFptQmlCdU0zZnNkNlVjc1ZtMXRXVDdwbk9rSVVBMGFoMkI1cTZDNWVZaWQ4VmlsTV84VnppWElUSlYyajJuNm1KazdXY0lOVDVZbHN6b3hydEc?oc=5",
+"summary": "State Department Payment System Hacked Amid String Of Cyberattacks Targeting Federal Agencies Forbes",
+"india": null
+},
+{
+"title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+"source": "The Guardian",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGg1TDd1UHpscFRfa2xxWktkSExPMlFXd3VRR2Jsd3dTOWpqSW01bXZIelh4UXhUZGF6S2tDbWNkaHVXRmpvX3lsc3laZklOWEctUWs4bTFIZlNlSHBPTGZSdmhzYVJZMGVtUmVpR2V6TE1EaGlTd3RxNV9IaFNjWHE2V0RKNGdlZnF5ZUx1dEZ5LUhBZkRXYWhDcXlnYm9XQm5OX2VPdFAxTzdqLUF0Vkl4cWUtYVk?oc=5",
+"summary": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’ The Guardian",
+"india": null
+},
+{
+"title": "State Department Cyber Attack and the Law on State-Sponsored Hacking",
+"source": "Diplomacy and Law",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBheHBfQVlJT1BiZ1kxMnI0NGFHMFFDc05BNzY1YTZLOUtlM2ctVFBMakxfZGhNQ1Z5Y2N5RmE1Nkk3ekJaLXFPdTA3a2VJd0FoMmNxdEtlNEhEU0dxa2pobkh6VW5LbHFLcE10d2w1QTIyQVNl?oc=5",
+"summary": "State Department Cyber Attack and the Law on State-Sponsored Hacking Diplomacy and Law",
+"india": null
+},
+{
+"title": "BYOD Ransomware is Schooling Universities, Infecting Health Centers: Superna Offers Incident Readiness Assessment to Help Organizations Protect Data Where It Lives",
+"source": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVnRnSHN3eWkxb29BRFpvWlRvZXdBUnprbTBPMzktUHVKY2JRS2ZFdnM4TDNlVi1tRkNoa05HVnp1NEplT2M1U3RZYXVzOVdpRGxqV0U5YXNiVWN5ZDRrcERaV1dtLW1Ecnk2SlEyWHBJbzhydkd4XzV4QW95bGZwUlJqNTVjR1FoZmxwVzRxMVBnbHZDcUlYV0gtUDgyUWpXcHZKSXR5eUd1ZlAzUERXaHJR?oc=5",
+"summary": "BYOD Ransomware is Schooling Universities, Infecting Health Centers: Superna Offers Incident Readiness Assessment to Help Organizations Protect Data Where It Lives Yahoo Finance",
+"india": null
+},
+{
+"title": "NHN PAYCO Data Breach Affects 6.06 Million Users, NHN Techorus Also Hacked",
+"source": "www.thelec.net",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6NmFvbjZHSWM2MFNycGZmdDBEUlc3dHdmQlVDWjZNSFpoNjhpS1JBaWhNaHZ2SVI5bklzT2FIcXRqYlpnY3N2US1Jc2lQMWg0RGw2MVYtTTdfVEhHMXg3MmNXSi1pOEk?oc=5",
+"summary": "NHN PAYCO Data Breach Affects 6.06 Million Users, NHN Techorus Also Hacked www.thelec.net",
+"india": null
+},
+{
+"title": "Five million customers caught up in Australia Post cyber attack",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmZnYkRZYmZhMnQ3LWd4R2t6eWVfeTB1SUN4bjZ4TWhsbE9kZVlFOUQ2OUVNcGZyaUkwcExzdVBJcnRQRk40RElMdTQ1MzlxOXJoSENiMHRuU1NNQVdvSGRIR3BENm5rSjlFT2lSXzFzd0tHcjR4T2R2RkZLNGhTM25HT0phTHBUWEtqU0lmVzV4TVEydnBvRGpFejBSdmVyQXdMeVRrUXhZeUZ4TXQyZDZn?oc=5",
+"summary": "Five million customers caught up in Australia Post cyber attack The Independent",
+"india": null
+},
+{
+"title": "East Midlands Ambulance Service investigates data breach following cybersecurity incident",
+"source": "Intelligent CISO",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaGp5Z1lLeU1WUGsxMkRGQ0laMkw3S0F4NThwQkpRNkZ4dGhBYVZjdjVwcFoyWWlPQ1F3VmFTaEhjcUFNdDJuTzdBYmtMZzQ3eUJxaTZ2WFBzQnJGR3JCS0VRci03QXBmX01seGlMTVk4NDRuS1ZFT096UEUxWldGaXNfSkF1QnRBbEFhdGg0djU5ZkRpb0lvVmhNTTAxU1R4emF5R0RFaUZVdlNEZXhHX3hneVF4RDBTMTVUYW5EaVR1YnVDd1YzcXJacjlHQQ?oc=5",
+"summary": "East Midlands Ambulance Service investigates data breach following cybersecurity incident Intelligent CISO",
+"india": null
+},
+{
+"title": "Australia Post Data Breach Exposes Personal Information of Over 5 Million Australians",
+"source": "GBHackers News",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNT0kyek5keHY2akJhdnpIVHNDTldOcG1xcDc4Q2RPZEVFWFB3OTNIdnBIZTlqWm1WdmNocVh1bFRYSVM1b2xRYWk1TGFvbm1DM0hOVHhUbE1UV0N5MFHSAWNBVV95cUxPYlVXbkMzdGJ1T0UwSGxfcEdIbjFMWkVRN0VpeFdoZk1PMTdPUEczc0Zma1Z6YnZpMXlaaVZjeGU3VVFSWEItNElLT0tZMDNjTWM4aXVtcFVWQklxUUs2c2tVM0U?oc=5",
+"summary": "Australia Post Data Breach Exposes Personal Information of Over 5 Million Australians GBHackers News",
+"india": null
+},
+{
+"title": "Australia Post Hacked: Personal Information Of 5 Million Customers And 3.35 Lakh Staff Accessed",
+"source": "Lokmat Times",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRHhJcHhkbG9IakRhd2VLVkJ5a3FIQ1NNV2U4djlaSFNXM3BXakZtSG0wUGFjTDRUUl9DU1U5b2x2eWlpR094VmhTWFQ0VjNrakdjTm9idXdDMlh2SHNDLVV2MHp2MkZJNDlRdk82aDFnWFkyWEFfS1F6TWthS0pGZnVYcTFQRXpBb0REd2c2MTRqYkJrTzFGcHcwNkJhNWxqZ1NMRC0tQ3Z6Zk5mUzRmUXhJZEh4UnJNQUFpTGlyUFgtRVczY0lYSUlGRmJ1S2llZ2VYM3k2YTbSAd4BQVVfeXFMT1hHOENNNGRJMmptUy1xdzlvWmZKX1NlWW15c0FYYThjeEdlUF9ab0I4eURBOXlnenNoNjdOZ1d0ODhmSzBlbGdIVzhVLUVXZ0xPaEhDY01fQTlKWWZOMTdzaG9IYkNKai1zeHVqb082aThEeTlsUFdhVk51a0JWa3RNMjBhWTVYQzBrUEtNNC12TXcyM2tpd3A3M082alVjc1RSSXQ4MHM5NW9qSHE4Y0NpQnRPYlRRQmtMOGZTMHJuaFZ3NzF5a1VkdlBiUGRIQ3RnZGZ6MlZuaG51LXVB?oc=5",
+"summary": "Australia Post Hacked: Personal Information Of 5 Million Customers And 3.35 Lakh Staff Accessed Lokmat Times",
+"india": true
 }
 ],
 "OT": [
@@ -560,6 +651,34 @@
 "source": "The Australian",
 "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYnYteHg2RkdEMXJMMzlIVi1wNHVRRDVBR05QbW0tXy1qZThQT3BqYzIwM1N4UExFZktOdDFJbVlQQUR5QXJ1MVo1QnBVWm13THRlMXk2VDdJQ0dwTGxnZGdXZ3Z5QTJPTDRqeko5Z3ZVOTBnaVF6R0dpLTRvejdnaTVENXZHeG5ETENLVVlBb0NpMVZieVRuS05OeHRKX09leW8xQmI0QWhEbUpMV1pwZUFBaTNqazJtazhSQlJGaUJKY1I3bF9maXlHU01ScnVfV09ubmE3R25veWpOUFhhVkxnSnN3YXdpVHB6UVZla0d2Vm04VUJqc1p6SEJVUQ?oc=5",
 "summary": "Australia Post hack hits 5 million customers The Australian",
+"india": null
+},
+{
+"title": "Korean clinics, factories emerge as ransomware targets as AI empowers hackers",
+"source": "KED Global",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93LW13VUVkcURGX3kyZW85NGpkZlg3b05NLTVfUkk1LWxGMXZYWUF2Vi11ZkMyMlZvVm9aVThKZGZSZldwQUpUV05TRlNoMUxuTG9PenplUWlXZU9MLWNPcV9lYlN0M29RWkQ2NF9ROA?oc=5",
+"summary": "Korean clinics, factories emerge as ransomware targets as AI empowers hackers KED Global",
+"india": null
+},
+{
+"title": "LG Energy Solution Cyber Attack Exposes Vulnerabilities in K-Manufacturing",
+"source": "Aju Press",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sSXhEMWtKS3pxZXBjU0NCTXVCRXExdm9jcEZ3V2pacjlwR1oteU9DTXJpY3h4cDhLMmZvcV9WQTl0TUozY1FjcHNQOTRGN1pJR3NqNFFTRUhveWM?oc=5",
+"summary": "LG Energy Solution Cyber Attack Exposes Vulnerabilities in K-Manufacturing Aju Press",
+"india": null
+},
+{
+"title": "Auditor General wraps up Hamilton ransomware attack review as cyber resilience costs rise to $42.1 million",
+"source": "The Hamilton Independent",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaThIMUdGVW9uUTh5b2plcFEwdnVSUFVnYjdQYmRpc3VFaGl2bGdLVHdoakZXV0RhZG54NWZmazJ6QmtBOW51ZmpHUHZZbWVyakRNX2NOaGFJSXJuWEhWY1hOTzlEb3dDUEEzS1ctNXB1U0p5ZHZJRGJUNUg2aG0zTGx4SXVMWXhQdDJoSUFuLVVNb1JtaDBFOHRTWmtDU3Zwa04teDZSTGE3WmVpVVlMcFFHUkxNTFM4cDBCbU5PTlZUU0d0cmRGWU9GTkxxYmNMZFJB?oc=5",
+"summary": "Auditor General wraps up Hamilton ransomware attack review as cyber resilience costs rise to $42.1 million The Hamilton Independent",
+"india": null
+},
+{
+"title": "172,000 orders, $30m a day in peril: Woolies shuts down online shopping amid attack",
+"source": "The Daily Telegraph",
+"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTHB6Z3M5Mk1ldHlJeUNYaVZhamMzOFo2MzkyU2llWGlwODN4NnlYNVpzdl9Vb044cWhkWlE3N08xREpQcFRkYTRheGJYbkR5ZnZPZ2RYOWdnS19Vcmc1NXBpTjdZRGpGVjdUcXNmd0RTTUVaNVBDSkt1anN4MFBpVXFnM0p3Q3Q5OXVfVVVmUGktMlY2Z0c4c21qN1k5VTJHanpvVXR5WDBJb2VvYWpBZmlfejk0RnNHZ3lGVWlna29XRm5BTVNtT25wZGZSQ05FTnZseC1Eb3FQaFp2NXJfS0RCcnN3MFU1aVhoNS1hVnR6dDVaRjJfZ1NHSlU?oc=5",
+"summary": "172,000 orders, $30m a day in peril: Woolies shuts down online shopping amid attack The Daily Telegraph",
 "india": null
 }
 ],

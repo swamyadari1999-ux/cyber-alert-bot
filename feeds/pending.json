@@ -426,6 +426,146 @@
 "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNenBEWkNjMVpESlA4b1dHYnhfSkRJUkE2bDdCeGd0RHpYa1gxbm1PbWtnSFNpUDdacE5UaTRmN0dIM3ZmWUJld21hMDR4Qm5NMFhsc1VwNkFVZXdUQ09CWkJBaDhKYXktWU4zRjhtWjR6c09Eb3drZS14UngxNDczeVEyR0pFRmNJTm80bnBoeFNwRlBId0dZMnJmcHAtMDRUZWd2N2wtSEdsTm45NFg3aGxUb3RFc1hHcnc5MFk2NHdfVkItVGo1QzlGSnpPWmE1TUdNVUk1STJHd9IB2gFBVV95cUxNenBEWkNjMVpESlA4b1dHYnhfSkRJUkE2bDdCeGd0RHpYa1gxbm1PbWtnSFNpUDdacE5UaTRmN0dIM3ZmWUJld21hMDR4Qm5NMFhsc1VwNkFVZXdUQ09CWkJBaDhKYXktWU4zRjhtWjR6c09Eb3drZS14UngxNDczeVEyR0pFRmNJTm80bnBoeFNwRlBId0dZMnJmcHAtMDRUZWd2N2wtSEdsTm45NFg3aGxUb3RFc1hHcnc5MFk2NHdfVkItVGo1QzlGSnpPWmE1TUdNVUk1STJHdw?oc=5",
 "summary": "Australia's cyberattack wave: Are AI agents giving hackers a new weapon against major companies? Firstpost",
 "india": true
+},
+{
+"title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+"summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+"india": null
+},
+{
+"title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+"summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Australia Post Data Breach Impacts 5.3 Million People",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+"summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Japanese opposition party discloses data breach affecting hundreds of members",
+"source": "The Record",
+"link": "https://therecord.media/japan-cyberattack-political-party",
+"summary": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
+"india": null
+},
+{
+"title": "Data Breach Involving Insight CU Affects More Than 67,000 Individuals",
+"source": "CUToday",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeFhib2s3RU5sb05pdnB1N3dPVGk4QVVfQ1V4SFBIOGhDSVFhTzAxemo4N1Uzb2Q2V2h5dXNQSTB5ME5HbzFXVnZYdEk4WkJHTWJmMTI0NEE5OHpQZk1pdTZxUHZEZE9wX25jSHJRNUtQcEc3ZjgySEFzT1ZIdkgzb3pKYm9GdGdxTUNkTWg5ejd5bG9Ic1F5WjhCeThGMlhYdWFLNGNBR0lEUQ?oc=5",
+"summary": "Data Breach Involving Insight CU Affects More Than 67,000 Individuals CUToday",
+"india": null
+},
+{
+"title": "Woolworths suspends online shopping after data breach",
+"source": "Business Insurance",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0lOX1BkZDBzcS1aaUppU0V4M09SX3V6QTZtaXdRNmZ6Umk1WXg1UndzVTY5dWlSUWpIMGpQQUJvbnA2emM0cUc2d0RZQUNMU2pxY2RJM3ZicDNyd1N1QVRMYlNYRmZaTXFXaGpwV0hWcEZ5ODBvMHpaeHJtS2tpZnhqUElmdS1icjRSMkoxS2otUQ?oc=5",
+"summary": "Woolworths suspends online shopping after data breach Business Insurance",
+"india": null
+},
+{
+"title": "Floyd Mayweather Claims His Instagram Was Hacked After Concerning Posts Published",
+"source": "Sports Illustrated",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnhpb2xNUTRvN1JvNTFGZUhOZVphbUlHT096anpMeDVmZmhhZ190ZWZmMGxHNjVwdFVSUVRxUzFNREJEZU5hdjNiSnJSNlVUSHhYNXBicm5yVEhyY18ySXNhQnByeTFjT0VidzdBdTV3UjJoQU5GZGJCamRUelhZTEhVbFY4b1hmTnBDU245ejgzN2tvU3FpY1Q5ZW1OcUxOaVVNRjlrb1p4Y24ybUc3dVFQU19wTHZU?oc=5",
+"summary": "Floyd Mayweather Claims His Instagram Was Hacked After Concerning Posts Published Sports Illustrated",
+"india": null
+},
+{
+"title": "Cyber Action Plan bans hospitals from making ransomware payments, security minister reveals",
+"source": "Health Tech World",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaUtXU0Z2enhlN01UTGFaYWFjTVMxeGptNXltQlVOYnFWNlBWM1NZbVlDQ08xQ1NjYWZaZ2FiVU5kX294bUozMERZd09ZSlJJa2o1RUt0MjZKUkJZMnk3LXk5OV9TSzQ1MmJQV0NMR0hfZ2pqcGcyZ1ZMeTJjWi1HOU5fRHJzSWpvSHBRUFNyMEtBeGxZdjhVX3kwYzEwVHdZYWlpa2c1c3RBa3ZYNG5zSW9qWmFhd2JDUEQ3eVRBODJBR0F2SGw5UXZvQndadjlsNzM0?oc=5",
+"summary": "Cyber Action Plan bans hospitals from making ransomware payments, security minister reveals Health Tech World",
+"india": null
+},
+{
+"title": "Ransomware Payments To Be Outlawed In UK Cyber Plan",
+"source": "Law360",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0pPU3RuRnQtdHE3RWtqSm40ODdhU01MRXZhQVRBN1RDVEx5eW5ZT0stNXNaRENnamRvOHlZNU9pRzJVREtwTENJX3dyN3U1YVM0UW44XzhEcS1fRlloTG4zX2NoYU04bUpFSDg1VmhkWVB0OVo0ZWU3WGxIc0VMejRCZmFMYVNKU3NlSVlnbjlONTFYMUHSAVZBVV95cUxNeFNkdFozN0FzVHU1bWwtdlNWMk4zNU5kTTctWmZkUml4bGdpWERES1RmdG9kd2FTR1hvX3JqOWRLVDIxSmpuMHlVbVh3NUZxbk9tYWNvQQ?oc=5",
+"summary": "Ransomware Payments To Be Outlawed In UK Cyber Plan Law360",
+"india": null
+},
+{
+"title": "AI Will Accelerate Ransomware Earlier in the Attack",
+"source": "VMblog",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSFlLS1dySzdWZjJmczkyQnBwQm00YlJoN0VsbUxTaXJCaU5UVHpDOFpuVkFTV3VQZ0Q2M1Z2YUhUc29IbVBuc0NxZEZNTm5jZmJGRjJ2cjJOS3pGTXJOV2t4YUt5TV9yWjhuV1B0NUxoUEw5Q2xsUmxiZW1PeXFOVDNDYXd2dw?oc=5",
+"summary": "AI Will Accelerate Ransomware Earlier in the Attack VMblog",
+"india": null
+},
+{
+"title": "State Department payment system hacked, Woolworths shuts online shopping, AGCO hack hits bottom line",
+"source": "LinkedIn",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXVsbGhqUUZ5SFIxUDc4dnB4TlB1WWtfR2hudGhwd3VhMVhwUDdhSEJUeldPYmJSXzhSY2hBd1cyUWxPMkxCZFpMSDFmTmNaSVJRb3ZiaXlkRHJqeG90V3JrbTN2VXdpaDNiUHVRcWdyN185WU40RjFyRFRNUHY1cE10NTlNQ3VVZkF3Z0tpX0h5V0N4V0pTV0RQNkRpTXdu?oc=5",
+"summary": "State Department payment system hacked, Woolworths shuts online shopping, AGCO hack hits bottom line LinkedIn",
+"india": null
+},
+{
+"title": "Floyd Mayweather Says His Socials Were Hacked, 50 Cent Responds to Post Mentioning Him",
+"source": "Complex",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObW1DSW9OeDJOa3dLY3p0dTVPb19vSTFHTGpKU2x2bVo4bnhNUmxfYUFzVlJIZEF5RkRfc1JvNWd4dkhsb3hZeFhLeHRsNG1iMXFyRlotTkpwY3lLMjNRRDhCMVJIOHotWkY2anpaRC1yOVJuWENRYUVHTmE3STBvODlrZ1VnLUZTdndKQl9iMTdybDBPMFdLSEdpNkxCOV92STF1TzZkb0Z4dw?oc=5",
+"summary": "Floyd Mayweather Says His Socials Were Hacked, 50 Cent Responds to Post Mentioning Him Complex",
+"india": null
+},
+{
+"title": "Fireworks AI CEO Lin Qiao on AI companies that ‘scale into bankruptcy’ and getting hacked twice",
+"source": "Fortune",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd19XZFR4V0ZQZ21BQlNJODF2clM0dEVRS2NoWGtLUEh6ellXR0hWUWUxZGstWEJoWUd0Xzhac2pEYjZQdlhKV3dKblJFRlM5MTFDZDZMcFhoSDJBNTlYdUlrRklUUDJtQ29qaldQRUZzVFo1ZmFEb2RNcG5obmUtUmxweFhMQzF6dGNyMW84dXN1d09UMWFkZ1ZtUTlRYmtwdWVpWA?oc=5",
+"summary": "Fireworks AI CEO Lin Qiao on AI companies that ‘scale into bankruptcy’ and getting hacked twice Fortune",
+"india": null
+},
+{
+"title": "Britain launches cyber action plan, says attacks cost $19.6B a year",
+"source": "upi",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVZNVm5CZTRvZE5FQzJYUDBuLWJmOWhpN2o3NWdMN3JYYTYzV250UFRZS1BmZFplNEFsUk9fYm94cUpmdk5hd2tBZ3IzOXRjNzI1blVqSlVTbGpLUTZkcDhDTHJhbDNFMUxPbmx6aGNfUmxVdGpGSVF6blVDR0hFZk45d2Y5RFlBVjVKYnJBbFIwZlU4OTBBMWRJaVlvUUhLSWfSAacBQVVfeXFMTzJiVUl2ZkxZTVJoSUg3bFJOd2xVNENnMmQ2TGtWQ2NFb2hMblBDejlGMEFiLTdBRUNNZ2N2eHg1V0R5MnRfVmVnc0pRTUtmS294SWNTY3ZLQmJ5YTlwNzhNSFNFTmpoYk1LeGV3VmtHNmg3djZmRjMxVnRlTDU1UVpEemlzaUJPS1dscGZtZERsblF0SDRxMU9vRUxwdmc0MUhlUlZEZ3M?oc=5",
+"summary": "Britain launches cyber action plan, says attacks cost $19.6B a year upi",
+"india": null
+},
+{
+"title": "Was Iran behind the July cyber attack on a UK company? The government now says it was 'highly likely'",
+"source": "Nacionale",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZERndUVqUzU2Zm93ZHNPWXJxVnh1dTAxeHpFYkN6ZDQ5T1hhWFVPazR4T3BwRmdkT0JXWGVZeFIxcXcwTjNUcnR2Y0wtd253Sk9FeDBrRFAzWWhRSkFSRUxUNl9fQVZXSzR4UlQ1YmxWNXRMRlVKQURBUUJDb0dlZjdBLUlxVy1iYkp6SkhDRERSeUFRRjJDaFlxaTBuMFpRdDVfeGNYcGEweFd4ZEhoS2lqNHBLSzRHUTZV?oc=5",
+"summary": "Was Iran behind the July cyber attack on a UK company? The government now says it was 'highly likely' Nacionale",
+"india": null
+},
+{
+"title": "North Korean Hackers Target Japan With AnyDesk Cyberattack; Script Names Match 2025 Campaign",
+"source": "Tech Times",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc25hc2dYeU5TSHk5MDJWdm0zYXFpWXd1RU9feEIyZ0twN3dJMHNrSzJWR1liT0U5T2JWbElvWmp4VHdMbzZ2VEk3ZXIwVHJVR1l4TDg1bEZ4VnlxeG10dFFrMEM5SUFRZTBQbnNqbmhZWi1fMlBHLUMzVmhyZE5VVlVEaVQtREVDM3E1VXYwbEQ0R2Y4eXZ4T20zUllSNlg1emFlbmlyX1FCRlhsMXBGeXc4MF9XcHhoYm9KTEQ2RU8wQkQ3dWRLRGMyd3hnTFRuM21BVXhsajU?oc=5",
+"summary": "North Korean Hackers Target Japan With AnyDesk Cyberattack; Script Names Match 2025 Campaign Tech Times",
+"india": null
+},
+{
+"title": "Tulsa police help woman stop payment after fraudsters claim her Apple Pay was hacked",
+"source": "KRMG",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzZUZG95Tm9PbG4zbW13LU1weHNnNmdIMS1fRTdpdnpoak9UZlcxZUhUeTFEZHl2VFltMmlSRWVISFplRkJ6UnlWV1pvR3g3dDF2dnp4ZmhQVEN5LWM1QVhXR3FhUk53b041S0FGNk1oYWVSSU1BWUVUam5IRlZpMEpzSVNUaUxxSFRIMkt5dGt1S2c4RU1NZllIaWJtbVZ4bmdpM1k2b1NxVDB1SXJYa3FLdw?oc=5",
+"summary": "Tulsa police help woman stop payment after fraudsters claim her Apple Pay was hacked KRMG",
+"india": null
+},
+{
+"title": "Australian bank confirms cyberattack, as supermarkets also fight hack",
+"source": "CNA",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU01OdFZlaUpmWm53eVNmMGN6NzZoSlcxbnZhdHd0SGN4dHpMXzdQTWxmcmRuWHdvam1sZFpIbWVaclBsLXNZR1VWWlhQMGpIUWR3MHhyQjVYX1M1N1BpZ1JVUFlpbHBBVHZDZVhOMjZmbHBtamdXU0p5RlJVM01XU1pjTzh4X1VkOWY5andscXBhcTdHcGkxUk5FRlI?oc=5",
+"summary": "Australian bank confirms cyberattack, as supermarkets also fight hack CNA",
+"india": null
+},
+{
+"title": "After spy agencies, another cyberattack rocks US; now, hackers target state department’s payment portal",
+"source": "ET Now",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZTlXN2kwanFQcVZObmJqLUtrNkhmSXRTRWJQeGRmaU95a3BKTS1aeTh1RWFmY3RHYm5fbjY2UEZES0hrdmJkVm02cXg2VHh1VUhiVXBNQ290aUJvc3JGdlEwZlZIYW9xWW1IbkYzN19SYWJjQ25BY01XUUl1Sld2aW50S1lBbWtjSzdwVUhpdlIta3NwemZldk13R1RfVUNkTnBoc2toem8zWFZscmNoNTZYQnhyeFBZQktXQnZjRmY0SVhYVFFmN2xjaXZkYWYwQml0d3J5T2R2SUxXei1FMDB2YXZvRDlZUkHSAe8BQVVfeXFMT0pSLUpoeFpOaVdpYWs4RzZ0dVMyWE5QNUpfdzk4MU1DM21PLUExZFZoclotMUJTRFJCbDZBblp6cGFKQ0J5TTI2aWtEZG1BUHgxTzBJaktueXJHbklGbzhERXdLZUpVYm5meDF0RGV3LWwtdFFZazk2NDZaQTJPbkxYZ3dNUTI3dHJzekdSdFB1akNuaTRJc0NDMEZqNHZleS1IUVFldFBNM2NWSUwxMnlXOF9Od1pqMkRLQkVWREUwX0xMd1A3NnRFS25qVzE3bGZ4MXN4VDQxZEhvR0U0dDdHdXFCSHVuN0FObTVpOE0?oc=5",
+"summary": "After spy agencies, another cyberattack rocks US; now, hackers target state department’s payment portal ET Now",
+"india": true
+},
+{
+"title": "Thousands of websites at risk: Govt flags dangerous flaw in WordPress that hackers can exploit, check details",
+"source": "Digit",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdnl6VDZ5dWdzbHljWTRxeFFJSzZRR1lIc0N2ZVlCOVY2UFVjeGc2LVRQaGhUNGxpLWNWaUR4bGlvcVhGUkVfaWxNajFiUXlBbmRER3VrNm5xdC1Ma1VQNGxESDRhbXRPREVzLVJIQ3RfeF9oaHM5N3hFWUNvN1BSQnBXMm9fUGRHTHVYSnJSV19iMEZBR0NHZ3R5S2FLYVI4bGZVN3d1SS1QRmdYd05oNDQ5Z0hhRkpuUFl1eTRXeEZQNzF1NUh3SHZYb1BfN2hlQy0wYm1vd3Z3S0RfaFNF0gHmAUFVX3lxTE1mQkV5d0RrOFRjcGZPWThfYnV0cTU1bWRFbWdvQUFJWXdKU2lnNE1WNDc5STNuekFuUVNCcV9FRnVPakpnc2RtNE92cjEzUUtxVGROYjQtamxpclA2QVIwejRtd1RsS0hLNVg4SmZEdXRMMDZza05EaGNkSzR4elpKZUo3N0V4c052WEtOdDNwbHlTSm14NF8yMWZ3ME9JUDd2bFh0SXB0NXpPRXo4eTRsQmVtRHcxUk5kUlA2cS1ZZE5nR3NTMF9XOU9uT1VNaWlhQUl0TmVtVklIRzE3UGtsUDNJTU9B?oc=5",
+"summary": "Thousands of websites at risk: Govt flags dangerous flaw in WordPress that hackers can exploit, check details Digit",
+"india": true
 }
 ],
 "OT": [
@@ -490,6 +630,76 @@
 "source": "https://politicsuk.com/",
 "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YYko0b3lhZzI1alEtOHA4Qm83dUIwaHJ5UWhxTVRmOWZLSGUxWEZJVHV6bFd3WEVmVHU0bXZNcjlXTlRBckxYY2p4RTFoQ1ltMXlXNl9zTUF5Ni1YeFlxSjFwcVIyZFJxeUs0VjFFSEFLb3BYNGNCUHhYUQ?oc=5",
 "summary": "UK Cyber Security Plan Proposes Ransomware Payment Ban for Public Bodies and Critical Infrastructure https://politicsuk.com/",
+"india": null
+},
+{
+"title": "Iran 'highly likely' to be behind global cyber attack on industrial devices, UK says",
+"source": "www.thenationalnews.com",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRmwtQnV2SURFbEtjMDZ5R1BGQ1NlaEdiWUZXWWx0ZHNPNURMVk9IM3Qyb1ZOOG9RWnpiam9pNlc4REdISEdiU2YtbFZMcUJDdW1ER2NFcnQycXd0aUZpWTZlaDlIN04taldEdjRiTjM0M3pmUU5mMW9XOEMxQzlQV3lDOVd5SHQ5V1BQREtubnM3b05MVm9kTTJtU3ZaR0V6LXhWX0kxT1VGOUpKb19kSWtDSnNVc0NkcjhlaDVHZW9hMUtSaVMwag?oc=5",
+"summary": "Iran 'highly likely' to be behind global cyber attack on industrial devices, UK says www.thenationalnews.com",
+"india": null
+},
+{
+"title": "Ransomware Attacks On Shipping Lines, Ports And Shipyards Surge 224% In 2026, New Report Finds",
+"source": "Marine Insight",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2hnNWFEcWxESmVmdG14NWVobkFkckNjMW1pclNpNWVUeG00VTRHckJfRVdyN3AyTHpkaW9QUUxfSW04bFItVkZlRm1XdjlYaXNybzFoYlB2SEtmSFlNNjNnY2xpRUJnSmRkejQ2cVdGVS02RTg2NXNkZjFaSE4tWUxZQnRRRlU?oc=5",
+"summary": "Ransomware Attacks On Shipping Lines, Ports And Shipyards Surge 224% In 2026, New Report Finds Marine Insight",
+"india": null
+},
+{
+"title": "Dragos says Iran's water utility malware was simple and likely AI-written",
+"source": "Startup Fortune",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWm03NTdiNEdHcVdKbm1DM2R0UXdTU2hCVGpFakg1T0g4WEthck1xM082NGZhNjRLWDZOQkFIMHBlWTM4TEFlVC0tS0pUemgzZ0lhdUN0VHVaUTlVUi10a2hlNFNZeUxURU1pZ3ktdVM0b0Y5STRoX0dQRlJUelhSRndGZ1N4WVNLR3FhSUp4a2J6Yy1LQWk2dndzVEFZWmFHMWc?oc=5",
+"summary": "Dragos says Iran's water utility malware was simple and likely AI-written Startup Fortune",
+"india": null
+},
+{
+"title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+"source": "WIRED",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1FOWXo1cHZ1SnZLN09BYnBvWVdpZWRUWlNwR0JPM0x1NVRsQXQ0QXVyV2VyR0FUR2FSUUVDbkVoNE1CT00zUjdLZFRnUzVFQXpQWTN5WDhDRFBUS3RlWjNsWjQzVTVEMmNjS2lITHlmUVNCdEE5d0JjcmNveW5nNGk1NjJqUE1OYm5SYzhnaEJKVWwxeUE4NjE2Y2dTQ0hTVEEwd0hJS0tMS0FpbWZCOUFWcFpfckdTLWJn?oc=5",
+"summary": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded WIRED",
+"india": null
+},
+{
+"title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+"source": "The Hacker News",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDZabFAyNk9RbmN5LXZuZ3FiQmlvV2pjU0V1aFh6WXJwY2xpYkVNZGdLMEotV2NMaUxEclY0bXExVE5sZzZUQmZmT25GakdRamtCOENjNDY0a3VRb2RPdFFSWXBjZjlCWlh1N05qaHZZZkxuVjgyWEpQcmlGSFZSTg?oc=5",
+"summary": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs The Hacker News",
+"india": null
+},
+{
+"title": "Dragos Details TURNTAG ICS Malware and LLM-Assisted STRUVITE Group",
+"source": "Unite.AI",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzZnYTBUX2haeEVYNXNXbFdkbnpwWVVMX3Q1dDVMSW5TcnJLLXRiNG1PZlFJTk0tcm8zZk9Ga2tLN2xfQVFBVXd4enMzd3k1bEtBQXpha2E0NlRuVUJNSmYwU3ZXemZEU1RndVVNaDBSLTcyQUxRRkZUWVZ0YXFCaXBqRHNLOHNGeUxaXzBydUg2Zw?oc=5",
+"summary": "Dragos Details TURNTAG ICS Malware and LLM-Assisted STRUVITE Group Unite.AI",
+"india": null
+},
+{
+"title": "UK launches national cyber action plan with world’s first ransomware payment ban",
+"source": "Firstpost",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQclRKbXlkN0hpZ201bmNETHZzekQyeXc2dkkwRTdteWJVOG8xczJKakJkT002cDJoRkxDeFRPeHZzSDM3ZktzR2pYMlFVTTFjRnZiOHphYlRYcF96amdHaGRaTFpidVFWUkhGb3owVE1YZWhhcU9mX0FyUlduczNZTUJjYTBOX1hGWXIxc183ejd0NGhpRnNHY0xFQVE2eldkWmdfYTF3TXhPc0xYdGdadmdodTBEQjZ5Y05VQV9uTjlDZm5SbE5jQtIBzgFBVV95cUxPN2EwOXBSUUtkZ3NFcjE2WThpTVR0YUJ3eWpqM2kyb0poTmp0aUFmd2lCQWsyZDA2eU05RzM5YzVlTlFuZHktbDNJVVhoRkhoY21kYTVhQXVfLVFoUmpzTUtDckhVbkI4a1NrMWNqX1hpVFJBWTBZMFdiai16SXZ2UEh4cElCbFM2N1l0Y2JWXzM0TEdxZzRHNXZza01KdlBWbllZdHRiNHM2UHJqa0FfMEpBOXI3MW9fMlpXZlhMWnNRZ29ZRy1Mci1Kcm5rQQ?oc=5",
+"summary": "UK launches national cyber action plan with world’s first ransomware payment ban Firstpost",
+"india": null
+},
+{
+"title": "New AI-Powered Malware Can Decide When to Encrypt Files and Disable Windows Security",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EczFabnRZeUw3dkg2VkNGb04waC1abWlocDlvcHVtNGFaT0JoOFFyTmgyd1d2UWhEOXJQQnNqSV9ubklrNC1NVUJpaFlBQzEwVG9DUUtIWTg0RWlHRVRUbNIBZkFVX3lxTE0zdi1qUk5lZVNHS0xXc2pOVTgtTXZZUTRUZkd1VVdBYUcwNnJUXzF2LXBGeGlkQWN3bjRRTjhvWFZDRldnYW1oWnBvMm9CUXdkNXNmX3lJRmNFWVNPMDlpSEp1UDZMQQ?oc=5",
+"summary": "New AI-Powered Malware Can Decide When to Encrypt Files and Disable Windows Security CyberSecurityNews",
+"india": null
+},
+{
+"title": "UK Government Launches National Cyber Action Plan after Ransomware Payment Ban",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03R1ozUVhxbFYzczY0LWIyNHY1SGVBNlVsNVlIVzRXa0dJcmMxa0x5NmpSaEZGYVE5ZjJ4WXBab25FSDBuWFhOX2o0d1NfalpTVWxvTDVnUDRWOUdHSEZNSzFTRDRNVDlGM1JtZdIBckFVX3lxTFBYa2ZnMTVYQ3hiZ2VoZTZHeGUxMmRjNWZsTk9DZG5kelZxSDVwYTlYdTBfMl95Q0Q5R21HWURPY2xPQVJWQ2ZQT3ZfVktQZ0tlU3dDd0Z2WjBLaDl5OGZBdnlPTFJTY2tJYVY2VW5BZzJjQQ?oc=5",
+"summary": "UK Government Launches National Cyber Action Plan after Ransomware Payment Ban CyberSecurityNews",
+"india": null
+},
+{
+"title": "Hackers Compromised Thousands of Industrial Devices in Two Dozen Countries, Dragos Says",
+"source": "Wisevoter",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSlplaWh6eGtNSmRhbXFBTjl4MjZ4eWx6cEVhNzFWME9RdVVhTEVhWTh2N3VBQjhLMWxiNFVybzdBQ3pkUHRvajBtYkh6VWR1bUlfcnlNLVB1YlZuX2h4dzJyRmxJUURFVlpBTl96eUFWTVBJS3cwZmItT3lTdVVwa3Qtd1hpWlJBMlVscHZUdDZMekhBdVcw?oc=5",
+"summary": "Hackers Compromised Thousands of Industrial Devices in Two Dozen Countries, Dragos Says Wisevoter",
 "india": null
 }
 ],

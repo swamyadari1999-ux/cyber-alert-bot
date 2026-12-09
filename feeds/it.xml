@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (16 new) - 09 Dec 16:12 IST</title><link>https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/</link><description>• NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks (BleepingComputer)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (21 new) - 09 Dec 18:01 IST</title><link>https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html</link><description>• Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure (The Hacker News)
+  https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
+
+• Emperador ransomware uses new SystemKiller tool to disable security (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/
+
+• Ivanti warns of max-severity ITSM remote code execution flaw (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/
+
+• Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure (SecurityWeek)
+  https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
+
+• Chrome, Firefox Updates Patch 387 Vulnerabilities (SecurityWeek)
+  https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/
+
+• One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company (SECURITY.COM)
+  https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0lBUnFNLVJDc2d2Y0lhZG5kdWdwVXFSR1ZXOTUxWWw4bWhSX2Z3c0RTVTk1UnVvc1NKb1EzMWxPZjU2V0FjamlGQmM1WkxMVVZnb3VwckJNOHlTS0ZWRk1GcDJzbmVEVDhkR0o0UngtNmhQLXRXR2MzS3JlRy0wOXZWd1QyT0FnOHc?oc=5
+
+• Emerging ransomware gang uses custom tool to take out security software (CyberScoop)
+  https://news.google.com/rss/articles/CBMigwFBVV95cUxOa3FYeUppLXJocVUzRUY4c0lWSmtrMVlMM1pscFZsYXVPekJHZGxGUDE0R3dUNGJQUy00Wkx1TUN3Y2pMR0lHWkVvSXlac3pSSmo3OWZ6TVBQT2NjbklORjZsQ1hvVGcySGE2TklhNXlRd2xHUEZ3dGFITW5KU051dFpxVQ?oc=5
+
+• Cybersecurity News: State Department payment system hacked, Woolworths shuts online shopping, AGCO hack hits bottom line (CISO Series)
+  https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGhCaUtxM1BlR3plbE5CdnMybks5TUNDOTUyTDU1R2ExcXBnOHJmYUdjS3NmbEpTWmZtSTJwNUxMUDlCNXJITmp5TWVlZmxiWWxXZkw2ZVlwOEVfSlVSRjlTYXlqUTI4bWg4QTMta1Y0RG1pVkQ1bzE4TmFEWThZLU9iQlU2QlBISmEwa1JvNWFoazczSENIbGg4U0RPZlBiUURDTVJkU2ZLUFI5VVBfUzBKZVN2Ui03a2N3RjIxVVplSmItM0Z4RF8xX0o1Z1JDWVU1RGRscXM?oc=5
+
+• NAB outage: Bank says no evidence of data breach amid cyberattack (Forbes Australia)
+  https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzBFdk5Eal9IMWhldXk2cjRPQXFoMkhUOHNrV2xLSWFpVHVnbng0NllIcnVrUXFTRVBKb1VtaTdtcllhdjMwbHlFMUl0Ulg4cFRLYXQ1N0gzdGRKS25jazNPV0NfQWhJNzNnUmNiRk9MdDluT3NYZjQweDlUNlY0Mjd5TTFnUUxK?oc=5
+
+• NAB's Online Banking Services Outage Was Caused By A Cyber Attack; Services Have Now Been Restored- ABC News (TradingView)
+  https://news.google.com/rss/articles/CBMihwJBVV95cUxPMDU0bkY3ZF9fOGJtOWlBUU1VU0FfQXdEalVSZS11enA4MEluUk5CUndqMTFmN1hiTkxSa1Q5OVBUdTE4OW0xbkVmQTU2cWE1WUo1Q1Y2cmhHMjFFV05JdkxBWV94ajVKRll6MzhEMU9EZmxXVU5UYS1TRXBIX3dZR2ZLX2RUcHluMk93d2hvMzJ3bjZvNW5UNmdMZlZKYVpqTGs0OUdtTlpvX1VSR3c3NlVpNC1wWmdFVTJCZG9lVW80bnVUZm1OWGJMd1AwMGpuSlF1N3FBWkNua1Y2Q3ROZkZTNm5QV0M1U3padGFVbTVSeU1iRzAwd05Wd3NFVHk0dlZoNVY4aw?oc=5
+
+• MSI Member Center reportedly hacked, users receive unauthorized login notifications (VideoCardz.com)
+  https://news.google.com/rss/articles/CBMirwFBVV95cUxPTmZuSEhKc3hHcHBhN0RHdmtWakplYVlXSVpJcGo4bWhVSUlaREotZ1p4T0tLN1NxNXpsMWxQTl90SnJpN0ZzaXBhdlVHMjI3RURlaV8xMzhFN0ZnaFM2RFBnUzd1cm5NMEZyU05uRU9Vc1llNjhncnBCTTl1SzJYQ3EwVmh1WXRhUTd6d0NjeTNlUy1CSGhHaDlSUzlFdXpiTUR6SG1DTm1XbHJFUGpv?oc=5
+
+• Brits must help defend nation against ‘destructive’ hack threats (The Independent)
+  https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkRrTkVXNm9KZjQwM1FqdE9LRGJqZzZIY05TZGdfczhrNkpncVViYXJSNmk4SWFjQnRZZGxuRXFUYXlMR3EtUjAtVmg0N3hDNXo5WjF3eXJyYWlsdk8zaWM0Nm5WSHk2ZDhEaVVJYm94VExfYlZoRDcyb2JxcUxTYnE5eDlYVWVsMzFOektBTlV2ZWZoZ0ZveFZ6SQ?oc=5
+
+• Hackers can now strike in under three hours as AI speeds up attacks, FBI warns (CNBC)
+  https://news.google.com/rss/articles/CBMiekFVX3lxTFAwSFFEaWdsUG0tVzVnWXowS1lBZ2MwYXNMcHJjdHpDakFfX2FIMlFUUEZkc1ZLM0k2NmpObmxqWmhEZ29GMHhPQjJmQWZoOFhZQmRRaXA5QzloRzVkMlpJQVNfeUZPd3FKYnY1Qk1mSEQtUV91NnlNVTBn0gF_QVVfeXFMT1hCNEhsVmNGY2wxa0VfdC16NjBCblU2ZldFMVhlX3lFNU1MemNNbnFfcDdYNkEtWU0tZHVfaTJ1R2Q2YlJxM3RRMGlKc0pMYnV5THJpSm5tOXlIcVFCQ3l2RDZUSFcxb3ZadWZZUmtsMDF0OVg3TFdqczJudk14RQ?oc=5
+
+• UN agency breach may affect 660,000 people, including sensitive health data (Cybernews)
+  https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFdCRUJGbzFIRWlvNWl6M1hhQ3M0QTBWcVVMYTRrMmVOS0JHSmd0Ti1nOFhwQlB1Z1BZaEFuR2FkaFhpQjF5ejhqWVFUbGpkcmxjcGFCX1ZCbjZabTMyS19oS2JaOFYxOFc0OVBlQTJNNkduZmItQXhjcHJtM3R3d2Jn?oc=5
+
+• d6 data breach: South African parents and guardians urged to be alert to scams (thenational.co.za)
+  https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2xGZ2h3SlRjdHJGemxpb1QtaXlTMmVyZlZyMWdmdTdjbUVNZENQS1IxN29ZMDZUMGFRYzJDR21zNk1KX2lSZldURUc1bFJEc01pUVViNE11blFZM0JKemd5VDBxaHNmalFlWUlZaWdFLXFmNFZYSm9WZmxuYUxja3Rpbk03ZGNadDBMajB1aklkQUc0UWFOMS1ydEwxVHR3ZFMtSXdhTWUyQjdlZENIWndaeGV4OE1Zc05ncg?oc=5
+
+…and 6 more.</description><guid isPermaLink="false">IT-1796819478-30</guid><pubDate>Wed, 09 Dec 2026 12:31:18 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (16 new) - 09 Dec 16:12 IST</title><link>https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/</link><description>• NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks (BleepingComputer)
   https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
 
 • Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities (SecurityWeek)
@@ -638,14 +683,4 @@
   https://news.google.com/rss/articles/CBMitgFBVV95cUxOOC02blE3NmN5amR6XzZYZG05ZnA2MjlCcV9NdFQ1YnpxNzJSWnMyanVBZTJZME9YNDY2UUdyVjZjX2xtYk1RWU9PQU5XUC1iOXFrWF9kd1Z0R0tyUHpGSG4zcmJuQ2F1V2xKUG92UkxpU3ZCUU9acmgxMzFBNGNLRFdtUzJwVGFENmprcnYxcmk4TzBuQ3lPT3FsNjZqLXI3eUFrMUtuSXpCbHJTNzRzdnBsd0pGQQ?oc=5
 
 • Microsoft Exchange Server OWA zero-day exploited (Field Effect)
-  https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFhuVkNCTVR6cEVGWXlBQ1pZdUN6cEFienhybk4tMm1KWnBKb19HZkpidkFpMkE0Uk9xY1hPZDI0NUllQnp0TTl1UWkxVUhKenVlTlpEaGVzMnNpSjlsSmZsZlg5a0lzeFZ6cjhPejlXQnJXN1lueUN0UWlrblhZU0IwRQ?oc=5</description><guid isPermaLink="false">IT-1796680600-23</guid><pubDate>Mon, 07 Dec 2026 21:56:40 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (4 new) - 08 Dec 02:26 IST</title><link>https://news.google.com/rss/articles/CBMikwFBVV95cUxOcGpVa1ZMaS1ha19XZU1GU2F6bk5qZ3ZKbEMxZ1Q0dXFQZ2IyOWZwZlNuZHp2ZnVMVnNkLUpoSlJGOVZmZHNpZ05pZE4xa0EzNHVtbDYwVkFxUHhsdTMtb1FLS0VMUldlS1lLclFnbnBGNjZsMnVGZmNxazhramVzVGVyOU83RDEtc3pwcFU1NWhGN0E?oc=5</link><description>• Comptroller Levine Statement on NYCERS Cyber Attack (NYC.gov)
-  https://news.google.com/rss/articles/CBMikwFBVV95cUxOcGpVa1ZMaS1ha19XZU1GU2F6bk5qZ3ZKbEMxZ1Q0dXFQZ2IyOWZwZlNuZHp2ZnVMVnNkLUpoSlJGOVZmZHNpZ05pZE4xa0EzNHVtbDYwVkFxUHhsdTMtb1FLS0VMUldlS1lLclFnbnBGNjZsMnVGZmNxazhramVzVGVyOU83RDEtc3pwcFU1NWhGN0E?oc=5
-
-• Major financial data breach hits 3.3M people (Fox News)
-  https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb2VxR2p0VVVFMjR4VXFvbHhRWkhrRWRMTnRlSXhGUGwxb1dwcGlSci1ZNGp1RGxGcnlZS2hxRzduT3g1OVREaG5LYmloQzBkcmRxRjBabGppWFZsREtaNzJ3MksyTjRZN1YyQm5sTzR1SlhXUUYxYXhsTkV3QdIBgwFBVV95cUxPT3g4TmFzcTN5enpSaERoUzV3X21CeTEtb0FDZ2VsRXRtd3RQU2thazVsMm1RSXRPNzJIY1RrVWJyLXRjZGFSc1ExWWptSmhleDYxREJLX3Z4UGtCcnU2ZUZkNTlWNG5IbmhGcmZhMlBKOUFBUFpjbGNWRFpCVXdPNWg2Yw?oc=5
-
-• Nestlé investigates cyberattack as hackers demand $80 mn ransom (Beinsure)
-  https://news.google.com/rss/articles/CBMihAFBVV95cUxORGRjLUtUQ2RpYmY0bEZuak1JZUZpUDlhQzNMMkpCTGVVQWhJbXVFaThfYjFMSjlfczJoeEd5X0xJdGZWaFh4Xy1EUl81dVZSX3lOaWxtZEI4T0N6bVFRMFRlaFhLUW5wWXF3dFpTV0R4eTVDUkMzcFRMWm1pNmdDWHRLNFU?oc=5
-
-• Nestle Investigates Potential Breach, Hackers Demand $80M BTC Or XMR (The Crypto Times)
-  https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjl5S1UtcEhnQ2VnQnJhYzJQQWxLV1hKcDhlM2tzOXpUcDJXZWZHcWZ3aUwzZWxOelM0YUhqMm1mZHpFSV92MXEwb2plREJ4TzdjUnZfMG9ISklKYVBEa3NvUHNzYmEtOV83VU9PeDJleDFRRjd1b3A3SHBmbHVVWGZRdmhqNmRVa2k3T21uX1FsM2dSWEt5Znh4Ym5ER1JJaThGdzBvRGE?oc=5</description><guid isPermaLink="false">IT-1796676994-22</guid><pubDate>Mon, 07 Dec 2026 20:56:34 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFhuVkNCTVR6cEVGWXlBQ1pZdUN6cEFienhybk4tMm1KWnBKb19HZkpidkFpMkE0Uk9xY1hPZDI0NUllQnp0TTl1UWkxVUhKenVlTlpEaGVzMnNpSjlsSmZsZlg5a0lzeFZ6cjhPejlXQnJXN1lueUN0UWlrblhZU0IwRQ?oc=5</description><guid isPermaLink="false">IT-1796680600-23</guid><pubDate>Mon, 07 Dec 2026 21:56:40 +0000</pubDate></item></channel></rss>

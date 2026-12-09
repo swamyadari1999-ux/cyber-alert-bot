@@ -279,6 +279,153 @@
 "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeGwyWjBvdjdWMlhoeC15MFcyeHhpWTh2clo4LTJ2MjVjamI0MDdlN2NWZThQWGV1NXNyMHlUV0ZtS054QXRFeWFUT3MwQnJTRFlXVGE3dHdzYVhWTThkbDgySVptaVV6bVowcGNrUUtHOXE0OEhNQy04UnlHRzNpV3I5NWI5SW90WFdjbEJ6d3AyNzczWVgwZjdnaGtiVzBMajJwWlJyeWxtQTVSRm52VW5yenBmVGZqQUNaZkhmZ29wNk1GNXhEUERzQmNsemNwWXk0d2V6V0ozdmFHYjFuVXhGbWtEcjTSAecBQVVfeXFMUHhsMlowb3Y3VjJYaHgteTBXMnh4aVk4dnJaOC0ydjI1Y2piNDA3ZTdjVmU4UFhldTVzcjB5VFdGbUtOeEF0RXlhVE9zMEJyU0RZV1RhN3R3c2FYVk04ZGw4MklabWlVem1aMHBja1FLRzlxNDhITUMtOFJ5R0czaVdyOTViOUlvdFhXY2xCendwMjc3M1lYMGY3Z2hrYlcwTGoycFpScnlsbUE1UkZudlVucnpwZlRmakFDWmZIZmdvcDZNRjV4RFBEc0JjbHpjcFl5NHdleldKM3ZhR2IxblV4Rm1rRHI0?oc=5",
 "summary": "Nestle Cyberattack: Hackers Allegedly Demand Rs 740 Cr Ransom, Threaten To Leak Data Times Now",
 "india": true
+},
+{
+"title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+"summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+"india": null
+},
+{
+"title": "Emperador ransomware uses new SystemKiller tool to disable security",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+"summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+"india": null
+},
+{
+"title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+"summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+"india": null
+},
+{
+"title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+"summary": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+"summary": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
+"source": "SECURITY.COM",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0lBUnFNLVJDc2d2Y0lhZG5kdWdwVXFSR1ZXOTUxWWw4bWhSX2Z3c0RTVTk1UnVvc1NKb1EzMWxPZjU2V0FjamlGQmM1WkxMVVZnb3VwckJNOHlTS0ZWRk1GcDJzbmVEVDhkR0o0UngtNmhQLXRXR2MzS3JlRy0wOXZWd1QyT0FnOHc?oc=5",
+"summary": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company SECURITY.COM",
+"india": null
+},
+{
+"title": "Emerging ransomware gang uses custom tool to take out security software",
+"source": "CyberScoop",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa3FYeUppLXJocVUzRUY4c0lWSmtrMVlMM1pscFZsYXVPekJHZGxGUDE0R3dUNGJQUy00Wkx1TUN3Y2pMR0lHWkVvSXlac3pSSmo3OWZ6TVBQT2NjbklORjZsQ1hvVGcySGE2TklhNXlRd2xHUEZ3dGFITW5KU051dFpxVQ?oc=5",
+"summary": "Emerging ransomware gang uses custom tool to take out security software CyberScoop",
+"india": null
+},
+{
+"title": "Cybersecurity News: State Department payment system hacked, Woolworths shuts online shopping, AGCO hack hits bottom line",
+"source": "CISO Series",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGhCaUtxM1BlR3plbE5CdnMybks5TUNDOTUyTDU1R2ExcXBnOHJmYUdjS3NmbEpTWmZtSTJwNUxMUDlCNXJITmp5TWVlZmxiWWxXZkw2ZVlwOEVfSlVSRjlTYXlqUTI4bWg4QTMta1Y0RG1pVkQ1bzE4TmFEWThZLU9iQlU2QlBISmEwa1JvNWFoazczSENIbGg4U0RPZlBiUURDTVJkU2ZLUFI5VVBfUzBKZVN2Ui03a2N3RjIxVVplSmItM0Z4RF8xX0o1Z1JDWVU1RGRscXM?oc=5",
+"summary": "Cybersecurity News: State Department payment system hacked, Woolworths shuts online shopping, AGCO hack hits bottom line CISO Series",
+"india": null
+},
+{
+"title": "NAB outage: Bank says no evidence of data breach amid cyberattack",
+"source": "Forbes Australia",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzBFdk5Eal9IMWhldXk2cjRPQXFoMkhUOHNrV2xLSWFpVHVnbng0NllIcnVrUXFTRVBKb1VtaTdtcllhdjMwbHlFMUl0Ulg4cFRLYXQ1N0gzdGRKS25jazNPV0NfQWhJNzNnUmNiRk9MdDluT3NYZjQweDlUNlY0Mjd5TTFnUUxK?oc=5",
+"summary": "NAB outage: Bank says no evidence of data breach amid cyberattack Forbes Australia",
+"india": null
+},
+{
+"title": "NAB's Online Banking Services Outage Was Caused By A Cyber Attack; Services Have Now Been Restored- ABC News",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMDU0bkY3ZF9fOGJtOWlBUU1VU0FfQXdEalVSZS11enA4MEluUk5CUndqMTFmN1hiTkxSa1Q5OVBUdTE4OW0xbkVmQTU2cWE1WUo1Q1Y2cmhHMjFFV05JdkxBWV94ajVKRll6MzhEMU9EZmxXVU5UYS1TRXBIX3dZR2ZLX2RUcHluMk93d2hvMzJ3bjZvNW5UNmdMZlZKYVpqTGs0OUdtTlpvX1VSR3c3NlVpNC1wWmdFVTJCZG9lVW80bnVUZm1OWGJMd1AwMGpuSlF1N3FBWkNua1Y2Q3ROZkZTNm5QV0M1U3padGFVbTVSeU1iRzAwd05Wd3NFVHk0dlZoNVY4aw?oc=5",
+"summary": "NAB's Online Banking Services Outage Was Caused By A Cyber Attack; Services Have Now Been Restored- ABC News TradingView",
+"india": null
+},
+{
+"title": "MSI Member Center reportedly hacked, users receive unauthorized login notifications",
+"source": "VideoCardz.com",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTmZuSEhKc3hHcHBhN0RHdmtWakplYVlXSVpJcGo4bWhVSUlaREotZ1p4T0tLN1NxNXpsMWxQTl90SnJpN0ZzaXBhdlVHMjI3RURlaV8xMzhFN0ZnaFM2RFBnUzd1cm5NMEZyU05uRU9Vc1llNjhncnBCTTl1SzJYQ3EwVmh1WXRhUTd6d0NjeTNlUy1CSGhHaDlSUzlFdXpiTUR6SG1DTm1XbHJFUGpv?oc=5",
+"summary": "MSI Member Center reportedly hacked, users receive unauthorized login notifications VideoCardz.com",
+"india": null
+},
+{
+"title": "Brits must help defend nation against ‘destructive’ hack threats",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkRrTkVXNm9KZjQwM1FqdE9LRGJqZzZIY05TZGdfczhrNkpncVViYXJSNmk4SWFjQnRZZGxuRXFUYXlMR3EtUjAtVmg0N3hDNXo5WjF3eXJyYWlsdk8zaWM0Nm5WSHk2ZDhEaVVJYm94VExfYlZoRDcyb2JxcUxTYnE5eDlYVWVsMzFOektBTlV2ZWZoZ0ZveFZ6SQ?oc=5",
+"summary": "Brits must help defend nation against ‘destructive’ hack threats The Independent",
+"india": null
+},
+{
+"title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
+"source": "CNBC",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwSFFEaWdsUG0tVzVnWXowS1lBZ2MwYXNMcHJjdHpDakFfX2FIMlFUUEZkc1ZLM0k2NmpObmxqWmhEZ29GMHhPQjJmQWZoOFhZQmRRaXA5QzloRzVkMlpJQVNfeUZPd3FKYnY1Qk1mSEQtUV91NnlNVTBn0gF_QVVfeXFMT1hCNEhsVmNGY2wxa0VfdC16NjBCblU2ZldFMVhlX3lFNU1MemNNbnFfcDdYNkEtWU0tZHVfaTJ1R2Q2YlJxM3RRMGlKc0pMYnV5THJpSm5tOXlIcVFCQ3l2RDZUSFcxb3ZadWZZUmtsMDF0OVg3TFdqczJudk14RQ?oc=5",
+"summary": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns CNBC",
+"india": null
+},
+{
+"title": "UN agency breach may affect 660,000 people, including sensitive health data",
+"source": "Cybernews",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFdCRUJGbzFIRWlvNWl6M1hhQ3M0QTBWcVVMYTRrMmVOS0JHSmd0Ti1nOFhwQlB1Z1BZaEFuR2FkaFhpQjF5ejhqWVFUbGpkcmxjcGFCX1ZCbjZabTMyS19oS2JaOFYxOFc0OVBlQTJNNkduZmItQXhjcHJtM3R3d2Jn?oc=5",
+"summary": "UN agency breach may affect 660,000 people, including sensitive health data Cybernews",
+"india": null
+},
+{
+"title": "d6 data breach: South African parents and guardians urged to be alert to scams",
+"source": "thenational.co.za",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2xGZ2h3SlRjdHJGemxpb1QtaXlTMmVyZlZyMWdmdTdjbUVNZENQS1IxN29ZMDZUMGFRYzJDR21zNk1KX2lSZldURUc1bFJEc01pUVViNE11blFZM0JKemd5VDBxaHNmalFlWUlZaWdFLXFmNFZYSm9WZmxuYUxja3Rpbk03ZGNadDBMajB1aklkQUc0UWFOMS1ydEwxVHR3ZFMtSXdhTWUyQjdlZENIWndaeGV4OE1Zc05ncg?oc=5",
+"summary": "d6 data breach: South African parents and guardians urged to be alert to scams thenational.co.za",
+"india": null
+},
+{
+"title": "Cyber attack behind NAB online banking outage, with services restored",
+"source": "ABC News & Headlines – Australian Broadcasting Corporation",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkdPdkdxQXVBYlhDdndPVnpSNE5wa255Tk9yU2FtbUpocW53SmRKdS1xXzJpc2I2Sl9tbGNVMnpuTTJrLUVZQm1jUW9hQjI5aW03OGFicExWRDlPTUM3RTh0VnBOUGFGRzNUcm9uX01WMFJJTzdtS0hVUkNiRkhrQ3lGR3dHanpLR201TDBvckhzeDJuSVY0R3gxc2ZIYlNsNEdrME1LeFN2dzc4NFQxVkFR?oc=5",
+"summary": "Cyber attack behind NAB online banking outage, with services restored ABC News & Headlines – Australian Broadcasting Corporation",
+"india": null
+},
+{
+"title": "AI attacks overtake ransomware as top data threat: Veeam",
+"source": "Express Computer",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOVFZSUhnV3E4d184QWY4ckxpbVdSdkw0QUFtd2lGeGtVUUFBdjZZYkl5RzdrYm4wZEZQNlk3M0ZRNzhvcWhGYnFOVHB2dW5aQWRPemVhMG8yYW1Ua2NOcXUxN1FuQURzaG12bnZyeGl6TGsxdUtRQkVFWlc2ZFJpZnF0QjI3VEJqeFR5Z0xIdW9qQUZ1NnlJN3JPTE1QbXJTYWdKVm93?oc=5",
+"summary": "AI attacks overtake ransomware as top data threat: Veeam Express Computer",
+"india": null
+},
+{
+"title": "South Korea's Science Gifted School Student Hacked Campus Servers for 4 Months; Exam Papers, Admissions Materials Feared Leaked",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wNnNLT0hURXUycGdWbkJUV05nLXdPZ0g2X1g4b1BzMWl2YU8wTUo2QXc3TUx6b28zMGRjbm9JSWZ0dGlUbko5UVhSU1FzYmp5aGt4bl9PeF9aX0QxUWhxaXlUUkVWdVVJRTNjSWRESkxHNE1aSXc?oc=5",
+"summary": "South Korea's Science Gifted School Student Hacked Campus Servers for 4 Months; Exam Papers, Admissions Materials Feared Leaked BigGo Finance",
+"india": null
+},
+{
+"title": "Acronis outlines five defensive layers for MSPs against zero-day attacks",
+"source": "TechGig",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3ZEX01vZTJYcEZoR0hNRmlGTl9kVUFWbDd6cUMxS1VyMEMzd3ZSWXNDeE1fdWhzSklhQ0RRY0t4UkIxRGUwaV9IZkViMmlmZDVUZU1pR2RKRUZDdzQzazFGYnZUSXBtUzRLWnR0b1haVjZ4bjNxVnlzaWVXSk1WNl9DMkxieXd2TW1kbkFQdEJ0OWNNSjFoQm9oZ3M1WEJKeUR2cGdONEQwdGg0VEMyRGlaRmlfSnNaSi1LNzhR0gHDAUFVX3lxTE5DNlJ4RXA1bXFmMHl1UVh5LUk3X1hMVzA1bU1oRENyWllXZGNOcDVHZWtqbDFxM0ZKQnpDWEFkVzJ6VFB1bG9jdFFuajdoQnRMTlc5OHFEWTFycGhQV2pEcmNCTTlfbVpFcG9XWHcxTGhPTllyRkxyVjlDRDBIVm5ac0hGRzZoamhFelI5a3lOeXE2Nk90MGZfN0dLWVBvWl9NUnJ3M0VVSTVmdFNHR1V2VU1fckVlZ3BUUkM4cXVrSEVMVQ?oc=5",
+"summary": "Acronis outlines five defensive layers for MSPs against zero-day attacks TechGig",
+"india": null
+},
+{
+"title": "Seqrite Uncovers DragonForce Ransomware Attack Techniques",
+"source": "IT Voice Media",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0NzMENUQVRsdzItaTdzLTBLNGdfZ1N3NU5hb053djFjLVBueTMySWxjYWlvc2d1RU9OT1NCd3hxWmFGMUgxbl9PLU1zU1BZNTZDWXdWN2ZWcnVxeFhsdkdDeWVBZ2VIY0NWNUNnaW43cXZvYVFOcXR6ZldqZ3lZanVIem9VOEU5M1pWU3lTNlVCQWZoYWV4amltZElwLXRmZkxWTXYxdXFhOWM?oc=5",
+"summary": "Seqrite Uncovers DragonForce Ransomware Attack Techniques IT Voice Media",
+"india": true
+},
+{
+"title": "Australia's cyberattack wave: Are AI agents giving hackers a new weapon against major companies?",
+"source": "Firstpost",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNenBEWkNjMVpESlA4b1dHYnhfSkRJUkE2bDdCeGd0RHpYa1gxbm1PbWtnSFNpUDdacE5UaTRmN0dIM3ZmWUJld21hMDR4Qm5NMFhsc1VwNkFVZXdUQ09CWkJBaDhKYXktWU4zRjhtWjR6c09Eb3drZS14UngxNDczeVEyR0pFRmNJTm80bnBoeFNwRlBId0dZMnJmcHAtMDRUZWd2N2wtSEdsTm45NFg3aGxUb3RFc1hHcnc5MFk2NHdfVkItVGo1QzlGSnpPWmE1TUdNVUk1STJHd9IB2gFBVV95cUxNenBEWkNjMVpESlA4b1dHYnhfSkRJUkE2bDdCeGd0RHpYa1gxbm1PbWtnSFNpUDdacE5UaTRmN0dIM3ZmWUJld21hMDR4Qm5NMFhsc1VwNkFVZXdUQ09CWkJBaDhKYXktWU4zRjhtWjR6c09Eb3drZS14UngxNDczeVEyR0pFRmNJTm80bnBoeFNwRlBId0dZMnJmcHAtMDRUZWd2N2wtSEdsTm45NFg3aGxUb3RFc1hHcnc5MFk2NHdfVkItVGo1QzlGSnpPWmE1TUdNVUk1STJHdw?oc=5",
+"summary": "Australia's cyberattack wave: Are AI agents giving hackers a new weapon against major companies? Firstpost",
+"india": true
 }
 ],
 "OT": [
@@ -315,6 +462,34 @@
 "source": "SSBCrack",
 "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ1J2TV95V1pMbDVoVko2ZEV1OW5PZUZ0cUVzdWF5MDVsd041TGpvWWZRMk9XU0pRVG1rQjJRS00tcUlYS0d5RjA2R2pzeFJ5TTlhUi16TmZFZ2NnQUQ0TUxWV3AxSDlmX1BNUHBiRHkxVmRBa0h1UWVFZGRJSThkb1Blb2lFcWU1OEU5UXlnRnRsWnI0QlhiMlJOOWNmZHZPNXI4bmM4MkJtSzVxb0JsYm1KM2t6Znp3RHg5azlVTFAtUV9wcmdidEowWmFQU0E?oc=5",
 "summary": "UK National Cyber Action Plan Includes Ransomware Payment Ban for Public Sector and Critical Infrastructure SSBCrack",
+"india": null
+},
+{
+"title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+"summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+"india": null
+},
+{
+"title": "CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/",
+"summary": "Maritime ransomware attacks targeting shipping lines, ports and shipyards surged 224% in 2026, rising from 21 to 68... The post CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "ColorTokens adds Xshield controls to contain AI-driven attacks and restrict unauthorized AI access",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/news/colortokens-adds-xshield-controls-to-contain-ai-driven-attacks-and-restrict-unauthorized-ai-access/",
+"summary": "ColorTokens, an enterprise resilience provider, added On-Demand Access Controls and AI Tool Visibility and Communications Enforcement to its... The post ColorTokens adds Xshield controls to contain AI-driven attacks and restrict unauthorized AI access appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "UK Cyber Security Plan Proposes Ransomware Payment Ban for Public Bodies and Critical Infrastructure",
+"source": "https://politicsuk.com/",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YYko0b3lhZzI1alEtOHA4Qm83dUIwaHJ5UWhxTVRmOWZLSGUxWEZJVHV6bFd3WEVmVHU0bXZNcjlXTlRBckxYY2p4RTFoQ1ltMXlXNl9zTUF5Ni1YeFlxSjFwcVIyZFJxeUs0VjFFSEFLb3BYNGNCUHhYUQ?oc=5",
+"summary": "UK Cyber Security Plan Proposes Ransomware Payment Ban for Public Bodies and Critical Infrastructure https://politicsuk.com/",
 "india": null
 }
 ],

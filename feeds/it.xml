@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (20 new) - 09 Dec 20:22 IST</title><link>https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</link><description>• Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root (The Hacker News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (22 new) - 09 Dec 22:09 IST</title><link>https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html</link><description>• 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian (The Hacker News)
+  https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
+
+• Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/
+
+• What Social Engineering Attacks in 2026 Taught Us About Identity Security (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/
+
+• 5.3 Million People Affected by Australia Post Data Breach (Security Affairs)
+  https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html
+
+• Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/
+
+• Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET (UK NCSC)
+  https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
+
+• Delta Air Lines sued by customers after alleged data breach (11Alive.com)
+  https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTHdHNXh1bUVqQ05NX3pTaklZd0NFZ0lnRWF1UWxfbzV0aE4tMkhxdmJndU5fQ0s4UmpjcHdQVHpPWGVMVkR1UWY2VTQ0QnNPX3NhdEdpMlZRZUVGaHRKUGxXUVdvM2VBZnNxSEw5RXlNQUxsOTV4a0pUa2RSUFJJU3ZqNy1yTmpmN2YzYmNUMGM4cGxOQ3ZuWTA5X0xTaGI2aDVTLVd5TWE3UzZtUHIxVzZtSlpkcjBpY2QzT0JKNmJ4VmNNR3c2NnhIaHM4YnFnYjFlNw?oc=5
+
+• Medstreaming Settles Class Action Data Breach Lawsuit (The HIPAA Journal)
+  https://news.google.com/rss/articles/CBMic0FVX3lxTE1lVzBDWkVRelRLYW10Qk9VTUFGUzhiMXYwN2VLdE81Q1Q4VDNoWS1oeUdFemRTSXdfdkNHZld3TVYyaHEwRm54NlFja18wMU5sVU5ibms0dmtub2J2NndISF8xU0l2dzZRczVENG8tb2cwMGc?oc=5
+
+• Australia Post discloses data breach affecting millions (MSSP Alert)
+  https://news.google.com/rss/articles/CBMikAFBVV95cUxObVhTb3lMd2dtVi16cUh2bTZ4S2QzUHA1eEpDck4yRmVZcUxoRmxGWVNTUDFhUkdSTTN4NkZzSVRGM3puYVp6RXNfRzZKdUlUTzgtb3ZNSExIYXdUWEtVNFJsMVVmLUZxWE1qd0swZVp1SzIwdmpWZ3V2SlJpc0pQU1VBTkwzZUpjRFZqektaNmg?oc=5
+
+• UIC College of Medicine, Hoag Hospital Among Latest Healthcare Data Breach Victims (The HIPAA Journal)
+  https://news.google.com/rss/articles/CBMihAFBVV95cUxOTlFCM2ZVTndQNVM4V2x3NnIydFdMMHBkUjJ6UEtHbG5VU1A4Z3QyUjNzdmdqcXE2NHVWeHJONFJkVW9scTBkS3NHUXVUTS1kNlFDZExhMERDdVpTMktfTWVpcWN4Q0FWc2dGdmdHVlBjTDZneVBoWXJuaVNmZTdsQ0dRcnU?oc=5
+
+• Hargreaves Lansdown hit by suspected cyber attack, client data reportedly exposed (Crypto Briefing)
+  https://news.google.com/rss/articles/CBMiekFVX3lxTE16TFMtSTRKc1dZbU9kLXhnQmxfeG42OXl5TGYtaDZINmh3TzZKN0k4NEF3Mm9Jbk9YLXpLT3JvSmYzemVMOHhZdU4xWXRsOHlDTUN1d3NLZ2FLMWRsMXRMMllVeFpzcnlpMk9DaU92VEVGNlNwRmlxWmZB?oc=5
+
+• CBRM was without insurance when hit by ransomware attack: confidential report (CBC)
+  https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1VZUVXTnVtQXlwT1RFM2JGOVpIS2k0WFJQYzJZd0E0UExQbXMxTzB3Y3czV0xqVWlqOG01ZnNacG8zSGxvcXJ4aTU0bDVVZG1JRVliLWhDOGpJWVBvTUdoMkYwbHg5eDFmTHdKZ2N1WFJtLTZOSnVHeDVsYnZyN19kRWJmWW5PeW4zTnA5bUUzMDlVNGJ2Z1U2cGNRd3ZpTHJqR3dlVGh4RVh2cDdKN3N4cw?oc=5
+
+• Fandango data breach class action lawsuit alleges payment data exposed (Top Class Actions)
+  https://news.google.com/rss/articles/CBMizAFBVV95cUxObXdwaVNmYlhOaDI1ZUFnaTZlN1BJRUR3V2IzbWFJZC1qR2lCbnQ3NGtzeWl1a0ZCRU9IWVd6TU83eTJiU25pTldWeHFKTWxSMUtWRlkxemtEY29DS2xzUHA5RWZkeUY0cjU1THYwdjBHWHBVOEpKNXBvSVJRaVp3aWhRb2lJaVdnQ2tWdG8yVlBGVzVmTzViaDdyNGduaGVHYUdqUWl3UFdRbWhmSEFKa20yV215cGhaQXNnTlNSXzRHY2c5ZFN5VjV3UVU?oc=5
+
+• Consilio Data Breach Exposes Health and Personal Information (Claim Depot)
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vU0FhTmlqQ2FHd0JHWmN4S2NSbUpLRFd5NXFjVksyQ0pKMVRjb0haUWhYS2NHY09iYjJfdTdQNFotUDctVm0wbEFtNHNCTDlxNUtTUjIwLWpCTUF4dzNRcG1nUXlOdw?oc=5
+
+• Microsoft Stomps 1,329 Bugs While An Exchange Zero-Day Survives The Security Onslaught (HotHardware)
+  https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEYzdGpVcDJKMDZjM1h4TjR5OE55WUJYRmtlYlZNTDRwTzk1cmJxOTRMNGJ5dlp2RzQyaUlHQnFUdjZ0MlhrSEE4LXJpbGlLb3RScmtwTFFiR2hkcmtiYmtxaUZVbFo4NzIwQTZjUHBLMGhNekpTa2dvbTdjNEd1WlV2aGVlaklfRk5Uc1FPRmIwWTJtT0s1b3JEZlZETGRsQU0tXzdzUmY5QlBXNjFjeA?oc=5
+
+…and 7 more.</description><guid isPermaLink="false">IT-1796834396-30</guid><pubDate>Wed, 09 Dec 2026 16:39:56 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (20 new) - 09 Dec 20:22 IST</title><link>https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</link><description>• Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root (The Hacker News)
   https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
 
 • Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light (SecurityWeek)
@@ -693,17 +738,4 @@
   https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMTdCT2RUZ0hsNTNvczVzNTdaQVotOEZ6T3dCRVF6QVFKcVZuYnh4U0JfXzBaTUZRdXBiWkdqNEFRYk1lRExXcXJvamZJOVI0YzViNmxpSWlCQ1BudTBUeTBSZ0ExclVHTGVqREk2RDM4WGsxS29nMU1ZOEJpejNNMVlWSVhTMHJFMWN0UmNKNFhpUElfNTZvN2ZhdnZGaVFuT3lJc01qRE1reWZGdHpQYnM5X3FVQXZuUlJ6Ni1KWEpOWmVGZlRfcTBWN191bmFoZXFObUxmcFZDUy1OVjBYS243YnUyVG15VnpaNnZlajBhUDV1R1c5OA?oc=5
 
 • What is SHIFTS? US State Department Hacked: Payment System Cyberattack Raises Fears CIA, FBI Spy Networks Expo (Times Now)
-  https://news.google.com/rss/articles/CBMi7AFBVV95cUxQazRNdnU2WkREYVptR2VVcGs2LVpVQ2Zmc3Q1YmpRTWxJZXlENE1aek1jRHZUeUVSUlJDckVoU1VnUjVOMEpfN2xCb3MzVnZHNFdFbjliUDliQzliN2VmbUpuaVhiNzltenNrS0h1R2Z3bXRoWUVXNS0tR1p4YkdlRThaNVRCTG1uaDdUbURrNml3N0dOMmZ2bFEwTmNZblBRMmhpZkZFNmVrQzhCakxicU9sZmljblk4UEtfTE5FZWJDZlZiR2FzUi14ZDRfSFc0ZDFEUlZ0dllNQUZlb0FfYV9wWjROYVdiTkRRZtIB7AFBVV95cUxQazRNdnU2WkREYVptR2VVcGs2LVpVQ2Zmc3Q1YmpRTWxJZXlENE1aek1jRHZUeUVSUlJDckVoU1VnUjVOMEpfN2xCb3MzVnZHNFdFbjliUDliQzliN2VmbUpuaVhiNzltenNrS0h1R2Z3bXRoWUVXNS0tR1p4YkdlRThaNVRCTG1uaDdUbURrNml3N0dOMmZ2bFEwTmNZblBRMmhpZkZFNmVrQzhCakxicU9sZmljblk4UEtfTE5FZWJDZlZiR2FzUi14ZDRfSFc0ZDFEUlZ0dllNQUZlb0FfYV9wWjROYVdiTkRRZg?oc=5</description><guid isPermaLink="false">IT-1796687881-25</guid><pubDate>Mon, 07 Dec 2026 23:58:01 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (5 new) - 08 Dec 04:29 IST</title><link>https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/</link><description>• Hackers flood GitHub with fake Windows apps to spread infostealers (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/
-
-• Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/
-
-• Tractor Maker AGCO Says Results to Be Impacted by Cyber Attack (Bloomberg.com)
-  https://news.google.com/rss/articles/CBMiswFBVV95cUxPQlJ4VEZXNjNvLVlzcjZPMVpsdHlEU2UzWkhVMF9kU1RRSGhrUGVZcDdWTnNsLWpsWDc2Y2Zybjc5Y0RrTDlUR0xFU2t1Vnc2eTk0Vm1odEVQUnJSUjgwZ1JsbU51Z2tmSi05UzVGUHAyZXk0c3pCSzZpTGlmdWVQeHZ3SzJBeGNZMGU3QnJqTjZ5c0Y5NkRfazlXNl9VemNCVWoyVnR1STJWQmhBWk5HWnFYNA?oc=5
-
-• Proliance Hacked a 2nd Time: $7.42 Million Ransom (Orthopedics This Week)
-  https://news.google.com/rss/articles/CBMixwFBVV95cUxPTmlnT0dndG12cXFyTXBMQy1PQ1FPZ2pDbFFXX0wySk1laV81bHRvaHVDcVFnUHRYWlV2WjkxbEtrXzJZb0JhckhZcy1UX0M1Rm9QUkpBRnZUWGl5NzQ2dG5EWDhzVFAzOFJBc3JIQVlvNno2RllBdklZdGV6YUVNeGNYZFR5UlpjMFlTZ09KV2RwX3JoQV9vNmpsZ3FMWF9JajViNXhFS1RwSnV1ZlAxS21OYW1LSnlKd3hwajFGaGVDeVNoNXQ4?oc=5
-
-• Liberty Mutual investigates data breach after hackers claim to have stolen and leaked customer information (TechRadar)
-  https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUoySVdtTHVReVRNMElOUVpzSnY1MzcxQXlqdHpIclVDM3V5Ynh5eDBhTGtXa3JLeVFWS0tCeU9BWEhLVGdlaHlVNGdFM3RJcm5wR3NHNlFNckwxdVRham9MZ1U4dmFrempTQ2VEQmlCQ09aVTZRSVFTSFBQU0JJTmk4X2ktaWJweDh6QUVvOXNnTU9ZNWsyR2tjQUZwMHhrOE1TbVRqUTZnbS1aOFB3eVJxd1hDME5fNEVubHRvT1hZX0JQVmR4VUZBM0ktUlRWVjdMa2tHYnRuaTY5TFE?oc=5</description><guid isPermaLink="false">IT-1796684354-24</guid><pubDate>Mon, 07 Dec 2026 22:59:14 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMi7AFBVV95cUxQazRNdnU2WkREYVptR2VVcGs2LVpVQ2Zmc3Q1YmpRTWxJZXlENE1aek1jRHZUeUVSUlJDckVoU1VnUjVOMEpfN2xCb3MzVnZHNFdFbjliUDliQzliN2VmbUpuaVhiNzltenNrS0h1R2Z3bXRoWUVXNS0tR1p4YkdlRThaNVRCTG1uaDdUbURrNml3N0dOMmZ2bFEwTmNZblBRMmhpZkZFNmVrQzhCakxicU9sZmljblk4UEtfTE5FZWJDZlZiR2FzUi14ZDRfSFc0ZDFEUlZ0dllNQUZlb0FfYV9wWjROYVdiTkRRZtIB7AFBVV95cUxQazRNdnU2WkREYVptR2VVcGs2LVpVQ2Zmc3Q1YmpRTWxJZXlENE1aek1jRHZUeUVSUlJDckVoU1VnUjVOMEpfN2xCb3MzVnZHNFdFbjliUDliQzliN2VmbUpuaVhiNzltenNrS0h1R2Z3bXRoWUVXNS0tR1p4YkdlRThaNVRCTG1uaDdUbURrNml3N0dOMmZ2bFEwTmNZblBRMmhpZkZFNmVrQzhCakxicU9sZmljblk4UEtfTE5FZWJDZlZiR2FzUi14ZDRfSFc0ZDFEUlZ0dllNQUZlb0FfYV9wWjROYVdiTkRRZg?oc=5</description><guid isPermaLink="false">IT-1796687881-25</guid><pubDate>Mon, 07 Dec 2026 23:58:01 +0000</pubDate></item></channel></rss>

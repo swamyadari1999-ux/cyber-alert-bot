@@ -1126,6 +1126,90 @@
 "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOFhmSGJuengyYkhPRnB1R2NUUGstbVJOeVJORWE5T2VOZC1NVXFlRGt5UW5SUElTN3FtcjVKVUNnVG43dXdabFM0ZW92S1hraGU1c3V5NGF6blllQ1JwcUw0VFg2emkyaDJhejFCa2NYRHp6bFZMR3pxeFIyWWVkSXp0X3NzT1VvVmJIWTdJQ09SaWZkQ0JTREg2Yk5WZFU4SUM0UXlORzBkQmd2blBXWXdaYlJJVEwyS29XTkpB?oc=5",
 "summary": "Ransomware’s new threat: Hackers target university data without breaking encryption Digital Journal",
 "india": null
+},
+{
+"title": "HashiCorp confirms Terraform cloud breach, suspends services",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+"summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+"india": null
+},
+{
+"title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+"summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+"india": null
+},
+{
+"title": "5 arrested in nearly $1M international retail theft ring involving hacked Amazon accounts",
+"source": "6abc Philadelphia",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOFQwMmlYOFptWTJWRnEtZEZGYm12NkV2b0RrQmJlUzlkQnhGaWwyLTF0MEItMkNBdzJuYmJPaFliMjlpcGxwT29GNVdPZ2M1MzZjZGdjRnhFSTFzQUg3QmZPX3ZrbURDdmxvV3dkaU9fbThKMFZ6V1h0X0NCOEhHdy1kOFlocmY0VTVodFlrMi1mZUlmRjhrR2c2LUNvUTQzSUw1LVVDX3Z1RjhVQngw0gG0AUFVX3lxTFBkS0JwU2RQQWQySlpzVy1oY1pLM3kwZC1GWmwzb3RhVUJySGZLNmk2RE5BMXcyY0VtNEp4U3d5dm45SENCZ25QZlgtREpRMGtZZTh3dnI1b3BxY2ZPTXRmM0VhY3dfTWJfSURxRjdKb3hnVzEzeDRnd0RCcE1JcVpkT0p4WWhvUkZubEp6ZjBpa1RWblNwOW9qc3JtM2tHSTBlOU4xZ2ZsZGczMFdzNFJja25kZg?oc=5",
+"summary": "5 arrested in nearly $1M international retail theft ring involving hacked Amazon accounts 6abc Philadelphia",
+"india": null
+},
+{
+"title": "Woman suing Big South Fork Medical Center over data breach",
+"source": "WBIR",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUVNxZkRzeXFjc2Q1YlhVcGY1eGlGaGFIODY2Z0hJbnBORnUyQmtidTByTHdRd0VveEtuZkY3VWxhT2d0a2FEUTY5Y3BBU1dzSWtOUi1NM3RwNU5GNmtfU1UyYnNuTmlZeFRYcnBlRnlNU19Uai1aNWJ3ZzlJUjAwMDNENkp5bGxyUnlXcE1aTy1BRENxWE5VNENEcHdVLWMwcDc4Smw1eTQ0Ry11dHh1eVNnblliUTRFSHgxRE9pa3hrZTZ2QjZObHdIa2JTT3M?oc=5",
+"summary": "Woman suing Big South Fork Medical Center over data breach WBIR",
+"india": null
+},
+{
+"title": "Boise tax firm data breach potentially affects 2,700 Idaho residents",
+"source": "KIVI-TV",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamVEZ1ptS1ZHWHdKNG5RLXNLdTVhZnItd1doWHRubnMxSGhqajNhVWtHc0FkbGt6QXBFeXdOVHI0cHhKdHJFRG0xaTlTS2lCTTU0RHlYY0ZJNXAycmNWbnFzc1BMUWF5ZUQ3OU9BZmhIb2YyU0F2SHpKNWZUdGQ1dFFKSDdmTXU5OEpfOE9EWE9Pb3RfS0VtWDlqT0w?oc=5",
+"summary": "Boise tax firm data breach potentially affects 2,700 Idaho residents KIVI-TV",
+"india": null
+},
+{
+"title": "Cyber Attack Risks Keep Me Up at Night, Aware Super CEO Says",
+"source": "Bloomberg",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEN1cjNfMDJsNTdGUGpyb1BlbGYyalhxX21jNmhmS3plODRuNUdtbVRraEVTZGE5RDQ1QUc3dmkza1VNVDE5ZV9GTmNoc2V3SlI4bC12QVJIMGYtYV85d1hJR19wSXBQYjRqckhGeXQzQXZqTTAtMC1jM3p4TDEyM3ZpUHgzdndKUVlZbzRTZTRXMmhBYTlsdlJxb0ZLZEVQUzJiLVZmd0F6aEdsSmRMVzN3?oc=5",
+"summary": "Cyber Attack Risks Keep Me Up at Night, Aware Super CEO Says Bloomberg",
+"india": null
+},
+{
+"title": "Everest Ransomware Group Lists Files Allegedly Stolen From Koh Young",
+"source": "THE ELEC, Korea Electronics Industry Media",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtdlFwNzY1WTJIS05ZLTNBNE5acE1VTGxqY1VxM0hMT18wNldoQUFNNXBHQkNMdE9MNE5VMEI2alJIVFNDcGhfdTJNcmpYenRqV0hFS1VVV21YNGJ0TDcwSkVRc1BoTEk?oc=5",
+"summary": "Everest Ransomware Group Lists Files Allegedly Stolen From Koh Young THE ELEC, Korea Electronics Industry Media",
+"india": null
+},
+{
+"title": "Avant Data Breach Exposes Social Security Numbers, Went Undetected for Months",
+"source": "Los Cerritos Community News",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYUNSNnBwZ2pMQS1QRHRHandORE5xV281U3JIeFpBcmpNVW9KMGJSZENkOU1yYlN5LUxQa1d5ekRGdHQ2NlYzQUEzaWFaR0QyY1YyX3NoNXZwVElIendVcWlLeENNdS1WSUNTd3hMVVFkWEgtSVNHcDF5WDh5YzhMVmFQaXI2UE9RbE9IUUt5WmlfNEhZT1dCdURSWm1pMTZva2RMRVJwV2xVeF82SnY1dnVDcWJGRXd5YWVHWA?oc=5",
+"summary": "Avant Data Breach Exposes Social Security Numbers, Went Undetected for Months Los Cerritos Community News",
+"india": null
+},
+{
+"title": "Microsoft Exchange Zero-Day Remains Unpatched",
+"source": "THE ELEC, Korea Electronics Industry Media",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZzBTNUVxUWxpQmRSNmhMQXhiMUNMSmdEZzF3QlJfbUdBMXllaWZhWU41d0taOWhXSUw3N0lfVnVyRjdNdnRxYktjOWpHZXloaDFlUEU0cHQyeTBXbkRKV1Baa29PaW8?oc=5",
+"summary": "Microsoft Exchange Zero-Day Remains Unpatched THE ELEC, Korea Electronics Industry Media",
+"india": null
+},
+{
+"title": "Data breach affects some Brown Health patients",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjNDQW92anZxck5wSy1MRVBGc25CMHE1TTBmSHF5U1A0Z29Pb0VGRnVCOXFhLVd4dGNYT0ZuNktGZmFYUDZTd0pHS1F1anhSVFlFTWFZN1FhSHFUWDlfMHVYREc1MXdlRUFCMUhUXzdiVzNIRndLLU5JMHlreUhxR3BJYjY5MVZ5?oc=5",
+"summary": "Data breach affects some Brown Health patients Yahoo",
+"india": null
+},
+{
+"title": "Warning after Aus camping retailer hacked",
+"source": "News.com.au",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSXd2V2dFcDVkZDYyclBmTzc2T0Q1cGdTY3Z4NlFIVEVFR1lZSm5qMV92aEVxNU45U3pzS2dlQjcybVRUcnFfcHNHS3I0c2IzMUVXRGVCRENJQzZkSkRGTm5xV1VCWmtkeWpuZERXNFozSjkzYWFhRVZDUWpIVzdmN2V5V2VMZVd4Ylp5ZFpvYWVuVG1xb2pneU5KV0pHZGJpbnM2djFYMDBIVzFEOXdRaWYzZWR1VlhGbUtQdV81X0ZKUmkyX1hzMGJ5N0tCT3R4V2xtWW5pZnhCd1hJYXA2TVBodWhvWDZtM1FXNEpSZ9IB9AFBVV95cUxNY2lWVU55YzJJb1p1Zk56c3R0MGFBd085Vkd3RDZyMjFMdVNKOFZkaEJ5LVZydC1YakE0WlJEZ1BYV1AyNGE3MzBvQjl2Rk54Y2RDVlpsNUpGMHVUWlZrV0RnTjJ5NndZdmtTeWlhR1NYUTViN1JHcTdLOGwwRnJOTE9HeFg2MUQ2UldscEk3c3VzTWFXSVgxMTlEM1hJSmxkQ1E5anVLNkgtWC1JaloxYkJHNVFnMVk3TEFuTm1MM3NyTmgzUkROVmtTVEpUM2UtRDZyRnZwX0NPVDFxVzJUOFR4ZTd5XzF4Mnc0VDlrcEQ4YVlz?oc=5",
+"summary": "Warning after Aus camping retailer hacked News.com.au",
+"india": null
+},
+{
+"title": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+"source": "SOCRadar",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OYW51S09fQlZfSGdBVWFNd1c4Y2VSVHI4cGktR1U1ZEkwZ0NHTE5KUXFhV0dIUDVESEprZVVjWmQwT0xUY1NBc0MyTFZzMGdIbUtBWlZVcjRyWHphUlZPZVc4bjA2QWNVTzc4SzdjdW9YdE15cGc?oc=5",
+"summary": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
+"india": true
 }
 ],
 "OT": [
@@ -1358,6 +1442,20 @@
 "source": "The Mirror",
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOckNNNUxndlN1OUZQUklGaTVXQnRwdnlUOERBRndERHltaGwwWWtMb1B0dGlvMDA5azRWNGpHdHVMYjVrYUlYdWUzVWptOVo0WWtsYm55Uk5kNHFIVHdySnlhWVpfZ2VMZnZoYURxdTNMV3dtQUQ3dGhTWlFtSE9zS1QxQVZRRnNkSXRrNg?oc=5",
 "summary": "Everything we know about 'highly likely' Iranian cyber attack on UK power plant The Mirror",
+"india": null
+},
+{
+"title": "LG Energy Solution Suppliers Targeted by Hackers",
+"source": "THE ELEC, Korea Electronics Industry Media",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QQU9ESTFzb0NZUkhpM2l4ci1LRlV2dlJYaEZZMWh1Xzgwc3JIWVBkOVYtSWVrRUFub01CYTEwalpibVV0bTcxOTBlV1dGUTdrU213dkc4bDgxaE5ZSzZRRk5heUNVVzA?oc=5",
+"summary": "LG Energy Solution Suppliers Targeted by Hackers THE ELEC, Korea Electronics Industry Media",
+"india": null
+},
+{
+"title": "Dragos Uncovers Global Malware Attacks on Water Systems",
+"source": "SuaraGarut.ID",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XNTlCWG9vVFZKR1RoN2V6X0V1TDdQQjQ4QkZseHI3ZHFYcXpJd3NfSmtwVnR0X1JRX2IyNTdJaV9DVmhJLWZmcDRUNkpiM1NYNmJyRW5KZ0dxaDR1UVExbEdsVHBvY08zMDVJeA?oc=5",
+"summary": "Dragos Uncovers Global Malware Attacks on Water Systems SuaraGarut.ID",
 "india": null
 }
 ],

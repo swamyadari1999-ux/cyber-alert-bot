@@ -902,6 +902,104 @@
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMkM5a1RYamRwSTRmWWlmTGZBRWFYTUVmYjN0TkoyRDRVeENoQVFLN2pfajJ5QU1jZDB0dHRickpCaHN0VkZPaGJrS21sSDJYdDFfcmJBTWprZnc5bFJIbUpQWHd6OE1xVFVHeVNCTTdoQU94NHU2anZKamxGUTFSUGNSZlJKWVhKWDllakdKOE01RTZxeEg1X2tfTUJZYjhVb19nNUl2UmR3cm1IMGc?oc=5",
 "summary": "Dynamatic Technologies Isolates IT Assets After Ransomware Attack Multibagg AI",
 "india": true
+},
+{
+"title": "Bare metal host Latitude.sh breach led to customer server hacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+"summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+"india": null
+},
+{
+"title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+"summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+"india": null
+},
+{
+"title": "Taylor Life Center Data Breach? Attorneys Investigate Hackers' Claims",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2dzVXVENGU4enBObDVOS193d3dqUEdjanoxUzRPSkFVQTZVa1Etb2hxVUN3VXoyWUpJdjZGNE00TnlYNDh0WjhXVFlJMW9MUGhwRGtVNjh6OWx2VElteFlqZXJqRUhLMWdVeFhXczN3eHBKdWl5cFRkajkxNWRQNlNlV2NaTnFw?oc=5",
+"summary": "Taylor Life Center Data Breach? Attorneys Investigate Hackers' Claims ClassAction.org",
+"india": null
+},
+{
+"title": "DoorDash Discloses AI-Driven Data Breach",
+"source": "Progressive Grocer",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJYmZCYUU5YUVaVTFpUWZ3eGh4Ti02dkFhcjJZTy13X3JfUzUySVJYaUh4bHR2MW5BamFaWTdsbzRUbGdKVVdFV1lKWEtFNVgtMC1Ea2xjbHQ4UTI3akw3TU9yMDVyTmpSYXUwdWZfR3VHU2VBWWpldE5n?oc=5",
+"summary": "DoorDash Discloses AI-Driven Data Breach Progressive Grocer",
+"india": null
+},
+{
+"title": "Financial Sector Threat Landscape: Ransomware Attacks Rise 51% in 2026",
+"source": "Flashpoint.io",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbWJBQkt3QUR1U0psdjNwR1Vsa0ZPOWdGeUtxRGo2SDUyWTlyNE5UXzNtOXR0S2paXzNiQzJVZjdfeWktaXJLNTFpbk1wVzJuYTJBUVJ4TVIwb3VsMnlrajFfZWJnWW4tcnlqRjZuTG9hSEpfOUhobG5hQ183VER2Um5oX01jZEpPMFVoNjNLbGhUa05UcExqaVJLUUE?oc=5",
+"summary": "Financial Sector Threat Landscape: Ransomware Attacks Rise 51% in 2026 Flashpoint.io",
+"india": null
+},
+{
+"title": "24 Hour Home Care Data Breach? Attorneys Investigate Reports",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUnhMOHRraEsxYUZQaUlCckphcW5BXzhtNm5MLWdtc2ZHaGlEMHdDUFVCWXF0aXVMb3hTc3kyUHl4R1NfeHNzN0hINGJSZVhYV3FGNVFXRVhhWEZKRzZUNFhKX2ZYbF9xX3NoQ2lUUl9oRmtaMm9idm9tOFdHaFd5Zm5FdnJQMk0?oc=5",
+"summary": "24 Hour Home Care Data Breach? Attorneys Investigate Reports ClassAction.org",
+"india": null
+},
+{
+"title": "Accendo Insurance Data Breach Exposes Health and Personal Data",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSWV5LWh0RUxJVmhqTXNOOU5MMjNIbFFHNmUxRlowWEZGbDlMUHpBWTktaHotd1FwejJMRkc5QXQ4bUlKaklGNzlyRldJdU9RcmFURVZkVXZ2UEpxUHNVdWRMTms?oc=5",
+"summary": "Accendo Insurance Data Breach Exposes Health and Personal Data Claim Depot",
+"india": null
+},
+{
+"title": "Parts Life Data Breach Exposes Social Security Numbers",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80UWItMm5qS19oNHhCZWthUXV5S3IxY2NXWnFYWVpyck9XMm1JVkg1MXJla1ZrS3lGV3hleFg1LXhaMkZWYWNJeXRUbTgxSUlINzJ5ZFQ2QVloT21OWENhUjkxLUNHbE93?oc=5",
+"summary": "Parts Life Data Breach Exposes Social Security Numbers Claim Depot",
+"india": null
+},
+{
+"title": "Abundant Home Health Data Breach Affects 15,411 Individuals",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MMG5PVDRDWkVDdEQxMjhyRElUUWZORXUwVWtOdHJKY2xLZXc3ZG9wVTNGZU11cXp4MkxudG01Uk5Cd2FDMS0yZW8wcHFRMnFILThWTWJRc2dHeDVHMTdnMll6LUxSUHdfeFNCaEZrRENxWUgwOXc?oc=5",
+"summary": "Abundant Home Health Data Breach Affects 15,411 Individuals Claim Depot",
+"india": null
+},
+{
+"title": "Arbor Realty Trust Data Breach Exposes Social Security Numbers",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53ZEZobjNrenBnUDducmo3RGNIZl9vaXdtb0t6RVBDS1VVRjVnODM4TkRrN0tKT2d4SnVDZ1Z0QzJPWmtVb3M2THQ2V2JyQWROUHpzMTRpRExQYkFXZGxWZF9B?oc=5",
+"summary": "Arbor Realty Trust Data Breach Exposes Social Security Numbers Claim Depot",
+"india": null
+},
+{
+"title": "Britain links Iran to global cyber attack that disrupted UK company",
+"source": "National Security News",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSDFQR2cxZ0g2cVdES0lvb3l4N0RnQnJSeVRKR3VnU3F4U2ltbTB1LVg3dExqaWhSMndKWVpWRXVMN1JxSy1VWXBjMVYwSTNYd3ZROFVCTkpJU3dIOUZXb0hpemVuSWMzSmg3cmNjeXU2dEJaak9zVkwzMFRQdFBjaTYxT2ZRZ2R4eUVtVGM5R1BELWh3R3JmN2w2bFpRTFBfeHZ1Y1pQR2ZDZHQwYVE?oc=5",
+"summary": "Britain links Iran to global cyber attack that disrupted UK company National Security News",
+"india": null
+},
+{
+"title": "Dynamatic Technologies launches probe into ransomware attack, says operations unaffected",
+"source": "ETLegalWorld",
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQkVIQ1I3azY5Q3NyeGtybDlLbVotVkNfbHBOc0lWOGtGd0ROT1Mxalo2REFGRzdHM0lYOHkwd1RxcEpNOTlfeF9EMTVFcnZaVUxjZjNxQUM4cEozSUxCNmFEcDFEa0ZXREtnT3UyVWZHdmJReTR2aGtBOHZpODNXSjRFaDA5a19UOWh0cWlEc2tNdmppdy1VQXp4ZGYyTTUzOTU3R1c4ZzBzRmxSMmFKekJaemdGRG5JMGhHT0ttRTlzbFV5Y0pJVFRxQWRmQm5HcHZwS0FxVlNCSzRBTXdnMW5QaTEzVDJWd19ZNzBBX2w0VlpnajFv0gH8AUFVX3lxTFAxR3ItbmU0S3hTaWNzRDBrdHU5M0VfZV92TTRZbVBWdWw5bkR1akVtaFBIUlkxRFFlQXdfQ01ZNDhUb1pwdVM5SXdydlp4R1gtRmpueXhhXy1XVE13SU9QbmRtb1pRSHFaSjhGcU1tcVVRY2g2VERxLU5GUUVsdVNibm5tQXBndnIwam40aEl4OHpDRFZTSVZSNy1VbGdEOGwtQ2JUNy05a3IyZ3VTdllPblY3dG4ybnU3MU9sMVV1UXd1eVUyRVR6cU5oSW1jek0wNmg1elZ3aTdyN1lBMWxLMlBuaUNMUVhYSm8zYlUyWkFUcE0tVTRycnNEcw?oc=5",
+"summary": "Dynamatic Technologies launches probe into ransomware attack, says operations unaffected ETLegalWorld",
+"india": true
+},
+{
+"title": "Actively exploited: Meta Platforms WhatsApp (CVE-2026-23871) - Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+"summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+"india": null
+},
+{
+"title": "Actively exploited: Linux Kernel (CVE-2026-52910) - Linux Kernel BPF Reuseport Race Condition Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+"summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+"india": null
 }
 ],
 "OT": [
@@ -1092,6 +1190,20 @@
 "source": "Dragos",
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NlhwZU9aRXBoQWdxZVY4YTZsTXNNNjgwb2I0TWxQa1ZtZmFCeHdwb1NiNXJqUWhPX2l0X0h1dmgzenVZNnNHeVJLZG5lS21QblVhUHdubG5yb2YyckdCVmROZmJEQXc?oc=5",
 "summary": "TURNTAG ICS Malware: What Dragos Recommends Asset Owners Look For and Do Dragos",
+"india": null
+},
+{
+"title": "Turntag Malware in US Water Utility Attacks Was Simple and Likely AI-Assisted",
+"source": "Mezha.net",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeGRCRXBKNHY1N1FNYWVKWFoxRk9LUFo4bWxQMTVkRFhoTl95dm1xWGhYWGJ0U0IxZWxxbkQ3MzhxZ1Q0NzF3cEVuNHM0azJ6STQtZ3EwSzZSV3FyZXFYOU9hN1FKaTUxcklSSGNlTFl2dFBzVG90S0RHN2NOTkZxNmZ4aw?oc=5",
+"summary": "Turntag Malware in US Water Utility Attacks Was Simple and Likely AI-Assisted Mezha.net",
+"india": null
+},
+{
+"title": "TURNTAG Malware and STRUVITE: How Exposed Rockwell PLCs Triggered Automated OT Disruptions Across Critical Infrastructure + Video",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TdnYxYmoxQXhWM0ZjMzZSa2g4MGJZNk02bnNpU3VqQkVwYV9OZkZyeDJTblJVWVEzZE5z?oc=5",
+"summary": "TURNTAG Malware and STRUVITE: How Exposed Rockwell PLCs Triggered Automated OT Disruptions Across Critical Infrastructure + Video Howl.Link",
 "india": null
 }
 ],

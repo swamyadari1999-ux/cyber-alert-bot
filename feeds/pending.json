@@ -1140,6 +1140,34 @@
 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95Y191OFd1RFRtVjA0ZDV6M0hHcnRPeXgwRHBjenpIbkMwYTB2TnppMEdLZ0VHeHFhNTQ2RmpjZG5rSFRhX3VmX2wzdF8ydFhGZ3RRYUFiNzRsdzUxdGFWYk1Ib1gyVVVVT1F1enhGRExBX3NJX0JtQTVMek8?oc=5",
 "summary": "WorldLeaks Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
 "india": true
+},
+{
+"title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+"summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+"india": null
+},
+{
+"title": "Was Delta hacked? Delta confirms a 'limited' cyber incident as customers sue over passport data",
+"source": "Nacionale",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTNhN3lna0FjTnVuYUxGTnEwVmFrNVF6TzV4Y3l6RERlaDZRMW01R3Z4dnZ3Y3dqTDNBZ1M0YTFCa1QwbFBJLWtfdURJWmlRMFFpWXFHTGpwcjg5bFhUdEtYOGRJdi15b0ozWnlIVlZWa215Rm5DeEkzNFpLZWpOMHNmLUJqLW5xTlIxVHNxOVlQRXVzLU9OQWhIa2ZnUVNqcjFXT0RwcEl6b1BTM25aSFFR?oc=5",
+"summary": "Was Delta hacked? Delta confirms a 'limited' cyber incident as customers sue over passport data Nacionale",
+"india": null
+},
+{
+"title": "Sweet Security 2027 Predictions: When Every Vulnerability Is a Zero-Day, Security Moves to Runtime",
+"source": "Security Boulevard",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOERBNzNGeXFuVVp3WGJ4X2xETmVwV0tlOTg5UTFTMlJjSElZMVFseDFNN1VfXzJtRnY1OWl4RG5qNkFXTmNpNFJSRkNScUc2WHhuQkd2VDRoS01CWUw1N0FFYVVGNk55ZmE2VUMwT1I1d0pNd3ZhSVlKVXZzYklwWEhsWmpqbWNpN1VGRXUzaEtoNVZzSDRFVWJyRktTMWpFUVo5SE1nbER6ZGlYVHU0SHY3clVKbW9YM21xTkRsdkh1cTlhc0Vkci1fRmRVWjNp?oc=5",
+"summary": "Sweet Security 2027 Predictions: When Every Vulnerability Is a Zero-Day, Security Moves to Runtime Security Boulevard",
+"india": null
+},
+{
+"title": "Could you be affected by the Australia Post cyber attack? Here's what you need to know",
+"source": "SBS",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOemFqYllFdHJTZzJnR3lSZmhQTzFCanc5NFM5eWNsbEtjU2lwX2tiVHNyNXA2TXhmaUN3SUNOUVg5VURPaXgxRUpLbDNHT0ZKRVVLNnVZdlJlcHdudjd0U0tKMHZ5R0RtcUJHOEo0UDJ4RmZnYUZuQm5nNjF2WjVYTHI1c1FCTnhEV1BkQWxDUzAtQlFlM21rRDM3SFU1dXc?oc=5",
+"summary": "Could you be affected by the Australia Post cyber attack? Here's what you need to know SBS",
+"india": null
 }
 ],
 "OT": [
@@ -1331,6 +1359,20 @@
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVkNpNnJicnQ2M0NJRzZlMVFCdVpyTE5WYnhsUVExVk1TMmNzWFVFM3BMSjV1QWxwd2ppRzRxOFBHWkdrQUFFQ0UtMUc3QnlXMU5xVzk3UE5uX2dSalJUUUpTT0V0WkxWazdfWmNoRmFQamNJZ3pRYjlxb1BEdUpjdWdZV2JnZUFoTmc2R0pkZW5rejBNenlKQVZXN2FyQQ?oc=5",
 "summary": "Nestle probing possible cyberattack after hackers demand $80 million varindia",
 "india": true
+},
+{
+"title": "Ransomware Attacks on Ships Soar as Cyber Threat Goes from IT to Ops",
+"source": "The Maritime Executive",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOak8tYjUzU0tDaTZtZjlyQXRtMldxeW5IOGRaQ3lXNW82LU1wRXFIRGNHSzhFWEx6cjVEUkdIamFHRE1kck5takRiem1Fb0NSYnVXLUU0ZzA0cjh1YVlacUpXWkRVV2xnZUNzWEVjZ2ZrSTlid3YxcWVsaFNCTGVyaVJpX3Roc2R3UFl6N01LNGd3U1J5dUgteFdkcHVBY1UwWTVOd0RNNkxIbEE?oc=5",
+"summary": "Ransomware Attacks on Ships Soar as Cyber Threat Goes from IT to Ops The Maritime Executive",
+"india": null
+},
+{
+"title": "State Department shuts down payment system following cyber intrusion",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORFpianYyU1ZRcFNDWHU0d3lFZEpKYldqMTBMblFCUXQ2RUFmY09GdVlGeE1mV3pOa2FoWWM2NWJFQy0zWXdCd1Q2VGxWV3BYemhtTTFZMm1VOGQtcjFHa2pUOF9LbUVlNTFwY3FlNjR1emYyeTRoTWh5ZThHMFM1blRrSGNrY1puQW5WbGJlX09yX2xOQ3EwMkNjWkxjV3c?oc=5",
+"summary": "State Department shuts down payment system following cyber intrusion SC Media",
+"india": null
 }
 ],
 "last_digest": "2026-12-08"

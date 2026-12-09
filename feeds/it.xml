@@ -1,4 +1,26 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (10 new) - 09 Dec 11:37 IST</title><link>https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html</link><description>• Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography (The Hacker News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (8 new) - 09 Dec 14:01 IST</title><link>https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html</link><description>• IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers (The Hacker News)
+  https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html
+
+• Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request (The Hacker News)
+  https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
+
+• Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them (The Hacker News)
+  https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html
+
+• Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login (The Hacker News)
+  https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html
+
+• SAP patches max severity flaws in Commerce Cloud, API Gateway (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/
+
+• Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days (Security Affairs)
+  https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html
+
+• Why would a Cloudflare hack matter? About a fifth of the web runs through its servers (Nacionale)
+  https://news.google.com/rss/articles/CBMitwFBVV95cUxOLU1ZdWlxVzk3eEZwVHFZM0FnU1NyN2VKenpvTXdsaUdzdm43UEJGOTE0c1dnSFZPallXa0FtNVU5S0dsSXpoa0RZdDd1ZmwzNFpyZ0JGeHRRSkg5QkplMnd4cnNwblhpLXVXME5JWlllakdzOXBpM0dxQ1p6TDYzdXlyZDJxUHBXQmI4LUptQ0FWb2ZGV2VfSHZfY2RpRVp5TzhBUS1qcWtxY3ROMEhyZzNoZlpYYTQ?oc=5
+
+• Ransomware attack! Wockhardt shares fall 5% after firm reports cyber security incident (The Economic Times)
+  https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQS1KNGVSSlVNWnFQaFVRcGsyeTQwUnd0emxSWW5jNUFHYzZmSjlpdXI4amdUaV9haVMxeUtta1E3T2xFVlVJYk5PREJVcmlMbzJKa0ptUWpkXzlQQjkzUjU4eTFaMmc5ZFNGNnF5MVJ0WWtuQUpBRjMySnotN3VaazFOYTRQMjYyM19HOTMzc0drLVh3RVdqRGREQnNxNlR0VVhGS0tQaExONjBhY0UtUEZfOWhnQlBGSnBDSEpPODhDU3RRZTJWWU91MFhnWTdrM2R2cWg2TjM4dTB3eDltbjdzR0RudDlUOUxBVXJKNNIB9AFBVV95cUxPNFVIUmFYNVBOMUFEa2wyMDZTTmxxTUJ6Tjc1YnVzWG4td0p6VEIwTGplVW1UakxwZ1NoY2xodENXckNrSlZYZGV6WEMyQ2RjTkpZb2dfc2JEbkJ2ajZhM3pDYW43X3dKamJSYWpYSWFxTC0yNzFwTEFFYVZTa3FiX3lMSklnWWE5NnVkTHBaa2VmM25QODhJUUQxampSX253NHdjVjVKaEY1alpUY3kxSzFwc2RXZjlGRXZVbGhkT2NIdFp6UFZ3RTNpdjJYVWJYX2pkenhWRk5GdHNXa01zeWdJdjlTckZOdHM2Vi04MkxJVXlW?oc=5</description><guid isPermaLink="false">IT-1796805110-30</guid><pubDate>Wed, 09 Dec 2026 08:31:50 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (10 new) - 09 Dec 11:37 IST</title><link>https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html</link><description>• Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography (The Hacker News)
   https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html
 
 • New HK guidelines to tackle data breach risks in AI era (chinadailyhk)
@@ -626,49 +648,4 @@
 • American Public Life Insurance Data Breach: PHI Potentially Exposed (Claim Depot)
   https://news.google.com/rss/articles/CBMie0FVX3lxTE94U3lla2xQb19uR1hHVU1xUTRCdGZaaG83T292R2RYa3lGQXVBODRfVVQxX1I2Q2FxdE85V2owa2NCS1hBeWZ2dElOZ1FCeUNvTks3cll1NTlsdFZEeGhkNDVaTFhGOTd0STVWTzdDaW1rbXA4ZnZDX2JWcw?oc=5
 
-…and 8 more.</description><guid isPermaLink="false">IT-1796673489-21</guid><pubDate>Mon, 07 Dec 2026 19:58:09 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (16 new) - 07 Dec 23:55 IST</title><link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/</link><description>• CISA warns of Microsoft Azure vulnerability exploited in attacks (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/
-
-• $3.3M Legacy Professionals data breach class action settlement (Top Class Actions)
-  https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdy1CcWt5TWVSQ0FOSjlsVjJ5WXJRWEpHT2tuRlJtV3c5VmFwQkRJa01jenhRSXpGMGJ4VlBhR25uSlBkR3FiVXNXcl94VmVzRnhRTnNmV2xkSUwweERXQjg5b1R1N1J1dnFqWVFUNDRpeVRrWGNiTnAycm5DaDFsei05WF9uYnFMQmJWS3QtRVpYdmlPTVZXQmhaX1RwZDVSd0FUZnhUblV1eUJfSzlfZEFoQ285bUZMTEVObUROOTdwaEg5d3kxRlBvQ3g0Znk5?oc=5
-
-• UK are set to ban ransomware payments in new cybersecurity crackdown (Open Access Government)
-  https://news.google.com/rss/articles/CBMiswFBVV95cUxQYmctUUVjbkZ3LVZpeFZXR2VDcjdtcHVVQ3haak44NTl2QTh5T0tBdnd2TlJzYWtaYUtKVVNVVF9pcHIzNkY3NWl1N3Z3SHB4cGxzNXdfOXJ2cUx4RC1CZW9YVWJNZWFlb0RaQzNjRzNCYzJFSEoxLTVJeHdGQTB5VmUtRm5jNkFJQWduRngxcVZ2aUo1U0hoZENhaDZkRmNHSVFCWGZaU0hsTGlXeHduV01yUQ?oc=5
-
-• Vail Resorts Hit With Separate Data Breach, Data Sharing Suits (Bloomberg Law News)
-  https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR1NYLXRmaGhIS2pXN2gwUGVLb0FFVTNDbS1IMEJHd3BYU1ZxUlVTWmNmTF9nX0dWYmdCc3lzckRRSFZlMlowcXpqX2ZlTWE2OFJWa1dLbG9DcUxEYm9COXNqSkNNalg2VUV5cGNwMjVMby1LckVKelI4UWszTEVnRGJxOU5fNDZNNnhJNDg5eDd1aDlxbHJwNDRIMmdTdzVXUHdkXy00OVhBdXpZbWhYSGlCaDl1RnMx?oc=5
-
-• DoorDash Discloses AI-Assisted Data Breach Exposing 273 Million Users’ Details: 7 outlets compared (NewsCord)
-  https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUtfV3dDdGQ5Smg3UHd4Z1poVjFLdF9EdzZWenhIWXZ4MkgyRGdkUGhLNWZZalhqckZpTXhUVFdFcWd3WlIxUkZvSGNaZTBmelNaN1RFanVDYXVrNF93RVc2cGtFekpBcElsRlRNS01oYmhVN1dqVGM2SDZoUVRoYUsxb2RISWJia185d0V6anRzNzVRSGRJRXdvaFcwNnY2RmgwNzE1NVBSbG00M3RhckZsSllvNG03OTdZcjhSSUFyS0U1cjQwWkRIYjVKZzE3TTRGbHlSTC1JRzVyX0dSMW5pM05YZw?oc=5
-
-• Plastic Surgeon Jaime Schwartz Stuck With Data Breach Lawsuit (Bloomberg Law News)
-  https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0xHQWlCV0xLVFNhTUd0SzlaQ0pJWHRMYUZXOW84b1Yxd2NmWTFSLTFGcy1xdkdFVDFRY0lrT0F0QWItd3hXc1hLel9qOFNTSExyRWlCUm9kU3gwSFVaTFdCY0ZWVEk0VjhuT2RTeC10WlplMjM5YnlXVEJlRHpSUkgyd2djNWpCZlh6dHRoekFTdGpOX1JsdWdSbF84d21ZbWpZbGx2X0hlUnVMMTY0ZzlYTm5lR1Fl?oc=5
-
-• Rivers Casino Philadelphia Exits Data Breach Suit for $7 Million (Bloomberg Law News)
-  https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTJyMDlQbVNwRXZ4T2hXYVJpREpjTU1yNHhuc09jWFNsNzFCQWhXcDV5ZjBxSWZ2UUc4QVV1a2J5RUI0bVhySV9qbTJ0bjFQcFZuVFdULWsxbkhGZUZteGpFTzJIOW92RVF0a25MZlBOeHYzYUpleFRXMFJjbFZDdTh3dW9RYTVxbW1ISFBvaFlTYjNYRWZzaHVSREtrQUdJSENFRFhXY3FZdDN4aHJWNE42TmFEUQ?oc=5
-
-• Microsoft uncovers ‘zero-day’ vulnerability in its Exchange Server (Washington Times)
-  https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeG9ieE8zSVltM3pEbFgwbU5ZZTU5VEpoaFBfdzEtdnp4LS1vOTdDbi1ELXBtRFdiOS04UjJvc3BYYkhqR2p0QTJZT1BFWTkwTW1icFNCZW9iS1MtNTM1U25selRBVm0zQkd4Q0dWMDRmbGhjV2RiVHlxcGZuaUJPYjBLVzhvUFZOWmF2NnFRanlpMU9fMWpTazctQUtDVm5pejYzelUxaU9hQQ?oc=5
-
-• Margaret Mary Health Data Breach Exposes Social Security Numbers (Claim Depot)
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE5RanJJZGFEU2lZcXRUWnVPY09lNVVvaktWYkdDaXJQZEZUVUZBUGg4Z01tSTE1cEpZRGMtUW9yWGJRR21Nb2ZyMFl3UWREVm1VMWpIa1ZUcXdmaHhYWWFKSmR1blBRdXhBZVZ3blFXUUp6czhFM3c?oc=5
-
-• Harris Education Solutions Data Breach: Social Security Numbers Exposed (Claim Depot)
-  https://news.google.com/rss/articles/CBMifkFVX3lxTE5nZ3gxdlRyUEpuZmlzYWFQOElpNXJGZjBqaG4xd25tZzFTaGluNFdYVEtXRXZJZU9zZjlwWXE3d0xXV3pxLWVTd1h6dXc0TmU4VGpqNUFjcGQ3ZzlzaWpLLU1feHNHUGxEelFJNHFKQWE3VEdaSWpXWnV2QWpfUQ?oc=5
-
-• Levin Furniture Data Breach Lawsuit Investigation (Claim Depot)
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFBneTJWeW44U2pWQUV0bGlQc01BcTRLcnczbnR1LWNVZEwwcGlVeC1vSTFsT1pzcDNYUW5HR0lZemNyY0FDckpJaEVERl9CSVJCZ0FUU1VEMmtGZmlJR3FXYzJaMTc1MXdpM3NKZkFYcVRVWVJBN2E1U3dhUS1Ta00?oc=5
-
-• Nestle Investigates Possible Cyber Attack in New Swiss Incident (Bloomberg)
-  https://news.google.com/rss/articles/CBMitAFBVV95cUxQODdXTlZFbXRWVnVoUFo1dFI2dkNMYWlUbE9CeFRwZXpsWlEyZXQ3YUQtLTYzbXU5aHVPbW5TZTlrRTRheXdQdV9JTmtfVVA2T3dKeTRQUlFPeFJ1Q0s2QjQ4bnhTdkRTdlJDMXlvMnZ3RFJiTGRRcWQybFpCMHJLTy1rSnctal9ZQ2hvdVNxUUQ3SzM2SGNPYWktUUhrNVZWOVd1NTNXa2hTcm1QZERsR0Fxb2U?oc=5
-
-• Microsoft warns Exchange Server zero-day now being exploited in cyberattacks, so be on your guard (TechRadar)
-  https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeENZc01IbmtzclBfUFFCVk1GRlNYZ1pNbjVEdWJNa2lPdE5WVklrRE5IVnFPTGVqdzF1eDdoajNYcFd4c2U2Q0hlUUxIWHExenJfTWhOaFdjb2Qxejl0djhKalBZaGZYN2x0dVFxdkZLREdQTG5HUUt5c010cmR0R3BDeG9GV2ZNLTUycFpCQldFNE1BM2kyMlphYlNZZEVzZVJWUWpGLVNIUEtMaE9aUVY2bm9vZGdUckxLckRRblZMSTAzWE9DZUswemU4ZTM2?oc=5
-
-• John Tyler ASAP Data Breach Lawsuit Investigation (Claim Depot)
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE0wNmJjNHUwbm5aaWhzU25JSjkzbHpIQVZXOWhUcWR2ejVXaFROcWdLTUNGMk1LaFVsMG9FbmlGN1N5bzhDTFBLRmFvOGVHNTJncmkwUFZ6U09mM0FGd3lSUmE3bThUTWdoQ0xTRnA2Q2xhRUJuUHZTOGtBVkNXaEE?oc=5
-
-• Interac hit by data breach — what Canadians should know (Daily Hive)
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfYkJHdW1ZbjNwN1pjaWkzWHY3SDVfY1BGYkhxb0hjeTRpU2JaUkM1ZGtyLTMxbjdwSnhQNzdQVWlKRDExa0Q0Zy1uRWVvWVJQVlhkekVWRGNLXzY0RmdVZVdubXExUQ?oc=5
-
-…and 1 more.</description><guid isPermaLink="false">IT-1796667910-20</guid><pubDate>Mon, 07 Dec 2026 18:25:10 +0000</pubDate></item></channel></rss>
+…and 8 more.</description><guid isPermaLink="false">IT-1796673489-21</guid><pubDate>Mon, 07 Dec 2026 19:58:09 +0000</pubDate></item></channel></rss>

@@ -111,6 +111,62 @@
 "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWXg4U25GbzNvcGdYazUtcEYxR1Z6MTZJWjlUdEpLd3RWRkFHcElteVRqOFFGN3BBa1NFZlhFUWVkVjE0UTNwSTBzWm1adFdTdDFSODhJOTc1S0NJTGpkVWRIZTB0YVVxU0pJWVl6RGVRc2d2XzdBNFhkQU1yZDdCYmpFaTk0ZGtYazNDT0lNVThDUE5LSjItTkMyYTJLZHhXdnBlYmdkR2UtMnRXbXVOdkRTTGtQZ3U5T18xeE1HdDNXd0JDMnZfUWZqQ1REUdIB0wFBVV95cUxNelBZM1Nmb0RsVWl1TFVJRDhBZGllNkZ2WFg2b0xNNmVqM3JJWW5aVUNEbjRKVThGZUJmLVVYQ2ZtYmUwOGZqMGNtT2dQanVpX1JwY09fOEdMcFBhdUxLTVVXbE5TajdLbFFxNl9ZOTdxSGFzSjF3MHNaTVdrTnhUS0Mya0VqV3oxVzFCeGVvUzFtWnJNV1p3ck1BU1pvZlV5dEpYYzNzOU1UNllYcWJ6dm1xZkFCLW0wVGVUckJpVm5HNU9jbkxveXp0eHBWNXZRR1BB?oc=5",
 "summary": "AI-driven attacks outpace conventional vulnerability patch cycles for software teams TechGig",
 "india": true
+},
+{
+"title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+"summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+"india": null
+},
+{
+"title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+"summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates, and no attacks using it have been reported. The flaw",
+"india": null
+},
+{
+"title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+"summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+"india": null
+},
+{
+"title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+"summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+"india": null
+},
+{
+"title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+"summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+"india": null
+},
+{
+"title": "Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html",
+"summary": "Microsoft December Patch Tuesday fixes 1,329 flaws, including two actively exploited vulnerabilities. Microsoft closes out 2026 with a massive Patch Tuesday, addressing 1,329 vulnerabilities across Windows, Office, Exchange Server, Azure, SQL Server and other products. According to the Zero Day Initiative (ZDI), this brings the number of vulnerabilities fixed by Microsoft this year to more […]",
+"india": null
+},
+{
+"title": "Why would a Cloudflare hack matter? About a fifth of the web runs through its servers",
+"source": "Nacionale",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLU1ZdWlxVzk3eEZwVHFZM0FnU1NyN2VKenpvTXdsaUdzdm43UEJGOTE0c1dnSFZPallXa0FtNVU5S0dsSXpoa0RZdDd1ZmwzNFpyZ0JGeHRRSkg5QkplMnd4cnNwblhpLXVXME5JWlllakdzOXBpM0dxQ1p6TDYzdXlyZDJxUHBXQmI4LUptQ0FWb2ZGV2VfSHZfY2RpRVp5TzhBUS1qcWtxY3ROMEhyZzNoZlpYYTQ?oc=5",
+"summary": "Why would a Cloudflare hack matter? About a fifth of the web runs through its servers Nacionale",
+"india": null
+},
+{
+"title": "Ransomware attack! Wockhardt shares fall 5% after firm reports cyber security incident",
+"source": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQS1KNGVSSlVNWnFQaFVRcGsyeTQwUnd0emxSWW5jNUFHYzZmSjlpdXI4amdUaV9haVMxeUtta1E3T2xFVlVJYk5PREJVcmlMbzJKa0ptUWpkXzlQQjkzUjU4eTFaMmc5ZFNGNnF5MVJ0WWtuQUpBRjMySnotN3VaazFOYTRQMjYyM19HOTMzc0drLVh3RVdqRGREQnNxNlR0VVhGS0tQaExONjBhY0UtUEZfOWhnQlBGSnBDSEpPODhDU3RRZTJWWU91MFhnWTdrM2R2cWg2TjM4dTB3eDltbjdzR0RudDlUOUxBVXJKNNIB9AFBVV95cUxPNFVIUmFYNVBOMUFEa2wyMDZTTmxxTUJ6Tjc1YnVzWG4td0p6VEIwTGplVW1UakxwZ1NoY2xodENXckNrSlZYZGV6WEMyQ2RjTkpZb2dfc2JEbkJ2ajZhM3pDYW43X3dKamJSYWpYSWFxTC0yNzFwTEFFYVZTa3FiX3lMSklnWWE5NnVkTHBaa2VmM25QODhJUUQxampSX253NHdjVjVKaEY1alpUY3kxSzFwc2RXZjlGRXZVbGhkT2NIdFp6UFZ3RTNpdjJYVWJYX2pkenhWRk5GdHNXa01zeWdJdjlTckZOdHM2Vi04MkxJVXlW?oc=5",
+"summary": "Ransomware attack! Wockhardt shares fall 5% after firm reports cyber security incident The Economic Times",
+"india": true
 }
 ],
 "OT": [
@@ -133,6 +189,13 @@
 "source": "Ships & Ports",
 "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV3ZIYUVKVVdacGs0RGNxalNSa3hsT2JVWDJaclNJak13bjdYeXBlSU1rVjdOUS1DNy1CcnFZZ0g4QnBMdkZHX1VHeE1tWXd4YUNrTVdWWmJJaExLUjNDeUl3SUZBUkhhMlM1Q3F6LXlXLWoxbkJWSEhScTEyRi16U0Qxaw?oc=5",
 "summary": "Maritime Ransomware Attacks Surge to 68 in 2026 Ships & Ports",
+"india": null
+},
+{
+"title": "After LG Energy Solution Cyber Attack, South Korea's Industry Ministry Launches Emergency Security Review of Semiconductors and Automobiles",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zckZic1lOT25XUy1YZEpuN1ZzaDQ2TFhKLW1JczJpeTZyS1YwVHBQeEpTNkZBaWNLRm5sOFo3ZWxweHZCd3IwcGxLU3dLSi1OZFJmU1hqVm5rSFpsVkprRDY4SENrVXZCbXY4TjlmVnN1RTZiVHc?oc=5",
+"summary": "After LG Energy Solution Cyber Attack, South Korea's Industry Ministry Launches Emergency Security Review of Semiconductors and Automobiles BigGo Finance",
 "india": null
 }
 ],

@@ -251,6 +251,146 @@
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXNPd045bE5vQ3JHeEJhblhoS2dhRHRaLWpJcEhpdUlUdEZuN2YyZjBkS2hZZ1F5elNxYkp0Nk5MM1lLemRqVTRkczJhY0Fyd2p0cmd2M2UyekFleU56NWZRVWtiaFZLNHZVUzhmVl9LUFhqa0ZWRUNCQXJuOEd2U1RESGRiQzRzMHh4c3NwMFE3WE1yWHpHdTcyT1ZvY3Ytbm9HZm5KZUVxX3ZGQnlxeVUzQnl6QdIBuwFBVV95cUxQd09JZlJBOFZFeXludkE3d3diSWhMUERPNmhPRVlyWDFPWGZXMU56UTFCVkswanVWa1UtV1FGVllLcnF5dGlQSFd3VjZHRFRWTnJfLTVMR0RFblBfV1haT1B1NVVSbWZoV2IyS1IxbTJjdUdmSzJqdzdBeE9oN3NtNUM1Y3R2N1BBVlBWaUlXNThsQ205SmRWc19RejFHYi1KbjNLYzFBYVFyZnRWdkowLUc0REpZUU9tcS00?oc=5",
 "summary": "Indian Govt Warns Of Critical WordPress Flaw, Urges Users To Update Immediately Free Press Journal",
 "india": true
+},
+{
+"title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+"summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+"india": null
+},
+{
+"title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+"summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+"summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
+"summary": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild",
+"india": null
+},
+{
+"title": "College Board breach: Cyberattack on Thanksgiving affects student data",
+"source": "Mashable",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWtLY1dOY0ZVR0pmNGNZeU9CTnhlUFFyYlU2djcxWHdLOWJ2SWxBd0ZCd1lfaktiSW10akdQWXpCTnR5WEM3TUwyajdpLUxIaXZRWE9faWVFZTB0c2J1ZEpHS2JzS2tubVBuYWFrdnBfeUZoZXdSaWp1TlAtakkwMW1LSDBQLUhIbjEyQTRJdTg3OG8?oc=5",
+"summary": "College Board breach: Cyberattack on Thanksgiving affects student data Mashable",
+"india": null
+},
+{
+"title": "Nestlé confirms hackers stole sensitive data in cyberattack",
+"source": "FoodNavigator.com",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOWpvWkpDUV9DV1A3WkNqYU51cmZOWmJDRUtPZFRiRnBPcEFLSk9RelhmbkUzTVNJd0lldUYzZUlzbzVCSXp2MUhVOFd4NWZjNm9HYjhkNm9xb3U3aXN6OURrdktaREx3ajhnb09uUU1wUG8zNW5VNW9NdVpPb1lNQlkyUVgzcVBld1VwbXRBdkptOXllc243T2JuNGVNczhHdmVLeHZKT3lPWnlXekxLRXJlaHo?oc=5",
+"summary": "Nestlé confirms hackers stole sensitive data in cyberattack FoodNavigator.com",
+"india": null
+},
+{
+"title": "Hackers Email Liberty Mutual Customers after Suspected Data Breach Hits the Insurance Giant",
+"source": "CPO Magazine",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0dkRmY1eFN0MTd3cFB5ZVYxcDFUQ1hjYnhEc1pFekNMeC1vZUlhNVU5WncyY3c0Y1psdEhWdmZaQ2VNQ291b1QtMW84dVFlaFMyem16RXN3MzJwZFhtQUlBWm9SM0pSaGhuX2lZTVZsdVZxYnVoTWJ4dldMWmoyR2R6akRBbU9YbE9mUGV0b0ZhYzVoQkVNd3pqQUpDczE1dUd6TGNuNEN0Q2F1T0hGYkNUTXBBamF5VGhVay1US0pHUmxnOGhzQnFmT3JsTGpY?oc=5",
+"summary": "Hackers Email Liberty Mutual Customers after Suspected Data Breach Hits the Insurance Giant CPO Magazine",
+"india": null
+},
+{
+"title": "Insight CU Reports Data Breach Affecting Approximately 67K Members",
+"source": "Credit Union Daily",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcy01cWFiU1RmbjFsa3dGR3pkZkktdTFBWkdyNDJiUUNjTVRmZHctSkg1MlhoaFIwSlNkSS1pQnlQbmlsZUhTY0pIajN3Nm95NFZJOUhZYXhkNXliS3lPZ3h6WEU4b1ZBcWUxb3Nhc3FyQ0JsTGxoTloyekVQaENEZy0zWkJxVEkxMm8wNFF4Sl9qT1Vz?oc=5",
+"summary": "Insight CU Reports Data Breach Affecting Approximately 67K Members Credit Union Daily",
+"india": null
+},
+{
+"title": "Cisco Secure Email Gateway Zero-Day Exploited for Root Access",
+"source": "SQ Magazine",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pcVBodGs4dEZydmwtZGNoTmhMUmJKNUN4c1V2cXlmc2V4YnVIeGdhaS12UW5GRDA3aW11U1ctQWFQWmJGREdoRzlrUmxGa05HbGF1ajBoeFJTRE5naHVVTWhKU3F2U2l0MVVBOWJfUDVDeV81WlJDSnBncw?oc=5",
+"summary": "Cisco Secure Email Gateway Zero-Day Exploited for Root Access SQ Magazine",
+"india": null
+},
+{
+"title": "Dynamatic Technologies Says Experienced Cybersecurity Incident Involving A Ransomware Attack",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZkRvTjdlTllJaFRFUFl4MXp0ZlU3dG9KYzVWM2RSbkVpaW8zR014TlZQLTFLOERKV0RVd2F1LVJFSTFQaE1BN21oNGc2S0lyamVZd3k4UEh6Q0Zaa0wzSU5xcmJ4S2l1eXQxc2xPczBBaU56SG94cm9QYWNZMmQ5WGt3WVc0c0xjZ1NHeEYwY1lwMXp5V05peXRuTXRFeXk3YUhPS1cwS19lQ0lhdXptSVpVTkxTcEhIeng4XzRMa1RBNGphaUpZdU15anNzaThPa1V1Ynl2dk9jekctdjFDOUtVOTA2Ml95UDVBam5iRC03bXNf?oc=5",
+"summary": "Dynamatic Technologies Says Experienced Cybersecurity Incident Involving A Ransomware Attack TradingView",
+"india": null
+},
+{
+"title": "Nestlé Investigates Cyberattack And $80 Million Ransom Demand Over Stolen Data",
+"source": "https://en.edairynews.com/",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYVFkSGxhMmMtR1ZtS2YxRzR2RXVxa2h5S2FwOU82VEw5SEJndWx6ZlNwZi1PRGlSbDkxdFdydXUtQ0s1c2h5dlFVNWpBUXBQb29YRVRtV2F5c0JGaG1xVHRPSVBzMUs4ZWQtaUpyMFNJbGI5UDM0NjZFa0YyX0hIY3dWU1B4NjNMcDhXRGdYdThienlLQ2o3U0h3RTg2Z3BQRFNPdlN1aw?oc=5",
+"summary": "Nestlé Investigates Cyberattack And $80 Million Ransom Demand Over Stolen Data https://en.edairynews.com/",
+"india": null
+},
+{
+"title": "Token Corporation delays half-year results after October ransomware attack",
+"source": "Tokyo Brief",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNelVqOGxGWXZqWlpvQ2E0VFpxSFNYcEhTRWpESEYtdG9qbVZ2X1ktdlRiNFpOSS1jVy1Pa0VROUZIYUVock9rb0d6N29MU0xkZHIyRWktekUzaE9CV3JJbWJ4YklYbjlOLWU5VlVjSFpRVEx3OGRlUFNCNkMzeU1DUXJVWElaMUZoYVE?oc=5",
+"summary": "Token Corporation delays half-year results after October ransomware attack Tokyo Brief",
+"india": null
+},
+{
+"title": "Nestle cyberattack: Hackers access employee & consumer data, says FMCG giant",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPN1pXZkpIQlpTMzN0RHlfbzZGY3cyTEV4OTZqeTVqbl91Z2w5akNRUVJmWUcya2NCX3ZHejJVOUs2N2RGVzdMSHlHMlZka1ZRTy1kTWs0VVhuaEctRU9Xc2dOWEJ4SHlncWkzVFBQS0JnRGNsdDJacjYtbnZBdzdERHREV0pSakpTT0JyMHV6Wk9rVHZidXRsV3hNb1ExcXRoUE5ZaTljY0o0SXdJNnhOTklncDRQNDdnTFhsc3JrYkhtbnpfang0dEo1WE14bG56aE9tdTE2cWRSeU9FaW5WQmdNUnM0U0ZDZ2JWR0VpTFZ3UXZpaHlzUXBn0gH_AUFVX3lxTE5wUFlwSklyUjNTUGNkYW9UM1dZZkZMRzZEMUd2eVJVTG1UZ1Z6SUtyRF9fSHp0cHUzQnFtcWlweENvcFR2U3ZyQWNuNDA2eDZwaFBEbUtzbjhQUVRIUUFaQ1paT01Nbnp6eEc4R0xHaHV2a1RORjhRenRQcTRFSWNwcVJCM1U1RnhGT09zbG1uWGtKeXJCdHRaZTlRV3VHWGtObVAzbzFLTFF5cnNxamJHOHk0OW16ZUd0NkNoQm9MaVhYXzlkQjZDRWNYOVB3UHpFemowNmhQd3UyclhRSXhERC0tSERpZXU3QmFwSTV6cHAzdy1UOE44MmZ2Q0h6NA?oc=5",
+"summary": "Nestle cyberattack: Hackers access employee & consumer data, says FMCG giant The Times of India",
+"india": null
+},
+{
+"title": "Bunnings discloses data breach affecting approximately 70,000 customer and supplier records",
+"source": "Intelligent CISO",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOXVrdkFmRk5meGtpZVVPYU10OThadHZrMjNKZkF0Q2llZ0NjQW9sV1ZvTGZXUTJfTTdjYkt1UkZ3MmEzM3V0SlpRX1BnaGxmQ2FnenhncmdqekdrVXVtS1pXNm05ZnJxX2tOdENwOEZoZjdYakF0b3VsU2dvMC1sZG9KajFfRjBHb1drM3lOWUlweVQ4UXlIWm5vaU5JdE5temFpVnVoQ1FlZTkwYVpaNjdFU2FMUEk1TTF4SGVYa25EcnJqRFhPTzRhQ2dPN2s?oc=5",
+"summary": "Bunnings discloses data breach affecting approximately 70,000 customer and supplier records Intelligent CISO",
+"india": null
+},
+{
+"title": "Floyd Mayweather Claims His Instagram Was Hacked After Posts Suggest He’s Broke",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckNpcmFsOGFwOExFdVVELTlFTmJwR1Nrcm84RjY2TmxRV1c2b093bXBINHQ0dTZudHU1WUZPTE1YN2dZQnNpV2g0RlZSTUc0Mko4RWlUejJ3ZEh0VkZNZEN5TWdxUV9OUjNndjVaSjlXc291S1hYU1l5WDhmQXY4WkRmMUd6bnRTNDBkZE1TdHpNck1ZT1I1OGN4aGJGUnRBQzF4c2NvMHZQYVdjcDd3?oc=5",
+"summary": "Floyd Mayweather Claims His Instagram Was Hacked After Posts Suggest He’s Broke Yahoo",
+"india": null
+},
+{
+"title": "Rep. Raskin accuses Patel of cover-up after FBI data hacked",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLTZNdlZzWTZxcEtCZy0wTjY3QmtlNkNVaDB5NWpKYmVNbWd3Z2dQcHpUQnF0ZTBHajZIS1ZUZW4wTzlmRGJnblJoazBBOG1rWHpWQTIxRUpTUUVCcjZ0T0hubjBtd2FWUXMwZGlGWWxjeGFQeEFPa3Z0ZVpabUdzSXIzaTB3TmdueldsSnVGWHFHcktO?oc=5",
+"summary": "Rep. Raskin accuses Patel of cover-up after FBI data hacked Yahoo",
+"india": null
+},
+{
+"title": "Bunnings data breach impacts 70,000 customers and suppliers",
+"source": "iTnews",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDlEeTNEYXRseGJyQXltMTI1cWNERnVFWU5JY1M0OUhGLXhDT1poUldLN0x4UUxwRU05NURXUVlxTDNqMFBTbHU3ZkVYMl9XZS1PTDItXzVkYlhVbXFCdjhjbnNpMTFIMzVSZjZERjd3QkpPUmM2UUNaN3ZvMUZ3Y3NqTm9CemR1NVRub1NhMURHcThhUjgtOXdycF8?oc=5",
+"summary": "Bunnings data breach impacts 70,000 customers and suppliers iTnews",
+"india": null
+},
+{
+"title": "Fake update triggers ransomware attack, Bengaluru man loses Rs 96,000",
+"source": "The New Indian Express",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFBtVTFJR2V2aTIzTjNCVkxQcWFaYTFHeGNoeEV6Nk5fMnpBWjFnTTY2ZC1STkZNWG8wcFp4Q1plS3YzLUxRdUFrWU91cUU4YVRtQW5xVW9wTUN2UjdqdWxsSjg5cy0wazgyRmhENVViREhwTy15azNQWDA2ZzJrT2JKV0FPTGtWdjRVR3lxSGM1cjROZ0MtbmF1N1Blbi1wR2dSX05YendHZDkyOHFVbGtmRHdIUHdUUG90WXlvRjQ2bVlBZ3BycNIB1gFBVV95cUxPczZjV2Fqdy14MGVod1Vxc1lZTUhZQVVCblBtZER2Y2FneldKQ2FRN0hYaml5bVRyRVJUNzAtd2xQSmotd1NNMWRyWkhMLVYxMDJ3aklzR21Ma0ZOLVljaGFGMGZvM1E3SE5VNTU1U042ZEVwTmhGWkFla0lvYkFpQjEyQlZVbXk3cFZORjlscnk5MmxHYllnWEZlQjV5YVVjaGRLalF5djFHT3BvZ0VjbmpUZ2NneENic1Atc21BYVdBOTVFQ0VRWjdKOVRLbWNPQm85QkFR?oc=5",
+"summary": "Fake update triggers ransomware attack, Bengaluru man loses Rs 96,000 The New Indian Express",
+"india": true
+},
+{
+"title": "SBI website hacked by pro-Pakistan hacktivist? State Bank of India responds with 'verify and share' messag",
+"source": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUnpWMnZsaTlhcjZNYmVtQUZKWkZWR2JaSVZyaFJrbXQ5cjVxai1rcVFVVFZ1RllyTlE3Y29QQzFmSDlWUGRKSlhXZDRadGJKVFpVNGp5dnhseGlDY2RQRHFVUnJzV2JKODYwNHFNODVDUG5wc09QVno5U25CaTZXM3gyQUxCT1BYVjZqX3Y0Rm5TNmpabFBjTk5ndFZCR254Z3RSLU9UdGJ6TnhMTUt2R1NKQXFaX0tjRXRtZW05ZlZ0X0RXYmVLTFBYWmRvb0ZlS3JrWmxVZWZ5c1lxRTRVaWNpVFdWV0t3enR1WXU4MFg2UlFLVzlOVm96WTAyQmw2cjljM09UMXhIZHRBMG12TEdlbUdFbXYwTjhJb0RKZnhaaTNhMjR1dDJIZ3NlQWdtbFdCd0ZVQXVQQnN3bGd0TWdkX2zSAcoCQVVfeXFMTlJ5ZFd2TjBuLTZiRndSZEo5YzA5eDlxX1dsLTdOTk03WkRPWExkeGY3QlVDUFBIUWJ0UHJWT0dKWE1fcXA0ZVVWa0VkMFpqWW1Ndm5KRl9ic2p0N0hBMzdBckRWMHdvaWhWamxFRVg4c19NallvVVNyUGd4YklSd1lCUjlYZVd3SDgwdTNsQkh3NFVvMV9qaTJ5WWVaTVZ4SWt5Qy1RUThqY2F0Q0hkMEltN1ZGYjVVVURlLXAtb0g3YjRYZEF2Wl9PX1hYajNIdXBjQVZRMmR5MjlSd05lc2RNQjRVUlhLTkd2d2Q5THFzWkFjOGtZRktnOVJMZjMxZ1gzdFJLOVRBVDFKb1B3VWhRcXk1dGpQN1BXeEhwVVNrbG8tR2xxLUZWT0U0eGR0dDRiTVhucEliVTFndTJWbjdMVUNjNUxaT0ZB?oc=5",
+"summary": "SBI website hacked by pro-Pakistan hacktivist? State Bank of India responds with 'verify and share' messag The Economic Times",
+"india": true
+},
+{
+"title": "SBI Website Hacked? Bank Denies Breach Amid Claims Of Pakistani Hackers Accessing Servers",
+"source": "Mashable India",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTFpbVRWazhLdkZOQ1NLV29SZkt6S0lUZ1ZVVFliYXBrRnl5VzNnbEtFSHFqcmo4RThNaEttREhBTTdzRHJYQnJGcC1wdjdLc19ULWVmbmQzX0IyOEtZR2p4ck16YW56N1VMTWFld2ZrODN3RXB5ODdsUWM0MW9aa01NY1J5cjh5U0daZzFuQ0R4dHhzclQtRURQRGdvVjNfaFkxVUs1V0FYQ0x0QnAyTW9tVDhkak81SDVRTWZpYkt4UQ?oc=5",
+"summary": "SBI Website Hacked? Bank Denies Breach Amid Claims Of Pakistani Hackers Accessing Servers Mashable India",
+"india": true
 }
 ],
 "OT": [
@@ -288,6 +428,41 @@
 "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2eTVjSWtHTkppMW56b3N3RFhxeGh6MG1Ra2tvOU0zelBWd1ZJZjVRN2FEeURxdC1EbEFV?oc=5",
 "summary": "Automated Malware Behind Attacks on More Than 100 US Water Utilities, Dragos Reports - CSR NEWS Howl.Link",
 "india": null
+},
+{
+"title": "TURNTAG Malware Targets US Water Utilities Through Exposed Industrial Controllers",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html",
+"summary": "Dragos links TURNTAG malware to attacks on exposed industrial controllers, disrupting US water utilities and targeting critical infrastructure. A new ICS malware, dubbed TURNTAG, tied in public speculation to the Iran-linked CyberAv3ngers persona has been quietly dismantling water utility controls across the United States since July. TURNTAG is the tenth known industrial control systems malware […",
+"india": null
+},
+{
+"title": "Singapore's Changi Airport Says Data of 1.7 Million Passengers Stolen in Cyberattack",
+"source": "U.S. News & World Report",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWFRIWVVJZVdpb1FqMWowR3BvTnQ0SWRoeUxKaGh5NV9ST1ZfZjNnX3NxRjBfVXpuTW1fSGhYUi1kN1ZIejgwSDhBWVJaY3loc1FKUUFpT0ZQaTFpUEdvcUYzQ3BOSlhkZ0pheFRadDlkZWFqNkhpQnd3ZUhBdXcyS0lEd0Y0ZThnQzNHeVF1RUpZeEhXMThKS29QM3hQbUo2ZHIwNDNTdWZ6dlBkMzMzYjVCb1JwVXR1RzI0aWYyUDNtT01aZUduNnJuNnhRMzVCc01J?oc=5",
+"summary": "Singapore's Changi Airport Says Data of 1.7 Million Passengers Stolen in Cyberattack U.S. News & World Report",
+"india": null
+},
+{
+"title": "NRG Energy (NRG) Discloses Customer Data Breach While Operations Remain Unaffected",
+"source": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM3ZsR0k1RkJLOFBlTHlsUUVsdjRUTUhWOG5lekxhaXh6QUh2eGlvU3hUdG1GUTE0MldTdWhnSTg3cWtRb2w0R28wV3BxcmVmV1AyMW1ra0lYN19Nd0ZjUmJpWDNTT1k3MkNBand6RWlPNFVCLVNZajZZd0NXbWc5T1NSMHk4RmFJT1ZpNmc4QjVLQ2ZUVnBqcGpoNm5jNmM?oc=5",
+"summary": "NRG Energy (NRG) Discloses Customer Data Breach While Operations Remain Unaffected Yahoo Finance",
+"india": null
+},
+{
+"title": "UK unveils £2.5bn National Cyber Action Plan and public sector ransomware ban",
+"source": "ADS Advance",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMDVpSVZPQUFBZXgwTGxYOUtuNXpHWm8wa0tzRmxkY1VaYXpWV29WN0g0YWlseWdWTzlLRXFVdVM3eHdGNFNrOHY4UGlvOG9KQkNsN1lwSE9qRFNsYUxhOVNjeUFrVndFTTdXcTJ1bmhPeGRPUzkxTnFhS0FRRnltVExuV2FEM1V5UUQw?oc=5",
+"summary": "UK unveils £2.5bn National Cyber Action Plan and public sector ransomware ban ADS Advance",
+"india": null
+},
+{
+"title": "Changi Airport Data Breach: Passport Information of 1.7 Million Passengers Stolen, Flights Unaffected",
+"source": "Open Magazine",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZUNFNWtlN0piUkZ1STJiQm1OZ3J6bU96YU1pUjRTQmVIVjJxX0NWTDZIbU1aUEpCNmVGSGRUQ3M3TlhHNVY2Rl9EamlMWEs4OWhNNVE1ald6YllpRkVYZmpPUGs3Q1EtUm8zUWN1QlowYWtqajRfNlZsdDFuSnlyUHROUmhoTWNlWDEwRlJ3Z1pYelNjbkRvcDZtRWZlS1UzNUtqRjZJbm5pVXFuNXUwZmF5RkkyMWJKaG03akFoZFFFSXplejV6SExwZlpVN2RERWZiTjYxUkpUODZvYjVzYWM0TTVRZw?oc=5",
+"summary": "Changi Airport Data Breach: Passport Information of 1.7 Million Passengers Stolen, Flights Unaffected Open Magazine",
+"india": true
 }
 ],
 "last_digest": "2026-12-10"

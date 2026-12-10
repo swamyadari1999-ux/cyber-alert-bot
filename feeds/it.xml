@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (20 new) - 10 Dec 22:56 IST</title><link>https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/</link><description>• Fortinet warns of critical FortiManager flaw exploited in attacks (BleepingComputer)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (17 new) - 11 Dec 00:22 IST</title><link>https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html</link><description>• Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation (The Hacker News)
+  https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
+
+• Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls (The Hacker News)
+  https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html
+
+• ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories (The Hacker News)
+  https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html
+
+• Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws (The Hacker News)
+  https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html
+
+• Data breach hits thousands in cyberattack on S.C. unemployment system (WRDW)
+  https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGRvVHRQdEZwczFobXBzOW5yczRSTkJuaXJiM1dWQ0p3TGFGZEJEZUhWb1RJN3dzYnlRNlZfUEVlSGFydmEtZ2ZJUS1RNk5Jb0l3WHMxQVBiUFMwdXoySTFXNU9MUHJ5UXhDVlBZYW9WN0F6Skg5OGxyQzNLN3VXQ0JxdkllTDZSZTM4RDVGUFRibWRFaElncXhB0gGuAUFVX3lxTFBoWWZiVGhqNF9UeHlKc2NFWXp5WUJKWV9ma3hWV1lnVEhLT3RuRHhlbFZieUJ2R3JlcU5XSXBLelFBVWZkZjN2eldKVmtnWFZ1REJGOUV0VVctZnA1cjRQM1JsZEU0M1J3MU5oVGZRdnVSQmx3NUNqX0hsX0UydEcyeUN2N2g0Xzh2N3hOd1I3ejdfMEE4TmNoUTVLWjR0blV1WHUzXy1qQUVTQTV3Zw?oc=5
+
+• $2M UI Community HomeCare data breach class action settlement (Top Class Actions)
+  https://news.google.com/rss/articles/CBMizwFBVV95cUxQNHh5YkdhZ2VfdjFnclhYWWs5NTVraDR5QWlfQlVSdjVGVXJmNU93SmpQVDVIUFpnSl9TclJENmFkMVBhSU1WRWFCZUY5b1JIWlhaQWl2aG9VN2libkY5QzVWYlZjdXM5OHpnbkhFVXJ6V2F1YXdSN2ptZmQtb1p3TkNIYkNvdGJqOW05eXhZQ043c2FTd19JcGZ2TW1SU0tfcXdHMkw5X2YzcTFPQ0xlN1ZScEFXMFNJeUVOQ25UYWlsUGlqV3Z5VERHanJBNFE?oc=5
+
+• Hargreaves Lansdown Cyber Attack: 5 Data Types Exposed (shattered.io)
+  https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ1Fid0VUdUZsTWEtRnYySFpUMHZLQlhZZTZ2ckNNUWNOMkw5UDV6NExZYURORVF3cU4wMlh4X1BkQnFxeWxPYzUybGRDOG5DYmdHTHJLclluUlpRamM4MkFGRjV3NXBuSmRoRFFZSWczMUFJNF9KNFdlTkY1bVUwN0RnSVVwelJwRVdnMzVqTHhpYkpHQmNjYUVsUDZYTHpkay14VEo5VXl0aERQTmc?oc=5
+
+• Bright Pediatric Dentistry Data Breach: PHI and PII Exposed (Claim Depot)
+  https://news.google.com/rss/articles/CBMifkFVX3lxTE9uS2lyN2luaEhGbklDQnluZkRQWmJyZHBsTkR6Q0FkM1M0Q3ZFMEJFV1BjS2xTWkx1TFZCQVV4cFQtdzNYdG5VV1lydi1MOTRlOHRUR2hDUEFTZXNNOE9nQUU4Ulg1TzNwVldOR1R2MUExc3lYaGhyR3p6alotQQ?oc=5
+
+• DoorDash Data Breach Exposes User Contact Information (Claim Depot)
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PYVRESHpFMjVFdUNTem1kNm93NzJPTXloVmNYbm10V09nQkRqUFRLNDEwUmViejRQcVFjRUZpS0xJa25ZRFRTX1lJTUJpcmROR0o3dkRta0tLRUtNeFJlUzA4RUpQQQ?oc=5
+
+• Aesthetic Specialty Centre Data Breach Exposes Patient Info (Claim Depot)
+  https://news.google.com/rss/articles/CBMifkFVX3lxTE9FTF9RZnN6VTVlUDdUNFVpQi12RFhpNE4yd1JkQlVHTkJONzd2WjRFUkExejNWeU1BTHBXclRtSi1LRUQtZ0pFbTEyYUl3Z1dfb2VPSW9IS1gxSE9ab1pLaHB6T3BfYXhGaUU5Uk9mUU1uUUt2VU1WcjgtZmxndw?oc=5
+
+• US Cyber Command networks reportedly hacked by a foreign adversary (MLQ.ai)
+  https://news.google.com/rss/articles/CBMikAFBVV95cUxOdjJ6WG1QTlRUbVA4YmNMRnF3eDVRRjhmajVRN2tPNUR6ajliVTByMjBSMHREUm8tTjZHNUdHS3hicW5KelNHaUhldVp3eUhFRGJYelFZeDJMRU1ERUkwZ3ZvZUllbDJIYWtVVnc1V3E4bHU4RlhnTHpKTDJ2UzlVUjR4LXdhcDRXLTdjdGJET2Y?oc=5
+
+• $1.2 million Designed Receivable Solutions data breach settlement open for claims! (Claim Depot)
+  https://news.google.com/rss/articles/CBMieEFVX3lxTE5wQjIyM1c2Szc5QTdHZUg1OVowdmpGODYwMmxvZmc5MGZ1U2VBYloybVgxV2ZKanhXMVBnamZXRTR5SWVTYWVMWkhwR1FSTjVOZVVBZERYcW05U3ZjZ3N2NmRZdjVKM1M4c2xkT2ZicHNBUlRUeVlNOQ?oc=5
+
+• The Pentagon Has Been Hacked (Futurism)
+  https://news.google.com/rss/articles/CBMic0FVX3lxTFA0c3U5dUJrbHJnLWhXemNrcllxdGJpT3RlNWpOdVNHcUo5dVVadUJMbHZFWmkyZTUyUWxDYVJXOVBXTEx5TVFMeGI4dlNYMDhlN3RTV2V3ZUR3S0JOaV9BeFlXNUNLUENTaHpydHowS1lvYmc?oc=5
+
+• US Cyber Command networks may have been hacked (Breakingthenews.net)
+  https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3IzTGpUcjNYYUFPbnhxVHVzZ1ZJbmNDMUNKQVhLWXptZWlsQVdPMEUtYU9BY3dmQUxiS29jTmdaekx3VkI3UTVyaDM2T1JrUmFQQjNtZ0tXeDZINVNVT0k2QVRUQ3l5OWo5MW5fVjZFZVZMcFFwMjNGSlpvR2pablRCSldBNHFuQzc3ZzdSOFNkdzRxeHc?oc=5
+
+• Can you file a Lawsuit in Australia if your Personal Information gets stolen in a Cyberattack (Cybersecurity Insiders)
+  https://news.google.com/rss/articles/CBMizgFBVV95cUxPTURTSHhSb085WjVyeEp1QVpXMHlIbUxfU2UzRC1QSTNoelgtWWMzdVd6R3NjLWtjQXlWUkhmcUFfcHpESVZzN3NaOTFrNUViTmZiYURVdnA0cWJ2Zk11NDFYaUdHTlIweHpZa3VqOFVpMmE1MEQ2Vk50QTdJSl9NXzlwV29iX2pHdExOZS1qc0lJZ3lCWWZKS0R0ODduZ1hGUGh3aDRmeUZ5T3RMeFVlNEROTTZoTk1hTGFaVTdOa2ZST0Q1c3BEbGRzOTlZdw?oc=5
+
+…and 2 more.</description><guid isPermaLink="false">IT-1796928747-30</guid><pubDate>Thu, 10 Dec 2026 18:52:27 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (20 new) - 10 Dec 22:56 IST</title><link>https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/</link><description>• Fortinet warns of critical FortiManager flaw exploited in attacks (BleepingComputer)
   https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/
 
 • Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching (CISA Advisories)
@@ -880,17 +925,4 @@
   https://therecord.media/australia-post-hacked-employee-customer-data-breached
 
 • DoorDash data breach exposes information on over 273 million customers (Security Affairs)
-  https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html</description><guid isPermaLink="false">IT-1796753823-30</guid><pubDate>Tue, 08 Dec 2026 18:17:03 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (5 new) - 08 Dec 22:34 IST</title><link>https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFBYa1FxSjRqeF8weHMtc2lTRkhSYm5USnR0dnhkeHoyMDlyaTl1TFgtTlF2dmxqenJIaHpzVFlfUFBYbjFkQzVzMTlHakxjWDZwTUVDOXZPSXpOYlNHaXYtSUxoQTBvQnVfUFJ2MjF4UmtWbDhrOUhESkF5OHRmRVBQWFh0Nm5lUVVsUHNFN0F0cE0?oc=5</link><description>• 5M Exposed by Australia Post Data Breach (Security Magazine)
-  https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFBYa1FxSjRqeF8weHMtc2lTRkhSYm5USnR0dnhkeHoyMDlyaTl1TFgtTlF2dmxqenJIaHpzVFlfUFBYbjFkQzVzMTlHakxjWDZwTUVDOXZPSXpOYlNHaXYtSUxoQTBvQnVfUFJ2MjF4UmtWbDhrOUhESkF5OHRmRVBQWFh0Nm5lUVVsUHNFN0F0cE0?oc=5
-
-• Police warn of phishing campaign in wake of cyberattack (eKathimerini.com)
-  https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGltVWE4czdrQXQtVTlLUjQ1TmxFOWVSb0JzNEJ5Y1hmc1pSVWNTNDdEODJ6cFJ0bk84TkVGVHB5X2dzRjBfVl9RaGhINkYzSHBwU1UxUVhhZnJHUk40NkZyR0ltZG1lSzBucTRIa1UzR1RRQ0hLaGpIMnRIenJPenZDUDNBYmdHUV9iTUNvamU1MXQ1RUJnRDlwU1RzRmM?oc=5
-
-• Chevron data breach class action lawsuit alleges workers’ data exposed (Top Class Actions)
-  https://news.google.com/rss/articles/CBMiywFBVV95cUxNZm9FSkJsOE51TDZfSWs3bHNIQ0t5WlpjQVZONFRVOUVlX29vLUoyZUE4cng0dzZTb0ZfTjJTYTVsS2lyQVN6UWxpWlhOQUZSRWhaenZKU21ud2hFaEJKdm5wSVFpWGNrUlFCWk50eV92UWN2WmhYdVhVdmtyQWpJUDFRNFBOR3pRRGlPTWc0Zk45NWQydFZwWkRNZnp5UEpqN28wVGx6RFdCblFULTRKTkhkaEp3OTNxaE5TM2RUQ0VqaEtNN2F3ZEtETQ?oc=5
-
-• BYOD Ransomware Targets Universities and Hospitals With Valid Logins, Not Exploits (VMblog)
-  https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhwTlBobkxTWElsQlRuaGhVTDU4S3hXMV9qTG9PcG05RXhvLTBaRmdndXBvZVFwb21tMjQzRUJOY1pESS1YV0dTOHczbE5hc2ZJQzFWeV9LdUlKU3FlczR5UWlRazJvRnVPVTR5OW1HS1dQWFYyLW8xZkNHb1VMRHJtWUhtbGsySWp5OFQ1UlRTLTl3bGpJSWRwQS1WbWprcVJfdTRhdGNQQQ?oc=5
-
-• Nestle probes alleged data breach after 80 million dollar ransom demand (Lokmat Times)
-  https://news.google.com/rss/articles/CBMivAFBVV95cUxQQjdabF9vcWpvVTV0UE1TWW9LVmdHN2NjVHI5TUdmcV8wSkM1Q21vWlVFYktuNlFCMURvakZ2UmNERmJnc201M1pvczJ4Q2RqYTQ1bVVrSWV0VlhwTnFzWU1lQ2dyaUtKeEdRcXI3RFA2bTBLcWNISGRjdmFzbzliLUJDaWF3R25hT2pDQkRieXA0NzlvOU96R3NoOUhaem5zdEVOLWNBU1JXbWxKSURyV2FDc2wzUldXb2JJYtIBwgFBVV95cUxOOU54Z2tUYUwzSDhxNVlJamxvT19vbzhNMG1INHo2dzlURTBXYnlQRmN3cHd5Zmttc3NxMFFBUTFoQkRMamJXOVhVcGtZTjE0S1R0cUxzTnNnRHpDZTVCY0RGT3RiUGR2S1FJMkcwY3VxdUtrdmhXMlZfQkhpNHBWSFZJOGhzZGpNNXhYV29kLTlVMFNPakZLTkluNFZBbGx4Qk1Cb1RsdmJveDQzZDN0X0lSX2xhWE0xQTgxQjRNTGY4Zw?oc=5</description><guid isPermaLink="false">IT-1796749452-30</guid><pubDate>Tue, 08 Dec 2026 17:04:12 +0000</pubDate></item></channel></rss>
+  https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html</description><guid isPermaLink="false">IT-1796753823-30</guid><pubDate>Tue, 08 Dec 2026 18:17:03 +0000</pubDate></item></channel></rss>

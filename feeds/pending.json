@@ -895,6 +895,125 @@
 "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYTA4Q1lUYWhfUnluMHpEcm95U2xQYXlpaUZoMGExSTdHU0hWeU10RFBCOVdVeEU2S2tEWFF6NFFDRm5IZ0xGUGpvcV9GbTdEN09lQVktWGpYMFhuUTJEY0lsVk9pY3dFMTBXQTEtaFhtUEJNR2phUG5NaGhwRzVINjd1eXR4OVlhQXI5bm5kRkd2eHI5RG52U0xsSm9rY0JMejE2Y2Q3UENhMWxPZUFwV1M3Ql9HaHdwVGNKbzJINHJ6T1Q2OUhYalE0cGczbFNEa3ZkWGVZVGlfdGdGQzkwSHZnLXV5Z0p2TzNZeHdXbWRlakRoclJ4SldnTW51Z9IBgwJBVV95cUxPUjBpYlJMZmw0aHRaN2JUMThHMkdJeng0SUpXZ181MDBKS2ZLbzRFelJrRVlsRFJPM2VZNDBiSkxfTHRZRDVNaXdVVllpMU5zYmhocTViLWV5XzFSV1dmeEJMSjVYNjd4SUZaTkIzeG5zek54ZU5hc2FZbmY0ZGpmeE9BTEpKTV9ndHRGWjZ4WG9qQmpPdXBpdVBwa2htbGR0UkdSYVdVMUhYdUlEZ0tGZkZQRm42R0N2aERtTnlDLVJvN1dEZWE5LVNWRHh1YUhqU2t5Ni1QVUdxYktkci1aaUVESi1qbmIxSF9aRVV1RXVTT3duTkhjRWtTMTdMbnBpVEVv?oc=5",
 "summary": "Nestlé hacked: Company confirms ransomware attack, here is how much hackers are demanding The Times of India",
 "india": null
+},
+{
+"title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+"summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+"india": null
+},
+{
+"title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+"summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+"india": null
+},
+{
+"title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+"summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+"india": null
+},
+{
+"title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+"summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
+"india": null
+},
+{
+"title": "Data breach hits thousands in cyberattack on S.C. unemployment system",
+"source": "WRDW",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGRvVHRQdEZwczFobXBzOW5yczRSTkJuaXJiM1dWQ0p3TGFGZEJEZUhWb1RJN3dzYnlRNlZfUEVlSGFydmEtZ2ZJUS1RNk5Jb0l3WHMxQVBiUFMwdXoySTFXNU9MUHJ5UXhDVlBZYW9WN0F6Skg5OGxyQzNLN3VXQ0JxdkllTDZSZTM4RDVGUFRibWRFaElncXhB0gGuAUFVX3lxTFBoWWZiVGhqNF9UeHlKc2NFWXp5WUJKWV9ma3hWV1lnVEhLT3RuRHhlbFZieUJ2R3JlcU5XSXBLelFBVWZkZjN2eldKVmtnWFZ1REJGOUV0VVctZnA1cjRQM1JsZEU0M1J3MU5oVGZRdnVSQmx3NUNqX0hsX0UydEcyeUN2N2g0Xzh2N3hOd1I3ejdfMEE4TmNoUTVLWjR0blV1WHUzXy1qQUVTQTV3Zw?oc=5",
+"summary": "Data breach hits thousands in cyberattack on S.C. unemployment system WRDW",
+"india": null
+},
+{
+"title": "$2M UI Community HomeCare data breach class action settlement",
+"source": "Top Class Actions",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNHh5YkdhZ2VfdjFnclhYWWs5NTVraDR5QWlfQlVSdjVGVXJmNU93SmpQVDVIUFpnSl9TclJENmFkMVBhSU1WRWFCZUY5b1JIWlhaQWl2aG9VN2libkY5QzVWYlZjdXM5OHpnbkhFVXJ6V2F1YXdSN2ptZmQtb1p3TkNIYkNvdGJqOW05eXhZQ043c2FTd19JcGZ2TW1SU0tfcXdHMkw5X2YzcTFPQ0xlN1ZScEFXMFNJeUVOQ25UYWlsUGlqV3Z5VERHanJBNFE?oc=5",
+"summary": "$2M UI Community HomeCare data breach class action settlement Top Class Actions",
+"india": null
+},
+{
+"title": "Hargreaves Lansdown Cyber Attack: 5 Data Types Exposed",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ1Fid0VUdUZsTWEtRnYySFpUMHZLQlhZZTZ2ckNNUWNOMkw5UDV6NExZYURORVF3cU4wMlh4X1BkQnFxeWxPYzUybGRDOG5DYmdHTHJLclluUlpRamM4MkFGRjV3NXBuSmRoRFFZSWczMUFJNF9KNFdlTkY1bVUwN0RnSVVwelJwRVdnMzVqTHhpYkpHQmNjYUVsUDZYTHpkay14VEo5VXl0aERQTmc?oc=5",
+"summary": "Hargreaves Lansdown Cyber Attack: 5 Data Types Exposed shattered.io",
+"india": null
+},
+{
+"title": "Bright Pediatric Dentistry Data Breach: PHI and PII Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uS2lyN2luaEhGbklDQnluZkRQWmJyZHBsTkR6Q0FkM1M0Q3ZFMEJFV1BjS2xTWkx1TFZCQVV4cFQtdzNYdG5VV1lydi1MOTRlOHRUR2hDUEFTZXNNOE9nQUU4Ulg1TzNwVldOR1R2MUExc3lYaGhyR3p6alotQQ?oc=5",
+"summary": "Bright Pediatric Dentistry Data Breach: PHI and PII Exposed Claim Depot",
+"india": null
+},
+{
+"title": "DoorDash Data Breach Exposes User Contact Information",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PYVRESHpFMjVFdUNTem1kNm93NzJPTXloVmNYbm10V09nQkRqUFRLNDEwUmViejRQcVFjRUZpS0xJa25ZRFRTX1lJTUJpcmROR0o3dkRta0tLRUtNeFJlUzA4RUpQQQ?oc=5",
+"summary": "DoorDash Data Breach Exposes User Contact Information Claim Depot",
+"india": null
+},
+{
+"title": "Aesthetic Specialty Centre Data Breach Exposes Patient Info",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FTF9RZnN6VTVlUDdUNFVpQi12RFhpNE4yd1JkQlVHTkJONzd2WjRFUkExejNWeU1BTHBXclRtSi1LRUQtZ0pFbTEyYUl3Z1dfb2VPSW9IS1gxSE9ab1pLaHB6T3BfYXhGaUU5Uk9mUU1uUUt2VU1WcjgtZmxndw?oc=5",
+"summary": "Aesthetic Specialty Centre Data Breach Exposes Patient Info Claim Depot",
+"india": null
+},
+{
+"title": "US Cyber Command networks reportedly hacked by a foreign adversary",
+"source": "MLQ.ai",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdjJ6WG1QTlRUbVA4YmNMRnF3eDVRRjhmajVRN2tPNUR6ajliVTByMjBSMHREUm8tTjZHNUdHS3hicW5KelNHaUhldVp3eUhFRGJYelFZeDJMRU1ERUkwZ3ZvZUllbDJIYWtVVnc1V3E4bHU4RlhnTHpKTDJ2UzlVUjR4LXdhcDRXLTdjdGJET2Y?oc=5",
+"summary": "US Cyber Command networks reportedly hacked by a foreign adversary MLQ.ai",
+"india": null
+},
+{
+"title": "$1.2 million Designed Receivable Solutions data breach settlement open for claims!",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wQjIyM1c2Szc5QTdHZUg1OVowdmpGODYwMmxvZmc5MGZ1U2VBYloybVgxV2ZKanhXMVBnamZXRTR5SWVTYWVMWkhwR1FSTjVOZVVBZERYcW05U3ZjZ3N2NmRZdjVKM1M4c2xkT2ZicHNBUlRUeVlNOQ?oc=5",
+"summary": "$1.2 million Designed Receivable Solutions data breach settlement open for claims! Claim Depot",
+"india": null
+},
+{
+"title": "The Pentagon Has Been Hacked",
+"source": "Futurism",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0c3U5dUJrbHJnLWhXemNrcllxdGJpT3RlNWpOdVNHcUo5dVVadUJMbHZFWmkyZTUyUWxDYVJXOVBXTEx5TVFMeGI4dlNYMDhlN3RTV2V3ZUR3S0JOaV9BeFlXNUNLUENTaHpydHowS1lvYmc?oc=5",
+"summary": "The Pentagon Has Been Hacked Futurism",
+"india": null
+},
+{
+"title": "US Cyber Command networks may have been hacked",
+"source": "Breakingthenews.net",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3IzTGpUcjNYYUFPbnhxVHVzZ1ZJbmNDMUNKQVhLWXptZWlsQVdPMEUtYU9BY3dmQUxiS29jTmdaekx3VkI3UTVyaDM2T1JrUmFQQjNtZ0tXeDZINVNVT0k2QVRUQ3l5OWo5MW5fVjZFZVZMcFFwMjNGSlpvR2pablRCSldBNHFuQzc3ZzdSOFNkdzRxeHc?oc=5",
+"summary": "US Cyber Command networks may have been hacked Breakingthenews.net",
+"india": null
+},
+{
+"title": "Can you file a Lawsuit in Australia if your Personal Information gets stolen in a Cyberattack",
+"source": "Cybersecurity Insiders",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTURTSHhSb085WjVyeEp1QVpXMHlIbUxfU2UzRC1QSTNoelgtWWMzdVd6R3NjLWtjQXlWUkhmcUFfcHpESVZzN3NaOTFrNUViTmZiYURVdnA0cWJ2Zk11NDFYaUdHTlIweHpZa3VqOFVpMmE1MEQ2Vk50QTdJSl9NXzlwV29iX2pHdExOZS1qc0lJZ3lCWWZKS0R0ODduZ1hGUGh3aDRmeUZ5T3RMeFVlNEROTTZoTk1hTGFaVTdOa2ZST0Q1c3BEbGRzOTlZdw?oc=5",
+"summary": "Can you file a Lawsuit in Australia if your Personal Information gets stolen in a Cyberattack Cybersecurity Insiders",
+"india": null
+},
+{
+"title": "EU prepares to sanction Iran over French supermarket cyber attack allegations",
+"source": "thecradle.co",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajB4UmU2UDBkN3lMdFBwSmFISmZxN050SXVQd3I1eXdSUnplc0xfal9GcHJLRlVnZVNhQzV4VktJQzQ5d0UtTTB3M25Md3VkYXlCdkExR08ybEpCWURLaHByRU9MZXZ4ZVk2dktaUWl4QnYzMmpmdHFLa1RYZC1pbVZoWjUyNDlENjhrSWtoS21MbTZKYUtKOXJtMk03S2J6Qk1fNkNJTjMyVTg?oc=5",
+"summary": "EU prepares to sanction Iran over French supermarket cyber attack allegations thecradle.co",
+"india": null
+},
+{
+"title": "US Cyber Command, US military's unit for cyberspace ops, hacked by ‘foreign adversary’: Report | Hindustan Times",
+"source": "Hindustan Times",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQckxza2tpV3RlWVJhc1lyWEFpdXprM0h1SFFYN2V1aE1tMzdXYVdDM19WVkJBTW5Ja1FZLVdJdDV4RWdaQWpuWi16RTlkS1dacHlMTFhWdXE1NWJlaTVWWWZqYTYwMDFpWmlaQnlSYzhzS0hyVVNncThWX0lmT0NUTm84U3JmeTlOYUlhV0RPN1pmeUdZMVFCMkppd3BCWEZTY2doU0s2QlotLWN5cWI4RDNCOFNKZXFHbjBucHRQZnJMeFdWcVEyUHdlTEtjXzFZSUFtYlJudmFTV2N2UlBEMkpGbER6RUp1TzVtRkZ3TDXSAfYBQVVfeXFMUG1Pb1lwOXlVM0t3YnZnVFpKaG9PdkpJa0k2RU5Rd0JfSThXeTRyUEhIcUpIOERYWVpxNmVzQXFuU2lSTTZoYzd2aFl3Z3hXb0xua2UtTlUwbXN5Qnd5MmJIRzJMTGtjaU5COTFuMEo5dm04V3FqemJGQ1hEMzhoNEdHX2lsOVM3c0hHT3NPcU9TT3p2TU9Fc1VJcjhTS3htc1Z1WjJxS0t0alk4X2hQem1iSk5INkwwZkszZVFmMGJLakcwZjRFY3lDd3pRa2NMUlNtMlN4ZGFIZTFfdEdiaGdaQzlvb3JwNjVtSFRmZ3VaQ3hFTjFB?oc=5",
+"summary": "US Cyber Command, US military's unit for cyberspace ops, hacked by ‘foreign adversary’: Report | Hindustan Times Hindustan Times",
+"india": true
 }
 ],
 "OT": [
@@ -1078,6 +1197,13 @@
 "source": "Mirror",
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNUpESnF3REpzcU9oZ1laUjJ2LTRaVmtUbGRlR3cwUkNKUllLck5iOVVMai02ajFJeHFtS3p4YWNCNGtibm9ETThwVjdlX2dmdEtCN2Y2dGpMcEU0M3ZRSUxZejhCZlNIYURMSm5fcHZIa2VycHE1NUpGSlBLRDdBZ1Q3S3FKSVdIdVdEb9IBkgFBVV95cUxOYU1EdFc0NEk5b2h6NmIxR0U3N0w5Mlh6ZFhBVXowVGlyQjFmTzVuT0Z1aWhVX3NGOGhJeFNHaVUwemFkQ2FsTENyQ2FNcVlTNjhEMnNoUmlpVU5ROVFaVVN6X0ZmTzdmc01MU3kzUjhTbXk3bkVtbXVIdWRhOTRjRDNxcE8ydGVlMkRXYWtRdjBoQQ?oc=5",
 "summary": "Britain 'could be paralysed in seven minutes' by cyber attack, warns MoD tech chief Mirror",
+"india": null
+},
+{
+"title": "Spy agency warns AI hackers can steal data in minutes, as enemy nations target Australians",
+"source": "The Australian",
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa2hFMk8tem9wS0tnTzNoWEFDYUpRaTFuLVJwTlJsTXpZVG5fQk9QSkpCSzZYcm8wZHRydTRya3ZySWZUcUFYdnVxMzlTQ3hwMnpXVVpWc1c0dXMtQld4S1RGR0xScTZuVkpISV82YkxTREFkeGVLVlVzc3dFaTlpU3NmQUJDUzJJWHE5WGRxejZYNXNzSXRRNkx2X0p6OUxQTVVTdzJkelVpNjVyOXozdWkwbzc0MzYxVlJKYkZwamszQ1pEV25seFVlMFB1T1k1bTlOUWtPbjJ6eXNUdktBUVNJaXMzQ0lVTms0d2g3U3JXTmsyRXBSMEN3?oc=5",
+"summary": "Spy agency warns AI hackers can steal data in minutes, as enemy nations target Australians The Australian",
 "india": null
 }
 ],

@@ -1,4 +1,26 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (5 new) - 10 Dec 17:07 IST</title><link>https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html</link><description>• TURNTAG Malware Targets US Water Utilities Through Exposed Industrial Controllers (Security Affairs)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (8 new) - 10 Dec 19:06 IST</title><link>https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/</link><description>• 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs (SecurityWeek)
+  https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/
+
+• Singapore's Changi Airport investigates breach of 1.7 million passengers' data (Reuters)
+  https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmVWV2wtU3hxd0lQUFc5cjBxS1JLZVdTMUR2M3Mtc0Roa3kwQ0d5Zy1Cb2FNZEpTUnFJcGlXOTB4OF9Ba3NJYXNEeXFPWklsVXhIZ3NMd1RYRl91ekZqVU5EUU5wd25qTlQzZEQ1MXpBRlM3Rm1EdzVCbWJjM2k1a2pxNlhUdU8zOVh0cGwwSnJoV2Y3U3oxQ2pNZTlIRndXQnRHN0xoczFxX2xqM3RUMm9rN3FKMkgzQ0E?oc=5
+
+• Singapore investigating after passport details accessed in major airport cyber attack (The Independent)
+  https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGN6TzNxNUQ0cVpQWVNTa3NaRlIzQ0xLTHdjZ183NFlrdzF6djhTNjJYTUxYVnp4alZ0WG15dDZKeXdWYndNVzNtLVpLYUJCZnZ3bFdaakFQelUyRk94XzJwNzdfbFFacVo3MlpScTN5ZkF3aWY0d2J3NlZnNkxVRDRDSkFTeWVNV3U3c3FpbWR4aXlxQ3JBNk1lRQ?oc=5
+
+• Dragos: Simple Malware Hit 100+ Water Utilities (Technology Org)
+  https://news.google.com/rss/articles/CBMinwFBVV95cUxPemptMWZJN3ZjNTJwVVRkYURNaWJOZzVvZkprR3Q1cU5CUzFwcWpCMWxseUpGUWp5UjVWSVo3NDdIUkJSOTRUeEdyLUwwX0VwNzBPdGppR0Vpczk4VmJvWGZSb2xTcDByaWlVWHQ5N3ZkNHgtYXozRV8yTUNjM2swbG5rWWZlTnAxZk1tOTF2OFdZdHlsRnhsWlBPcjNSaTQ?oc=5
+
+• How Britain could grind to a halt ‘within minutes’ in event of AI cyber hack (The Independent)
+  https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1lqTEJ3cE0teW1uRUpUa1lyaFZ5amFuUWR2VlZLdWxxeGRGOW5ia0dzazZlVW0xLXp2RGQzYzBBOVl2SW9OdFlFTjZob0I1Y3BsVnVma1c2S3dfM2NoYVZiZ3lPWkpyZGdGVTdUTW1JSnJxS1pjRHNwMktqT2VMdzlwTHVXVXhYNC1nSjh3V2I?oc=5
+
+• Maritime ransomware attacks surge 224% as ports face growing cyber threats (DAILY TIMES Nigeria)
+  https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGJhSkdvYnVjRnI5SnJLeUhLWF8yS2lYem5QenlVb0pRcDh6UTRnMFJIanNkUzFjdlEzRkNfNngtU3F6RmxxWmZ1UHV0TzROT0ZUMElkY2p6dzVDRjA1MklNOGktVGd2d2RhcjUyM3VEZndUUGdiMmQ0cU44MHl5Q3g2RXdaenVuTVdNMlp1YzBTaVgtQXdqN3lzQTJIN2ox?oc=5
+
+• Changi Airport hit by cyberattack, passport data of 1.7 million passengers stolen (India Today)
+  https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYXJtbktTellVRi0zOE94N1BKMmFyU09jdVpfZzhkZ182NjBVX3JDX0VBc1U3NUhXQTVjdnhMXzU0TW10b2dNM0lzc1oyZXJNMWJsUWVYcmhsNk5lQUVyYXJGNEtnbmZpMjZFamlpNno4bDhMcGdpNWF4SHhKYlY5OUZhSllxWHByc3RsU2k4VmZ4UGZZM1NzTDZ6MjFsZElKX0hKUldhUTBSX3M4eVRLU2NhQXRUNnlLUldSLWZ5ZHlSQnJiTUJ5YWgtVXA4YW1GRHlzM0h3S0cwdS1IUmpB0gHkAUFVX3lxTE1Ud1A3XzMycVVOcUoxWUM2VmlNeGpueDI4Vm5pczVERXdpejgtMGcwdVo4dFFXeURCalh2YzV6YWxrc0l1S2MyNG9oSkd3V1RuTHZEdFYzSmlYQkp3R0NHQWJ6MlZtdERBWjl6MlotQ2c1eTdPZEtOeUsyY1dkTU14U0FCQ0hDYUVrMEN0cVRHcE9HOTdhV1NNajZvNDRRNjM2S0ljRG9Oa1hWaEtmbXFfZmNES1I0aWVDb1pILVRVeXk1ZVFaTlpHelhCNldUQXJfdDNCMnp4bkRzb2gtZ0Z0LWZoeQ?oc=5
+
+• Singapore’s Changi Airport Probes Data Breach Affecting 1.7 Million Passengers (News Mobile)
+  https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVpnb1VaMGR1eFlRN2xMMFhKNV80V2g3VG1MZzJnRXZHM05tS1BvUkVuZkFBOEh5RzVXUHBJWHI2eC03NnIzQ0RiajhIZERUVS1IX3NLcFZ5UE5mempDV21sU0RyeVFlcEVZaC16cWhIN2ZBYWUyeUZ4Z0htcDMyeFZrWEg3dFZJWlA0aVdFYnNBRkh4czFsRkFVQkJGaDlKaTdheUtSajN3X1ItdDE4?oc=5</description><guid isPermaLink="false">OT-1796909765-30</guid><pubDate>Thu, 10 Dec 2026 13:36:05 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (5 new) - 10 Dec 17:07 IST</title><link>https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html</link><description>• TURNTAG Malware Targets US Water Utilities Through Exposed Industrial Controllers (Security Affairs)
   https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html
 
 • Singapore's Changi Airport Says Data of 1.7 Million Passengers Stolen in Cyberattack (U.S. News &amp; World Report)
@@ -144,11 +166,4 @@
 
 • Australia Post hack hits 5 million customers (The Australian)
   https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYnYteHg2RkdEMXJMMzlIVi1wNHVRRDVBR05QbW0tXy1qZThQT3BqYzIwM1N4UExFZktOdDFJbVlQQUR5QXJ1MVo1QnBVWm13THRlMXk2VDdJQ0dwTGxnZGdXZ3Z5QTJPTDRqeko5Z3ZVOTBnaVF6R0dpLTRvejdnaTVENXZHeG5ETENLVVlBb0NpMVZieVRuS05OeHRKX09leW8xQmI0QWhEbUpMV1pwZUFBaTNqazJtazhSQlJGaUJKY1I3bF9maXlHU01ScnVfV09ubmE3R25veWpOUFhhVkxnSnN3YXdpVHB6UVZla0d2Vm04VUJqc1p6SEJVUQ?oc=5</description><guid isPermaLink="false">OT-1796729308-23</guid><pubDate>Tue, 08 Dec 2026 11:28:28 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (1 new) - 08 Dec 15:42 IST</title><link>https://news.google.com/rss/articles/CBMibkFVX3lxTE03N18xczl0cjYwMDViNnpuY1lXQkZQNWhDVS1vSmxkWVAyZjRxcXBWVFBJTl83cjgtV3JFc2RNaXVDU012aTk2U1ItSmROdHRRcU1hbmVLdnBVbTc5Y2ZYY3RvZWVXTTZlUGpfbDZ3?oc=5</link><description>• Cyber Attacks Disrupt Battery, Finance and Port Operations (bsinews.id)
-  https://news.google.com/rss/articles/CBMibkFVX3lxTE03N18xczl0cjYwMDViNnpuY1lXQkZQNWhDVS1vSmxkWVAyZjRxcXBWVFBJTl83cjgtV3JFc2RNaXVDU012aTk2U1ItSmROdHRRcU1hbmVLdnBVbTc5Y2ZYY3RvZWVXTTZlUGpfbDZ3?oc=5</description><guid isPermaLink="false">OT-1796724723-22</guid><pubDate>Tue, 08 Dec 2026 10:12:03 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (3 new) - 08 Dec 14:28 IST</title><link>https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjIyLXdGUjczeVF2UWFOeG52QWFSWjF2ZkY1R2JEaWxHQXlBdnR4THVMUWtnMVpTM2FoWjBLNW9XV2ZDanRwWVJJZ3pBTUlZQ3dWWENSQVFYR3drVkY0S1NUaTVvZ0lNWENOWGRody1VSjQzQktJd3RYUmhqNktCMXZNLXFZNFE3bzhILWJTWXVuWmtoT19xM2FXYw?oc=5</link><description>• Ransomware attacks on shipping surge 224% (Seatrade Maritime News)
-  https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjIyLXdGUjczeVF2UWFOeG52QWFSWjF2ZkY1R2JEaWxHQXlBdnR4THVMUWtnMVpTM2FoWjBLNW9XV2ZDanRwWVJJZ3pBTUlZQ3dWWENSQVFYR3drVkY0S1NUaTVvZ0lNWENOWGRody1VSjQzQktJd3RYUmhqNktCMXZNLXFZNFE3bzhILWJTWXVuWmtoT19xM2FXYw?oc=5
-
-• Ransomware attacks on shipping lines, ports and shipyards soar 224% (Splash247)
-  https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkdBX2h5SEhRa3Y3Z2U5X25TMVhvNnRqV3A0Tk9wMEw2eDZLTFZveG5OODlka3dQMHVqRjd2dlg4a3ByNzl3TFZtS3JzbXRHWlRidzBVMTFrYzJoTkNKa3Npc3l4QXVTOFl6a0ZHVHpCRDJJUW9Mb1JQSTZGNE1nSHYxNk1UdlRsSDJqSGRQUlp0dw?oc=5
-
-• SplashTech latest: Maritime ransomware attacks more than treble (Splash247)
-  https://news.google.com/rss/articles/CBMijgFBVV95cUxPT0MxTmtUUE1wb05idmx1X0lQYnNWZmZVR2xmY05YTklaQjM1eEJEaTVfajl2SjVUWEN0dkM2SzAyVEN6MlZtbHhrVXRCVEw1V04xNVlRUHVCVDY3UDROUjhYYWdyUm9McWRpekxqZFZZa0luMzJHWlRWVUcxTWEwcGQ3UDlkUUNBMkU3NUt3?oc=5</description><guid isPermaLink="false">OT-1796720323-21</guid><pubDate>Tue, 08 Dec 2026 08:58:43 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE03N18xczl0cjYwMDViNnpuY1lXQkZQNWhDVS1vSmxkWVAyZjRxcXBWVFBJTl83cjgtV3JFc2RNaXVDU012aTk2U1ItSmROdHRRcU1hbmVLdnBVbTc5Y2ZYY3RvZWVXTTZlUGpfbDZ3?oc=5</description><guid isPermaLink="false">OT-1796724723-22</guid><pubDate>Tue, 08 Dec 2026 10:12:03 +0000</pubDate></item></channel></rss>

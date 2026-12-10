@@ -573,6 +573,188 @@
 "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOak0wajhtRHZLN1BVNUFWYmhfY0lJSHBwUDhPVXNsdGVuRUpTWjB4TmlrYW5nclJIRXd5ck1zZ3hhU1ludFduRXVaUGk4NWxtV3h5S0xEeHRlYm9LM1k4RmtUNWhuQnhIVW1HeFdQa0tDSHpXZFg2WTM4MHdhSEI5akRaYjJuaWVITjF5MklBV2YtZG1TQ05ndElJVXJ5RUV1WHpPOGNaVkE4NzI0NXpSX1V4OVdnSDVzT2dIZDhUR0tnRWJub1Qzc0w3b0JOdGVOWDk1NGt0YU_SAdgBQVVfeXFMTmpNMGo4bUR2SzdQVTVBVmJoX2NJSUhwcFA4T1VzbHRlbkVKU1oweE5pa2FuZ3JSSEV3eXJNc2d4YVNZbnRXbkV1WlBpODVsbVd4eUtMRHh0ZWJvSzNZOEZrVDVobkJ4SFVtR3hXUGtLQ0h6V2RYNlkzODB3YUhCOWpEWmIybmllSE4xeTJJQVdmLWRtU0NOZ3RJSVVyeUVFdVh6TzhjWlZBODcyNDV6Ul9VeDlXZ0g1c09nSGQ4VEdLZ0Vibm9UM3NMN29CTnRlTlg5NTRrdGFP?oc=5",
 "summary": "SBI Website Hacked? Pakistani Group Claims Cyberattack Is Tribute To SSG Commandos, Bank Firmly Denies Free Press Journal",
 "india": true
+},
+{
+"title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+"summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
+"india": null
+},
+{
+"title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+"summary": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+"summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+"source": "The Record",
+"link": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+"summary": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics.",
+"india": null
+},
+{
+"title": "Apache HTTP Server 2.4.72 Fixes Critical Flaw and 13 Additional Vulnerabilities",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205175/hacking/apache-http-server-2-4-72-fixes-critical-flaw-and-13-additional-vulnerabilities.html",
+"summary": "Apache fixes a critical HTTP/2 flaw that can corrupt server memory and allow code execution, urging administrators to upgrade to 2.4.72. Apache fixed a critical flaw in its HTTP/2 code for the second time in four weeks, and this one can corrupt server memory and potentially let an attacker run code. The bug, tracked as […]",
+"india": null
+},
+{
+"title": "Nestle Tells Staff That Hackers Have Stolen Some of Their Data",
+"source": "Bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzZ6OTBJMEVmRlUxb2N3X2Zuc0Zqb1BTLVdUczBfUTQ4RXhGRGhJNjV1M1BIVGNzX1U3elJ5TjFUa1VKckhheUFnNllXMlU2a0lpT1FnRUdHcHNLX2hWTW9KNFpVV0NBNFpDZXVqOU1TRnZ5Z2JQUzMzdjNjUi1CMjlLckk2WmkxU21kekRfZmY4eGFJRnB6T0FjSlpEb2dLYWlyWmpSenAwN050TjJ1QUg5NA?oc=5",
+"summary": "Nestle Tells Staff That Hackers Have Stolen Some of Their Data Bloomberg.com",
+"india": null
+},
+{
+"title": "Your personal information has been stolen in a cyber-attack. Can you sue?",
+"source": "The Guardian",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUk4eVpfV2w0WFFoSzRDRGFxcWJIOTYtYmQ5bWNxODVkSmVhMTloYkZwTU92aDFTSjg2OVc3NXBGYUt3MDVMVXhweDFFckJLNjlXRVJHMG8zdFBLdUZ3ejlFQXNsbEFIOUtFczQyZnhIcGhEOE9RUHFBOXRPTmhhYXRfck12bzRTT0pROUpmVlNMbnhJYmJfNGlja3EtTjZTdDRjVzhBQTdjeFExUW1JNnpSQ3YwV0xMYy12VXRvQQ?oc=5",
+"summary": "Your personal information has been stolen in a cyber-attack. Can you sue? The Guardian",
+"india": null
+},
+{
+"title": "It’s Never Mattered More That Gold Can’t Be Hacked",
+"source": "Bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnhEMUFEejVWa3FvWjgzdGpDcG1HZWxJeGFzZmtvTTNONU1kNlNHMjBkVG5lTFBWa09aUTVMZmtLN3VldDd2aWo4TVl6aF9JeGlWU3g1XzZLaVZMQ2RDZ05mSHB3VDZzdlNjZnZjNnd5RjUzVUtzMVEzOHVhZmZOQmRSUjZXVXNCWDJzZG1EUU5JUXplbGZtUXlaNHpGcTNzWUFz?oc=5",
+"summary": "It’s Never Mattered More That Gold Can’t Be Hacked Bloomberg.com",
+"india": null
+},
+{
+"title": "Maryland unemployment site offline after AI-powered cyber attack",
+"source": "WUSA9",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNmk5YUdmRW1lWlduT1NxZEx2MHgxUnIzZVdBMF95bW05RVNWZGpJcndrMjhZb2hsRFVpRElndEQwWkIxODhoTzlueW1Yckw5Ty1Td0hVdnJkNVRQcjVNTWpFbzk5VFlnRFFlR194QkZyN1BXVVQ3UVJGR1htd2JKNUVmeDNlTnJtbzVrWGhoeEpKaGNvWFZSY29aTGFvZlZyREQ0RUVMR1pfNGh2eklLWV9uczhQYUp1TjFtZDVWaGFndjlzWFp3ZGI2NXo0WHBQSXZnUXZRS0FKbFdXNW1pNHVuZk5Rdlk?oc=5",
+"summary": "Maryland unemployment site offline after AI-powered cyber attack WUSA9",
+"india": null
+},
+{
+"title": "1.2M Texans' data exposed in breach at financial tech company Avant",
+"source": "Houston Chronicle",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2UwX3NmYm1VMjJRSHdYVnB3RXk4LV85dllZd3hidmo0THJIaU9hT1Fsbjg1WDhoTTVvcGJXYXZYLVYtbGRqMW9sRWk4NGxvaC1YRnZVbXhia0lEbG0xNUVkMDUzSVkzMnlvMUwxSWhITm1hR05YXzBkQlZvZnl1U3lwSXhmSTNqdzZJbVpOU0hSVkxxekcxeGgwdDdkc2Fy?oc=5",
+"summary": "1.2M Texans' data exposed in breach at financial tech company Avant Houston Chronicle",
+"india": null
+},
+{
+"title": "‘Put Nothing in Writing’: Democrats Accuse Patel of Data Breach Cover-Up",
+"source": "NOTUS",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakFFUG4xNm1ycW1faWRpSHRtbU1MakVmNE5CMFZMWDZfcHc1dkt5TGhmaU9iQVFaYjNIb3dGa08zS1Zhc2ktNHdEOHFvNnFNdVY2QXFHSFhJU254VzRDemsxR3JCcUFxNVIyWWxCX2tGYVBhT2NrR01GbWN1NmRyWnVJX0Y0MjZMbXpKODkxejhOQ1c3Ymd5Zy02NGZTa2tobndFOHhlVFl6ZFdCSjFYa2pONFRmM2NrYm1F?oc=5",
+"summary": "‘Put Nothing in Writing’: Democrats Accuse Patel of Data Breach Cover-Up NOTUS",
+"india": null
+},
+{
+"title": "5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts",
+"source": "ABC13 Houston",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkN5cHhoYWxySURvWXpXN1dqa2xtTVRYNC14YWVfeW8tRVZkblg2cDA1WVZjS1NJRjBabnpva1lZRW1zN3lWZ0pkclZqWmJneTBDNm1zc3J6SExfeHllREZUTW11dTh6TDU4WWs1SUxLSC12T2pNUW94Zkt2UlVLbmZHVUE0ZUxlNkVCV1BRNXQwMU1tMjZnSDdQdFN5bGM?oc=5",
+"summary": "5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts ABC13 Houston",
+"india": null
+},
+{
+"title": "Customer data stolen in cyber attack on Nestle",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGRFc2ZNV09xd1RITUtmQV9FUENtQ3Z5WFQzLWpwV3AwTXdEdFZQNU95dW1rSXlEVzY4a1pmZnVncHpqUkc0N0pmbGRHbncySDBWOTZQY043eHZMY2haMi1BemtxLXJ6RzhtZFVpYzlZU3d6Vl9aQjBLMElHNlBaeW8yUk1rYUphTXd1dFhn?oc=5",
+"summary": "Customer data stolen in cyber attack on Nestle The Independent",
+"india": null
+},
+{
+"title": "US Labor Department says it’s investigating AI-assisted attacks that hit state unemployment systems",
+"source": "The Boston Globe",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSTg4VE51UGtzZ0Z2T05HS19QZnlSMm1HWG1DcWo2UXZpMjBLa1J5MEdjY0hUSTM2cGNGM3BxTE5aTEhWYVJDZ0J1dm9SNmJndUtnUkxjNUx6cWJyV0dTZmlkejRsUzR4U2xjTmNBVDlnMncwbGhxTjV0ZUwzdUFrSXBSR0xzRFFGek1LMkdxdU1kcnd6?oc=5",
+"summary": "US Labor Department says it’s investigating AI-assisted attacks that hit state unemployment systems The Boston Globe",
+"india": null
+},
+{
+"title": "Kash Patel Accused of Mass Cover-up After FBI Hacked a Third Time",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaFZXdmNiVUFtSzFyMmVzTkh6bmRiNnBZSnFHeG44dTRqUldEZzVOSTJXb0Fla09veWpYYUl3d0FMc3gtTnVLVFcya0pPZEd4RmdoT19tb0F3TjU2Q2gzZnBPTmtZNUo4MFZlTHhmYXpoQ242QjVTVlVRZ1NYMmR1ODdfY21aSWZ1aEwtTUxhVkVreGM?oc=5",
+"summary": "Kash Patel Accused of Mass Cover-up After FBI Hacked a Third Time Yahoo",
+"india": null
+},
+{
+"title": "South Carolina Among States Hit by AI-Driven Cyber Attack",
+"source": "FITSNews",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczlycTZlOUhIbTBCdTd3OWFpci1tSVJDUUNGU1dxem1LU1g0V1VhSXJ2dlFNSy1fNk9xbW9QZlJJWjA4QUM4YmpIbVRmYklCMUxOOWszZXBEMU5JRVBtUE00OVZOeVpoU1JVU0VuZzN3ZVRPSlJNRVpJZG9QY3BqN2FLRk5DejE3bDJrdV9tczJCbkt6UmtsUkhB?oc=5",
+"summary": "South Carolina Among States Hit by AI-Driven Cyber Attack FITSNews",
+"india": null
+},
+{
+"title": "5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts - ABC News",
+"source": "Breaking News, Latest News and Videos",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNazBaQ2hXMVVDQW9mcF9XbVJKVWNuZVY2cDRJNnBLMlBaLWZWVTVHWDZodGVwV1RpaFhXc1p0ZmJHYmlzUnExTDJwREVwNGlRUDdKenRxMmdBQTBGWkM2Z0NoT2dKNjF1WmJHYU5YNmFpMkdWenhjM0JZVjJFUlRrWUF4eWxsX3gxWG9TUmV3YjNGWXlfeGR4NHlR0gGaAUFVX3lxTE1rMFpDaFcxVUNBb2ZwX1dtUkpVY25lVjZwNEk2cEsyUFotZlZVNUdYNmh0ZXBXVGloWFdzWnRmYkdiaXNScTFMMnBERXA0aVFQN0p6dHEyZ0FBMEZaQzZnQ2hPZ0o2MXVaYkdhTlg2YWkyR1Z6eGMzQllWMkVSVGtZQXh5bGxfeDFYb1NSZXdiM0ZZeV94ZHg0eVE?oc=5",
+"summary": "5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts ABC News - Breaking News, Latest News and Videos",
+"india": null
+},
+{
+"title": "Nestle confirms cyberattack after hackers demand $80 million",
+"source": "Dawn",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWEJlZTRmNFNueDFxQUd5VFp1eERfZExEOTVCcWN3TUV1YlRvNmV3YVhLT3U1T1JUd2VaMm44VHIyV1QyU0F3dWJZN214MWVlX2dsdEZmQlY2THU0MWZqSVVGaWQ4aUxnalA4TW42Y2trTU9sS1J3bkVPVmFrcF9YWEVkRUYyblprM3BKZkEyaUVlSXd3SVctNQ?oc=5",
+"summary": "Nestle confirms cyberattack after hackers demand $80 million Dawn",
+"india": null
+},
+{
+"title": "Nestle confirms cyberattack after hackers demand $80 million | World News",
+"source": "Hindustan Times",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVdPN21GR0JIWkVidDdpekZ3a09ISEhOazM0aXVSSzFUR3hla01sMGxXR1J5MzdlaHVLU2FWYnJTZUtoREh5UFZxeXdKVTBSMDFqZ0VmU2tSVDJCalhwUHJsTnZHZVh2ZmU4X1R2ZWs0Y293dVJhRktrRDh5cXQzV183alBjQXN1Z3dvaE9FbUJ5R3JvX2F3aWJwM2k1dlRUVFNxTDFMTjZueXdkVEZ0aWM2amsxN0ZrUXlQdEtsb9IBxAFBVV95cUxQMEVhaVV2RnBtYnJpcFE1bGduWms0MFljRHVXdU1PVnd4d1N5bDVjNi1jekctRU5lb0kwbFVmT3VRNXVGaVRwUjFtdHFUWEczR092ekh3OVRXMWMxeG05a0FkaGVuZVM4SXM5OUNtZy1oajZ6dEszZU9KalRZSEUycGFQQ0VZLXBTY3BnUkl6ZXNtcjFEVFFhNV82dEwyb3V3WWhvUjBNdGROckVNRXNlcTYySWpIUFBCNzJHTnZrSTB5OTR1?oc=5",
+"summary": "Nestle confirms cyberattack after hackers demand $80 million | World News Hindustan Times",
+"india": true
+},
+{
+"title": "Dynamatic Technologies (NSE:DYNAMATECH): What Happened in Its Ransomware Attack on 9 December 2026?",
+"source": "Kalkine India",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd0hiVWRXUFRsYmZyZEFldVhDbWFiUWkzdTdpRkZHaHpVLTJ2NzFTc01ZS2FBV09OelZJYmhRcW04VzdmX3h0TFo5QWFZX1NIZGhsTU51ekxCS2trNm5RSmd2dmktT2xiQTlVOS1IVUwzLWxvXzlvZ2toV0JuTWFPbGxXdTBQUklJcjh2Q1ZnenBSM3c2VGFGOHcxU3FiQmExblhkeFRZX1JEVHQ2aTQwZHhGYzFXOWQ0RnBVZmtGMUQtR25ud05pS3owbXRxOGRFeTlMNmk5SV9TZw?oc=5",
+"summary": "Dynamatic Technologies (NSE:DYNAMATECH): What Happened in Its Ransomware Attack on 9 December 2026? Kalkine India",
+"india": true
+},
+{
+"title": "Was SBI's website really hacked? What we know about the alleged cyberattack on India's largest bank",
+"source": "ET Now",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdjlCTFFIOFBrN3VlaFdiZkNXRXdyb0JVSTFYVEpXcXB2clQxeHNubjU2Y2hGX1ZtazdaenpORW1uOUV4ZzluakxSMlczR3VTYU53Yy1VMlhwZWpoX3FVTDEyVGdiVlgyR2ZkNmhMdGpTREVLRmRkNGlUN0V6NEJPcWV3THRwSl9kZm45R3FaYTN6ZjRndm9tbExRc3plZUdpZlBXdnN5dmNZc2t5UGktOTV1aG5aYV8zb2UtcGhEcmh5OG5rMXAwOGF3M0pJcWtyQ3RWMmhEUXRaazIwUUHSAeMBQVVfeXFMTzNkSWVvUndWRDdlcmpiX1BPemxiM3BaMkc5VW5NR05iY2RTc1hzQ0l0VUJGR0MyVHdvNHFHSnRJU3pycU1wWEoxejllY09XcXZVdDdodWhYYUw4SXdOR1lHRHc5LXBjd3JyNl9DUzI0eGgtN256MFFpQnFTblJFVmJwNDBidkY0MFVsZGEycnA0YlQ0MGxnSnNIa3VBWGNiUDVCaDZsRG81N0FONjc2RF9QNHRSdU5tT0lURXhhZDBfemxfek96V3R3Z09YQzdzZlNCaXIweVJVMWlmWURZdUZ0NU0?oc=5",
+"summary": "Was SBI's website really hacked? What we know about the alleged cyberattack on India's largest bank ET Now",
+"india": true
+},
+{
+"title": "SBI hacked by Pakistani hackers? Bank breaks its silence after cyberattack claims",
+"source": "DNA India",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVjYwWkloVlVUZXBWTFBYMy1XTEpMVWUyS3VlcU1FRm93djRXOTN1WTA1b1Z6UDZMampmRjI5SDlGOUZOcE5ZbGZzSURJNkdUQ3luZ1dGUGRRTWNnUXBGTXMtSFVsYlpDVlEwRk9VcUxPQ1c5WHR5WEdvREg1TzA4RXBzX25weHc0VkllWC1JOFBleWN5Z0hpRzNqajRJZDJUSkRkbzFRbktiNUlBWVg5ZGlYNno2SU81YWtuaHlaelZUUXRLcVV4UNIBzgFBVV95cUxPbV91am9pRUZqWXc3SjJicW5RSkJMWnZTNzc2NWpKYU9lY25iTHViN21SLThIUHJBMWR3azlEMkZHYWExWFJYTXhVU1ZmTTRyYmRBN0o2Y2dHNm1lWkRzZUlyVF83R0FXeUpENXpkUDhRQ0JXZ1RQNjBzQi1IbGtwMVNiWTZxd3V2WW5QUUk2R2Nrbi1Pc2M5bm5EZVk3bEZicWJ5VkZmb0Z0RzVYcVl0RVBBQUQ2UlRCMU9jYllTVDRmODRvbUlfVm9YTmM1QQ?oc=5",
+"summary": "SBI hacked by Pakistani hackers? Bank breaks its silence after cyberattack claims DNA India",
+"india": true
+},
+{
+"title": "National CERT Warns of Cyber Attack Risks Through Third-Party Vendors",
+"source": "TechJuice",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNDlmN1B4NmpkWTk1MFNSSkNNM3NrSENsQUFWX0MwOVhsWElWb0VKNFYwR0JFdU5nbnNJNzk2d05YV0lBWjlQUlNYNlZJdS1KUHNNcHJ0TDVSd1N5NUFiOEltYmNIUWpVTUNJQ2lWZ1U2ZERQQWRLUlNBY09QaTdFb0k4VWYyRHFKWlpzNmVrUFl5X2hRYnAwZWNYdw?oc=5",
+"summary": "National CERT Warns of Cyber Attack Risks Through Third-Party Vendors TechJuice",
+"india": true
+},
+{
+"title": "Actively exploited: JetBrains TeamCity (CVE-2026-136858) - JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+"summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+"india": null
+},
+{
+"title": "Actively exploited: Fortinet FortiAnalyzer and FortiManager (CVE-2026-147577) - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+"summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+"india": null
+},
+{
+"title": "Actively exploited: Palo Alto Networks PAN-OS (CVE-2026-0342) - Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+"summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+"india": null
 }
 ],
 "OT": [
@@ -700,6 +882,41 @@
 "source": "News Mobile",
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVpnb1VaMGR1eFlRN2xMMFhKNV80V2g3VG1MZzJnRXZHM05tS1BvUkVuZkFBOEh5RzVXUHBJWHI2eC03NnIzQ0RiajhIZERUVS1IX3NLcFZ5UE5mempDV21sU0RyeVFlcEVZaC16cWhIN2ZBYWUyeUZ4Z0htcDMyeFZrWEg3dFZJWlA0aVdFYnNBRkh4czFsRkFVQkJGaDlKaTdheUtSajN3X1ItdDE4?oc=5",
 "summary": "Singapore’s Changi Airport Probes Data Breach Affecting 1.7 Million Passengers News Mobile",
+"india": true
+},
+{
+"title": "UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/",
+"summary": "The U.K. government launched its National Cyber Action Plan, outlining more than 40 measures to strengthen national cyber... The post UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "US urges voluntary cyber vulnerability disclosures as aging IT, OT systems expose critical infrastructure to mounting risks",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/vulnerabilities/us-urges-voluntary-cyber-vulnerability-disclosures-as-aging-it-ot-systems-expose-critical-infrastructure-to-mounting-risks/",
+"summary": "The White House recommended that federal departments and agencies review existing cybersecurity policies and regulatory authorities to encourage... The post US urges voluntary cyber vulnerability disclosures as aging IT, OT systems expose critical infrastructure to mounting risks appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "The State of Ransomware in Manufacturing and Production 2026",
+"source": "Sophos",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMjhHY1ZqM0FFMUZoWURwa0szbC1EVVhGaTh0aUxGQ25rMFFKRG9IcmRTcWk0R2ZfZjdoRlA1elZYRnNlSUF0X052b0o4UHJNa1hIRVFySjhPbDhnaTEwbFRJMG53Z2IwcEVVT21uSFQtLUxLUnF5N0JSQUxTbVJFNlp4QkVrY00waVhRSlBLY0hoVUVnaExOYzF3?oc=5",
+"summary": "The State of Ransomware in Manufacturing and Production 2026 Sophos",
+"india": null
+},
+{
+"title": "Dragos analysis of Iran water utility attacks",
+"source": "Startup Fortune",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNTNocEVNdW5YWGNvNEVMZjMwbGVyLVpqRms0MGNHWW1Jd29ORmRBRlJ6NEo5U0ZOeDdQVl9sczVINnhsRUppcW9YV29SX05SN0NqWU0zdnBEMk5PVEpRLXFpTkdEZ2RzcDRiS21rMl9FSFBySEpadUh0ZTdUdllIYTU5aw?oc=5",
+"summary": "Dragos analysis of Iran water utility attacks Startup Fortune",
+"india": null
+},
+{
+"title": "Passport data of 1.7 million passengers stolen in Singapores Changi Airport cyberattack",
+"source": "The Tribune",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZlNRZ2xQZjRqd1RVdWg4b1lCTGJFRzNYSTg4QVhfNzVoNWNmazNicjY5RWhOYVRHNnVPMWxnRWRLUnp1M0ZiSUFoY08zb2MwMHR6MVpnV1FpMmtHcTEtY25LT2Rvb3kyM0hVd1pQMFZIWXRReTYxcFpZcEdqZkVnN29YdUZyRWJnVjBkN0hMSDdvbjFSalc0a0I0Rkl4dmlBQnZ4cXB6VkZBVURkS20tQnpOY1loNkhWRHJFRXVxMEN3aHNfbHlsdDNKTdIBzwFBVV95cUxNdjNwNXBiM191QzhsQ0Q0ZmJLUDZXVk81bFNmX2RCR0l6ZEVKT25CZFBZd1hFUTZ2bFREQ0ZEVnFaRVE3ajJVYWJ5QUltVWJBZ19vUS1fMjFUaC00RE5xU3EtYm1tQUthSE02T3lhaXhzdDdWVEg1QzRNOVc2TkkxNExvTzA3cGNXZ1NrTlBxalZKS2lkZ3hqb3VaN2pWLXlBenpqekxZSDdLUG9PUXJRbHpQUFNpOGQ4T295UUNIeG5pRXVCamRkczkzNmpaU1E?oc=5",
+"summary": "Passport data of 1.7 million passengers stolen in Singapores Changi Airport cyberattack The Tribune",
 "india": true
 }
 ],

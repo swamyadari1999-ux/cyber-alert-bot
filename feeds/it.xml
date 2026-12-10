@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (7 new) - 10 Dec 12:44 IST</title><link>https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html</link><description>• Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access (The Hacker News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (20 new) - 10 Dec 15:09 IST</title><link>https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html</link><description>• 🇮🇳 Indian Govt Warns Of Critical WordPress Flaw, Urges Users To Update Immediately (Free Press Journal)
+  https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXNPd045bE5vQ3JHeEJhblhoS2dhRHRaLWpJcEhpdUlUdEZuN2YyZjBkS2hZZ1F5elNxYkp0Nk5MM1lLemRqVTRkczJhY0Fyd2p0cmd2M2UyekFleU56NWZRVWtiaFZLNHZVUzhmVl9LUFhqa0ZWRUNCQXJuOEd2U1RESGRiQzRzMHh4c3NwMFE3WE1yWHpHdTcyT1ZvY3Ytbm9HZm5KZUVxX3ZGQnlxeVUzQnl6QdIBuwFBVV95cUxQd09JZlJBOFZFeXludkE3d3diSWhMUERPNmhPRVlyWDFPWGZXMU56UTFCVkswanVWa1UtV1FGVllLcnF5dGlQSFd3VjZHRFRWTnJfLTVMR0RFblBfV1haT1B1NVVSbWZoV2IyS1IxbTJjdUdmSzJqdzdBeE9oN3NtNUM1Y3R2N1BBVlBWaUlXNThsQ205SmRWc19RejFHYi1KbjNLYzFBYVFyZnRWdkowLUc0REpZUU9tcS00?oc=5
+
+• Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups (The Hacker News)
+  https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html
+
+• Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw (The Hacker News)
+  https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html
+
+• F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability (The Hacker News)
+  https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
+
+• Critical NemesIIS Microsoft flaw now widely exploited in attacks (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/
+
+• Cisco Warns of Another Exploited Secure Email Gateway Vulnerability (SecurityWeek)
+  https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/
+
+• U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog (Security Affairs)
+  https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+
+• Online shoppers’ names and addresses exposed in Monta data breach (Cybernews)
+  https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3FtU1V1MUJhSGlrWWM1cGFBN2xlcnNONWw5eW9sQThkME8zY3kwazJWYXoydU5LN0xGSzVzRlBlMnBpLUVGZ3huOUJMSWkxaFFKU19hTHNuTVpselE0UkduSFFzaEJQNEdwRmlxOHVaQ1lVTlZPeWt4cG0zS2ZLTVlNbHg?oc=5
+
+• Military intelligence chief: Use homing pigeons in cyber attack blackouts (The Telegraph)
+  https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFJXWmk3QnU0QzNCWmdZUGJSWExWT2luTmF6b19MbHdJdmQzdmpXejZVMld3Y3NKTGdOWXpxNFVCWWViQlR6V1RjYTY2VXF6bUlzUEtvd1hSUi1YUDBmaHNzNlY2SnNxaUNRTk5pblpBRERHZVJDZlFRNjlLRHpvaE5JSnBPZ0dKdDVrLUVqejk2V09NcFdOdUs1LTc1RTlwSHc?oc=5
+
+• Hargreaves Lansdown confirms customer data breach following cybersecurity incident (Intelligent CISO)
+  https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUpycHdmenVtXzkzMXQ5WVZwUzlTU0RiazZhdFhJd0JJZ3Q3S2hYTk1XUV9tdjFnbGQ1Z3B6cmt5Z2p6bHVKNEFiaFpqRDlJWFFlalcwaVRnZG5hZXR3MWN4T3hyVUYwTlJSOXZMRTFnTnFzRDBtMnZxN2lxMFAxTGE4RjVWNUhHeUEzYllUZWU4MzJ4a3h6RDc1X1pPUEVJa2l1MGUwb0E5T19BTl9CYWhOYVdXUU5LbzlkcmtWblpqcVB4?oc=5
+
+• Overnight outage planned for tax and government services amid cyberattack (eKathimerini.com)
+  https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWjR0dzRrd3BiUmtZaGF0b3N4ZXk0RmJXOFVsaFFadmtiemVVY0xCWWpmRi1XQ0UwdzFza2JCVGdHMzJrdzRwejQ5R0taSEJTWWVCaEUtSllmTk9qVVlscndZZFRybS1rNWNpMEJ5ZXJwYzA3c3pZRjdtVVVsaGZWQ1RTWlF6d2MzWnp1VkRnVjM2ZlpCd1dveWl0bVU0Z2V5blREcjBLNmprS2NZaS1mSEpVaExoNXh4WXNR?oc=5
+
+• The ASOS breach: why the fraud risk doesn’t end when a cyberattack is contained (Cybersecurity Insiders)
+  https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVp5My1YR01tajFENUZIQ1hkLXlZNUk3UE4weHBBMHV2VkRQLWxUV3BwcThrZDFCQm00dE1ZUVVDZkhKT0JwT2VPWllBMU9tc0J2R295MWU4SWg5cjhSeE1PS1BvaTducS1rMHBTd0JydkNhLW5FcWdmcGRlV1VXVWo3YUF1VE8zZWlfSVNJODJfSlN2RWNRSWRkcU1Cd2FtSU42QTkyX21MYzRjbjJSSGYtenRSRWhW?oc=5
+
+• Boost Juice rewards program hacked, 15,000 members affected (Ticker News)
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXFnRzhBY3k4Wm9nRVdZcDYzbWZqZnViSUNPU0ZOcEtTRGhiSEdENC0zUktjNzNZVEtMd2JUVFhmMTBYdVRzUk1WbHBKRk9oWDFBTmdlSkJhVzNpQTFkWm9EaXVNbHF0eWR6WE0zMHZ5alUtcmdQNkdwUVh3bWh4eWtKY3l1cmc?oc=5
+
+• Bunnings hit by cyber attack, with 70,000 customer and supplier details accessed (SBS)
+  https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3NDcjV4a1NYeGFjRkdNbEZLQ0Ewd0RUc1pYdUdyZ0JOMFJ5UG9PNDhRNnUyWTVra3UxbmdMcmRYYnFlNWNoekstWU51MHJJX2Q5SVBkUXFtZU5YSHMwMEQxU29oSXE3dXZmaExwWVBuTFVoTXpkTzgwNW84SnlFamotMVk5YlFFaFRqY0xwN2FZTlZHTFg4RjlfWUp1SXQ0dlZEZ3dhcnF5TVZLUDBKVmJGV2ZOZU43SzJLb0N1MzFMVnM?oc=5
+
+• Cyber attack rocks Labour (Sky News)
+  https://news.google.com/rss/articles/CBMibkFVX3lxTFA3WVZzZzFQNWFoT1lGaWZfRXlkaXYtcVpVNFZvUXFDY3l0TzZkYjdpTi1zVC1xUkhmUXd3VVpOU0JPbFNfOHc4OWNyNHlNeEh6U1pmQVFIV3BVTTdCeTRVVTJJNV80b0xBZGIyMjZR?oc=5
+
+…and 5 more.</description><guid isPermaLink="false">IT-1796895561-30</guid><pubDate>Thu, 10 Dec 2026 09:39:21 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (7 new) - 10 Dec 12:44 IST</title><link>https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html</link><description>• Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access (The Hacker News)
   https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html
 
 • UK to ban public sector ransomware payments under National Cyber Action Plan (THINK Digital Partners)
@@ -832,44 +877,4 @@
   https://news.google.com/rss/articles/CBMidkFVX3lxTFA3Ym13RmlBZEVZME5lS3ZSMklBQVhiUDFCcGFvUzZKbFFHQ2NMdDh3b091LTNUTDVjVUVPOWp2TnpIaXE3U3NldXpvU2pxall2b1U4OTN6eUd2THBFX1U0dkwzOUc0NTUtbkFVTURvbm1PRWtlRFE?oc=5
 
 • Nestlé investigates cyberattack as ransomware gang demands $80M (Food Manufacture)
-  https://news.google.com/rss/articles/CBMiswFBVV95cUxQQkZ4dUJzQ1pJcjNXRVNLbFFzSmFXR3BJR2pvVUsyZ2hxUDRYVG9EcnBPZ0E3NUJzOFVWaDU3NFJvSmtHUkZqSVh3VDc5d19ONG9lWG1QUV8wdHU2bXhwN3Z2VmZrZWZ4RENPcEtVZG1tZGx3X2dXY2lGQ25EeGFmcXZWRnlCVHJLOUsxUlNqa05jYmZpV0FnNHR5R09QNGdQQ2RHN2NPSkpRUlJZNzhyV1h4QQ?oc=5</description><guid isPermaLink="false">IT-1796729308-30</guid><pubDate>Tue, 08 Dec 2026 11:28:28 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (14 new) - 08 Dec 15:42 IST</title><link>https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</link><description>• HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack (The Hacker News)
-  https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html
-
-• Australia Post discloses data breach affecting 5 million customers (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/
-
-• South African Port Giant Transnet Reboots After Malware Incident (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/
-
-• South Korea's Hyundai Card suffers data breach following cyberattack -reports (Reuters)
-  https://news.google.com/rss/articles/CBMixwFBVV95cUxNZmVYVEtCdlBXMndtZThLN1Z0WmthLTBneTQ4WWI5VzF4YXVDNmJlRTZWWTZyYlNlNnVZOWp2Umx5cnpYQkZ4TXRQb3FQcWVzZWhUdmdrVE9jVzJ5d09TVGt4NjEwZDFwQW8yOTJyeGhkNTRpMUduZWpTNDhoSFdtWmhWd0x1Tk9sSGhZWGN3aDZfWHN4WU1uUkFDMDFETFhDQ1dQR1JQVk0zZGR2LUNIN3F0UXo0bnVoZ2duZkVjM1pDcTFBbjZv?oc=5
-
-• Ponderings by Doug: The night Bethlehem hacked the devil’s plans (Lincoln Parish Journal)
-  https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTzF5MXBYUVcwbUNpQllXVGthdDltY1RhODVoZWh3aDRmTXducHgyN2xxRjhaN0hNSHVXX2stZlJjbzhVbEd5UllfR2VRcFVPNUowWENqc2ZrNU5mOUlGdVNGZW5LaE5jWDNpUmoxd21tbWRNYXFMRDdMUjZHdnVYcDIxX1B3SFRadDdRV2FRWHBxYlBodXJGUVhoYUhNSUt5b0NhZE83eWwtVGM?oc=5
-
-• Cybersecurity: When a zero-day hits public bodies (Open Access Government)
-  https://news.google.com/rss/articles/CBMimAFBVV95cUxNT3piQUp2eTg4TkRfWlAtRW9SLW9TYThwTUwxd2o3Y0RhSmw5dF9rRHJjN2RvdWJsN0oxamZYM3VqMFNVM3RzeERGUjF2MXFWc1UtZHVNN2J4ZHdSZFI3Z0V0U1N0T1BUejhzSDk1Q0xjVlMtNzNoanhIZDdzY0xzaHBMOS1QSnFqaDFqckM1cVJzNzJYWmpMdg?oc=5
-
-• Ransomware ban turns cyber cover into a proof-of-compliance test (Insurance Business)
-  https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZTRtOUVxa0RUT2RCaGUxRFF1NE84VmlhbHNjaEwtLUJQWVVSQ290VS1wRjQ1X1ExU2NCUDF6YWt6RUdDZlFzXy1zeUZXc0J6VWZtRmhpdzFJOEk4WlZmM2ZOdnJFU1lRMF9oQmRtcGpPZDNSdi01LWhwdVJGWndoQmJsMUV0cGdtUXRnOEMxT0dDbjV0YUFhNEcxRFpsbk5Sd2RBOFd2bXY1TERpdzR6WlFfNVRvUERmTFNFaVZmSTBQUEU?oc=5
-
-• Cyberattack on Nestlé: hackers reportedly demanded $80 million (RetailDetail EU)
-  https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFYwaTdwVzU3alMtNkhRU0QyNFNlS1pfWi1SUEJIQ1hHcnZFVmViNy1iS1NHQlZ4Q2lvRXZGOHZXR200bzVJdnh6NGFQVWdXNEtIYW5sT2h4bzhLMVdId1lsNDlienh1dE1FZlhpb2xuR3V4R25WZFd4WVlkT0VkY3ZSZXVZdEZhbHpDV0FmWlJVNXpFWV9QMFFZbEhyOElE?oc=5
-
-• More South Korean firms targeted by ransomware attacks (Aju Press)
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjY0lxRDQtb2pNRGdIc0N4OTBWMTBCVl9vYjBsWmc2NzlXMU50T3k5MVNjcmJwSDZsWGpLSzRLSWR4YURER1I5WmNEc1RhT2FxbHpUdGM2VGZNa0U?oc=5
-
-• Korea Securities Depository Hacked After Exchange and Association Breaches (조선일보)
-  https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDRkN2RxWWpWZFg0WTZxUFFPaFd6UzFXN2lzLTNobTlpQ0U4N1Q4ZmdudEl1eXJTRDhQNEJzUGY1Z3A1b1hyQTRUdWRiTmVDXzYxXzhoUkRqbEozWFJ2SFA5blUzZXdCNGVBQmNnUDJqbXNRSjR4ZFctUnJfdDBFejdmTjAyWEQyUDlYSVVB?oc=5
-
-• Hyundai Card Reports Data Breach Affecting 800,000 Merchants (조선일보)
-  https://news.google.com/rss/articles/CBMijgFBVV95cUxNV28zWHppTjV3ak1kcENXQ1UxdE51YW5fR0lrb3hGNWpmbnluUlY0bWNvd19uR2NWX3Z4ak9ITTdnalNSREY0dFZOaDk1bzVKR2JVTXFiWTVGMW5qWHFMd2txT2M5aEJXVG5mVzV6c0dDX3FObDFRc3RuT0t5a3Fxb3E4QTBtdlVYUUtRT2hB?oc=5
-
-• Intellect Design Arena flags cyber attack on internal IT assets (TradingView)
-  https://news.google.com/rss/articles/CBMivAFBVV95cUxPT0N5SFIyY2gxMXRxb21zTE1seHlQenVjQWpGalVRQ2hsSW93U1pkeHdnS09ZbkFyTUhHTE1WNGRCRkZXM2tpMjNHVzg2RkdhcmlScUhjcUFVNlJoOXRzWGw5ZFM3RllLOGYxM0JQek53aFlicGpXb01QMy1NeHdLWG5rMUZueGJIemZWVk0zOXM4YjBIaXlKdFp6VXYwOUVLWDYzSHh6TEtjNUF3SDhRcXg5ckJsaEQ0R0dUYg?oc=5
-
-• Australia Post cyber attack hits over five million people (Ticker News)
-  https://news.google.com/rss/articles/CBMihgFBVV95cUxPeEZSeUh3RVhWTUdWdWlsZVpuV09lU3BIRGpxdi1iMEZuT2l0M0pJSDdqb0xiWnU4ZERhVlQyQjNKRndmYk53alczbl80RDlWbHVDVnk0enUxZlBYMmJ5QmtLS0ExQ25ESlJSeHpTb1NlZGFCSllXMUdERUF6aGlUSFBTLXExQQ?oc=5
-
-• Standard Chartered Online Banking Outage Tops 45 Hours; Cyberattack Suspected, Firewall Defenses Questioned (BigGo Finance)
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE1hMWlVdVFibVNhY0Y1c3BxX1FacmJTTVBEblNmT2R3c3I2QXRQZVh2eXc1VzVFckkzUDdPMFV1aW5DOXNRbEpQMERPZVVaVTlIeUFrNmpMUmZOTTRlbU9Hbm5KX3Jxc3EzNGhHOXlrZTZGcmtzdmc?oc=5</description><guid isPermaLink="false">IT-1796724723-30</guid><pubDate>Tue, 08 Dec 2026 10:12:03 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMiswFBVV95cUxQQkZ4dUJzQ1pJcjNXRVNLbFFzSmFXR3BJR2pvVUsyZ2hxUDRYVG9EcnBPZ0E3NUJzOFVWaDU3NFJvSmtHUkZqSVh3VDc5d19ONG9lWG1QUV8wdHU2bXhwN3Z2VmZrZWZ4RENPcEtVZG1tZGx3X2dXY2lGQ25EeGFmcXZWRnlCVHJLOUsxUlNqa05jYmZpV0FnNHR5R09QNGdQQ2RHN2NPSkpRUlJZNzhyV1h4QQ?oc=5</description><guid isPermaLink="false">IT-1796729308-30</guid><pubDate>Tue, 08 Dec 2026 11:28:28 +0000</pubDate></item></channel></rss>

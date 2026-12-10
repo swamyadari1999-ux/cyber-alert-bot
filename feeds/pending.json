@@ -111,6 +111,146 @@
 "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVFQ4OTVrWXhZSzVJM213eUxHYjhEZ0E2QXRla1VURUFGNlY0alNEZUMtbWVMV3Rld2FvZlRXeV9mRG9uem9KRWNxaFMxZ3ZEd2ZqYUdfd1B3NFRLVWQxTFVNaW9BOGk5RlVqcUtibVhQVmpkVVZsaHpraDdHNDhlWHdDSEx0elQ1Tm1aMklwQng0WkdXSk1QUWRsdU1KeVFWZUE?oc=5",
 "summary": "Emperador Ransomware Deploys SystemKiller to Disable Major Cybersecurity Products The 420.in",
 "india": true
+},
+{
+"title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+"summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+"india": null
+},
+{
+"title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+"summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+"india": null
+},
+{
+"title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+"summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+"india": null
+},
+{
+"title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+"summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+"india": null
+},
+{
+"title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+"summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+"summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-23871 (CVSS score of 3.5) Meta Platforms ",
+"india": null
+},
+{
+"title": "Online shoppers’ names and addresses exposed in Monta data breach",
+"source": "Cybernews",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3FtU1V1MUJhSGlrWWM1cGFBN2xlcnNONWw5eW9sQThkME8zY3kwazJWYXoydU5LN0xGSzVzRlBlMnBpLUVGZ3huOUJMSWkxaFFKU19hTHNuTVpselE0UkduSFFzaEJQNEdwRmlxOHVaQ1lVTlZPeWt4cG0zS2ZLTVlNbHg?oc=5",
+"summary": "Online shoppers’ names and addresses exposed in Monta data breach Cybernews",
+"india": null
+},
+{
+"title": "Military intelligence chief: Use homing pigeons in cyber attack blackouts",
+"source": "The Telegraph",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFJXWmk3QnU0QzNCWmdZUGJSWExWT2luTmF6b19MbHdJdmQzdmpXejZVMld3Y3NKTGdOWXpxNFVCWWViQlR6V1RjYTY2VXF6bUlzUEtvd1hSUi1YUDBmaHNzNlY2SnNxaUNRTk5pblpBRERHZVJDZlFRNjlLRHpvaE5JSnBPZ0dKdDVrLUVqejk2V09NcFdOdUs1LTc1RTlwSHc?oc=5",
+"summary": "Military intelligence chief: Use homing pigeons in cyber attack blackouts The Telegraph",
+"india": null
+},
+{
+"title": "Hargreaves Lansdown confirms customer data breach following cybersecurity incident",
+"source": "Intelligent CISO",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUpycHdmenVtXzkzMXQ5WVZwUzlTU0RiazZhdFhJd0JJZ3Q3S2hYTk1XUV9tdjFnbGQ1Z3B6cmt5Z2p6bHVKNEFiaFpqRDlJWFFlalcwaVRnZG5hZXR3MWN4T3hyVUYwTlJSOXZMRTFnTnFzRDBtMnZxN2lxMFAxTGE4RjVWNUhHeUEzYllUZWU4MzJ4a3h6RDc1X1pPUEVJa2l1MGUwb0E5T19BTl9CYWhOYVdXUU5LbzlkcmtWblpqcVB4?oc=5",
+"summary": "Hargreaves Lansdown confirms customer data breach following cybersecurity incident Intelligent CISO",
+"india": null
+},
+{
+"title": "Overnight outage planned for tax and government services amid cyberattack",
+"source": "eKathimerini.com",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWjR0dzRrd3BiUmtZaGF0b3N4ZXk0RmJXOFVsaFFadmtiemVVY0xCWWpmRi1XQ0UwdzFza2JCVGdHMzJrdzRwejQ5R0taSEJTWWVCaEUtSllmTk9qVVlscndZZFRybS1rNWNpMEJ5ZXJwYzA3c3pZRjdtVVVsaGZWQ1RTWlF6d2MzWnp1VkRnVjM2ZlpCd1dveWl0bVU0Z2V5blREcjBLNmprS2NZaS1mSEpVaExoNXh4WXNR?oc=5",
+"summary": "Overnight outage planned for tax and government services amid cyberattack eKathimerini.com",
+"india": null
+},
+{
+"title": "The ASOS breach: why the fraud risk doesn’t end when a cyberattack is contained",
+"source": "Cybersecurity Insiders",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVp5My1YR01tajFENUZIQ1hkLXlZNUk3UE4weHBBMHV2VkRQLWxUV3BwcThrZDFCQm00dE1ZUVVDZkhKT0JwT2VPWllBMU9tc0J2R295MWU4SWg5cjhSeE1PS1BvaTducS1rMHBTd0JydkNhLW5FcWdmcGRlV1VXVWo3YUF1VE8zZWlfSVNJODJfSlN2RWNRSWRkcU1Cd2FtSU42QTkyX21MYzRjbjJSSGYtenRSRWhW?oc=5",
+"summary": "The ASOS breach: why the fraud risk doesn’t end when a cyberattack is contained Cybersecurity Insiders",
+"india": null
+},
+{
+"title": "Boost Juice rewards program hacked, 15,000 members affected",
+"source": "Ticker News",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXFnRzhBY3k4Wm9nRVdZcDYzbWZqZnViSUNPU0ZOcEtTRGhiSEdENC0zUktjNzNZVEtMd2JUVFhmMTBYdVRzUk1WbHBKRk9oWDFBTmdlSkJhVzNpQTFkWm9EaXVNbHF0eWR6WE0zMHZ5alUtcmdQNkdwUVh3bWh4eWtKY3l1cmc?oc=5",
+"summary": "Boost Juice rewards program hacked, 15,000 members affected Ticker News",
+"india": null
+},
+{
+"title": "Bunnings hit by cyber attack, with 70,000 customer and supplier details accessed",
+"source": "SBS",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3NDcjV4a1NYeGFjRkdNbEZLQ0Ewd0RUc1pYdUdyZ0JOMFJ5UG9PNDhRNnUyWTVra3UxbmdMcmRYYnFlNWNoekstWU51MHJJX2Q5SVBkUXFtZU5YSHMwMEQxU29oSXE3dXZmaExwWVBuTFVoTXpkTzgwNW84SnlFamotMVk5YlFFaFRqY0xwN2FZTlZHTFg4RjlfWUp1SXQ0dlZEZ3dhcnF5TVZLUDBKVmJGV2ZOZU43SzJLb0N1MzFMVnM?oc=5",
+"summary": "Bunnings hit by cyber attack, with 70,000 customer and supplier details accessed SBS",
+"india": null
+},
+{
+"title": "Cyber attack rocks Labour",
+"source": "Sky News",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3WVZzZzFQNWFoT1lGaWZfRXlkaXYtcVpVNFZvUXFDY3l0TzZkYjdpTi1zVC1xUkhmUXd3VVpOU0JPbFNfOHc4OWNyNHlNeEh6U1pmQVFIV3BVTTdCeTRVVTJJNV80b0xBZGIyMjZR?oc=5",
+"summary": "Cyber attack rocks Labour Sky News",
+"india": null
+},
+{
+"title": "Bunnings data breach exposes customer and supplier details",
+"source": "Ticker News",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkVwYmE0WmFyclVqNGZzd083NllmUEhTZHJnaXVoR1l0ZmJjaFl1bkJwaG44bm9NOHZvX3pXY3lPQ0NySWV4Uy1ibndzQ2RyWTVDeXhVOXVLMVpteUw4UzIyMjMxWTBkZXlUUGxKMDcwNXpMeWhpLW04bnBJN1ZKTDFRc1hKT05C?oc=5",
+"summary": "Bunnings data breach exposes customer and supplier details Ticker News",
+"india": null
+},
+{
+"title": "Bunnings customers told to 'remain alert' as company reveals latest cyber attack",
+"source": "Yahoo Finance Australia",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd0dFMGxRaTZCSjdzNmFrWTV0cldSSDJCZWNCOWtYbDNqVlFQQ0x1OE11bnYxZDBQd3RKS20tbUtwNDJCWEJzdG1wRkxhdGJ2ZGZRX1YxU3hFV01tQmNtV1hCb0lXSVhmNjltblpBQXJ3T3JubGViSFNhWXZHcnhVdGJ2eVFEd3RUYzltNUptckVCZlMyVDNjX0cyUGVCc0daVnpEcUJhd3J6VUpOcVJrZk8wVGY0bDVpTWhPT2F0SzByTEtrNUR2ZVFyckc?oc=5",
+"summary": "Bunnings customers told to 'remain alert' as company reveals latest cyber attack Yahoo Finance Australia",
+"india": null
+},
+{
+"title": "Nestle probes cyberattack after hackers claim data theft",
+"source": "Breakingthenews.net",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTkxTGFDQjlwZnNkckh6eVF3OUR2bkpPU0xJc2xfZ2VxQTVQbENYLUxnbHp1eC05WXR0bXJha2tOOE9IdVlLeFJkNk5VUDVrSVVZeHZaa2FxLWxuMkduWkJtOUFzeWg4Mk1XWW9wRU5FcmdHcVhZdFRzSHNSQzByRFEwQnU0clhBZ0w5QkFUVkZVSGwydXBSZ3RtcER6VXp3TFRZ?oc=5",
+"summary": "Nestle probes cyberattack after hackers claim data theft Breakingthenews.net",
+"india": null
+},
+{
+"title": "SBI website hacked? Bank denies, but proof is all over internet that Pak hackers got into SBI servers",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ1Q0RkpmUEhpb0NvTnpWcXRvZk1EZDk3MC1pa0JNQWYxcy1xNklobGNoTWs4bEFGRzNacXVaLU5QeXZDcjhzcWtLQnhNVDhORUdqTmZBWXZVWlRPQzREdFlFTGkwbGlzVm96RlA5aWRZM1FkSjR1RUN3cHBFNlNQMjR3TnFfZGE4N25hbDFfWE1kTkN0el9fOUJubkE5T3BrZ0YxSW8tMkxrZnV6d3Z6WnREYkh5TmZybGZmbTB1REhBdjNSRG5Dcjk3Q2lUMkZFaDF6MDZ6VndwSEZiMGd1MGV5ZGJnUVdTcDRnRDQtSU1nZHJMbmVva0Z3QnVSd0HSAf8BQVVfeXFMTmdUNEZKZlBIaW9Db056VnF0b2ZNRGQ5NzAtaWtCTUFmMXMtcTZJaGxjaE1rOGxBRkczWnF1Wi1OUHl2Q3I4c3FrS0J4TVQ4TkVHak5mQVl2VVpUT0M0RHRZRUxpMGxpc1ZvekZQOWlkWTNRZEo0dUVDd3BwRTZTUDI0d05xX2RhODduYWwxX1hNZE5DdHpfXzlCbm5BOU9wa2dGMUlvLTJMa2Z1end2elp0RGJIeU5mcmxmZm0wdURIQXYzUkRuQ3I5N0NpVDJGRWgxejA2elZ3cEhGYjBndTBleWRiZ1FXU3A0Z0Q0LUlNZ2RyTG5lb2tGd0J1UndB?oc=5",
+"summary": "SBI website hacked? Bank denies, but proof is all over internet that Pak hackers got into SBI servers India Today",
+"india": true
+},
+{
+"title": "Woolworths cyber breach: class action assessment begins as Australia counts cost",
+"source": "India News Network",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSzRDTXVfaF80bFVuS05WQU1sSHdXSVFxeFFJOUhjNFhMSDYyQkpaOVNHRVRnay1RTFUyUW1rbzIxWXh1N3p5bGVjT21oWm1nV1ZtcVE3cXBlZDJGRk1yTmFQVGxaOTJVY1E5d0R1WGludDVYX2RBbTBoVEFseGxQQ1hBWDdoT1pCQUh4VGlaMXJCcUxORUlVOTBoSGNZNlM4c0ZDblo1bUduR2d6QXdDRkxEZWc3eGxyTmxLN3ZB?oc=5",
+"summary": "Woolworths cyber breach: class action assessment begins as Australia counts cost India News Network",
+"india": true
+},
+{
+"title": "Indian Govt Warns Of Critical WordPress Flaw, Urges Users To Update Immediately",
+"source": "Free Press Journal",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXNPd045bE5vQ3JHeEJhblhoS2dhRHRaLWpJcEhpdUlUdEZuN2YyZjBkS2hZZ1F5elNxYkp0Nk5MM1lLemRqVTRkczJhY0Fyd2p0cmd2M2UyekFleU56NWZRVWtiaFZLNHZVUzhmVl9LUFhqa0ZWRUNCQXJuOEd2U1RESGRiQzRzMHh4c3NwMFE3WE1yWHpHdTcyT1ZvY3Ytbm9HZm5KZUVxX3ZGQnlxeVUzQnl6QdIBuwFBVV95cUxQd09JZlJBOFZFeXludkE3d3diSWhMUERPNmhPRVlyWDFPWGZXMU56UTFCVkswanVWa1UtV1FGVllLcnF5dGlQSFd3VjZHRFRWTnJfLTVMR0RFblBfV1haT1B1NVVSbWZoV2IyS1IxbTJjdUdmSzJqdzdBeE9oN3NtNUM1Y3R2N1BBVlBWaUlXNThsQ205SmRWc19RejFHYi1KbjNLYzFBYVFyZnRWdkowLUc0REpZUU9tcS00?oc=5",
+"summary": "Indian Govt Warns Of Critical WordPress Flaw, Urges Users To Update Immediately Free Press Journal",
+"india": true
 }
 ],
 "OT": [
@@ -141,6 +281,13 @@
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnV2Q3BxM3FNY1ZodFRSbWItbU1xMWlZZWtyNGlTdWdlTXhCQmpZZjVjcWFqTnNfU284aTVMS1F0Y05VUXB3VGx1b2hvNmsycGpjRFJmZG5DZllhWmtIWjdHTG9JSzJ0LXpJdGJsTnljekpGSHFyb0dGbnpTZWc3WThIOGozQXJ3aUpsY3hhZksxUTlOWmZuMHdwcl8yTkJsSHc4eA?oc=5",
 "summary": "NAB online services restored after cyber attack Port Stephens Examiner",
 "india": true
+},
+{
+"title": "Automated Malware Behind Attacks on More Than 100 US Water Utilities, Dragos Reports - CSR NEWS",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2eTVjSWtHTkppMW56b3N3RFhxeGh6MG1Ra2tvOU0zelBWd1ZJZjVRN2FEeURxdC1EbEFV?oc=5",
+"summary": "Automated Malware Behind Attacks on More Than 100 US Water Utilities, Dragos Reports - CSR NEWS Howl.Link",
+"india": null
 }
 ],
 "last_digest": "2026-12-10"

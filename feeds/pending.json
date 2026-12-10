@@ -1014,6 +1014,139 @@
 "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQckxza2tpV3RlWVJhc1lyWEFpdXprM0h1SFFYN2V1aE1tMzdXYVdDM19WVkJBTW5Ja1FZLVdJdDV4RWdaQWpuWi16RTlkS1dacHlMTFhWdXE1NWJlaTVWWWZqYTYwMDFpWmlaQnlSYzhzS0hyVVNncThWX0lmT0NUTm84U3JmeTlOYUlhV0RPN1pmeUdZMVFCMkppd3BCWEZTY2doU0s2QlotLWN5cWI4RDNCOFNKZXFHbjBucHRQZnJMeFdWcVEyUHdlTEtjXzFZSUFtYlJudmFTV2N2UlBEMkpGbER6RUp1TzVtRkZ3TDXSAfYBQVVfeXFMUG1Pb1lwOXlVM0t3YnZnVFpKaG9PdkpJa0k2RU5Rd0JfSThXeTRyUEhIcUpIOERYWVpxNmVzQXFuU2lSTTZoYzd2aFl3Z3hXb0xua2UtTlUwbXN5Qnd5MmJIRzJMTGtjaU5COTFuMEo5dm04V3FqemJGQ1hEMzhoNEdHX2lsOVM3c0hHT3NPcU9TT3p2TU9Fc1VJcjhTS3htc1Z1WjJxS0t0alk4X2hQem1iSk5INkwwZkszZVFmMGJLakcwZjRFY3lDd3pRa2NMUlNtMlN4ZGFIZTFfdEdiaGdaQzlvb3JwNjVtSFRmZ3VaQ3hFTjFB?oc=5",
 "summary": "US Cyber Command, US military's unit for cyberspace ops, hacked by ‘foreign adversary’: Report | Hindustan Times Hindustan Times",
 "india": true
+},
+{
+"title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+"summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+"india": null
+},
+{
+"title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+"summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+"india": null
+},
+{
+"title": "Fortinet Fixes Critical FortiManager Flaw Exploited in the Wild",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html",
+"summary": "Fortinet patches an actively exploited critical flaw in FortiManager and FortiAnalyzer, urging users to update and check for compromise. Fortinet released security updates to address a critical vulnerability, tracked as CVE-2026-147577 (CVSS score 9.6), in FortiManager and FortiAnalyzer that attackers are already exploiting in the wild. The flaw allows unauthenticated attackers to execute unauthor",
+"india": null
+},
+{
+"title": "US Cyber Command Hacked, Air Force Discovers Chinese Code in Platform",
+"source": "Newsweek",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTVaVjNNZkF5bTJpQ0lSc21WSzFEaFRnMHR3ZDQtZndPeFZYVmlPRmQ5YWxfbE8wX0g0ZmFuQW8zbWpJa1hyOU5pZXh4WXpSWjlXZHBtRTl2R0oxZTBCcUh3d0xLUGREQkRRY2Rha3FuclhsV1ctVmtKTWRQbGtmYjFIa3VYcnJNS1ViaHFLV19QeG0tQ0ZjUQ?oc=5",
+"summary": "US Cyber Command Hacked, Air Force Discovers Chinese Code in Platform Newsweek",
+"india": null
+},
+{
+"title": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVpLaW9pc2ZhbHFPc05ka3N1NUt2VDVmbmRFTFk1R29Ia0F0ZnlJQmxwUEN0bzg1OElhbFJncmZUTkVsSFRvTE5vdEVLVm12S25VUkxjVFdYNURmSWotZHRoVG03cUJkbXRZTGUzbHVhMS15UFhibmRMdlEzTmdxZ3RTRUYzc2NfTmJFMThlQ2w0Xy1oLWFaTlpKcFpPa1NXVVF2Sms0TTRYZmp4bW9wWlZRcGwzdHNzWk5YYTk3RG80MmJoRWNhSzFSY2xXZVE?oc=5",
+"summary": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say Reuters",
+"india": null
+},
+{
+"title": "Cyberattack against Nestlé confirmed as hackers demand US$80M in crypto",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBCNEIycXV4MGRZLWpCUnc2T0IzSVppMC1HQ1B4ZjN3V0UtUUxpS3FYbi1wcWNWUmNnNjFv?oc=5",
+"summary": "Cyberattack against Nestlé confirmed as hackers demand US$80M in crypto Howl.Link",
+"india": null
+},
+{
+"title": "Nestlé Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3VVhhZWR1Z0x1RF85TVJuUU8xMnZ4WXJGVWJvNk53VzZQTjloMXR5WUtIdm5PYW5aZFBHS2Flc2ZoRzUzMkQtd2hvclVwSWlvTmxkdWx1azN4TWZkb2tkbkRfZmx6S3NGRVN2bldCZU55UQ?oc=5",
+"summary": "Nestlé Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Hygiena Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YWi1yem1HTVNJLWxOMDBma1hPOFhZWUIyQUhsZGd2SlR2S2ZnUGJnQVhMWlU3aFhfT0ZQVGZvVmRRRG5fay1LVThTbkxWM3h2QzVVdVhHYWlLSFRxNE1KZHl3VXItd3R2clpfd2RpamZFMmNW?oc=5",
+"summary": "Hygiena Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Aesthetic Specialty Centre Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzhrZHk3VHFIMl9QYTNiYzdFR1dZeFB0SGJ5b1Q4cEJMVUVaVTU0VlZZVkFJaUdzcTIxdFlkc0hDanpib0NJZEhKRUttcDYzR3dQSmRHckxVbF9Tek9WaUlfeExYZ2VuRm5Bc3NKcjVhbDRkQ2pYX3J1UEQ0UXdua0lCX2NWLVB1enNVbHBB?oc=5",
+"summary": "Aesthetic Specialty Centre Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Bright Pediatric Dentistry Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmtDTU5EQ09vRU1ueTNwLXpOano0TGxCV1FnRjRraVBNS2ZMWEhOajlrOU9ub3FDNWY5d19rZ2hNX3NDU3huYUtncFFiOHJjOXFBVzlKVEdFY0RTc1VLeHBLa05aeG50emwtLWkwNTN5cDJfanVWeDg1a0N6bVNPd3BQdEp3QlczVUhhNXVB?oc=5",
+"summary": "Bright Pediatric Dentistry Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Nestlé Data Breach Potentially Exposed Company Data: Investigation Underway",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LUTdsX09JWER2VndRZUtOMmpjeEdWdGFRMmhIRVhwbFZJdE9OOWRWNC16djEtOE9IRHRMTzBzcFVKRG1DdEdJc1NwQmM0eDQ5MjczQ1lyU01CanI2ckttbC13?oc=5",
+"summary": "Nestlé Data Breach Potentially Exposed Company Data: Investigation Underway Claim Depot",
+"india": null
+},
+{
+"title": "JanaWare Ransomware: SoupDealer Backdoor and Analysis",
+"source": "SOC Prime",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGtqTU5mMkZCQ2tWU0pVYVdZTVpNYi1Gc1ZCbTZfVTlkanQ2eXNUV1Z4TzRmUTFrVzVXRzlOS1ZfVjgwelU5UkJNdl9PczNXQXhGbTU0UV8taU5FNHpoaHZubWlpdmZwb3pSUmxGTnhwbXR0cVI1UVE0TFBpcVBiSXVGNEo2OHlxbHlzWnd2WQ?oc=5",
+"summary": "JanaWare Ransomware: SoupDealer Backdoor and Analysis SOC Prime",
+"india": null
+},
+{
+"title": "Bloomberg: It’s never mattered more that gold can’t be hacked",
+"source": "The Loadstar",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNExsTUNZMS1pTzJJek0xWjdwc09Bb3NqbllwV0pjV0RRc1Zxc1JOb3NnM0lTNkV5YWFHamtiTkJwUmc2MWtud2trNGtLMVpSZzgtZWZLNEUyY3htSndoeEd6N3l6YVdNNEtiN1E1bDNIUU9XUFVTckhmU3JkakRVVUdCQzlEMlc0b3dR?oc=5",
+"summary": "Bloomberg: It’s never mattered more that gold can’t be hacked The Loadstar",
+"india": null
+},
+{
+"title": "Pete Hegseth’s Defense Department Hacked by Foreign Adversaries",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNczhVRngxY0pPSlBlN1pjVFdpWjU2bEk0ajhqY2JJd1lFSERqcERqcm9vREFyWUt1S0c3YlNBb1NBWkNSV3owSk10ajlpNi11a1YySkFOT3FEbU9NdmpwUUJydUNLWnp0ZTg2ekN3QThyYUdqYkdlNXduekthbUc4dkVYV3BkYWdiYzBWeWt4bDJYT1Q0X2t1TC0yUkJkQmM?oc=5",
+"summary": "Pete Hegseth’s Defense Department Hacked by Foreign Adversaries Yahoo",
+"india": null
+},
+{
+"title": "UFCW & Employers Benefit Trust Data Breach: 120K Impacted",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQei1iaTBMRnpoT0FvY1hHRzlvejZ0NkkwUVhPSFVVRUZZQi1FM1piV0V2blZtc09VanNUdF93X0J3Tmt0bWE1cHhZREszTWJyaE5sWmpuQjJUTDJOcFd1VVM4RjJNaTZYc09EQjBpVW1idmhLWDJmc0dScS15S1pvZkFtYU9SMWs?oc=5",
+"summary": "UFCW & Employers Benefit Trust Data Breach: 120K Impacted Claim Depot",
+"india": null
+},
+{
+"title": "Symantec Says Emperador Ransomware Used Credentials to Target Two Affiliated Firms · cyber.hendryadrian.com",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9VbzdDeHpTSmtJZGZ2cXJvbElxaTBrSkhGY2ppaTBFc2FFbmZoejlYMDJnY3JESHdYS2ZJ?oc=5",
+"summary": "Symantec Says Emperador Ransomware Used Credentials to Target Two Affiliated Firms · cyber.hendryadrian.com Howl.Link",
+"india": null
+},
+{
+"title": "CYFIRMA Reports Record 1,439 Ransomware Claims in November 2026 · cyber.hendryadrian.com",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9KYXhsZ1NoRzJfdV9IbDFZTUVVN0lSdzE1cXg5Ml9tejNsN3QyamdfaUdKYnhGamtwYnFZ?oc=5",
+"summary": "CYFIRMA Reports Record 1,439 Ransomware Claims in November 2026 · cyber.hendryadrian.com Howl.Link",
+"india": null
+},
+{
+"title": "Labour Party investigates suspected cyber attack",
+"source": "National Security News",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa3hLVE9OUklUR3JsVUJSd1ZRTG83T3hleE1MajRETC1qbFpVc1BTenBLOS1mLTUwdDdqdkNEN2gwYzFNQ0hWSVRWX2V3TjREREt3RlhlQUFBXzVCM3JSbkZGazJheDF0OHVLdDJLc2xwWU9vT2pVZGN0U2lmWGpzcW1YLVdwQkM3UU5EWHMzQnRnTVls?oc=5",
+"summary": "Labour Party investigates suspected cyber attack National Security News",
+"india": null
+},
+{
+"title": "Actively exploited: Microsoft Windows (CVE-2026-105519) - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+"summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+"india": null
 }
 ],
 "OT": [
@@ -1204,6 +1337,13 @@
 "source": "The Australian",
 "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa2hFMk8tem9wS0tnTzNoWEFDYUpRaTFuLVJwTlJsTXpZVG5fQk9QSkpCSzZYcm8wZHRydTRya3ZySWZUcUFYdnVxMzlTQ3hwMnpXVVpWc1c0dXMtQld4S1RGR0xScTZuVkpISV82YkxTREFkeGVLVlVzc3dFaTlpU3NmQUJDUzJJWHE5WGRxejZYNXNzSXRRNkx2X0p6OUxQTVVTdzJkelVpNjVyOXozdWkwbzc0MzYxVlJKYkZwamszQ1pEV25seFVlMFB1T1k1bTlOUWtPbjJ6eXNUdktBUVNJaXMzQ0lVTms0d2g3U3JXTmsyRXBSMEN3?oc=5",
 "summary": "Spy agency warns AI hackers can steal data in minutes, as enemy nations target Australians The Australian",
+"india": null
+},
+{
+"title": "What Turntag Malware Exposes About Internet-facing Rockwell Plcs",
+"source": "ИФЗ РАН",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDJudm82YkdHRzcyNi0xTWFVRmZ4Sk5HVHVoUno0cmRMVGNWS3VsTEs0X0hHazh0ZlhSdUNaOEVtQnBGYlRHNkxhNDg2STk0T3BBcU93TmdHY2Y0ME5mWFNXRDZkWmZJZWY0Qjl2bFZ6TDlOc2J4czdpNjNuN29FbEZod2M?oc=5",
+"summary": "What Turntag Malware Exposes About Internet-facing Rockwell Plcs ИФЗ РАН",
 "india": null
 }
 ],

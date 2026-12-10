@@ -755,6 +755,146 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
 "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
 "india": null
+},
+{
+"title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+"summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+"india": null
+},
+{
+"title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+"summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applicat",
+"india": null
+},
+{
+"title": "Emperador Ransomware Attack Spills From One Company to Another",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+"summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+"india": null
+},
+{
+"title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+"source": "The Record",
+"link": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+"summary": "In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year.",
+"india": null
+},
+{
+"title": "Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/",
+"summary": "PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails",
+"india": null
+},
+{
+"title": "Vail Resorts Data Breach Lawsuit: 2 Suits Filed",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa21VbUV6TXpfNFd6OEtUajJPLS01OXNRb3RIY0NjMzRYTzd6emlmcTBLVUphUkFCeG1KWkdmWEVsQkYtcGluaWpYcEk1RW50b1FIQ2VRenhSQVFvWmxqTWE2U285WU52RllFeERvSGJkVnNGaWphanRBQkpRSDJ6UEx3ejBSZjBBQ2pBQVdXbXJtTVFqamNFNQ?oc=5",
+"summary": "Vail Resorts Data Breach Lawsuit: 2 Suits Filed shattered.io",
+"india": null
+},
+{
+"title": "French tax office ordered to address cybersecurity failings after data breach",
+"source": "RFI",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbG5XS3VzdDg4V25jTUFJb2JpMjhLdDNvdVJMdEJzV1p6aHZtenVtX1o1ZHhkN1dsZkVHQ3IzZUcxYS1ha2xTZVYyTTZKZ0tHUUt5QU1WN2xLQ1IwOHVmMVBCWjJKX3RDWlh1MXpDVnhFZENoWVVicVJ0NXUyRGR1VEJLY0dMY2tQNWM3UU9zLUpfVEoweWRkSTJRdjhBeEF2RFM5cjk5SVR2RTVWOWR6VzdhVU8tZw?oc=5",
+"summary": "French tax office ordered to address cybersecurity failings after data breach RFI",
+"india": null
+},
+{
+"title": "Nestlé Confirms Data Breach Claimed by Two Hacking Groups",
+"source": "SQ Magazine",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PVlE2VU1rLWtocUozV1R0MnJ2dFdIVXZLdGU5NEJjUWZ5dXhXTW9tempkQW5LUlRBVHQzNU84U0F1OGlEQWFtZ3pQR2ZoOUpIeHEtaS1SQlFOWUxyWlN5b0NEUQ?oc=5",
+"summary": "Nestlé Confirms Data Breach Claimed by Two Hacking Groups SQ Magazine",
+"india": null
+},
+{
+"title": "Storer Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FSUZUbVVRSjdsVW5xSjBSV2IwaVQ5ZTRqbUFwb0NTTVVoQUxBcHluOE5PNE9paTJabkNTZWh0Zk0xWW5wbjJORnQ5aGttRWc3QVNYRGtyRnhtNFI4dWtZT3J0X3ZPLVU5Y1BJRFJmQ0E5cWM?oc=5",
+"summary": "Storer Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "The Attack Is Faster. The Recovery Decision Is Harder",
+"source": "TechSpective",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeE11Z3NOQzc5a3o3TWhlUkJDSWNYbTRVRmpPaFNhWDZGdXRnMXh3dzR1bGxaT2E4ZnlCcjVkV1RkMFVqeGxDcnluUkRSSGhZS1NSbk9EWWkwdGdyQnE0eWZBcEtPWDZNaVNtaENnMlJGejVEZXBGaExMcXpDTmFBblZGaGpFeVI4S1oyTXkxYUtrNGM?oc=5",
+"summary": "The Attack Is Faster. The Recovery Decision Is Harder TechSpective",
+"india": null
+},
+{
+"title": "Storer Transportation Services Data Breach: SSNs Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pRkc5SklRSkhaZ09LdjhEZm1FVl9FalJnbkRzS2VCZEMxcEVxZkhsQlAtVVNxbjhNYm1rMEg3RTJOT0dJQVY0dkVNSW5ITHpYMkF1OXFRXzlvQ1NLdjY1Tjl1SQ?oc=5",
+"summary": "Storer Transportation Services Data Breach: SSNs Exposed Claim Depot",
+"india": null
+},
+{
+"title": "UFCW & Employers Benefit Trust (UEBT) Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzJSQk5UV1JPYmQyOW1kd3ZOQnhVdWc0cXpzdWhFaVd5NXdHakppMENMdjA3TTZWdXhBRFdmVzVhNjJqam1Kb3VVX1o1R1h4TE15clJ1dGdKal96QWJSaHFGMjU0ZTlueFBUQUhHX1J3VTBKWmVLaEllZUQ3dkFnSVZWN3V0d2h2NzRRYzRsUzJsOU05U3dZ?oc=5",
+"summary": "UFCW & Employers Benefit Trust (UEBT) Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Idaho Tax & Bookkeeping Services Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjZFci04eVdEelYwNFkxUWMzaDBJNjc1QVFTa3JfMXBkdGNaSV82dlh0dWFHeGtNQ0FaMjc4bGZBeVBCVGg1UTZXaElGME0xc01xQVNpRTRmdkRJMEZXbmpBSEZHS0lxcmJtVW1LRUx6d0JnMjBEZ0JGQ1VDY08xRW54V3BERDZveWcwYTlwOXAxV00?oc=5",
+"summary": "Idaho Tax & Bookkeeping Services Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "DoorDash data breach raises privacy concerns after reported exposure of millions of email addresses",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnQzZ0xJUVBQcVRWdHVKaWxCWUhCVWRHaEdWU2lYRDRoMEJVWEJlXzBXWXFubWNIaEtLN2xYc3gwbnZZY0FEdEkyakFQWDdTWmVZYVFqamlsTGZ4WjdjaDA4YXlRRTdwZkFKNXBuZ3JiUy1oaXhaMHUxNlRiMFpGTVlpalhFME91WVlaR190akh6NGFXYnB3?oc=5",
+"summary": "DoorDash data breach raises privacy concerns after reported exposure of millions of email addresses Yahoo",
+"india": null
+},
+{
+"title": "Nestlé confirms cyberattack after hackers demand US$80M in crypto",
+"source": "CTV News",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVZzQ0JDR1BtQXdFdlpGQXJjOFUwb0QzdEZKQ1RHZFlReFlneEF2NjlWUFdMdUwwcTJLLWlfNlcwNWZQNXJOYWVJYlNkbTJudXJRSjVZcldfQXphTlpUVUVwN3VvWklGY0s1X09uN1VFTV9nREFwZWdYRkpoaUwyQ1dHVzhpdUlTakdwSlQzRFMtU254TUFRLTFpUQ?oc=5",
+"summary": "Nestlé confirms cyberattack after hackers demand US$80M in crypto CTV News",
+"india": null
+},
+{
+"title": "Foreign adversary hacked two US Cyber Command networks, NBC reports",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVkJyZEN1MU8zaVliUnM4b0N0dkVsTDJKT0Q4VnFjTFlaYVU3SVM4TnQ3MGlnb096S2tiNXZQVUw4MTNUMEFWQ1VGLXZNZUFCR2xVUmVsTExmdC1qaFQweXBmVkxUYVRYQm00S3dXWllkMTJob3dwOGpaOGZ3LTVQRGFqaC1xMkFuOTBiTzZ3?oc=5",
+"summary": "Foreign adversary hacked two US Cyber Command networks, NBC reports Yahoo",
+"india": null
+},
+{
+"title": "Idaho Tax & Bookkeeping Services Data Breach Affects 3,036 Individuals",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWkUyWVhFemJ0OUNtOUdJZ3hjU2Z1ZHhTYkNNbFlkeE1zVXlVUU1KRVBVdmk3TjVUZ2puV1RpUVE3WWVXQjZZenFhTDVXTDRNdDlkcXZhQi1WMFJ3Z0VNczRCUTk1b0czTkQ5YVZha0VaemFYUm5BOC1SRWI2bnhlNGo1MA?oc=5",
+"summary": "Idaho Tax & Bookkeeping Services Data Breach Affects 3,036 Individuals Claim Depot",
+"india": null
+},
+{
+"title": "Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02dkFNd3BXREtHWENDS2VhN09xSldPU0k4VW5TbUdZbkd5TkZDMVRYSkJIb1lEMTA1bzhmRjRYOFBLNXd6SzM2X2FuSjV0dG1UUXRoOWwyQ1lSbE9pSnfSAWNBVV95cUxNMUNiY21tTnU5OGo0dDZKb0lpQnZ0TzIzbFYtTmo0SmlPcGt2aGFaV2swLWNWeWFjNGN4ZEFHRk1Zbnh2UlI5ZG4wS0w3TnNRVTdBWEwzd203N19Hc2lMZUFZdTg?oc=5",
+"summary": "Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records CyberSecurityNews",
+"india": null
+},
+{
+"title": "Cisco patches new zero-day in Secure Email Gateway, urges users to apply the fix",
+"source": "TechRadar",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjBWMF9QM2FhRTdnemZGU0ZfcHEtNTV5TkFMR014ZWtISENHQVpVbHhHbzRGV2dFTlFEdjgxc2dIV1Q2bkxBakU5UlNBTUpqUHN4YWxRVG5xcnJhZlNMeGJaOGZHSHM4by1FOUZSVW5oY3BXVXFYamM1Q2ZsUjNtbnlTbEQ2TU9TcTVMRUZtckZ2MWV2dmZVRWZuNDlWbjZ0bUxxWHdfVFp2M3ZmSGdWWkgwTWxMNGRLM0E?oc=5",
+"summary": "Cisco patches new zero-day in Secure Email Gateway, urges users to apply the fix TechRadar",
+"india": null
+},
+{
+"title": "Nestlé hacked: Company confirms ransomware attack, here is how much hackers are demanding",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYTA4Q1lUYWhfUnluMHpEcm95U2xQYXlpaUZoMGExSTdHU0hWeU10RFBCOVdVeEU2S2tEWFF6NFFDRm5IZ0xGUGpvcV9GbTdEN09lQVktWGpYMFhuUTJEY0lsVk9pY3dFMTBXQTEtaFhtUEJNR2phUG5NaGhwRzVINjd1eXR4OVlhQXI5bm5kRkd2eHI5RG52U0xsSm9rY0JMejE2Y2Q3UENhMWxPZUFwV1M3Ql9HaHdwVGNKbzJINHJ6T1Q2OUhYalE0cGczbFNEa3ZkWGVZVGlfdGdGQzkwSHZnLXV5Z0p2TzNZeHdXbWRlakRoclJ4SldnTW51Z9IBgwJBVV95cUxPUjBpYlJMZmw0aHRaN2JUMThHMkdJeng0SUpXZ181MDBKS2ZLbzRFelJrRVlsRFJPM2VZNDBiSkxfTHRZRDVNaXdVVllpMU5zYmhocTViLWV5XzFSV1dmeEJMSjVYNjd4SUZaTkIzeG5zek54ZU5hc2FZbmY0ZGpmeE9BTEpKTV9ndHRGWjZ4WG9qQmpPdXBpdVBwa2htbGR0UkdSYVdVMUhYdUlEZ0tGZkZQRm42R0N2aERtTnlDLVJvN1dEZWE5LVNWRHh1YUhqU2t5Ni1QVUdxYktkci1aaUVESi1qbmIxSF9aRVV1RXVTT3duTkhjRWtTMTdMbnBpVEVv?oc=5",
+"summary": "Nestlé hacked: Company confirms ransomware attack, here is how much hackers are demanding The Times of India",
+"india": null
 }
 ],
 "OT": [
@@ -918,6 +1058,27 @@
 "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZlNRZ2xQZjRqd1RVdWg4b1lCTGJFRzNYSTg4QVhfNzVoNWNmazNicjY5RWhOYVRHNnVPMWxnRWRLUnp1M0ZiSUFoY08zb2MwMHR6MVpnV1FpMmtHcTEtY25LT2Rvb3kyM0hVd1pQMFZIWXRReTYxcFpZcEdqZkVnN29YdUZyRWJnVjBkN0hMSDdvbjFSalc0a0I0Rkl4dmlBQnZ4cXB6VkZBVURkS20tQnpOY1loNkhWRHJFRXVxMEN3aHNfbHlsdDNKTdIBzwFBVV95cUxNdjNwNXBiM191QzhsQ0Q0ZmJLUDZXVk81bFNmX2RCR0l6ZEVKT25CZFBZd1hFUTZ2bFREQ0ZEVnFaRVE3ajJVYWJ5QUltVWJBZ19vUS1fMjFUaC00RE5xU3EtYm1tQUthSE02T3lhaXhzdDdWVEg1QzRNOVc2TkkxNExvTzA3cGNXZ1NrTlBxalZKS2lkZ3hqb3VaN2pWLXlBenpqekxZSDdLUG9PUXJRbHpQUFNpOGQ4T295UUNIeG5pRXVCamRkczkzNmpaU1E?oc=5",
 "summary": "Passport data of 1.7 million passengers stolen in Singapores Changi Airport cyberattack The Tribune",
 "india": true
+},
+{
+"title": "Carney Calls For New Global Body To Coordinate Response To AI-Driven Cyber Attacks",
+"source": "TVC News",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemlvSEEyakROQzZTUm4xUVg2OXQ0QUY2dU1hNTdzUTRPY1J5dDVoTjd5ZVZISzlWUE1SMXpkWHlqYjF4UU9ZeDVpSUxGVXRyVWoxMU8tcHlLTEJ5UjhWbFotT0VQNkFmbWNKMmlmVHJfRk5QNzQ2ZWk5cmo5T3h3eHVyOVc3ZTRZM0puLUxCSWo4eVpCejJoZzR5MnVwYVNneUN1VXNUaXNUZw?oc=5",
+"summary": "Carney Calls For New Global Body To Coordinate Response To AI-Driven Cyber Attacks TVC News",
+"india": null
+},
+{
+"title": "Bangkok braces for rising cyber threats, data breach",
+"source": "KLSE Screener",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2U4dDQxY3hxMEI1SlJuTDE3ODluN3B2RWs4V0xlYmdZUHlCU1RnQldqN1BTVUZUWWxFaDQ2aVlRMDZubjIxd0htcU05UWRDMktrb3dUTm9pYkRZRUZZNWVodDA3MmF2eS1LcTc2a0dPRTBNTDk1aDlVWlAtRG44T3l6RENqX1hUc3ZsamViVE9vS04wcjRCdW1ySDAwWi1BelJv?oc=5",
+"summary": "Bangkok braces for rising cyber threats, data breach KLSE Screener",
+"india": null
+},
+{
+"title": "Britain 'could be paralysed in seven minutes' by cyber attack, warns MoD tech chief",
+"source": "Mirror",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNUpESnF3REpzcU9oZ1laUjJ2LTRaVmtUbGRlR3cwUkNKUllLck5iOVVMai02ajFJeHFtS3p4YWNCNGtibm9ETThwVjdlX2dmdEtCN2Y2dGpMcEU0M3ZRSUxZejhCZlNIYURMSm5fcHZIa2VycHE1NUpGSlBLRDdBZ1Q3S3FKSVdIdVdEb9IBkgFBVV95cUxOYU1EdFc0NEk5b2h6NmIxR0U3N0w5Mlh6ZFhBVXowVGlyQjFmTzVuT0Z1aWhVX3NGOGhJeFNHaVUwemFkQ2FsTENyQ2FNcVlTNjhEMnNoUmlpVU5ROVFaVVN6X0ZmTzdmc01MU3kzUjhTbXk3bkVtbXVIdWRhOTRjRDNxcE8ydGVlMkRXYWtRdjBoQQ?oc=5",
+"summary": "Britain 'could be paralysed in seven minutes' by cyber attack, warns MoD tech chief Mirror",
+"india": null
 }
 ],
 "last_digest": "2026-12-10"

@@ -125,6 +125,160 @@
 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0NLWGhJaTZBWGl2Q3hxNW4wZ0VlWl9TNTNBS3RnMkNlaGxmYVFTaDQ0SGxDTVZTNkZIejFVMUhSM2xSUWhWeDhsa1ZwQmk4R3FnVEtISTMwdlk1NFRCbDI3Yk96UGFYcmVoVmdfb0pGQnV3emZTYmFQNHVHSVhrVlNZOE8xdWZQOHN5U21JdldUbHYwNEp2aVY2cEZlUld6elp5TTdvRF9FSnlxMldRM1dRSFNjeEEtLV9F?oc=5",
 "summary": "Ivanti ITSM Under Attack a Day After Critical CVSS 10.0 Vulnerability Patch Convergence Now",
 "india": true
+},
+{
+"title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+"summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+"india": null
+},
+{
+"title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+"summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+"india": null
+},
+{
+"title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+"summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+"india": null
+},
+{
+"title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+"summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+"india": null
+},
+{
+"title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+"summary": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Vulnerability Findings Management and Remediation Tracking Tools: What Earns a Ticket, and What Closes One?",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205244/security/vulnerability-findings-management-and-remediation-tracking-tools-what-earns-a-ticket-and-what-closes-one.html",
+"summary": "Closing a ticket doesn’t prove a vulnerability is fixed. Only successful retesting confirms remediation and provides evidence that the fix works. Vulnerability findings management and remediation tracking tools are systems that collect findings from scanners and tests, turn them into owned tickets, and report how fast those tickets close. They give security leaders a way […]",
+"india": null
+},
+{
+"title": "U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205223/uncategorized/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+"summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-0342 Palo Alto PAN-OS Improper Verification of ",
+"india": null
+},
+{
+"title": "Nestlé Data Breach Confirmed: 2 Groups, $80M Claim",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFE3T3o0cDhQM3lPaFpLZllUTXl0cFdocWpTVFlQWlVoN1ltR1RiQlVhanRWZzl3eXBZdi04VUJZbzlDeHZTbHRiMzU2STVMa1lNLV9YVWd4aVdSMGVPMmFybDVLUXdnbDNKMGZDS012czNHeHp3eXk5aVNQb1NuaUgwTVhqWElTby1Mdy1YV1RkTTRCN2dxTk1WSXZma25ocDdPa1B1VQ?oc=5",
+"summary": "Nestlé Data Breach Confirmed: 2 Groups, $80M Claim shattered.io",
+"india": null
+},
+{
+"title": "Lessons Learned From a Gentlemen Ransomware Intrusion: Credential-Based Escalations",
+"source": "Cybersecurity Insiders",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdU4xQkJrQUNUOVczYlBhVU4yTWFBY0o2V2FWRFVCQTBqVWdjaURxRGRBLXZMYlFoMmtVbGxlSXlObmRMWHdqZEFOdmw0eEswVnpZd3ZjZHFOX3I5M1JLVjZpeWJLN2VuakpPcGhmdlZRLWVLdm5Nb3NwMUtiazdFMUJLWmUxRTZtS3lqMHByTTJJc3I4NzF3RW9remplMEk2T2tDNzFJTG94X2ROaVBHaFh1WXNzTUVPeDNidTYxdw?oc=5",
+"summary": "Lessons Learned From a Gentlemen Ransomware Intrusion: Credential-Based Escalations Cybersecurity Insiders",
+"india": null
+},
+{
+"title": "Nestlé Hit by Data Breach as Hackers Reportedly Demand $80 Million in Bitcoin, Monero",
+"source": "Benzinga",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTGlFTXpoRFhaWFNZRTRkTVBQNTdZSEI2NW1uNzJYc0hIR08wT1E0VDY1RlIyaWQ1VXVVOUdIdEFsNlNIc2ppMTc3SUxNY0VWUzVGVkRObDBTMFA3RHhmVU0xYld2SkxJak9BTjYwaGxadWhfQzZWSl80c1JyV2NrcUNoVmU5VUZHbC1YSXVrQlZwOVphUjgzRy13NmZkLVdyUnU3MlJqY2NXYjJfQmxId1BPNG43TTltd3RrQzFDZTYycWxPRHBDX1RDY1F5UEpmdXpDY3JhcGZUZlRrR2c?oc=5",
+"summary": "Nestlé Hit by Data Breach as Hackers Reportedly Demand $80 Million in Bitcoin, Monero Benzinga",
+"india": null
+},
+{
+"title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+"source": "BBC",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwQTFPSjlfXzBpWmFRYW42eS1uc1hrbUtMLVliSURHOW1ycEVGUVE2dXIxYmZqSFc3VHA2SHRkNlNfUkREVWVSbXIwVXlFaE8xUE8tNEdGbXRTUlU?oc=5",
+"summary": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach BBC",
+"india": null
+},
+{
+"title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+"source": "BBC",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HaEJqNW5tM0lGdUl6ZDZoQXpUbWdJd1FCZ3dOTHN4b3RzZFgyM01kUGpvdVpycXJ4V2FpRS1IQWU2YlVkYk1STmZJRzJQbEJFc0V0dVU2TXBtNXM?oc=5",
+"summary": "Anthony Albanese reassures Australians after high profile cyber attacks BBC",
+"india": null
+},
+{
+"title": "Sam Altman, Bill Gates among millions affected by immigration data breach",
+"source": "The Federal",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHMxMmJVRkJIczRtalRBVVNUb0NqM21vTnU0eFpQdHNPbnQwNFFWMU96V1Y5VG01dE1yelNpdlJDNURLR044YjhWenZaNGx5aTg3TnRwaVR6R2FmeWF1ekR4dWZXQVVFNFpCX1FmamlMRUFhQ3hsdDZ3X1lJODAteFExRmpaUllmSWNhOTdSYWxrcEZUandLSmNKOThISXVlTk9vUGJlVHJTY19QS3l0dE5COGRUM01Ta1ZxeDRoaGV2RWc?oc=5",
+"summary": "Sam Altman, Bill Gates among millions affected by immigration data breach The Federal",
+"india": null
+},
+{
+"title": "Whose phones were hacked by staff connected to News of the World?",
+"source": "Britannica",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkk2WG1qNENPdmt4WXRHTkJKa2NsSHZFaU16WHlBeG9od3NvRElRX2F6LXhKbEFWNlhfNm5IWGJKNmZ4bmJvQUo3Y3BTYkh4OUl4U0tGcWl4eG9ZSmo3dDZmWUJ3a1hHZ0phYl9QVUlKdVZtU0k1YTIxdkdMYWdESDN5ald3ajJrQ3lqck5vd2JZR1pFaWtKYkRsdnphRFNkTnVF?oc=5",
+"summary": "Whose phones were hacked by staff connected to News of the World? Britannica",
+"india": null
+},
+{
+"title": "Microsoft Issues Emergency IIS Fix for a Zero-Day",
+"source": "Technology Org",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQk0wNWxaaTFsaU1YVE14RjVsMTBEZlV1SVJGNUN6LXZhMjlkMFRsQmpnTGE2MUQySzBuN3hrUXhwQjczdFR3Z2t4aFBUWnVseXNUTVFmMXRpTEFuWlIwMFlwVUJqQ3NWQ1F3UVhBcUFYaHJDcHFFLVBWbVo1YTRCREc5MVNYWVJ4VGZnTzhuMWRaeWhUUXhieDA2Tm5xYzRpWlVTbFlXUQ?oc=5",
+"summary": "Microsoft Issues Emergency IIS Fix for a Zero-Day Technology Org",
+"india": null
+},
+{
+"title": "US Cyber Command ‘Hacked By Foreign Adversary’",
+"source": "Silicon UK",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12WmtxYmxRMVB6cTh6VVBRS0FnNDlYaHFHaHdQNHRVQXRmTlBweFBpZTBBa1pQY2txaTFyeVNmSktVbnZienEyMU9LOG1RQi1GNV9RYzBGd2Z0S3lpTjY1X0JBSQ?oc=5",
+"summary": "US Cyber Command ‘Hacked By Foreign Adversary’ Silicon UK",
+"india": null
+},
+{
+"title": "SOCRadar Links Exposed Ransomware Server to 238 Compromised FortiGate Firewalls · cyber.hendryadrian.com",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oSEYxNmxPWW9EMWJxNGtQRHE5RERvek5KVWktcWUzQXJWVmthWVhhTThqcG9BcFlHdXBV?oc=5",
+"summary": "SOCRadar Links Exposed Ransomware Server to 238 Compromised FortiGate Firewalls · cyber.hendryadrian.com Howl.Link",
+"india": null
+},
+{
+"title": "Passport details of PM Modi, Prince Harry, Macron exposed in data breach across six countries",
+"source": "Vartha Bharati",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQemxFVWhUWnh6eEh3YVlncmM0RENZMklTY0FTQ2ZrcUtPc0ZEWFYxT2NOOVZoUk9qVWhoeDFNVmpmUTg2V1U3SktwM3JfOTR2U0ExckQzd1VObUpVOVNXdHU2bU91QU5GS2lub3A4VWpBbUEzNml1R21SOVhab2MzUzM2TW5CV2t6dE5kVWVLaFhLbDFWR2JGZ1MwOGlSVlprQk1aWE05LXBkY2RPZWZhMzZIajVRV1VVbkpEU1B4UjUtUGJ6eDllSzRhOF9VdUluSUliY9IB2gFBVV95cUxOaHlNamZSRF9nZENRbGozakJSaERpaks1ZDRJcmYtTVdTc2pIV2c3bmtkd21aeG9CS0U2cW1PZkV1MmhGSGpkaEJsTmhEbXZLc0Q1emllUVcyVTRnbXVvUGxzOTdFcWVUaXJhQnBoZkJKWmxfRkZISFQ1SkJDSl93RWdiMV9VNzBXZlhkRVlmRFgzWFlKT1RkN1N0c00xNmp0Y1B4Q3BGWE1UcFM0cE54dkwyZ3hqWnY2amNEa0xHUXBneHZTODY0S3gwYWhzVVE5cHNMXzliVlgwdw?oc=5",
+"summary": "Passport details of PM Modi, Prince Harry, Macron exposed in data breach across six countries Vartha Bharati",
+"india": true
+},
+{
+"title": "Global Data Breach Exposes Passport Details of PM Modi, Macron and Prince Harry",
+"source": "News Arena India",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkY2UWhpUnBlelNxR3FoX3IwMWJhS0V3SEl2aHFFOF96NVlFbkZyc0ZxWGhXU083NURMcG5Id1ZEczZzNDQ5bTRlQXBQSU8zcXhzMTJKRGl6b0dCblVRS2tjaVRwZXBVZFpUNkxLSnNPZ0h1UTctZ0pwdWRqNEluazNtd3Q1eXJld0VOb2lyYkF0cWtzdW1oSHFhYlZEVG54YjdGTVlyeVRieHA5eVoyUFV2b2VwSDdSbjBBeWh1MzM1QkU?oc=5",
+"summary": "Global Data Breach Exposes Passport Details of PM Modi, Macron and Prince Harry News Arena India",
+"india": true
+},
+{
+"title": "Passport details of PM Modi, Emmanuel Macron, Prince Harry exposed in major data breach across six countries",
+"source": "News24Online",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaFdDMHlEQjFOdkVVLTZqb3NMWUdMVjhFOXRpZ2VQN2lURVBBS0k4ZTZ6UFpTaEd5Wkx5RWh0QXpYU3RKOTNYREc2Q0hyOG1IMGpWbXlPLXU3OG44TTNwdnVSQlpDZkJxRk9BYVRPWlR3dVRpNEhkU252cVljdGlqYkE0OUxvTm5vZkoyWmxnV0F4Y2dkT2x1SXc5bHZnQlNEX0VpbFFmQU1EMkZWSXVuM1h3cHVmUWJUTElJTTRTWGhWU0F5M09OLTB2dzZoR3VybmFlYkFKZUtES3BraUHSAeIBQVVfeXFMUEJfV1pZeXFrWUpaYmlUU1RPbS14U29kbUpZRHFyN2RMMndyWG5pVG8yRXpvdjFjNDJOeUpqZlN6S1FLSUNPMFllT3VSSTIwak9iTFNnRlQ1TmpjY2xhN09hcG1UMl9RaF9iTHJxNC1jRGdnR0tZRzk2Qkx3clVvdmsyN3dFZmZPdmM1RTJkQmxzLVNLdDgwcjgwMU5NMExieG9Fa3hBQ01uNWhLblRiQ2xVNHFwRlVqQkd2YVZ2Z0EycmJUTVc3SDZtOGpfQWxiLU5fejRFVXNXNU41V1VkVExZQQ?oc=5",
+"summary": "Passport details of PM Modi, Emmanuel Macron, Prince Harry exposed in major data breach across six countries News24Online",
+"india": true
+},
+{
+"title": "Chrome users alerted to new security vulnerabilities; CERT-In advises immediate update",
+"source": "Deccan Herald",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLWExT1JYVWtRWGpqaWxMTm1Sa2Z0U1M2RXh3VGF0bGJCekRfeXZIcFRsejZfVXBOY1A3Uy12TjhTQWNnNDlrU1d4M0hTQm1BODhxYXA1OHdmU1B5QmFZNU1mM25fTTBfSFczM3BTa2VQdzlvSTRIYTctdTlQQTlpV3JkSmxMYThRWmtfNk9nQ3FtMy1Ea09BcDhxdVFLTzdxeGxiZWl6UkFXdVhuRTV0VGRJUU0tMG5tQ3VVNXl6NVdubFdlUmRrNzRXQWVBZw?oc=5",
+"summary": "Chrome users alerted to new security vulnerabilities; CERT-In advises immediate update Deccan Herald",
+"india": true
+},
+{
+"title": "Microsoft Releases Urgent Security Update After Hackers Find A Way Into Windows Servers",
+"source": "Times Now",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTFM1ejY5bWpBRmZtOXpsZllSaTFHbVhnbWdXaHNrQ0JoQWxXaGk3RElTcGdiVktJNzNrVllLZS1QellZQkI5clpSMVNVVkVDcENWSTJ5MDE1Mk1jaEVna052U0JRV3NMMXAteFRPMVN0YjFESlVIaHB0Vm51am1nYi1DX2hfRm1oWFJheEZ1SWRTLWpzT1A4OGltRmpaS2x4aG0xOVI0UUxNMF81OW5vaEp4OVY0OElnTzBhcWoxQlZMRFhTTXlTRVZyVEpha3JTNkpSa0FnalN3czNjSEtxR2VwZGNHQ2N50gHuAUFVX3lxTE44eWY1S2pobWhSanZqdUY4eE44OUVIQkV4SUtLbllVLW91Y3l2Y01CR0JRSTlnbEVEZ1VfUEZRUHd2Uk9aT0xCYWp4Q2NyUGlSTnlZcVhnWXU1U0Z3eW82LU9BVzBKZFRPYWhkcTR0SU1aQXZBODktckxlV3FoS2dmT1piQ05rc1hiekQ0bk5EVU5pYk96Z0VpV3pDSXpyZGliQVhuRVh5eVMtTi1FOHhJdENVdzhqU01oNm52bldfaVFxZmhJRV9vZzAtVE5fWTlsVldhVjlrX0hCbmw4SzNXcjBLYlc4aUg3aHZkNHc?oc=5",
+"summary": "Microsoft Releases Urgent Security Update After Hackers Find A Way Into Windows Servers Times Now",
+"india": true
 }
 ],
 "OT": [
@@ -133,6 +287,48 @@
 "source": "City AM",
 "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GRFpoMjhhZDI1dkxJYWNMZWgtSUFKTUllX3Qxc3NQd1Q2NWdDNTZ5ME9LbGNRRU5xbUdGVWdhR0otZk4xQ1A1MzhGYXZXamRQdGRDUzlobk9GSHFOVVcwLUl3QWRCdEJOZldzQU4tMHRERXZQOHdXT3pMMA?oc=5",
 "summary": "Labour Party targeted in potential cyber attack City AM",
+"india": null
+},
+{
+"title": "Dragos links STRUVITE hackers to TURNTAG malware campaign manipulating exposed industrial controllers",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/industrial-cyber-attacks/dragos-links-struvite-hackers-to-turntag-malware-campaign-manipulating-exposed-industrial-controllers/",
+"summary": "Industrial cybersecurity firm Dragos this week detailed TURNTAG, the 10th known industrial control systems (ICS) malware, and STRUVITE,... The post Dragos links STRUVITE hackers to TURNTAG malware campaign manipulating exposed industrial controllers appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "CI-ISAC warns of escalating cyberattacks on Australian critical infrastructure as AI tools boost breaches, ransomware threats",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/critical-infrastructure/ci-isac-warns-of-escalating-cyberattacks-on-australian-critical-infrastructure-as-ai-tools-boost-breaches-ransomware-threats/",
+"summary": "CI-ISAC Australia raised its cyber threat level from Guarded to Elevated, citing a sharp increase in confirmed cyber... The post CI-ISAC warns of escalating cyberattacks on Australian critical infrastructure as AI tools boost breaches, ransomware threats appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "rasotec warns legacy OT systems, flat networks, Active Directory weaknesses raise manufacturing ransomware risks",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/news/rasotec-warns-legacy-ot-systems-flat-networks-active-directory-weaknesses-raise-manufacturing-ransomware-risks/",
+"summary": "rasotec, an Austin-based penetration testing firm, says its tests of manufacturing plants keep turning up the same weakness:... The post rasotec warns legacy OT systems, flat networks, Active Directory weaknesses raise manufacturing ransomware risks appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "Singapore’s Changi Airport confirms data breach affecting 1.7 million passengers",
+"source": "Intelligent CISO",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2hKd3p4VVkwbVFqOUJSMS1kaXlHX0xWNWpMRkNXN2diUVJhU2xyLWdHRjJ5VEN2eUZHQW5ZT3hLUXl0N3k0Vkhwb05XajFIb2V2V1ZlMlRqN3FzR2pHR25uTjJWbC1FeGphVkFLQWFFQ2RSRVBoMHNOZ3VJT1pVX0g0c0sxZVBfRHlCVkdnNk8wZkt3ZzBoZFRfTXh4azU3d0dqTE1yU2JPbGdEYU1HN1hsSDNMYjZEQmJYR0VYYWs?oc=5",
+"summary": "Singapore’s Changi Airport confirms data breach affecting 1.7 million passengers Intelligent CISO",
+"india": null
+},
+{
+"title": "Microsoft patches 1,329 vulnerabilities as AI drives sharp rise in reports",
+"source": "TechGig",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVld5TkY5SmRBcnk1NUhWZG5GN0NTc3pKdWIzZWVQWGZjM29GSElGTnZPWkwwXzVIVUUwRUlrVlRNdUNIdWktSFRnSDJaSzVXV2l1TXNGNi12X3Y4TkpXYUZYdW5oaC1JY3ZmMkk4WHh4N3N0TlFnQTFrUjRKUm1UUTQxcE45ZGNBZEJlMTFLUkt6Nm9GOTVvdWJOY2ptZFFycmNUbUVsTFdZSE03V1gzbi1rYWZpQmhTd0VkMWV3Y9IBxAFBVV95cUxPb0VZS2I5aURjU2trRWgtZXJPNnRSOFptRExxbXZueHg0bXp3NEFBLXRQUVBDczMzQVBfQVFfRUJlNG5xVkJ6WklfbWJWdGR1eF8temFwRU5xRGI2RHgwc2JfXzJIZV92R2xjdnI1LU93cXVHRnNVdnFaV3BicDc5NHVTd3doazJiNDFTMlV5UzlQS0F6UE5nWEtUaXd1aWQ0YmlDTWJ0RENWUm9tU0pkaU5DZmxWWG83SUZoZFdIazR6QnFI?oc=5",
+"summary": "Microsoft patches 1,329 vulnerabilities as AI drives sharp rise in reports TechGig",
+"india": null
+},
+{
+"title": "Hack a supermarket, hurt the farm",
+"source": "The Strategist | ASPI's analysis and commentary site",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ORTlLZHJuZEVJMFhsNXpfYkNnT21xNm05RC1xa2ZpQWRqLXdoTmd4ZWozNDZpSXF4N01DR3lTSHkwLTlCanVvU08wcl9wQmNwWUp5MlFYcTJUT2NQNVZGbzVOVXBaSmFJTGVhbDNEbHFBd3kwY1E?oc=5",
+"summary": "Hack a supermarket, hurt the farm The Strategist | ASPI's analysis and commentary site",
 "india": null
 }
 ],

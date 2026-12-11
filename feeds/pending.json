@@ -727,6 +727,132 @@
 "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQRjA0c3hVdDRjNVpqeEpPWlZleU9MVF9tY2k2c0ZjQVRVbWo3eERVZjlJaEhrTHlYU3pjSEkwcjBBZzVSLTA4ZTJkMHZpemZNdUV6d3o1N2hfMmliRkMxTUxkY05oYV9jenRzQlplZ2UxbkpGc0c5Q2RXS2k4Mkl5WlNWWHM2OWRMdzgxWHpJLXpwQzc4QWN3cE92c3d0Qi04bVFLYkZEbHFjOG94VVpScVlxcVZlS1hDMW9yWURLV2xTMGxVek5ueWJmdTBTdF9TLVYtX0x4QTMtMzl3X1JuTVYxYjZvVEdjMG16c0VfaUk1RXRPbFdZb1pFM0tUMjZPOVFVU0RmU0VvRTdxZ3ZrWmZ1MHlndWlGX29PQm9CcEZZWENjNE1CbTB1dWxrZm5peUwwaHFxTFlrLWV40gHCAkFVX3lxTE9OQUxVYUhDd2pyY1lIX3dHRUJxR2FCbFUzWTJRLXp0RDVsVWtkX3dxMzlDajlodnQwYjlUZlgwVGxYbUNzYkNLT2R6UjJyOHZGaHNGdUVabTk2WWx2a2FyWU1zRTVZZWVBN2J2a2Zra042d1JObjJrVElqY2tOcGZMaGdNZ0x6Vl9MN3BnVEpfU2xaZ0F0TjBTaU9wRnMxU2YtOXQ1RlJQTWNXSmNBbW1FN0xhZzg2SklrOHBGXzJjV0tqWnYxeG1leXNUVW9waVI0VVM3WmtpRUJ4M1U0YWdhV0phaXdtbXlIMXVBYnh1MV9rQW9nRUlRSDJfRU5jU25LRWRHUGRHaGxFNmM1T2lrSzNSclJqVDJ1YVQyTVh6WC1JR2ZTYktkZEpkd1gwU1pNejZkTHg2ZUM2Z1ZsdlVyZVE?oc=5",
 "summary": "3.75 lakh SBI customer records stolen in data breach, Maharashtra Cyber arrests Keralam student accused o The Times of India",
 "india": true
+},
+{
+"title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+"summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+"india": null
+},
+{
+"title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+"summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+"india": null
+},
+{
+"title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+"source": "The Record",
+"link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+"summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
+"india": null
+},
+{
+"title": "UI Community HomeCare Pays $4 Million to Settle Data Breach Lawsuit",
+"source": "The HIPAA Journal",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10TGg4YzkzRGlWNm5JV3kzbVJ3OVFVZFdTT0h4YndEQ1FYVlJqQjdXcmh2NER0S0JULWdEVl9OTGg4OTdOZFJ4bFFRX0tmdGIzNDRqQm5VV284UHhCVHVsczVXdFh2a0tfc1FpS3BIYVZhdnBlVm9sODFvLUVhNTA?oc=5",
+"summary": "UI Community HomeCare Pays $4 Million to Settle Data Breach Lawsuit The HIPAA Journal",
+"india": null
+},
+{
+"title": "Cybercriminal group attempted to launch ransomware attack on South Portland, city says",
+"source": "newscentermaine.com",
+"link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOaHhDVlR5czNNZG5iLXNWUUFnZVoxcUhRMWJMQl9KSGJpNUVNT1EwMWFSeU9ENWIzRUloT1lNRGVqdGFZa3lFV05qdzRfNUFTTzdrenFIeVZpakxhOEtDY19JWHpIb2pSeDZ0WEhJWXczOU5meDd4YVRTVDVMVDZzZWtTLXJ2eVhCWnRBNUdsVWdMajdaMldLQ3VlcTF6WWFQVkx0d1N0Zk5hMDhDU2pIQjh5TGFVVlBENE9NdFE5VWhoYmo4cXFfeHdDWHRzb2tmbVBnZWxJVWNFMGp0RlZLd01ZLXo1dnVwWm9jQUlRQkYtVXlERm0xcUZOSWpraVhCQTd3b3lrM2ZlcUg5V05zY2xnWVVWMV9BWTJHVGxB?oc=5",
+"summary": "Cybercriminal group attempted to launch ransomware attack on South Portland, city says newscentermaine.com",
+"india": null
+},
+{
+"title": "South Portland says cybercriminals attempted ransomware attack last month",
+"source": "Maine Public",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOanVFMTV6M0ozek5jZWlILWxVTjU5cVpKcnZ5S3Rfa3FuUW51X01UbjdZZWUwTVBVQ3EtampiU0ZxRGc1THUwdGFvSTVpT2hiSkZEWnBOUVBmcXdqOV9iTWhHN19oTDAwbDdjMGoxMjlNMUpzTHV5TDhuRHk4cjVTRWpkYkZwTEtXQ1ZZN0VzN3c4aC01T2VqclA1S1k4NGF4TnJFZDZFTi1KSGh0aVhhdmRLY2RUS04zZ0E?oc=5",
+"summary": "South Portland says cybercriminals attempted ransomware attack last month Maine Public",
+"india": null
+},
+{
+"title": "One of the World’s Busiest Airports Was Hit by a Data Breach Exposing 1.7 Million Travelers’ Passport Information",
+"source": "Travel + Leisure",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM191bjFfcXVJamJrZWh1UnhJczY0eU9Vcnd2SlltZlZrYnFHaTlYbEpsd0YyM3hvLXFRUEZoNFQxVDhDUEVVRE9mWlRHRHQyYjFJR0dvU2F6d18zbEZsNlJHcmR2ZjFtWUszZVRQNHRaZkN2MlNyUmV4eVVHc2x6dmJVcVBqWV9fRk9DbklCSUM?oc=5",
+"summary": "One of the World’s Busiest Airports Was Hit by a Data Breach Exposing 1.7 Million Travelers’ Passport Information Travel + Leisure",
+"india": null
+},
+{
+"title": "Jennings County schools' technology hacked, prompting 2-day closure",
+"source": "WLKY",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQmFBODBlSXN4d3V5dVlacmRNR216LV9QNDBkZ2pnMWx0R2QxVzVsODY3OEdCYWVMRGNzTEY0MU51cHRHZHdtX1lKMmNmdU9GU2xueDhCNEVSU3BDa01Yc1cya1ctSG9rci0yblQyZHZkNXBYZng1WV95ckstZERwQ2NBVkQtejM2N3c?oc=5",
+"summary": "Jennings County schools' technology hacked, prompting 2-day closure WLKY",
+"india": null
+},
+{
+"title": "South Portland won’t pay ransom to cybercriminals after last month’s attack",
+"source": "Bangor Daily News",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMUFnVEpDbGxETVNJSklkOG0tV2pLdTlfTFBTZkRPSzFVa3VIOFZTQVJDbWVnVkthUTl2TFFhNjBPUnUyUnJHbWZINUM2RWVaWVRGelFnR0hDM3RaUGZNUXBvRS16aWtkVUQ1OXFqTnk5ZDR1OW5WWGNhS3Jhc1VXNW9DTU9NVngxcndGakZ2LU05UmlwNGk5c0wwb0cxMHdUU0hYVl9vc1h0cFNNYXVOWGZRbXJ1T0k?oc=5",
+"summary": "South Portland won’t pay ransom to cybercriminals after last month’s attack Bangor Daily News",
+"india": null
+},
+{
+"title": "Park Dental Partners Data Breach Impacts 1.2M Individuals",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44MXFNaUFxejQ2Y0RJanAyT1VVOWpFbEFZZGFZNi1GcTZ1MWVUZU9nVHQ5Zjh5c0xPWVRYV1Fza1ExMUl2RGNMZnFBeVJUTk9mOUdlVFpnaFB0Zm1BemktajUxVkw3dUl1THlQbThJcVIyaVh6NlE?oc=5",
+"summary": "Park Dental Partners Data Breach Impacts 1.2M Individuals Claim Depot",
+"india": null
+},
+{
+"title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack",
+"source": "AP News",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSXlUZWcxazdiWDdKejQyZE1IMGVWLUotU0JGMHNnUjllQ2lZSHNaRVRRQU5qblJ3T3lfOGtxZjNsMUhGMlQ5THBIY0t5T18yVTNiT0p6dDhLcUhib2JsM3lZZDIwSGgwZ0ZpNlJDU1o3VGE3YWxIYzl6YlpKdnNfX0UyR2x6VjdxZXNOTlBZZw?oc=5",
+"summary": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack AP News",
+"india": null
+},
+{
+"title": "Modi Passport Data Breach: 6 Countries, Unconfirmed",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWlUaTV6ZWRvX0t1czlnUjA3NHFrZWgxY3pGNzRQWlZfc3VnQ1NlM3I4RDczQzlLMU45X25yNmJvaWhGZzdoSzUtRVBiV01NR2k0N1Itbl9FYlNrWm1yN2VqNWFLYUJ1Q1VBeklXVzJ2YXJTeW5uNnFsTUVFRmNrWWxjclVWcWkzalRNcmRNS0pJM2c?oc=5",
+"summary": "Modi Passport Data Breach: 6 Countries, Unconfirmed shattered.io",
+"india": null
+},
+{
+"title": "What to do after the Hargreaves Lansdown data breach",
+"source": "NewsCord",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VR0J2aFkxOVNrY0VqQzJYNzFHTkVaMVV5c2cwUEduQmw2aksxRWNPUnpQZzhWeDhIUHM5YTIxQ3VDQkl2dmJNZkIzcVBrRkFwcmJGUVhJSWxKZndwVVlKLXZWLVNwTXdPa1hNLUZsSHBhUVlja2hOMWM0Q1Nxa2c?oc=5",
+"summary": "What to do after the Hargreaves Lansdown data breach NewsCord",
+"india": null
+},
+{
+"title": "CVE-2026-105519: Exploited IIS Zero-Day Gets Emergency Fix",
+"source": "SOCRadar",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lNmpXWTRBcnZGV0Rtc3ZZQW9SZFhrZVRqX2pfZ24ydTFqYWpMVmxWRlNocFB5Rm11ZHBrLVZXdUVCeG04bk1VUktPb3o1c2N2eklOTFJRS3JsV1g2S0huQ1JwSGg5V0llNkFPelJ6bjZfZF9Yc0w4UnAwd29EZw?oc=5",
+"summary": "CVE-2026-105519: Exploited IIS Zero-Day Gets Emergency Fix SOCRadar",
+"india": null
+},
+{
+"title": "Nestlé confirms consumer data breach as hackers demand $80 million",
+"source": "Techlicious",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWZYUms5a042eTdOZzF3Q05aSnlzU2FMbGtXVXBPamZ6YzcxNFhWR01DSHBYZXVtTF91X0g4TFI0NVZPMmdqbTI5eEFxMW1UdThwMUlfbWlOcjFUaU1Yb2xiR1J3Y0Q5R0hTYnJpZG9ZS3NYYVNvekVIYzFCMUNDdDVzSk4ybGhXd0JxLVptbEs0eGJjNzZUdUU4UmNDQUE?oc=5",
+"summary": "Nestlé confirms consumer data breach as hackers demand $80 million Techlicious",
+"india": null
+},
+{
+"title": "Major Data Breach Exposes Passport Details Of Global VIPs: PM Modi, Prince Harry, Macron On List",
+"source": "News18",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN2JESzZVdFplRDl4eVNPTHJHSEh1Y1VTTEJEVHhtNEdQeXlvWm5pVGJ0dlFNcWh2eUlVRVJvQk9EM2dXRzdXdXEySHZsaDJTNGNtRVpQd0U0TDNxQTNjdkJqWDIyb3FQMnlvVk9mM3dGUTFCYzdhR0tkS0xWdkFhRWMzWWlEdHhYRU5DRGhyZ1JtWmI0LTk3LUg3c0FLdzFYbkhLalRyS1kxb2hlT1RPRUNNY2dMRTBjaTg2SVBaNjRJM3Vpa0JhcHl6VUUyZV91RzN6a1JMMkTSAd4BQVVfeXFMTkxKOFNmTmxCaHFCcHRmSkxiTXJTZDdjbHZ1NXdDRXJ4OUQ0NFVPWmZmTTlhakRyVTI1SlZzUkp1ZFlKNU1aVDl0Uklzdy1qd0pqanhXSTFMcl9Xc1ZJQTlZVFFxU1ZrdElCTUNNR2hNaDRNY3REZFVxR0pMR3VSXzN2c2cyWEs2YVhpamxOYmtLMGJ6bDFBQU9UelNqSnZwUDdpU0ZOXy12YTg2czZrQm44b3JLZnpxeWtGRmFQbjM4SjM0QkFnR1A3N0x4TVh3NWQ5WkgtRlIwdmVnYVJn?oc=5",
+"summary": "Major Data Breach Exposes Passport Details Of Global VIPs: PM Modi, Prince Harry, Macron On List News18",
+"india": true
+},
+{
+"title": "PM Modi’s visa application exposed in global data leak; MeitY points to third-country breach",
+"source": "Mathrubhumi English",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWklpNENYNlgzdlZZN0N0MjdFOG5RMXpLdFpQVGg3aW51Tkl1QVJpVnItQ3Q0NzQ4VXR3VnRYRmxBY2thRXIwdFIzNkszWDN4VXJWMDJ6Mk5EMEwyYUZNWE1nOUNTc2VQRG1wYXkwenluWWhyOFlPN2czR0syTlBkVHJzUndoci1zMWNET2JILVdEZTUxTmVCemxzdkJjQdIBowFBVV95cUxQY01SQUpFZkc1Q1pQQ0ZBU0xaRVpua25FcDN5OHdBYlVUZ3c1X1pDR1JraFlRdHVYcUQ1UnlpcVo3QUZxdzEtZ1FwRTNKb0ZQNkdjU3FLcElJYVNudkNGN3FDOVc0cHNFVjJ6VWlpM3NkZFlycnRzb3F2M09fODRGSTk3TnZpcWlZTGNTNy00LVI0dTQzVW5XQWVraUhXS2pDanJJ?oc=5",
+"summary": "PM Modi’s visa application exposed in global data leak; MeitY points to third-country breach Mathrubhumi English",
+"india": true
+},
+{
+"title": "PM Modi and Macron Among Global Figures Named in Major Passport Data Leak",
+"source": "Oneindia",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWhadXNDTmlrdlR1UDhQdE9rVEJCbEZ4YkhHWUp2NVdzb0ZLZzRnbjNHcjhXYlRBTEJyd0RQUHNVWTBpcm4wYWFjNVp1aDVXSkFQYVk5S0w5V3BURDFkUjJPbG1BekZhSUtocmhFVTZ4dDRWZGl6bDVGMWE0eGpGdEhETjBwTzBFSE56TXEyVEMwSlFwS05qczE2TVMxaExBMzRhWC11b3ZqdHRaWXhNenNVSU82YVJZ?oc=5",
+"summary": "PM Modi and Macron Among Global Figures Named in Major Passport Data Leak Oneindia",
+"india": true
 }
 ],
 "OT": [
@@ -826,6 +952,13 @@
 "source": "www.techtimes.co.uk",
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb0dob1BFcElSV3BrYWF5OHlid253d0pyWWdteGtWRlAwRENuNW1iMkh2SlVzS0lzRVJDcjNWN0pOYjd2NHhzTkdaYTRaTWpGYTEyN3dZc0JZX1plY1B4M1hRdWRuRGFYT3lmWVNxVEhIUG1iZUItQ3pHTk1RSlZQN0VUTE53RlZUa2JB?oc=5",
 "summary": "Suspected AI-Written Malware Used in Attacks on More Than 100 US Water Utilities www.techtimes.co.uk",
+"india": null
+},
+{
+"title": "Cyber Attack at Largest Non-Chinese Battery Maker LG Energy Solution Disrupts Global Production",
+"source": "CPO Magazine",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZi1UN285aWZpdjZjVlp0RFlpd2pwVjlnTmZGNUZydFRDN2RfT0FkMHZMSVI2bkdKLVhtdi1nTGhiQ2g2VmUxWng0RE1JWFJsazlHelJWTmNwSW5xc2xCOVpEZzg4V3BTay1QY0t1VFVlVjg3OTNtbmthVnBUMVUxdDFOcHhCUDhWYUhuSHViaUhPYU5XZW9yeHNvLXNBaUdVLVBrME9nVDU4cFVUOVlodXZfMzQyZVdGODZDb0NoV3gtU00wUU5iTWJhSTNiRGdrU2FKOTRB?oc=5",
+"summary": "Cyber Attack at Largest Non-Chinese Battery Maker LG Energy Solution Disrupts Global Production CPO Magazine",
 "india": null
 }
 ],

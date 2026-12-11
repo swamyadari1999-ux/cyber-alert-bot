@@ -538,6 +538,132 @@
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObjVtOWRNM3l6TURxMExYam84VW5VMWR6elJhR084ak4zbU96bW5vTVY3MC1HUWVQTzh0NTFvOG93LWRSLWZXdzBhd1h4UE80M1FKY0pYZW1GeWJCcWFoVmxjQmZkM2ktcGlBZ0hvLW5WWVJLcXAwMV9nbzlyN2RmVUJJeVF3QzNjRW56R1Btc0pycE5rVlg3cXMxVUMyMDZtbFNaY3Z4SUxER2kzTENoQVN3?oc=5",
 "summary": "India's CERT-In issues warning about Chrome desktop security flaws NewsBytes",
 "india": true
+},
+{
+"title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+"summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+"india": null
+},
+{
+"title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+"summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
+"india": null
+},
+{
+"title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+"summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
+"india": null
+},
+{
+"title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+"summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "SharePoint Zero-Day Exploited Two Months Before Patch as Hackers Compromise NetScaler Firewalls",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html",
+"summary": "PLUME CASTLE exploited a SharePoint zero-day before its patch and used a persistent bootkit to compromise NetScaler firewalls. A suspected China-linked cyberespionage group has found a way to live inside firewalls and SharePoint servers without leaving much of a trace behind. Google’s Threat Intelligence Group, working with Mandiant, has published a detailed report on a […]",
+"india": null
+},
+{
+"title": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/",
+"summary": "Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle",
+"india": null
+},
+{
+"title": "Passport data breach: Nigeria turns to AI after immigration systems hack",
+"source": "BBC",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zQ1FfemRTNWFQME9KTEwwVGh5ZkZSLXZ1R3VLSXFhSHBTb1FZcGhIUHdiMmxvUVBXb2w0LXBRTDN4ajJHQzZFdWNaZFdjQ19NQ1dvUHU5UDJmSDg?oc=5",
+"summary": "Passport data breach: Nigeria turns to AI after immigration systems hack BBC",
+"india": null
+},
+{
+"title": "Harry and Meghan among millions whose passport data apparently hacked",
+"source": "CBS News",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMks0aXhKbWM0N0dpNG91X19sZ2ZoVkNDOWlYaXFfTHBFVzh0elAzSzQ0Rm94am5NQUZjYTV4dFctdjZBX2RVd1B4bXNYazloRXJpWXJ2bFVqNHRuT2hfMkJ4dTBzaHlpZFZqbXN2Y3kwQlFPTWttN24tVQ?oc=5",
+"summary": "Harry and Meghan among millions whose passport data apparently hacked CBS News",
+"india": null
+},
+{
+"title": "South Portland targeted by cybercriminal group in attempted ransomware attack",
+"source": "WGME",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeUZPaTQwYUZJMGltRkQwWjN4RkJIa0cyVm1pLTVrenpFM2dIYklCZHdqemNPeHdURE9PMkVPcDZ1RTRQTlE5eVhtSUg4cDVvNGJDMTlWajFRZ1ZZY1R1ZWFRMVZkOWNrVVd4X1dBTHViUFV0YTUyNDNmdnFEc01ZT0J2cy1wZ3NtQm1LVFloa1U5cmVqaVZyOWFxdnNHMHpTb0hkcktLSWZndzBsNXp4T1dHMlJlNlRma0lncDgzWHBzWUpGNFplZlpJcU9oc2JiZjJDYjhrTVkwdWxQZ3NEMWFMRnZpQQ?oc=5",
+"summary": "South Portland targeted by cybercriminal group in attempted ransomware attack WGME",
+"india": null
+},
+{
+"title": "Nestlé confirms data breach as hackers demand $80 million ransom",
+"source": "Bitdefender",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXRYZW5faEc1c3VpWlJ6TmZ0ZDVxVi14NWJfQlNHYnFjZk4zZEJfYnc4SVhBcW5ZSkpMcVNNTkkzRXNTdmZ3NHRUS3VpTEdvelUxbFowS3ZLeWVXYW50LWZGSnI5dVBwZnI4ZHYtR3dRVlM2QnZDY3V5NnpjeGY5NFpub2hqNHpmVV9IVXRDOHpjMkphdExfM1duZkNhRHM?oc=5",
+"summary": "Nestlé confirms data breach as hackers demand $80 million ransom Bitdefender",
+"india": null
+},
+{
+"title": "Immigration Data Breach",
+"source": "The Herald Journal",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS1dXczB0X2VkV2szNW5rZmVOdVFYU3c3VExhUS1waTh3NlZqRlRtdVVnUlZHQkJUb2JGTFFsYUJVdVZQZzJuTVI0VURTMFo3MnB4UHFFeGx6Sk14T0R2U1g3T3JMRm9fOEs0eGZpd0ZyZzJLQVZVUEM4a1pDRk9mU1ItVWpVTkdncUo4ZXB6T05ERDFWUVRJanhIOTJHNzN0aUVWQnhVZ3Q0bkR0?oc=5",
+"summary": "Immigration Data Breach The Herald Journal",
+"india": null
+},
+{
+"title": "Exposed server reveals campaign targeting Fortinet firewalls with Contracon ransomware",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2wyRWFRUnZNVXZzU2ZNVWZremxJNENES1FyWlJ4elJhYzdtc2JHTFVQNEloeWUzUUNLbHV0dG9UZHUwMi1aTUxBUUozSU0wcEt5MXh0MnBuZVN5U3Itei1pczkxWnEweDg3aHd5dlFYX1VHVHoxWDFNZVhnQ0ppOVdkUDVsSGNpRS1ZMEFwN3ZhWXhxSzJ4X1RTdHpfMVc4d0RpMDZMeThXZnAyZm9va1ZOOWIzU1E?oc=5",
+"summary": "Exposed server reveals campaign targeting Fortinet firewalls with Contracon ransomware SC Media",
+"india": null
+},
+{
+"title": "Massive Passport Data Breach in UK Exposes Royals, Travelers",
+"source": "Newser",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlBxeGpkd1BNcFN5M28tUjFpZGp6U0NxLUJKcWMtcjZwUGNkdm04Rl9zUmphZWRQMGFSYVIydjhEcHE1aGFzQnRyZ0tSRjFYZ1JiUTlDVjZ5TVJSZmt3eC0za2JhRFhwRDdHN0RDb2huTmtXVWYwejJVNDd2QWgzaEF1MndheG45aHM5LUN3dHlVLUVteGlFTnpwVmx4NzR3N2c?oc=5",
+"summary": "Massive Passport Data Breach in UK Exposes Royals, Travelers Newser",
+"india": null
+},
+{
+"title": "Passport, travel details of British royals, former global leaders hacked",
+"source": "upi",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXhhZ0JUaDhwYWt2QjdSOVFHR1NTZENoUl9rTWpuNE1CTDdCZ051NzV0YjRNa0VRV0pVVmlyRjE0cnh3VXIwNXBQdXo4U1ZnZUl6RUhsYUdLQWhSalRBeHdFanQwdjRiUVItY2JrY2FhVVdtQ0hqOWkyVFk5YnFrWkxQUmd5MkRRRzVkM0xmeHVNMlN0eGfSAZsBQVVfeXFMUHdWN3F3NHE5dDFDZGNnem5rSU9OZGJFU3BoTG9NdVZWV1FJTFhfTHVBTjROb1Y3enFWUW13Rng5dkltNjdGdmltNlllZHNnYVhFVHlmM1JiN2M1LS1wQlpiODlhT0lEMnlrZVJSRTVJU09OZUJYQUU5NHlDbkV5aWNMend5M1Y5SUFLcWxTQkVpS3hBV0VZWE9HWG8?oc=5",
+"summary": "Passport, travel details of British royals, former global leaders hacked upi",
+"india": null
+},
+{
+"title": "Global data breach exposes passport information of PM Modi, other world leaders",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQ0lQMTc5akRQX2dpOFhRZm40NnZjYVZnMHBCb1hidjh3SmZyZEc1OXpITi10TzBSZEZJY3R0Z2VqbGZJd09qYTBaTlYxcnNRblMyRHlySUFNajBjay1KclR5LXkzUEZLWmt4R0Exb1kyXzRQVktaYXZoUDAzUi1TVENoNm1vdHlGRnRoQUVkRTMyWmotdDNha0Y3NWNxYmxocnRsdnNrb193a2NDc1hQakFWQ0lBTTFWMk1IVVRYVFdXQmNXWjlMRnpiYmpMT0dNVXRXNnBRc0FOczdHbjdxTFJVOUp4SWVnTnRkdktjaHc?oc=5",
+"summary": "Global data breach exposes passport information of PM Modi, other world leaders India Today",
+"india": true
+},
+{
+"title": "PM Modi, Sam Altman Among Global Figures In Passport Data Breach: How Six Countries’ Systems Were Exposed",
+"source": "Outlook India",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ3ZTbVowekdhR2tNeUNISFFPRm05b2N1TDhzWTNBYlc4dV91YndGOHZXX0xFX2xrcWktYm9tTThDYUZkSEZfSWxFUWUzSWZVMnBzNm5BanRSc2dzVUNiRWpTa0Y0Qy1UcUgyenRUX3VHU2huTlc2aFAyR2FLTHZ4LXR4cVl5WFNENFdEelo3U1E3RFlmQUlsallYVUlBMndHbWNia19Pb1pmMXo3M3JVaU1CYzkzdE1vX2fSAccBQVVfeXFMTlQzMnBtTzlyVjhHWTlOeG5JNTVkV0JuQnFNQjlSNEVJcWxEUHJCbWFhaWJPdk9QOVZNcV9IZm5TT09PaTdkemw4VzNnMjVPVVVpWnJ1bEhwc3RpNlVvaVdRbHJOcTdTLTdvLTE5S0lGTm16QXl6dXA1aU1EcURneEJNTHBvM2hKVUtmOExBcjl4UjRhaGt1Y2FwbUxUc0l3UFRGempPUnByUUx0ZUlRaV9CckMxME5jMFdHYk9fRjBDWmc2VUxKVQ?oc=5",
+"summary": "PM Modi, Sam Altman Among Global Figures In Passport Data Breach: How Six Countries’ Systems Were Exposed Outlook India",
+"india": true
+},
+{
+"title": "Modi’s Passport Details Exposed In Major Global Data Breach?",
+"source": "Gulte",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkNvOXNJS3VFWElvM1Iwb2tNY2I3WTRLTWFaeW9Md3NueUluTmwzcG50NE9OMHZGb214TVYySFByV1ZMeEt6bVFLdlNVRU1UY2M2SDlDNXVwV3hSX1VvdUdETk1jNmg1YmpBc2VhRkVtUVV4bDMtSnljUzlfWTNic2pCbUVtU0dxc3RsU2hNbWlHNjY4M0pfWG5TTFBPbVFMZDJYZtIBqgFBVV95cUxOYWhac09wNm5uWDU1S0hYOU1MV0RIbklRMXF1VWI2dnR6REYxR190QVUwX0VGTWpzNzE0a3VBVGc3eWtxY29uVHBSMlNGajBUUTZHbzVNZUlqLW80SzRHWGR3TGtPUlRJU2QwNVJXVUhSVUtVMmIyRUFodGFzQTBRTEU5RzJPR0M4V2RSZEZPdlJwbDU4OGN3SG1pa0gyQzdHY3EyaDZPcHFzZw?oc=5",
+"summary": "Modi’s Passport Details Exposed In Major Global Data Breach? Gulte",
+"india": true
+},
+{
+"title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOME9aeDJsODZkSVdyWW1XRmNoMDZqNXlNTHZ6MnpOU3lvdW1Va0pYd3hTTEtoQk1lOWlCbGJYdFBveFg5bW90ZE8wLVJ1dmsyNFBKTzZ4Y1hxOGZHTFJ4ZVlDTy1GcGFvMGxLVFAwNkJMb3ZsZl9ZMXd6czZWNkJKeHI2bmJEOG5PZHExUlM0T0Ffa2NMWTZYaThCYTV4SVRmT2REUjIxN20yQ3RFMTd3a3A4S3hFNl9wcFhiLUVDVEpTaThlekFlSXVCaTQ0cVAtUHZnUXVXdXRKYkN1VHlWa0ljb1VxTmllcTE40gHwAUFVX3lxTE95VF9ua3UtVm11ZEV1ZDlzcVpzVGM5N2N4d0c2WFFGVnd3N3ZoZ0FYaE52SzVqdVk1TEVhMnVIeC05VG9NZXRvelpwVFYwdFJQcnRMbzBfYWdSNkMyRXBLeUpYd29NaTRSSmtPbTlQcmNDSXJGQVZuS0xUQzI1VThPV1JyQXJjNndFSmJlYjVnTDBDWWNuY2QybU9zb0xYUGtwNWtYbmNnZDA4TW81WkQzT1dPdFBGSU5zSURmb2hydFI4QklMS0dWVWxnWVk5Z2M4djFmRk9tZGd1UklMZUtEYk03VjE0R25DMGZlN1AzLQ?oc=5",
+"summary": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline ET CISO",
+"india": true
 }
 ],
 "OT": [
@@ -602,6 +728,20 @@
 "source": "internationalfinance.com",
 "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQlV6VXZHQk9saDRNNWxXZHY1RGk2UEJpdmxlaTRZa0xBVmFNRFRoUjZjT196cGVEOXR5ZHgzRFhJMFNsTlppTUNSdEZMWkNpUl8xVTFyNENfaGVUYU9Lcm9KandkNHlZd2x5VkVSeXBuYzFYbkx6VzAyN0pUNmhNcGFES2wxdUoxMUIxdHdVTUxWQXlNZXBHODNRUHZLOFJ2a21RNVlhR1pJeVZfaE5NUGs0bGNlVDVFNjlxVVpfQnVFLWxhTTNXZFJVSUE3NGZUQnc?oc=5",
 "summary": "Changi Airport data breach: Personal details of 1.7 million passengers stolen in cyberattack internationalfinance.com",
+"india": null
+},
+{
+"title": "Gates Warns AI Is Helping Hackers, Says Cyberattacks Will Be a \"Weekly Affair\" in the Year Ahead",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51R2wxcnVVeUtMZlpNQ2p6VVJHUHFtaDB6TmF6MlF1OU1nV2lrNUlFbDNqajFVWVpiTF94dU4tWDBQQ19aN2l6eF84aDVpWmI2SWw4OGtYeXF3NWJReTFOT19HSXloMTdldGZ4LVg5eGEzamNROWc?oc=5",
+"summary": "Gates Warns AI Is Helping Hackers, Says Cyberattacks Will Be a \"Weekly Affair\" in the Year Ahead BigGo Finance",
+"india": null
+},
+{
+"title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+"source": "Al Jazeera",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmJ1am5WMjdZdnJ0S21CMmp6WlR0RmtBNVFHNjJhTEstS3o5WkUxTU5uX2lmOGYyOW44cGtyMXpWT2p0aTFRdTBjWWk0Z2ZLWVRrNTJiRE92WWNSSTM1LV8zNWlmc0Vfc055cnhXQ0k0RWRnSzBWaU82c2IwMURTUmhNTkhmaTY2X0wyMDJRODJOYndIODlaRi1EZE5vd0dKcFVrd1BPdzZiOU03X3dURHF6NNIBuAFBVV95cUxQc2U5TnRYNEFmMEFOSlg1dkJzTU54M0dwMGRYeWhEV1pvM2JtbDAtSV9RSnh0cERWTnJxYllHUUZuMzlYdVhVdXktMkJCeU1uN0F3Sm9kTXFQNzJOUmRnb3BEQ2lQWm9DMlloZnNEdE1SY2ItOGhUbmUyQnh6TUVuT1ZsNFBuZWtwcXhTQjRNMFN4OHNMVEhmVkczMWo2YXZaMDVlbm9veDRRejJZdDJ5ZUQ0ODBOMWxR?oc=5",
+"summary": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks Al Jazeera",
 "india": null
 }
 ],

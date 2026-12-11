@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (18 new) - 11 Dec 17:50 IST</title><link>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</link><description>• 🇮🇳 SBI data leak case: Kerala man arrested by Maharashtra Cyber Police for selling customers' data on dark web (India TV News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (18 new) - 11 Dec 19:44 IST</title><link>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</link><description>• Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers (The Hacker News)
+  https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+
+• Inside Pentera Apps: How an AI Agent Reasons Through an Attack (The Hacker News)
+  https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
+
+• GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories (The Hacker News)
+  https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
+
+• GitHub Confirms Customer Data Stolen in May Cyberattack (SecurityWeek)
+  https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/
+
+• SharePoint Zero-Day Exploited Two Months Before Patch as Hackers Compromise NetScaler Firewalls (Security Affairs)
+  https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html
+
+• China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/
+
+• Passport data breach: Nigeria turns to AI after immigration systems hack (BBC)
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zQ1FfemRTNWFQME9KTEwwVGh5ZkZSLXZ1R3VLSXFhSHBTb1FZcGhIUHdiMmxvUVBXb2w0LXBRTDN4ajJHQzZFdWNaZFdjQ19NQ1dvUHU5UDJmSDg?oc=5
+
+• Harry and Meghan among millions whose passport data apparently hacked (CBS News)
+  https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMks0aXhKbWM0N0dpNG91X19sZ2ZoVkNDOWlYaXFfTHBFVzh0elAzSzQ0Rm94am5NQUZjYTV4dFctdjZBX2RVd1B4bXNYazloRXJpWXJ2bFVqNHRuT2hfMkJ4dTBzaHlpZFZqbXN2Y3kwQlFPTWttN24tVQ?oc=5
+
+• South Portland targeted by cybercriminal group in attempted ransomware attack (WGME)
+  https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeUZPaTQwYUZJMGltRkQwWjN4RkJIa0cyVm1pLTVrenpFM2dIYklCZHdqemNPeHdURE9PMkVPcDZ1RTRQTlE5eVhtSUg4cDVvNGJDMTlWajFRZ1ZZY1R1ZWFRMVZkOWNrVVd4X1dBTHViUFV0YTUyNDNmdnFEc01ZT0J2cy1wZ3NtQm1LVFloa1U5cmVqaVZyOWFxdnNHMHpTb0hkcktLSWZndzBsNXp4T1dHMlJlNlRma0lncDgzWHBzWUpGNFplZlpJcU9oc2JiZjJDYjhrTVkwdWxQZ3NEMWFMRnZpQQ?oc=5
+
+• Nestlé confirms data breach as hackers demand $80 million ransom (Bitdefender)
+  https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXRYZW5faEc1c3VpWlJ6TmZ0ZDVxVi14NWJfQlNHYnFjZk4zZEJfYnc4SVhBcW5ZSkpMcVNNTkkzRXNTdmZ3NHRUS3VpTEdvelUxbFowS3ZLeWVXYW50LWZGSnI5dVBwZnI4ZHYtR3dRVlM2QnZDY3V5NnpjeGY5NFpub2hqNHpmVV9IVXRDOHpjMkphdExfM1duZkNhRHM?oc=5
+
+• Immigration Data Breach (The Herald Journal)
+  https://news.google.com/rss/articles/CBMirAFBVV95cUxOS1dXczB0X2VkV2szNW5rZmVOdVFYU3c3VExhUS1waTh3NlZqRlRtdVVnUlZHQkJUb2JGTFFsYUJVdVZQZzJuTVI0VURTMFo3MnB4UHFFeGx6Sk14T0R2U1g3T3JMRm9fOEs0eGZpd0ZyZzJLQVZVUEM4a1pDRk9mU1ItVWpVTkdncUo4ZXB6T05ERDFWUVRJanhIOTJHNzN0aUVWQnhVZ3Q0bkR0?oc=5
+
+• Exposed server reveals campaign targeting Fortinet firewalls with Contracon ransomware (SC Media)
+  https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2wyRWFRUnZNVXZzU2ZNVWZremxJNENES1FyWlJ4elJhYzdtc2JHTFVQNEloeWUzUUNLbHV0dG9UZHUwMi1aTUxBUUozSU0wcEt5MXh0MnBuZVN5U3Itei1pczkxWnEweDg3aHd5dlFYX1VHVHoxWDFNZVhnQ0ppOVdkUDVsSGNpRS1ZMEFwN3ZhWXhxSzJ4X1RTdHpfMVc4d0RpMDZMeThXZnAyZm9va1ZOOWIzU1E?oc=5
+
+• Massive Passport Data Breach in UK Exposes Royals, Travelers (Newser)
+  https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlBxeGpkd1BNcFN5M28tUjFpZGp6U0NxLUJKcWMtcjZwUGNkdm04Rl9zUmphZWRQMGFSYVIydjhEcHE1aGFzQnRyZ0tSRjFYZ1JiUTlDVjZ5TVJSZmt3eC0za2JhRFhwRDdHN0RDb2huTmtXVWYwejJVNDd2QWgzaEF1MndheG45aHM5LUN3dHlVLUVteGlFTnpwVmx4NzR3N2c?oc=5
+
+• Passport, travel details of British royals, former global leaders hacked (upi)
+  https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXhhZ0JUaDhwYWt2QjdSOVFHR1NTZENoUl9rTWpuNE1CTDdCZ051NzV0YjRNa0VRV0pVVmlyRjE0cnh3VXIwNXBQdXo4U1ZnZUl6RUhsYUdLQWhSalRBeHdFanQwdjRiUVItY2JrY2FhVVdtQ0hqOWkyVFk5YnFrWkxQUmd5MkRRRzVkM0xmeHVNMlN0eGfSAZsBQVVfeXFMUHdWN3F3NHE5dDFDZGNnem5rSU9OZGJFU3BoTG9NdVZWV1FJTFhfTHVBTjROb1Y3enFWUW13Rng5dkltNjdGdmltNlllZHNnYVhFVHlmM1JiN2M1LS1wQlpiODlhT0lEMnlrZVJSRTVJU09OZUJYQUU5NHlDbkV5aWNMend5M1Y5SUFLcWxTQkVpS3hBV0VZWE9HWG8?oc=5
+
+• Global data breach exposes passport information of PM Modi, other world leaders (India Today)
+  https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQ0lQMTc5akRQX2dpOFhRZm40NnZjYVZnMHBCb1hidjh3SmZyZEc1OXpITi10TzBSZEZJY3R0Z2VqbGZJd09qYTBaTlYxcnNRblMyRHlySUFNajBjay1KclR5LXkzUEZLWmt4R0Exb1kyXzRQVktaYXZoUDAzUi1TVENoNm1vdHlGRnRoQUVkRTMyWmotdDNha0Y3NWNxYmxocnRsdnNrb193a2NDc1hQakFWQ0lBTTFWMk1IVVRYVFdXQmNXWjlMRnpiYmpMT0dNVXRXNnBRc0FOczdHbjdxTFJVOUp4SWVnTnRkdktjaHc?oc=5
+
+…and 3 more.</description><guid isPermaLink="false">IT-1796998459-30</guid><pubDate>Fri, 11 Dec 2026 14:14:19 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (18 new) - 11 Dec 17:50 IST</title><link>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</link><description>• 🇮🇳 SBI data leak case: Kerala man arrested by Maharashtra Cyber Police for selling customers' data on dark web (India TV News)
   https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd3NwMFNSbUNoSTdFZ3RaYWZFV1BCalE1cVR0aGI5bDFoR05RYTNfdmNCOVI4V3IyckpReXJVZkpSUl95aThIQUhsNE0xRWpfUWVDR0FFOFQ3blhhLXlfRUgtT19PVHFTRjdGOUttZ2UzR0JMY0FxN2JXR1g2T2RSZlBCN1FfQUVhLWhoQ2NCc3dIV3puOGFLNHktakkzdENSM3BIMHJ4Q3ZsZWpRdFV4U1FScXBIeXVtZndlbWZoemFuYUFxX1lwS1pVNnNra2E1NTlFazduNVBDRmN2MTRFVWo2MGtDMy1GaDlDMHdyZXkzdnNkOVhR0gH8AUFVX3lxTFBKN19hdUpmbktxYXBTemp1NFZCYnZmbndJRXdUaGVXekVmYURCM042YTRUTVkzbmFtMW0wV2FITjNwU05yYWFzQktsbzlOeVZqTnpaamNxV2pxXzBDWHkwOElkV1FmX3BMUTJ6aUZCSmlKczR5cGVkRFB4UW5CTFZ3LXNGLTkyUHIwV0x0TmNBVWdxR1BXUTU4SnpPREZmQUhFMEFYVU56Qms2czZ0REQ3MHNPb2EtS3A1MTRRSEtuLVFETk5vNjNncVdTTXgyMk9PTkNlMTJ0TkVaZV9ESDlhR1RvbFJsaG5VYXVzTVV6VUtXS2hhc3dUZ0prNw?oc=5
 
 • 🇮🇳 India's CERT-In issues warning about Chrome desktop security flaws (NewsBytes)
@@ -1059,26 +1104,4 @@
 • Nestlé investigates alleged cyberattack as hackers demand $80 million ransom; KitKat, Maggi, Nescafé brands in focus (Storyboard18)
   https://news.google.com/rss/articles/CBMigwJBVV95cUxQMTBEbUdRZVl3US04cm1jazRtcVhuaXhsUkNvaHMtSFpOUVdiamg1MzRldDVMZU51bWthUTR4RG5lcWs1dU9vQVJWbDkzaWhiSmhTVFhaNFlpcjZhSzFpdlBFUzllTENwdG5hUUw4Um9QRG16dG90SVRGdHh5c1cxZ0lqRXI2ZGY5Y0ZjQjFxc2RIaVZ4cXBRTVBvcG1JVXpWTTNjekMwM1lScXBjQU9KaTNSX2pWcnhNMC1hc3JiSE1oS0wxQjZfUW9VM0FCSnR6WnZCMkhDRWdRemhiMDFDRmdCblo0RkRzcmloSFJ1dzN4Q3RhLWJDVXBXaXJOSlVZcURr0gGIAkFVX3lxTE14d3UxRDg2NjM4UVBEN01Xb1E1YkdVcjR3Zy1CUHpOenF0eldnWjhoczA0aHpud1VBWUJVdDVIZmg4NF9CSVJUbk1zMFJRdDhWcmxaS2hBYzRUMmNQaDB4VExKU1kyS011SjVyak81cUVVck1xdmpGV1FOY3k4bzlIcmJ3T01UNFdqWW5weTgwV2NINzhGNmZoZmJ5ZklMRmlNXzREUHBRckRlMFEwcHp1WWJNOFh2enZBd3JSUUd5aGc1ZzhCSkxvTmFhV2RzbG5sTzJQNFZxYy1EQzlYeWxxUEh4YzJrYWNCWk1uV0dwd1RsVG5vVHRpQUk3dzB2Z2xXQUhOMEJiZg?oc=5
 
-…and 1 more.</description><guid isPermaLink="false">IT-1796812956-30</guid><pubDate>Wed, 09 Dec 2026 10:42:36 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (8 new) - 09 Dec 14:01 IST</title><link>https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html</link><description>• IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers (The Hacker News)
-  https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html
-
-• Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request (The Hacker News)
-  https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
-
-• Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them (The Hacker News)
-  https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html
-
-• Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login (The Hacker News)
-  https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html
-
-• SAP patches max severity flaws in Commerce Cloud, API Gateway (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/
-
-• Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days (Security Affairs)
-  https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html
-
-• Why would a Cloudflare hack matter? About a fifth of the web runs through its servers (Nacionale)
-  https://news.google.com/rss/articles/CBMitwFBVV95cUxOLU1ZdWlxVzk3eEZwVHFZM0FnU1NyN2VKenpvTXdsaUdzdm43UEJGOTE0c1dnSFZPallXa0FtNVU5S0dsSXpoa0RZdDd1ZmwzNFpyZ0JGeHRRSkg5QkplMnd4cnNwblhpLXVXME5JWlllakdzOXBpM0dxQ1p6TDYzdXlyZDJxUHBXQmI4LUptQ0FWb2ZGV2VfSHZfY2RpRVp5TzhBUS1qcWtxY3ROMEhyZzNoZlpYYTQ?oc=5
-
-• Ransomware attack! Wockhardt shares fall 5% after firm reports cyber security incident (The Economic Times)
-  https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQS1KNGVSSlVNWnFQaFVRcGsyeTQwUnd0emxSWW5jNUFHYzZmSjlpdXI4amdUaV9haVMxeUtta1E3T2xFVlVJYk5PREJVcmlMbzJKa0ptUWpkXzlQQjkzUjU4eTFaMmc5ZFNGNnF5MVJ0WWtuQUpBRjMySnotN3VaazFOYTRQMjYyM19HOTMzc0drLVh3RVdqRGREQnNxNlR0VVhGS0tQaExONjBhY0UtUEZfOWhnQlBGSnBDSEpPODhDU3RRZTJWWU91MFhnWTdrM2R2cWg2TjM4dTB3eDltbjdzR0RudDlUOUxBVXJKNNIB9AFBVV95cUxPNFVIUmFYNVBOMUFEa2wyMDZTTmxxTUJ6Tjc1YnVzWG4td0p6VEIwTGplVW1UakxwZ1NoY2xodENXckNrSlZYZGV6WEMyQ2RjTkpZb2dfc2JEbkJ2ajZhM3pDYW43X3dKamJSYWpYSWFxTC0yNzFwTEFFYVZTa3FiX3lMSklnWWE5NnVkTHBaa2VmM25QODhJUUQxampSX253NHdjVjVKaEY1alpUY3kxSzFwc2RXZjlGRXZVbGhkT2NIdFp6UFZ3RTNpdjJYVWJYX2pkenhWRk5GdHNXa01zeWdJdjlTckZOdHM2Vi04MkxJVXlW?oc=5</description><guid isPermaLink="false">IT-1796805110-30</guid><pubDate>Wed, 09 Dec 2026 08:31:50 +0000</pubDate></item></channel></rss>
+…and 1 more.</description><guid isPermaLink="false">IT-1796812956-30</guid><pubDate>Wed, 09 Dec 2026 10:42:36 +0000</pubDate></item></channel></rss>

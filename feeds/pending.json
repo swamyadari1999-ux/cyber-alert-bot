@@ -41,8 +41,100 @@
 "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNanJQdk1mZnhrNlNZb216R0tWNHBITnE0TUN2SnhfTmNPcFlSNXhSUm8wWkpvT083YXIwM0dSYjBVX2Y2VjRGVVNNSGt2cnNnUDJsY1hOLWdFQmZIY1l4dHlRaFVfcDl6WHVTTXR4SUFjN3J1YkVHdkhuZV9wVUVnT3k4eHdOZXFoQmU4YkdiWmo5LWVKMjJqS3A0bXJnc1hyQUdZVVBlQVRoRS1uQUZ0dFFSTjI4WmNoUTZJd0VFbUFWV0lmdDA1emZHYTJjYk5ITFZ1WFUtcXV1U2VtNk0zbjR1YnY5UUFHeXBldDBQZW5HWGVUaklIVzZMbFQ1M1nSAYQCQVVfeXFMTWRCLWJZekI3T09jTmxURnVzTmZfNnFmRndXM1kxZUUwRFdmYTdFd2M1QTBxVUJpWkxuNkRhaldpZDViUlJsclVDYS1SUDlQdktSQmpWblNsdUZzUVc0QTJ6dU9XSmJmcDNXZE80bjB5SnFkNDNCMWdEckZfaG5adzB0M0ZhZXpLSVlWQ2NpdkpzU3VVTkpQanA5LXhsT1lxbHNhVi1aQWs1enJjVXFwTHVkbUw2VTAtY0ZZdlpTMTBmd2tPT0JJSk5BMnNwZEdvaEZJSTJmS0NWZXJEYlJpZ29TQkNLSVI4T0tkRjNWZ0w3NTRaSnF5WWdlaHRQYWl1ZENhSkw?oc=5",
 "summary": "Critical Microsoft software flaw under active attack, officials respond to rising threats ET CISO",
 "india": true
+},
+{
+"title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+"summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+"india": null
+},
+{
+"title": "Australian cyber-attacks: everything we know so far as Woolworths, Bunnings, NAB and attorney-general hacked",
+"source": "The Guardian",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdnRpdW13TG5kblhOQUF3LS1YLWxRWktMbDZkZzNDeXNkWVc1enF4dGJXRHZmSmU4WU5aTjJvdU5Oa1ZhejQyOG5BQUZsQVJvVWh5NWoyaC16S1NSYTJlU0dGWVFGeEw4SDB3M1FWQnZaendRbnZHcUVDa2UtRjJxMlhQdy1YVTZjRmRKaldrOTUyVXBhUVBSVGtpU0o5d2dqOWxqT2c2NW1majVCWm1DOWdjTVM1QXN2MXpJMlMyN1M?oc=5",
+"summary": "Australian cyber-attacks: everything we know so far as Woolworths, Bunnings, NAB and attorney-general hacked The Guardian",
+"india": null
+},
+{
+"title": "Nestlé Data Breach Confirmed, Hackers Demand $80 Million in Bitcoin",
+"source": "Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb05La2xoeUljSEVpRHIzWXU4TnU2dDhseEhrOXI1RWh5ZUNiNHZ5YTJJWk1ROHhNYm1oQmNXOGxpbk4xdnRGMEszR0ZSN1V2RUNhWEc4a1NaRVFPa0lXMlUxcVRacUk0WU9pbjQ0UGxGRFplLTc2WnNwak00MGpKdEJYRWhvZFhTcVF0UlhOUXhIUFVBSVVkdA?oc=5",
+"summary": "Nestlé Data Breach Confirmed, Hackers Demand $80 Million in Bitcoin Coinpaper",
+"india": null
+},
+{
+"title": "Nestlé Confirms Cyberattack As Hackers Claim To Have Stolen Employee And Consumer Data",
+"source": "Arise News",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFJLcHVLbmFaYXgwcHhBS2FmTDVwU2ZJd1J2cWNDOVdoXzkxQjJhZ0Z5LTltWUNsT29mNlM5Rm91NHJ3WE5SbkNkSUNybGtDVFBIOUhqcTdOZWcwRUp6bjl4Q2dZSWp6VGQ5U1BIU1M1TG02X19LNmhha1ZjbUZfVG9KZ0o3cTlPRmNtNEVnQndSbDBEYjBZSWszbFZuYmJuT21kcW9KbUtYV1Vq?oc=5",
+"summary": "Nestlé Confirms Cyberattack As Hackers Claim To Have Stolen Employee And Consumer Data Arise News",
+"india": null
+},
+{
+"title": "From PM Modi to Sam Altman: How an online data breach exposed global leaders’ passport details",
+"source": "The Indian Express",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMmdBdzNGTUEwdXVxMmdraFJzbDNYNC1oTW94VjZ6LVh3ckd4aEVwMHhWYUpIVXFNaUlSVlZucjBqb0RNZEw3M2ZCUFViU3JaMVJrem5uX3d2TEdHdEQtZ2UxUXNobnBXaWZzMS1BclNlbnRTNkJFV1dJMUtiOTdOX0lIUDlOOHpyRjQwam04VVFNcGpLbkdwLUl0ckRTdlJMa2F6X2Mxb9IBrgFBVV95cUxNbFZmMzVsaGdQUXY5VnB3RE9ZM29sR1pDa0swNnlrSGgwTkstbHk5eHdVc1hTelFobUx2YU5weVFkWHI4N0JEZXFFQ2M2Y3d3S0RTenRjVTY3V3BnM08yRnIyZ2J4MklzbUpIZzVjMVVQc0ZkYkJBOHVzUWFwenJEUXphWUxERzJRaG5ZLXlPNV9obUc3Zy01ZzZJWDlvcEVFY2RBWUpYWjZfNl8wUXc?oc=5",
+"summary": "From PM Modi to Sam Altman: How an online data breach exposed global leaders’ passport details The Indian Express",
+"india": true
+},
+{
+"title": "Australia cyberattack wave widens as govt department suffers data breach",
+"source": "Business Standard",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnFlRVdzMVFkOFhKNnRmY2VhckktaVdWczBTeXZWTEwwazB1YmtYZktsU0w5aGJ2VzBGT202dWRjbDBfRXo0ZDZQQXJ4Z3hITkxzT29NZU1pWE51OWhoUC1MMEVHU2RxdUF5aWlyeURYM2Q0d3FJM3J0djBpaFRZQWpISlhZZ0ZZU3dPTGpLNm1mQ1l4RnBsMlRKLWtwWjI0dzRRaEs4UUdiU3loWHZOUG9YdTdlT2JWQlZmdUdLZTNUSWxZdURuSHJxMHFkbmFJNVFHdmJSWkjSAdgBQVVfeXFMTUJxZUVXczFRZDhYSjZ0ZmNlYXJJLWlXVnMwU3l2VkxMMGswdWJrWGZLbFNMOWhidlcwRk9tNnVkY2wwX0V6NGQ2UEFyeGd4SE5Mc09vTWVNaVhOdTloaFAtTDBFR1NkcXVBeWlpcnlEWDNkNHdxSTNydHYwaWhUWUFqSEpYWWdGWVN3T0xqSzZtZkNZeEZwbDJUSi1rcFoyNHc0UWhLOFFHYlN5aFh2TlBvWHU3ZU9iVkJWZnVHS2UzVElsWXVEbkhycTBxZG5hSTVRR3ZiUlpI?oc=5",
+"summary": "Australia cyberattack wave widens as govt department suffers data breach Business Standard",
+"india": true
+},
+{
+"title": "PM Modi’s passport details reportedly exposed in major global data breach",
+"source": "News9live",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObURtbkFlSkxnUl80U05MaTRhYkhzSDRMcGxXNmYxX2xRTkVFeW9UX2JVMWVpMHZTZGtrV2FPeTZPTVBsaW5aVG5nbmdJRFBkUGY1RVIxMjdZSURnNUJYcFZHZlR6QU5pcms4V0lyb0UySVNFTGVCTG5wYkVuNmdZLVNTbU1ubFFjSmVpb0t4d3RBblIxd2hnUzA5c1UwY3RRZWlRT0RCTnFrd2hKUkpsd1R30gG3AUFVX3lxTE4wZjR0NXB4ZmNWTWZrSkdCaFBaVmpydkpOa3U1M0p2MW1BMWkxOXc1b2I2NC1LUVJxbXhGalVZYWhJdDIyaDhQamFZWGEtT0xLaUNVRFA5WUFZMlBGTldSeUNBdHRMRThwcnBhdGpqSDVRalA5a19HTzRHYTNtcGFsUFhzWjRDbVFnanZYOHhQMm9YWlZ1Rjc5YldPTm9FTzVTRHNRYTUyU2dET1A3bEhUOGlwVDBHWQ?oc=5",
+"summary": "PM Modi’s passport details reportedly exposed in major global data breach News9live",
+"india": true
+},
+{
+"title": "Massive data leak exposes 2 billion login credentials, national IDs: How to stay safe?",
+"source": "India TV News",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQVR5ZWs3RFd3NmtkbDlhaGxHZHBoaVNfTVFPcXRPSUphajVoNjVMVlhEQlJBYUM0bG9yNlhnbXM2ajFkSWVuWG03cVB3NnV5OVpfdVZnMVZBVDdSNVN4bTNiUjg0RWlaZXY5amZyeTdaSDA2VTVEQnVZQmo1RTB4YWlfZVdUWk5NRi02TFR2TTRzZFdMbHUtS1k0dFZCcnA2Zmw5NHJEZGt6ZnN4OGFYbjlKaGE5aXdHZjNGdWtLUzNfZmFNa1RkRUF6bUljamxMSDdDeUltRE1oTmJIMm1ocVlla3fSAeQBQVVfeXFMT0FUeWVrN0RXdzZrZGw5YWhsR2RwaGlTX01RT3F0T0lKYWo1aDY1TFZYREJSQWFDNGxvcjZYZ21zNmoxZEllblhtN3FQdzZ1eTlaX3VWZzFWQVQ3UjVTeG0zYlI4NEVpWmV2OWpmcnk3WkgwNlU1REJ1WUJqNUUweGFpX2VXVFpOTUYtNkxUdk00c2RXTGx1LUtZNHRWQnJwNmZsOTRyRGRremZzeDhhWG45SmhhOWl3R2YzRnVrS1MzX2ZhTWtUZEVBem1JY2psTEg3Q3lJbURNaE5iSDJtaHFZZWt3?oc=5",
+"summary": "Massive data leak exposes 2 billion login credentials, national IDs: How to stay safe? India TV News",
+"india": true
+},
+{
+"title": "PM Modi's passport details exposed in major data breach across 6 countries; Macron, Bill Gates, Sam Altman al",
+"source": "India.com",
+"link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQdUJnbWF6QmRVTnVSUmJfOTh5MURWbDIxcTJSbFZJZlQwTW0tMzBBM2pURllFSGJzUzd6ck5lMlY5bUdZQlFOYUNCVmQ5YkxQemZXOTI2LXV6OXdzTmR5dS1GUUtBUmVlZTZ4RFVNMVFqT0VfRlM4UWJScy0wLXNzb3R5Z3d2ZUpSSDdTRmo4VHdqWS1PZjZkVTFpQVF4LTZLN2VTUXZsUE1rdlNRX1JYZHpkMFpLbkxkM3EyUGVsSF96VGNubFdoVHcxNWhGLU9GV29Wa2NJNDRRQW9DejRfVFU4ZVp1ZGtENzJFWUU3SENtNHhaSU9tbFQzTUY2NlByX1BDc3E4R2FGVm9BQWdxR0lkVkNFWm1tejdqSnlUNHBKUdIBpwJBVV95cUxOTzRZX3oxWTNSbi1USDNvMHIwTUhHM2xMRlIzcDh0aWNCdHNRX3RmNmxjZDNLSmpRck9vbjZsUXpXOEJSTWMtTmF0eVg4OVBwZGZZdVpqWlRZbmZJN1ZCTC1DYWR6amdXQldLYVlpT1JidWdfOXY4dU8zYTBERUpsbjFFVndZVG9zMUc0di0wc2tiVjBXNVV6dVBsLXY3QzB4eld1ZWVpRUlpaXJVREU5OEpIVER1UVA4UnN3X2dabkw2T2g4eUpFLUdkdFM3SHhMWHFQZ3EtR3d0SVVCaGNpYmZNTGhza1NXSTU2Ry1mbllhOTZKYVNvTDlMaFNScmhLNXNzQjRfU1VoTnlPUGUxZU5KRV9WQ2lMcWRDaWsyLUthd2xsWDlv?oc=5",
+"summary": "PM Modi's passport details exposed in major data breach across 6 countries; Macron, Bill Gates, Sam Altman al India.com",
+"india": true
+},
+{
+"title": "Major Data Leak Exposes Personal Information of Global Leaders",
+"source": "Udaipur Kiran",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWxWd04yOXE5MWFOc2RyYlBGV3RFT2JLSzJkZHc1cDFuX2ZtZkpZdEs2NTl6TFY1eXdKQkFKMi12ZDdpVUgyTktSc2V2WUlMVm54UDJFQlZfLWdTY2h0YjBjZkMwZTIxSFAyU1UxOUFMeU1kcnRtOXpLYjByMWRpUy14c1k3Z3ZjblgwSVBTOERFQQ?oc=5",
+"summary": "Major Data Leak Exposes Personal Information of Global Leaders Udaipur Kiran",
+"india": true
+},
+{
+"title": "SBI Website Hacked? Pakistani Hacker Group Claims Cyberattack, Bank Calls It Fake News; Are Customers’ Details Safe?",
+"source": "PUNE PULSE",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSVBtcXpvX1RCUmhHd3Roa056LUtPSkhfck1oZ1NMdHhhUWhNVEVILXlWUUNaLVBKODQyTGhjbWl5QnE5M2FDWXd5Ni1RT21HTnJnQkxJclAtd1dzRHdvTWlZV001cWlLUEwzd3hOSGRMVlRoQlEyUndLbXVfcVVickt4VFpvd1AzS2xzTlB5T1NfZlMzYmU0VC1RbjB5ems2emliVmVmTV9BckNlT2dnb1lvUXhNZTJSTUVLZk5UNzlyNHhHUjFDaVhMeFY1bThvTWc?oc=5",
+"summary": "SBI Website Hacked? Pakistani Hacker Group Claims Cyberattack, Bank Calls It Fake News; Are Customers’ Details Safe? PUNE PULSE",
+"india": true
+},
+{
+"title": "Ivanti ITSM Under Attack a Day After Critical CVSS 10.0 Vulnerability Patch",
+"source": "Convergence Now",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0NLWGhJaTZBWGl2Q3hxNW4wZ0VlWl9TNTNBS3RnMkNlaGxmYVFTaDQ0SGxDTVZTNkZIejFVMUhSM2xSUWhWeDhsa1ZwQmk4R3FnVEtISTMwdlk1NFRCbDI3Yk96UGFYcmVoVmdfb0pGQnV3emZTYmFQNHVHSVhrVlNZOE8xdWZQOHN5U21JdldUbHYwNEp2aVY2cEZlUld6elp5TTdvRF9FSnlxMldRM1dRSFNjeEEtLV9F?oc=5",
+"summary": "Ivanti ITSM Under Attack a Day After Critical CVSS 10.0 Vulnerability Patch Convergence Now",
+"india": true
 }
 ],
-"OT": [],
+"OT": [
+{
+"title": "Labour Party targeted in potential cyber attack",
+"source": "City AM",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GRFpoMjhhZDI1dkxJYWNMZWgtSUFKTUllX3Qxc3NQd1Q2NWdDNTZ5ME9LbGNRRU5xbUdGVWdhR0otZk4xQ1A1MzhGYXZXamRQdGRDUzlobk9GSHFOVVcwLUl3QWRCdEJOZldzQU4tMHRERXZQOHdXT3pMMA?oc=5",
+"summary": "Labour Party targeted in potential cyber attack City AM",
+"india": null
+}
+],
 "last_digest": "2026-12-11"
 }

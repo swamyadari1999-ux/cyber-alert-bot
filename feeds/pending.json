@@ -279,6 +279,139 @@
 "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTFM1ejY5bWpBRmZtOXpsZllSaTFHbVhnbWdXaHNrQ0JoQWxXaGk3RElTcGdiVktJNzNrVllLZS1QellZQkI5clpSMVNVVkVDcENWSTJ5MDE1Mk1jaEVna052U0JRV3NMMXAteFRPMVN0YjFESlVIaHB0Vm51am1nYi1DX2hfRm1oWFJheEZ1SWRTLWpzT1A4OGltRmpaS2x4aG0xOVI0UUxNMF81OW5vaEp4OVY0OElnTzBhcWoxQlZMRFhTTXlTRVZyVEpha3JTNkpSa0FnalN3czNjSEtxR2VwZGNHQ2N50gHuAUFVX3lxTE44eWY1S2pobWhSanZqdUY4eE44OUVIQkV4SUtLbllVLW91Y3l2Y01CR0JRSTlnbEVEZ1VfUEZRUHd2Uk9aT0xCYWp4Q2NyUGlSTnlZcVhnWXU1U0Z3eW82LU9BVzBKZFRPYWhkcTR0SU1aQXZBODktckxlV3FoS2dmT1piQ05rc1hiekQ0bk5EVU5pYk96Z0VpV3pDSXpyZGliQVhuRVh5eVMtTi1FOHhJdENVdzhqU01oNm52bldfaVFxZmhJRV9vZzAtVE5fWTlsVldhVjlrX0hCbmw4SzNXcjBLYlc4aUg3aHZkNHc?oc=5",
 "summary": "Microsoft Releases Urgent Security Update After Hackers Find A Way Into Windows Servers Times Now",
 "india": true
+},
+{
+"title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+"summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+"india": null
+},
+{
+"title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+"summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+"india": null
+},
+{
+"title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+"summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+"summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Nigerian authorities confirm large-scale data breach of world leaders' travel documents - ABC News",
+"source": "Breaking News, Latest News and Videos",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUdvQ1BsNVJNX1ZGRUpnYjMwa3JIQWt3bExvSWJ4RTktRXVnRG5nQVZ5b0E3eFc4bGg5ZkNnR0x4eUEtZktQZnhLM2g5ekxKcnE0UlI5MVdsdmhSUW9lRDRWaGRPN3NYSmUza0V3anRSMVd6TjhhZVhkaEZCc1dSaEhyWkpVODZNcEprdF9TUmMxT2RsbC00X1VxMHhhOWVOd0FiY1NFZG5reV9JVmFEX3Jn0gG3AUFVX3lxTE1aWnJXUUpPQ1V5S08yVFVnZFhCekVXUVFseGdqWmZ2ZWpLbTdCTnJiWWl3Mjc5VzMzRm0zNTdxcmxIdFVKM2E1VEEwdnVlTmVKLXFOTmxBUFlxaE0yU0FTN0JYcDBCR2dray1xSThGVi1LQ3hoclJrZm5FVC1yYzVZbFBudFg0N2Vfbkd3Wm9ENC1XSTNDYmF0NTU3d3RlVHl2NGdVWXU1QjJFbU0zMjNBWWlxdnM1cw?oc=5",
+"summary": "Nigerian authorities confirm large-scale data breach of world leaders' travel documents ABC News - Breaking News, Latest News and Videos",
+"india": null
+},
+{
+"title": "Travel documents of Harry and Meghan, Sam Altman and Bill Gates exposed in data breach",
+"source": "CNN",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpvcDNSamZYYURydi1yUWpudzRrdWVWUEhGaXpZV1RqYmdKX0RCTFV0Y0Y1UUw1NzRWNndZbGpxMkpCRENPc0lndXp6NE1pQTQ1TnpIbWJ3MmpyaGFnbnVSRkY4NmZtS0ZfdjF2djFyWHpmUEVzTUhjSDVrU25ZZEwwbjFBUTJfbmdn?oc=5",
+"summary": "Travel documents of Harry and Meghan, Sam Altman and Bill Gates exposed in data breach CNN",
+"india": null
+},
+{
+"title": "Nigeria Immigration Data Breach",
+"source": "Idaho State Journal",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS2s3TlZfVDNJRVg3LVk3TTZnMEJQc1k1QXhScHFGWnNwcExxZjVENldrclFqaVVzQ3Y5LXVMRThVVHRDVDZ6MFV2VDVHYXlkQXExUWlsSGVUSXNkSnZBVEY5ZnVGZmhVWXRGZUlsSjY1ZTFxZHZPOGc3eGlVUU9yOVNhaE9OaTc1STZDb044QVlEd0FhTmUyM2xkOTNlaUg0U1dhN1QxTTJrWjVVRHNBdUtfY3hQeFdEUFE?oc=5",
+"summary": "Nigeria Immigration Data Breach Idaho State Journal",
+"india": null
+},
+{
+"title": "UK probes passport data breach after flaws expose Harry and Meghan records",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+"summary": "UK probes passport data breach after flaws expose Harry and Meghan records Reuters",
+"india": null
+},
+{
+"title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQkZMVUEydnZIeDBmaDlBeVpJcHd3NG9aLVdFNVI2Ym5IV2F6M2c3VUM3ZzBaTzYwZW12ZDZwUEtzeGdBWng3eVdSemR0QTJSU3dhcW95OTFfREJZM2ZEMlBVVmZwT01WUl9pc3lveEpDQUVlZklISU5yUzNUcGxoQjRmeXczemNkYU1mM2RhdnlNbnJabThqWkxUSWJfeVR4YV9Kc2FQek5QUFNxMTNCRmtFRndrOFpIUjhRQXJpVG44MUhRT3VIeg?oc=5",
+"summary": "Rakuten Securities to pay 2.7 million customers $12 each over data breach Reuters",
+"india": null
+},
+{
+"title": "Rakuten Securities offers ¥2,000 to some customers affected by recent data breach",
+"source": "The Japan Times",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaTUxeVpldkdZMm5tandYeWZtbE1WdHpIQjRfVkROVjNEVkViYlZNZWNGTldJMWhVR2gtLWhaRzUwRFB5ZVVaVE1YNS1OcC01VC1DYTliOTNQcXN5MGdsNkxLUW1nMnZjMkwwOUdsWmFCTmRHX0JNU01sN09qYVBxcW52SFB0dHI0MXlUeXNzbWk1LW1ieVhuOHJFMA?oc=5",
+"summary": "Rakuten Securities offers ¥2,000 to some customers affected by recent data breach The Japan Times",
+"india": null
+},
+{
+"title": "Nigeria confirms data breach after passports of royals and world leaders appear to be posted online",
+"source": "KSAT",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUkJ2M3hvZ3BiU3k3NjdqYnk0MVZFTG1PSkRadlBlcno4WHZZYTVKS0JFcW42cUZ2TDB2Zy11b3RDZV8yaFk0RHg5dW5uZ3JfVEJvR1NYUVRobkIySk56cGU3X3M2clpZSEswdEpoRExPYWs4blpKYlNFb1RId2kxbm1DUlUwT1AxUnZsVWd0dTk4STB0cXJ0X2FtQUQwVWducjJETDcyT1BjZWtwYjBwU09QYktFaXYtcGR5bWtXREVibGRZZTlQeGNjaENSV1pEcWx2WnA4NXdYd1U?oc=5",
+"summary": "Nigeria confirms data breach after passports of royals and world leaders appear to be posted online KSAT",
+"india": null
+},
+{
+"title": "Hackers target state unemployment website, worker data compromised",
+"source": "New Jersey 101.5",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QU3RxdG5CNHdLTTNsdVlOakplTmNCRzNmNm96eUZHYWF0dWRKTE4xaVB4YzZiM0s3a2dsYUFkblh4MmhwbWJoVzdublNiaG53aXBnY3RJWWZVbFc2ZTJRcTFwM2c?oc=5",
+"summary": "Hackers target state unemployment website, worker data compromised New Jersey 101.5",
+"india": null
+},
+{
+"title": "Fairmont FCU Reaches Proposed Settlement in Alleged 2023 Data Breach",
+"source": "Credit Union Daily",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUliY2FwTzlHQno0SHRaT0x2LVo3N0Z6X0JEQVNCYm1lbDM5SGxJd29LN0c4OW9YVjNJVUljdktTbC1uRUhGZkNhVHdhZk95dllLc045VkNZSE01eVRpcnc4b0tFdVlMNGQxRDRhdmF6QnZqLWROMWNUSVBiOWFzNWY0V2RJb2pvN0UzSEljM0g1MEZUVU5n?oc=5",
+"summary": "Fairmont FCU Reaches Proposed Settlement in Alleged 2023 Data Breach Credit Union Daily",
+"india": null
+},
+{
+"title": "Huntington Bancshares shares fall after hackers claim a 'Tier-1' data breach",
+"source": "Startup Fortune",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWVndmxRdkw3LVBYQS1fZm1DX2lkNXdvZVAya0Z0WWtldURZUkQ2ZnN6ZE85WnpmaEZsdEozb3ktbFkxbXJBam9zTTU4cng5Z0NlZ3hIRFpPaHFHQW52Tks3bS1aT0Z5dnFJWjlreC1razBYaHpPSGNLeklRTEJNbEJKWlUwaTZqVG1LVmtybEFiWjd2Qk5VeTZheGRySGU0cC0ySg?oc=5",
+"summary": "Huntington Bancshares shares fall after hackers claim a 'Tier-1' data breach Startup Fortune",
+"india": null
+},
+{
+"title": "UK investigates claims of passport data breach involving high-profile figures",
+"source": "Anadolu Ajansı",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObE9uMFlMZnR2RUVIYVBNX2VMelRfSm9lNlNJUm9MancxU0tNa0ZYVFp1SFAtbENnVS1ZSHJzcHZvQ29uTU1md3NPckJXc1RVcTlBTXhKZzVkRDhaMEVXOGNGQ0JES3FBa0lLSWtrX29yM2hvdGdZcG8zZ29NMHNNZWl5ZXJVMWdUVmtXaXFPY0JsSF8taXdWZEVFOVRQU2ZGU0dFUzlxS0JWOTlmamtRYm5RY3hWTDg?oc=5",
+"summary": "UK investigates claims of passport data breach involving high-profile figures Anadolu Ajansı",
+"india": null
+},
+{
+"title": "Gold hacked! The new-age threat making investors clutch the yellow metal in their hands",
+"source": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPNVd5QjdXdm9MTlFSd3BSVmdXYmM4Z2Z5NGdiVm10MzRTc3RKS2FiM3FQcFc1SW1LYjhzUGZTOVNSRmVVaG11VDBGX04waVRUeFJ5aDY3c1FCcWU3ZVdmYzNaZU5Mb1E1NzRNaVByRGxTTnl6ZWRUZ05nY1huSDl1Y0IzLTZRMi1DY2tqSG1DcHlDakpFRlZlamVtM3dqWGxrUS1rbDNIWXVEcW1YenNlajBfTm1nY2k5UXA5clhuX0p3czQ0NUxYT2FrM29yNXJmNTBJR1BWLWJ5ay0ySFV3a1l0Sm1nMlJ3aG9FMmw5VG96QUs3VWVfS0hOSWJ4eEs5RV9wWU5fLU5TTWNWanZ0bkxqcGRwZVpLTzY2TmR0UHU?oc=5",
+"summary": "Gold hacked! The new-age threat making investors clutch the yellow metal in their hands The Economic Times",
+"india": true
+},
+{
+"title": "CERT-In flags vulnerabilities on Navi’s web portal ahead of IPO",
+"source": "MediaNama",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLbjlWZF9zTnU4RmU1X0M2OGFhNlRhUVA3Tl9fbFJ6LVlBc0dNZXQ1MUpfXzBfUDdLU3Rxdl9Hbl9uVFBrbC1zRGJsWVM0cG9zVVJFMEc0NEo5WFNtZndqeHlzekN1bXd2VHZpRVNfMS1FUDBhTU40?oc=5",
+"summary": "CERT-In flags vulnerabilities on Navi’s web portal ahead of IPO MediaNama",
+"india": true
+},
+{
+"title": "Microsoft Issues Emergency Windows Server Security Update After Hacker Attacks",
+"source": "The Hans India",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSjRiVUVDaWZwNW1KUHVrRWRvQzRkcDk5dXNIbUotbkpUbmEtd1VTZm5TejdGUkhQZXdiWmhPcnhGTVJzTS1VaUZzSkxCalpna1l5QXVuTEJnSk9mZmc1dW9ZVUF5WjlJX0R1bHhLZ3NiOG5STU9QY0VFczUxdVRTZDYtXzNZQ3BzQVZLRG1CSEJRMjdtSjI5MUJ5Njc2NHFLUk5USzJ1Z1JiYk92b0hfcWpoSE1oamdyeDJXM9IBwgFBVV95cUxNSXE0a0xaa1VjU3BZMTVtVDhsZDNoVzBoN21SelVKNmhVYXlIREg5MDlsMzdKVFJVa0ZOdWJIRkFXZmV6Wm51U1NwYVhOalY4elBDVGs3RHZlQjhucnB1R1VkSE1aMy1wejZlZ2oyNEJrSEMzLXZUZndrZExNa181N3F2WjczVHBpc0FwRWVZUWlGVk1WcjVkXzFUVzhOWVVVTzVUalQ4T3BHRVk2MkUtMVFoMmxES0hvVFJOeW9ldDROZw?oc=5",
+"summary": "Microsoft Issues Emergency Windows Server Security Update After Hacker Attacks The Hans India",
+"india": true
+},
+{
+"title": "Hack of FBI jobs portal compromised personal information on more than 100,000 people",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeEJzbjFBV1FGWndNMFBVTUlzZ3RDMmU2bnZxNXFoYUxlY3BqZnNKY0xGVXpjX29sSmtDRkFPVWZNZHBXakE5TnpsU3pnTGVnTkpWRE1iUGRRTmdSUEp1ZDJkZzRBeXNlX19rdEJoNDFRMHE2RnZicmc0TURUXzlxYkJZVS1GOXdZSklZY2V2U3YyLWsyRnREUlY5OWZhZ3RPZkF0WGNyd0dUN1QtbWpGYXpfYjFoaWFuOTlmUGpzV1JEVGVkZVI1OXNWaTJpNmpRcjlzMXhzSGswTWJOREQ5S2N5OGVIRVVaTUHSAe8BQVVfeXFMTjZCb1c4M1c2SXlWUGpyOGdOMGNLWDVyWkFWUzd2ZjlYbHpfYTZzN3A1WGhiU3NiS05ENDg1T3hWeTdlSUprV2dya3BfZFhqV1hmRUpWellUSUF6UUJaUTJmS0p5NHc4cl9xYy1tcUVhZktkVDdkZ3NyUktndlVmdlpvS3dRMDdhQ0RnTEZ3eF9iX3lJSTNQYUs3MnNBOFhuNXRocXZ6cnVmYW5VS0l1bUtrOFdVSFpIX0xyZllJU1ZyOE1nbU5CTFkzaTA4X3h2ejJfLUxOTmlSNU9QR0RjeDU0WDJlU0FrZUQtTzlQR3M?oc=5",
+"summary": "Hack of FBI jobs portal compromised personal information on more than 100,000 people ET CISO",
+"india": true
 }
 ],
 "OT": [
@@ -329,6 +462,13 @@
 "source": "The Strategist | ASPI's analysis and commentary site",
 "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ORTlLZHJuZEVJMFhsNXpfYkNnT21xNm05RC1xa2ZpQWRqLXdoTmd4ZWozNDZpSXF4N01DR3lTSHkwLTlCanVvU08wcl9wQmNwWUp5MlFYcTJUT2NQNVZGbzVOVXBaSmFJTGVhbDNEbHFBd3kwY1E?oc=5",
 "summary": "Hack a supermarket, hurt the farm The Strategist | ASPI's analysis and commentary site",
+"india": null
+},
+{
+"title": "Singapore Urges Stronger Cybersecurity After Airport Data Breach",
+"source": "WSJ",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVIwYlZ4dDh4QjYyRGNHTnN5WWdDeHhpYmxKTHJKZTlmOW5NbE5RaUVCdkdMLXgzcXQ2a2k4bFZUaXQyYkN4dHBQcnI4Y3hIRHdEaE5VUlF2QURibUI4YzZ4UlVoWF9rVkc1VG5oTXdqaW9Vd0UzRUN3d2Y4STBOdTJyVlFZUDZBQWRJM1hPSm9VMTU4eGo3NHc1VGJSRGRmc0RF?oc=5",
+"summary": "Singapore Urges Stronger Cybersecurity After Airport Data Breach WSJ",
 "india": null
 }
 ],

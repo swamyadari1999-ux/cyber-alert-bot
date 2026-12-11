@@ -853,6 +853,139 @@
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWhadXNDTmlrdlR1UDhQdE9rVEJCbEZ4YkhHWUp2NVdzb0ZLZzRnbjNHcjhXYlRBTEJyd0RQUHNVWTBpcm4wYWFjNVp1aDVXSkFQYVk5S0w5V3BURDFkUjJPbG1BekZhSUtocmhFVTZ4dDRWZGl6bDVGMWE0eGpGdEhETjBwTzBFSE56TXEyVEMwSlFwS05qczE2TVMxaExBMzRhWC11b3ZqdHRaWXhNenNVSU82YVJZ?oc=5",
 "summary": "PM Modi and Macron Among Global Figures Named in Major Passport Data Leak Oneindia",
 "india": true
+},
+{
+"title": "Unpatched critical orjson Python library flaws allow code execution",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+"summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+"india": null
+},
+{
+"title": "FL Studio tells users 'please update' to fix code execution flaw",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+"summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+"india": null
+},
+{
+"title": "NMCV Business Data Breach? Attorneys Investigate Hackers' Claims",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXZqQ05qbl82VWw3RVB1MS1xUC1uNXctMzk3bWIzNEZLTTZTTjRwMW92U0V4M1lBNlBHSkxtSWR0b2Zodk9nUTRyM0pNRlpVdHV5QjZPSDd4RDgtMnlOUEVUWWQxMm1iaHZZVTd0MkF4Zy1BaE9CUXFMbUFjTzdWakR3?oc=5",
+"summary": "NMCV Business Data Breach? Attorneys Investigate Hackers' Claims ClassAction.org",
+"india": null
+},
+{
+"title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
+"source": "The HIPAA Journal",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01c3dnbFJydC1uRXFPakg5TE5uT1NyMkhCN0JpYzZJeVdpNkFHaENZSjh2QnlyU2djWUVLUWNLR0RVaHRjQnJ1Rjk4X3NoalpycExiNE1abnRLNlFZWHpKZm9VSlVDd29HX1pVbFoxQlV2NUdtS2Nv?oc=5",
+"summary": "Accumedic Data Breach Affects Multiple New York Mental Health Providers The HIPAA Journal",
+"india": null
+},
+{
+"title": "Ryanair says third-party data breach affected about 500,000 customers' personal data",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5",
+"summary": "Ryanair says third-party data breach affected about 500,000 customers' personal data Reuters",
+"india": null
+},
+{
+"title": "Ransomware Group launches new operation to trap multiple victims through a Single Attack",
+"source": "Cybersecurity Insiders",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMmxvMXBxcFNxYlRldjk3dmdIT3ZyVFlnQk1qdkJNaWpDVk1lRmN6eURzc0hXM05MMEdwRXFpOF81N3NseDNPRE9KWFdjanhUc0JCRE5feUJWYXI1T19FS3YxWTBaUjlZOHQ4NTFiOTRYV3dWS1lVMFkyUlhicENoYjRwMldGcWNUNHlPSm52VmlJcFJXZ3pGTEU1T243dm5mMmU0VXJDTUtHR19JMHg2eE1DQVlIM0ViN19EbDdEU0RRaTFjZTdB?oc=5",
+"summary": "Ransomware Group launches new operation to trap multiple victims through a Single Attack Cybersecurity Insiders",
+"india": null
+},
+{
+"title": "Metrocare confirms data breach impacting more than 17K patients",
+"source": "WFAA",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMVJfYUlRX0pNc1BNcDVjMlg3Qk9ucjkyUmgxRUh1V0Iwd2ZKUkpQbmRVQjktaHNvRnRxSmhqRGRTMDlVcjk2ZmZxWXFnTV9UMEJ2OFVjNUxkYzdyVnRhVGVQVFBMNVdqckVrbXR1OWdvMklWcnlod0p0d1dJZ3JBY2drUVNoS1VLaWJKQ1pMRFRFZEh6TC1ucm1xcldhcC05d0liVXNaZTliVy1jTDhnaGdYRU4teGtuaGZPRC1LakVqM2J5cGdWai04V0tfYkJxVzZFUVVzaEgwYkhPbVE?oc=5",
+"summary": "Metrocare confirms data breach impacting more than 17K patients WFAA",
+"india": null
+},
+{
+"title": "Emails and passwords accessed in Gumtree cyber data breach",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0VObHJEcU1oTDlnNFBqc21PQ3dsMDl1dTJDS1RVTmppajNORnNPNE1vaHpqMHlQR1dySkM1NnNoeXVRY1FOcTZQdm1uWWN3OG5RNk4xZ2ktbHRraHJBTmJGVEdzY0dYQ0FRVFdfelVKbUxVOUVqcUJfc0NzWm42aU5ZSjRtRm5HV04yZVRGd0JEOXZlOHpISEhVT2ZBV0tHS2FTV2dnelVOaUlBNHNoWFZPRWVDOEpiSU1R?oc=5",
+"summary": "Emails and passwords accessed in Gumtree cyber data breach The Independent",
+"india": null
+},
+{
+"title": "Compunnel Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVQWxBMXVhak1oWFA2OE1BQ1BVNWpVVjNYalR5MlNBR2NFRldSZGFNYlJZdzB2c1JuYTBVZ21MYzljS2Y3NzYxYzRIaTRiLTFGam51R28ta21EbWk3N2RnUFk1cFJrLV9aLW1XV2JSQzV2dWZMUUxN?oc=5",
+"summary": "Compunnel Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "AGCO the latest ag cyber attack victim",
+"source": "Farms.com",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONGpicTh6aXlwa2doYWJpY0Z3a2FpOVZDQ19ZY3pwak5wRFJjemNYY0txcGRNM2gyTjR2YWJWZU5VTXlSYjdJNlNWanB5cjNIcXRoNlBpSkRUeWh6OUNKN1hLU0dqbEdid2pYYnFERjNVaHh4WWNlSkJOMy0yODdEZmhTWUFHRHF3VGlnMEQ1TQ?oc=5",
+"summary": "AGCO the latest ag cyber attack victim Farms.com",
+"india": null
+},
+{
+"title": "Workforce Business Services Data Breach Exposes Social Security Numbers",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3b05laC1TRHNSamxrakc0bGs4aTdmZEV2VHFSNHZHRmREYktPWHphUERTajBoU3B0ZXNjbjQ1OFcxZ2R0Y1I2aElmaUdTaDNYbUZvWU5GSUppaExqNGtz?oc=5",
+"summary": "Workforce Business Services Data Breach Exposes Social Security Numbers Claim Depot",
+"india": null
+},
+{
+"title": "WBS Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45eERuUkJadm5iYTdFSXJhRk9IY201bmZvUEJSNkNuVU8yeXFKZGlILXFDWVNiOXItamNVQlV1WXdIOV9nZnJJWTNMTGJXYWphdVV0XzJmOE14cnE2dnMyT0NLb1lCd3hlOXNubG1wVQ?oc=5",
+"summary": "WBS Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Avant Data Breach Affects Nearly 11 Million People · cyber.hendryadrian.com",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE54NXZWbk53WVd1LTNvZXJTb2M5b05WRmdXUVFnbWI0REpKM2JYOGVFUU80WFJPYzdQYW1B?oc=5",
+"summary": "Avant Data Breach Affects Nearly 11 Million People · cyber.hendryadrian.com Howl.Link",
+"india": null
+},
+{
+"title": "Denise Wolken, MD Pediatrics Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXdvRkd5MGFyT0stY0tKV3h1TlRWcHFkQTFfWThFQXV2VVNCVDQwbUljdk5XbGZ0NDJRT1FNSHRleXU3VEVUbUk4UDB1SXhJbEcyX2xGam03bGZKTVdCMktneTBsVjZIVEE5dTllTHRGOXMxUThWMkxlWkRDYlFrcGIwaUlhbVUwQXZWSWhXSQ?oc=5",
+"summary": "Denise Wolken, MD Pediatrics Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Denise Wolken MD Pediatrics Data Breach Affects 3,574 Patients",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xdGtYWlFhQy1xZFhEcTBtX01EcGJobmFaZ0sxU3JYbUVpLWg4NC1HOEFGNXZ0YThjbDFnbkVVclBORnY2QkpsVXdDRnllenRFd2hoOFB1TjBsaDYxMFJNZEhMcE1IREs4UVUzQnNSMmpBaGdUNlV6SDEyaTdSazg?oc=5",
+"summary": "Denise Wolken MD Pediatrics Data Breach Affects 3,574 Patients Claim Depot",
+"india": null
+},
+{
+"title": "Royals and politicians have passports exposed in data breach",
+"source": "CNN",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTThsdllYSkRCNVhIVjNVYldfLU9kc0otRHBUdElaX0E5UWoxY3k2SzNrbnVvSFRHekdHR0ZaZHRkbDNIWFEwbU9kUmdmSjdWbldCVHMtOEhINWpKWXQtbVZ5NG9JOXNQSm1sY1VpQVhEeXdFQkFHMHN0RmdjQWVzaUNUbWU0SDRWTUdMRGdDdmVaakFQLW9vY2lrVlVRY002OGI0OVZzLS12YjA?oc=5",
+"summary": "Royals and politicians have passports exposed in data breach CNN",
+"india": null
+},
+{
+"title": "Hackers threaten Markel with data leak, claim theft of 1.5 million files",
+"source": "Cybernews",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMXhjeWR0U25KcXVDQjNxTFZ4bTV0X1luQ2tyX0lRTWRDemJVM01DZm10WnQ0UXdkWVBoT2xLZDJoOVhvejVua0pHbDE2R09GSzBUZHNyMkxQVkRHZkNUcm02TTZTclgtblY1WHBFZ08wMlRKVHBPZ0ZDdV9peVNGUg?oc=5",
+"summary": "Hackers threaten Markel with data leak, claim theft of 1.5 million files Cybernews",
+"india": null
+},
+{
+"title": "Authorities Dismantle Chaos Ransomware Infrastructure in International Operation · cyber.hendryadrian.com",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8ydnNabXlWZUh3QnBGanJWWTNmN01OSFJnbTc4ZUN6NWdLSk9xVDR1LVhjUmVNd3AwbVln?oc=5",
+"summary": "Authorities Dismantle Chaos Ransomware Infrastructure in International Operation · cyber.hendryadrian.com Howl.Link",
+"india": null
+},
+{
+"title": "A foreign adversary hacked two internal networks used by US Cyber Command, NBC reports; the extent of dis",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQlRBQkJOeHBOazRLbUZmZzZBYmx6b1BYRXNOQXRTRklkc3NTYXdxZkZFQXJJY1BBNFdmOV9ZOGdySml4U1lKM2gybm9sUHJ2bjhwYXhKeU5vN0ZPR2dkUVZzYXFqV3lJTWQ3QnNvbUdTQlc0UC1sVnJDblN6TmpmRlFMMnE2dDd4ZUt2S2ZpRUxBeFpybEVRY19rMjg4NlNZMG5RWm9oZ2pFSElTcy1mNi1aQkUwaThTdV9MeDgwVENQeXdWblZDNHNqNkgxMVI5N216cTI4clZoZmNqcy1hcTk3M2RUdTU1VVpCdkVtLWdHQTdwM3AycTU3cS04ZmFiX2dRTTg0eTNpVEhZZmJQaDVUSUpUUkxlcklGNkpFTEJFZXdYWUFISXozT1JPcWF6ZFlMeUh3T3pFUXQtazRqVVRYaHI1ZXBSTEtEMU51RkN3RGROU3ZsbTRmN0xncUJGOWdTZHBkWWFaaHPSAfACQVVfeXFMT0hNQm5WaHJsWmxCb3RwYXlCR0FuV3RJOVkxbllxYUVQQUppWE1sUHZSam1MZGZwRTh6Ymx2YU5iM2pkNFE5UTZzN2VmOVByLXo0RHo2V1hyR3RfT1ljeW03djlaS29WV1FJUHhXRmVOZU9BUlI2cTJFM2VnRmM3WnFMejduVEpSOHJTZnpkcXJZZ3I3R2dfbGx3cU1Ndmo0Y2U5ckJFazQ0ZW5YbnV3VWNIX0RFcU91bE12QVpOcEp3VldqWWR6R1NZcDMxbW5wd1Rtb000RGc5bFJJdXpjbWstN0J2RXlkODhWdW5kS0VfUVJiNk1lVnRNSVhNOTVac1RldTJUX0E4ZEJRaHdNd2N2R1ZDRG5DRXVKaWxGOEkxSHVLdUNGSzZyMmxmeGk2UV83VTVFY29xamNWaVdka3dqVFNyLTFWa19rdllpN1U1bHVVVEI1VkMwRkQwYWxfNkU0NndCNE5YQlpxVHFLaVQ?oc=5",
+"summary": "A foreign adversary hacked two internal networks used by US Cyber Command, NBC reports; the extent of dis The Times of India",
+"india": true
 }
 ],
 "OT": [

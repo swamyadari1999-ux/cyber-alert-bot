@@ -1,27 +1,6 @@
 {
 "IT": [
 {
-"title": "Every Major Australian Cyber Attack in 2026 (And How to Check Your Data)",
-"source": "Man of Many",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2NWQ0NmprUW5Hc0tVcUhCbmdxV2RRV0ZSMUpKM3pINWoteUctYW5hVFZzeGRwUGdjcVRMRGhBRnl2VVIxcHROd0xhV2VkQ09aXzh4QjFNT2NXZDE2eU05QU1wdVQ0X28?oc=5",
-"summary": "Every Major Australian Cyber Attack in 2026 (And How to Check Your Data) Man of Many",
-"india": null
-},
-{
-"title": "Microsoft rushes emergency fix for exploited web server flaw; Nestlé confirms data breach",
-"source": "Interesting Engineering",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMG5BbkhrWkxqR1ZjSTBSMjlLNGxsdnRvVEtzY1k5ZWNkNFRPMjMzUk1tNGJHRHJ3VDFzRmJmVVJMbUd3V285Y3ZJNnVJNmZORWpLUEExZ1VUSjdkZ2p6bTdSYlk1cUVfZ0oyelNXMUJFVDB4c0RJX2JrRUs4NkJPOF82Nkc5Y3c?oc=5",
-"summary": "Microsoft rushes emergency fix for exploited web server flaw; Nestlé confirms data breach Interesting Engineering",
-"india": null
-},
-{
-"title": "Hacked payments firm warns customers to brace for follow-up scams",
-"source": "AFR",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOTRUeXZSYUh4SUpBRXQ2R094RkdtUDM4d1BBbXNjTU9lS1RRYnJWM0dxUzVLQlJHS2twblVGeGZaNDVWYVdkUUhsSmh5NXRsaU4ybUlvQ2RJeGpEY0RXMHRTNEFZN0gweWt1d2xnX205bDBHem5YNlJKN3NVUkVta1RVckFzTVdjQnA0U3NZVTlDMk1IRUI3ZWFOZEpIWUxaaEt5NE5kekJOMFZYSmVFUHlkcjJzRjN5QlZyZW4wbHZwUmoycXdYV1d3?oc=5",
-"summary": "Hacked payments firm warns customers to brace for follow-up scams AFR",
-"india": null
-},
-{
 "title": "Major data breach exposes passport details of PM Modi, Prince Harry, Macron",
 "source": "India Today",
 "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQ0lQMTc5akRQX2dpOFhRZm40NnZjYVZnMHBCb1hidjh3SmZyZEc1OXpITi10TzBSZEZJY3R0Z2VqbGZJd09qYTBaTlYxcnNRblMyRHlySUFNajBjay1KclR5LXkzUEZLWmt4R0Exb1kyXzRQVktaYXZoUDAzUi1TVENoNm1vdHlGRnRoQUVkRTMyWmotdDNha0Y3NWNxYmxocnRsdnNrb193a2NDc1hQakFWQ0lBTTFWMk1IVVRYVFdXQmNXWjlMRnpiYmpMT0dNVXRXNnBRc0FOczdHbjdxTFJVOUp4SWVnTnRkdktjaHfSAfYBQVVfeXFMUEJSNnVKTW9hWktmN1lQWjZVX2VjRjFsNThQb3RQanpWaWJzWnhzcV80Mmw3eWFTQ1NIRHM5RGRnM2NaSXhqcWhCUHdWdExRR0l4NFhMd1A0YWhPQ1BTSU5kcHlCTU9feWoya0t6ODJNZUdpSU9ZUkMtVDlORHUzc0k5b0FoZlp4YWZuckxwMFpjTk4xT09MeVdGbkRxVXQ4VnpoeVk0dXM2Z3FnOGZqaUZKY0FsN1ZtZTI4UHA4NnVRczczNXE5cWNXNElRV1V3aTU1Y3ZxdHdOWGpfQ1Uta2RFY2JFVThMOGdJdTV2dkFER2JXODJn?oc=5",
@@ -1378,6 +1357,48 @@
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0dsc3MxSmp5SWQ2WUEwbi1XMVZEa3Rpd2xybUhGcWxDbkdQV2F4c1ZSTVY4Vm5aQVlkLV9QVG4zanRYZkVtVU1MMzBJTE1iVlgwcFFKRmNYSHZadmUxYXN0RDBvblJmTktGZDB1WUJPcXE2LS1Od1MxTzNHVnY0V3RlN2dzQUFMWjR5SGtoeGZxRmRIUWVpSTFYUlFOWklKQjRGVm82VWFFUmNDMHFXODA5UzEwVGs?oc=5",
 "summary": "Plume Castle cyberespionage group exploits sharepoint zero-day and netscaler firewalls SC Media",
 "india": null
+},
+{
+"title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
+"summary": "Ryanair confirms a breach at payment provider Apexx exposed 500,000 passengers’ personal and booking details, but not card data. On Friday, December 11, Ryanair confirmed that a data breach at one of its payment providers exposed the details of about 500,000 passengers. The provider is Apexx, a third-party payment platform. The airline says names, contact […]",
+"india": null
+},
+{
+"title": "Ryanair Confirms Data Breach At Third-Party Payments Provider",
+"source": "Aviation Week",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMkpMRU1oSDBweFJpWDEyTUlkQmxGUTNlbUcwMVVCTmd4X3hkMVR0azVOTlcxSmZQRWJ6NnBXVVVaampZYUZYd3ZOWWFMSnc4VmpKTFVGTjBSV0ZxWkJDMkFQOG1oSUV5S25EQ3o1ZHI4RFNGVTN5RDJmY3l2TWxvclltTm1NVUZNaWJweUVrM2Ryc2RlQnVXdWhMYWZVbVBHZFJVNTEzcHB1eUdVZ1JkOHNEOE4?oc=5",
+"summary": "Ryanair Confirms Data Breach At Third-Party Payments Provider Aviation Week",
+"india": null
+},
+{
+"title": "AI Infrastructure Poses New Kind of Data Breach Risk",
+"source": "Law.com",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFRSdTVLckJGdktZQTJRTjNWcVAwWkxRMnZyUF9uUE1WajBnMjVjQm1qQlRaVmUyQXVrSnVmVGoxeS12Rzhra3lOUjZrYXB4ckRRNnIwS1NpMkVxZkE5YlhmWjA3OWZLQ2luQXdjMC15ZkQ3S1V3TUlsMHVIR01fVjE5TnotM29ZdzVWV1dxWjVjdll2QW12UlRzZ3U?oc=5",
+"summary": "AI Infrastructure Poses New Kind of Data Breach Risk Law.com",
+"india": null
+},
+{
+"title": "Imperva Protects Against CVE-2026-105519: Microsoft IIS Zero-Day Vulnerability",
+"source": "Security Boulevard",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNczhoeC1MU0NKQXhhSjF2UUZNNEFMU3dVRUVTeFBTVHVLMjZ3akRON0F3eHo0X2hHdXY2bThvSUI4VVY3U1NxdUx0a19LdVh5YU1WQU5rNk5Fdmh2TXpqb2d5WnpsVW5fZzlSRUZxU0ZBWm5mVFQ1MDFBNmNqQURvVGYxcUFIZ1VKbUhhTHVDS2dfYVloeHJLdk9MMUp4ZFg4M3VlRjJ1SHJyTmM2anBMZkN1MFJaU2s?oc=5",
+"summary": "Imperva Protects Against CVE-2026-105519: Microsoft IIS Zero-Day Vulnerability Security Boulevard",
+"india": null
+},
+{
+"title": "Labour Party systems offline over weekend after data hack",
+"source": "BBC",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9idmdacEhaYVVNVE8xYVQtSndoVkhQRFVzY3VwUGVIZW44eS00LUFKMTBuTE9kLU5hWTZ0MVNQNDBzZFdXNnFaVFlkZWJIV0oyUG0zUmwtTjJuNTA?oc=5",
+"summary": "Labour Party systems offline over weekend after data hack BBC",
+"india": null
+},
+{
+"title": "Names, contact details of 5 lakh Ryanair customers exposed in data breach",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3hNMnd5YkVLMFdUV3pXTFpqMTFqLWJOT0gzOUpfWFJRa2xHTjFCNDJPcTZsYkhIYkNwN1U5aUs1NGFZWVhiOXJnY2JZRjM4SDkwX1dfOVpGYmVKaWdiOE1TbUpxbkNFQTNqOWVqSjI5UUdlUW1kU1ZzMm8zcXcybUR0b3Q3MGhQajdGNXVHdnhTYWlMTGkzRVQwMmZjb0Y5VGRWTUMxMlhZcjRLTWtxUWotcTdFVjBrcHRqbVNn0gHDAUFVX3lxTE1CaktEY3ZBUDloXzJGd3VrYWk5SHJEdzN3T0V4TldoUW1jZlVoWi1qcnJ3WjJqMmtucTF2elJQeDA2c3AzbEExQkNQd3FhUDZCWFhRcXJSSUN4NnBETUx5WjVhT0NHLUllSTRoeC1YZ01LQnFfY3Vsc2xiOEh4WS1SSmY3elctYzRSbDIzcGlncURBdGpoYWprb2toWnJpQ0p2ZWFqdFZzcU5yZGx1T3RXZDNKbWZoRDNOWVdzUGFEMnFKUQ?oc=5",
+"summary": "Names, contact details of 5 lakh Ryanair customers exposed in data breach India Today",
+"india": true
 }
 ],
 "OT": [
@@ -1512,6 +1533,13 @@
 "source": "WBAL-TV",
 "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSlJnTGNtbVlyVkR6WUNUNVY4YlNZeFM5ODBtOWFyb3c2Q19SeXpQXy12eWs0MUpZMUhPaVlUVXhyYzNyVGFzbFMzdnB0X2txY0UxYjBjN3ViVGlUSWZpRXRaSXN0RmtwRG1SQ2FBZHZ3YTlISGNDWWdWWFYtM3Rnb1VtbUkxb1NkendVazJRTWpHT3Q4aXJn?oc=5",
 "summary": "Trump orders federal cybersecurity review as AI-fueled attacks hit states WBAL-TV",
+"india": null
+},
+{
+"title": "DHL Group Says Hackers Breached Two Employee Accounts, Limited Customer Data Accessed",
+"source": "Wisevoter",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hYUdpQkc3MkdIRE02aFBBdmRWTEhEZDBFRC1QS3ZObE9TTFZQdmxlbnZpb0kxMG44Mko2QzJEdDBvTGw3TzRXZTVOc3djNnFzQ2RQdmdROXotSWhnTVhNdEo1YnVSWnVsZGRfSTUxVnh6WkVyN1RyNEJHcTFUQQ?oc=5",
+"summary": "DHL Group Says Hackers Breached Two Employee Accounts, Limited Customer Data Accessed Wisevoter",
 "india": null
 }
 ],

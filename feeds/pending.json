@@ -188,6 +188,104 @@
 "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORThEaXoyaUZfc2F3R3lPX3FPb21lbkpZQXVma1RiUHRNbENGcWpubUJoQXZrVV9LM0tnT044dlRRamNNT3l1aE9TdzZpVThLdGgxUEQ0NGFnOUN1UTI3RGlXaUhJUVJ2OU1pSlFKYVdNWUpyWG80elFpc29RdEFxcUtLZE1jci1QcnlBM1dxQzVhc1RlazhpYTZsc1lQWDhwNTlqNGpOVTd3Y2xScDkyaUY3dllMUFB2R0Raak83NlNSMjA4MjZhUDVDMjhsd9IBzgFBVV95cUxORThEaXoyaUZfc2F3R3lPX3FPb21lbkpZQXVma1RiUHRNbENGcWpubUJoQXZrVV9LM0tnT044dlRRamNNT3l1aE9TdzZpVThLdGgxUEQ0NGFnOUN1UTI3RGlXaUhJUVJ2OU1pSlFKYVdNWUpyWG80elFpc29RdEFxcUtLZE1jci1QcnlBM1dxQzVhc1RlazhpYTZsc1lQWDhwNTlqNGpOVTd3Y2xScDkyaUY3dllMUFB2R0Raak83NlNSMjA4MjZhUDVDMjhsdw?oc=5",
 "summary": "Cyberattack hits 3 European airlines: Hackers steal names, phone numbers and ticket details of over 5 lakh ... Bhaskar English",
 "india": true
+},
+{
+"title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+"summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+"india": null
+},
+{
+"title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+"summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+"india": null
+},
+{
+"title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+"summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+"india": null
+},
+{
+"title": "Half a Million Ryanair Passengers Caught in Massive Data Breach",
+"source": "PYOK",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzUzcURvejdmWkIyczExUWJya3FPcWVCUlowS3d6YXZmak1zZ256N0pmM203aWc4dlh6WHNpM1lNV2lHTzFwN085QzloU0MxMHl4RUhyeWlNNXY0XzVwQ18zcVRUc0lqdENEUzE0M3I1RWNfN1lhYVNYNDFGZ3NPcURhRGhkWFM2eElmOGR5TVdCaVR2UkJDX0RWeUZrczNxb25FWlNaaEw1Nm45cGlJ?oc=5",
+"summary": "Half a Million Ryanair Passengers Caught in Massive Data Breach PYOK",
+"india": null
+},
+{
+"title": "Ryanair, Wizz Air and Jet2 data breach hits over 575,000 passengers",
+"source": "Ticker News",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnZCMEFSZzlLaDNtaGlaeWhLd2tVX0Q5M2RKYTVGTWFmQTBhTnRRNmQ2LWtaVmFIblV3VWQtN3dkdWtLSkN1R3ZFWGVOekdEbkdPTUxfZmp2bEcwbm5nYXZLWGRKcHdfa0h1cVJVQU04cFJnaEZWMjJVRXhnNENRb3N2akZJakJxd3BGSnZsMmRDQQ?oc=5",
+"summary": "Ryanair, Wizz Air and Jet2 data breach hits over 575,000 passengers Ticker News",
+"india": null
+},
+{
+"title": "Kenya Airways cyberattack: new 244GB leak threat",
+"source": "DNE Africa",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LYmlfN2QzR1hhYVphNGN5R0QyV241M25kLWJTQl9zcU5vazJDb19FYkFPQnlXakN4U2VvZl9nWG03RkdsNnVuNm83SW1PMU16MzY5X0x1S1FwLXV0bUpwQUo5Q0NURWZ4WloyRg?oc=5",
+"summary": "Kenya Airways cyberattack: new 244GB leak threat DNE Africa",
+"india": null
+},
+{
+"title": "Deloitte cyberattack: Hackers access US employees’ payroll records, personal data exposed",
+"source": "The Statesman",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMTVGNXFyZWZELUZyMkVFYlNzZ0d5WkxlZ3ktd2gzalhOOXR4SkJfeVVEeGFmeEhkOW11X010OU9PR3RpMVdCOFJlRGM4d0I3MGp5N2dPTTZYYUdtLW9YM0FhLUJkOVc3c2dXbWU2aGlzZGRoM0QxZmFmUmFSRGFXb2JGM1kyeHBoMXZYRk1BRUsyYjVVaHBLbERnSmV5bHFTNXRSNk5WdGpERjhPenJwTnBYVDU5MXhYb0xvTXhaclBXeDI1TkxKaVhXUW1QcFhEc0ZFQVgyb9IB3AFBVV95cUxNbVBJQ0RJcFRaejZCTmxMYTJ0ZmZxWmhlQ2FSY3lKN2JQVGh4WWc2VkdpY3NObnVpaTBxT1djdXY1TG1UNENFcUZuTnBEMXhQX1lWanVWZThRT0JCaVl1cXRqNXNqb1lGVldLWTNBbXpGYld4U09OQ2tiY2U4RW1wMElYamlhczIxTmg0VjZNNkFIZGxBT2NfeDZpelZRUmRrc3hKNm1GN01VS0d2MjdIZGdRNFhaQ3R3ci1qNGhOdi1Hb05jemFVNldvQnQzQWJUWkNqalRtcS16eHZO?oc=5",
+"summary": "Deloitte cyberattack: Hackers access US employees’ payroll records, personal data exposed The Statesman",
+"india": null
+},
+{
+"title": "Nestlé Confirms Cyberattack, Hackers Demand $80M in Bitcoin or Monero",
+"source": "CoinCodex",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1VRVmlJWXV0MnVKa2VyZ0xkbGphaVdHREExZjY3Wkh1bUlNem9tRHQxS1hwZENERHZLSnVENjk4bWJQdjRlNzRGUmkwSFFyRzN6OWxtVEo2WWVhRHdKSG5acVBqcFhnWFlKQnNsZGZaSDk1RzdUd2poWU5peS0tYUR1VGw1bVdtWXNWWl84d05zNGZ5SS1YSy1CWEdyYldKa0RNZ2Z3?oc=5",
+"summary": "Nestlé Confirms Cyberattack, Hackers Demand $80M in Bitcoin or Monero CoinCodex",
+"india": null
+},
+{
+"title": "Deloitte hacked: Payroll records and personal data of US employees exposed in cyberattack",
+"source": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUnJsRW1PaXk3UUdFUzJDOU02LW1tX09ybmhQSFZBVVgyWURmY3N5R2w4ZEFLNGlpNFJaMDhLaTRzWFo2LWh5bEJiTjJ5ZVkxYk5abFJSSzZ5TDFwSVEtdTBUaUNCUUNSdTROR0pMaEZnQ2l1REFOUU1TMWlfak01Mkh5RlpOSFRqaVhaUHhSUmd3SkJOSlFyaW4zRkxCS2xfa2RPWTlRMEEtV2lPUDlmVDAwZlM5Nzg3VEh2amYyUnJmQXN6Y25yWmhCaXoycW83d1lCZTBmU1o0SXhF0gHiAUFVX3lxTE92RUdja01ER0ZjQThMQ0VrRmxPMGRVVkdGNTJ0SEFfUU5ubmZpRmZVbkl5WDgzNlJnUmFtcG0wbFFzdGxLakdDbm1kdk5IcmRtbElrbHkzZmdqd0NpcDVMUE1CRnB4aHRRM0ZRa1RfMWRrRzNleFFHelZCSFdQeGY5SDVGX0F5aVk5ZDFkbE1XVGJKMFYzZGp4enNxa2JJdENFY2k3TDNNZ2ItSmtiZ2hMaXNydEFSNW1qVWdMUmhhTl82LWJfNXZYNTc0bWtRUXJCWHJ1ZU82SE0yakFyYzhkSEE?oc=5",
+"summary": "Deloitte hacked: Payroll records and personal data of US employees exposed in cyberattack Livemint",
+"india": null
+},
+{
+"title": "500,000 Ryanair customers affected by data breach",
+"source": "The Malaysian Reserve",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWm1OR2FZVGJBOVdmamluYjR3RE9RNE1xNG1UaGtJLUkxMFEzN2JjZXI3TmZTTUhEQUI0S19KMHF0X0phemRGaWxYTmtZbk9VT0RzQVVWbXpQUkJvMHZpeVdZSGliRlNXZmZPSlNNazRPeDlDdVBvdXBRbkNWT1JDWE5Ea0kzbVlDMHlFNnlvZ0cxVkdqSkhz?oc=5",
+"summary": "500,000 Ryanair customers affected by data breach The Malaysian Reserve",
+"india": null
+},
+{
+"title": "Ryanair Data Breach Exposes Personal Information Of 500,000 Passengers",
+"source": "Arise News",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWl9XZ3hCOS1VRTEyeVR1eWtwMURSQm1HMUNvSWl4RWJ5Rng1TUthajhkeDZuNm0ydEZQeDRCWmVrT1hxVUI2dEdBM3dTUm1rMmpmbUFHYTdJeFRrOHF3SDgzclFjWGd5UnFhTmpOb29SRHdzczUtaHJHWWhHVGh4cDJJOUdlVm9qdXFNUkt3NThtMUk1LVE?oc=5",
+"summary": "Ryanair Data Breach Exposes Personal Information Of 500,000 Passengers Arise News",
+"india": null
+},
+{
+"title": "Wizz Air confirms customer data breach following cyberattack",
+"source": "Arabian Business",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGxwLXBrN0pnajZuRGR5TDBTZWN6cnZtNThjeDhMelJwbVN4T0FyN05OR1hKdnMtYWRNcVNuZUN2ZWxlNDkzTENBYWlwNGlwbW9Gd0RjeExZbnY5MkJxX2hWYXNGRGNQZ21VY2VVSVZ3b2h0OGdXQTJ3eWRjVV9GNWY5cmhkSmJxV0x2R0pQSkk3SnNyMW9kd21ncl9udWVGTmdlZjZjOEFTUlJNX19xVA?oc=5",
+"summary": "Wizz Air confirms customer data breach following cyberattack Arabian Business",
+"india": null
+},
+{
+"title": "'Personal data not compromised' in Tasmanian government cyber attack",
+"source": "ABC News & Headlines – Australian Broadcasting Corporation",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2pZOVNmYmhNNXprVTBFbjdwNmVpNUp6eFUxWDUxaTQ0aXphYTNLTlp1X2pNeDZRRWxvZHNhMVJVQUdXVEJhY1BucGRWRHgweXowc3JPdk9hSzJ2dWowdDVVMEFBcHJRV1JaaFVZM3F2QkhtYnNVXzlUN3VKSXpaRUNuYkJRYk1xSVE?oc=5",
+"summary": "'Personal data not compromised' in Tasmanian government cyber attack ABC News & Headlines – Australian Broadcasting Corporation",
+"india": null
+},
+{
+"title": "India probes data breach involving PM Modi's visa records",
+"source": "NewsBytes",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSzU3eEkyVjdBUjNNck9BWTVYdWJ2QXdKeFFyTnVFcHRVNGRhWmVlVkRmQjNVWDhxTV9ZZlUwMVVSZ0FGLURrVVFZczUzZ2VzZFROa0QzN0NCWlBCb0xhVTVMZkVlYmluMkpFazB0SkZaY2xId1YzTFFCQWQ1bkFpV2lNMGNobEdkb0dDRmdhSktQWTlVZmRsWGtn?oc=5",
+"summary": "India probes data breach involving PM Modi's visa records NewsBytes",
+"india": true
 }
 ],
 "OT": [
@@ -204,6 +302,13 @@
 "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcE9XTU1mR2o0b2M5VHRlWUZnaE4yQjJDSUNsczBuZ09lMy1mdUJmTnEzR3Zhb3Z2MFpOMkhoSHRPWElXMkhuRl91c3U0QXpTNnlHRGtlWnFBTkxhd0UtY0ZrOERSTFh5aU5DUDN4aEZ1c29sNV9WSUo4RmhaTkZLbEJSN3VfMF9KTjhpcTFwRDdKalhETXhyVldfYWh4dEsyT2hlRlZjc243eENBWThPR2RveWswRU1YTFBjdEEwWFJsOGxqUW14TUFhbmZqMHA3MEYteUx6N1pFa0ZIVTJfUWxPQ1NueV93QnNkMmR30gHzAUFVX3lxTE1OZ1ZDUnpWcUFpM1RxSEptOUlpVThjUHlJWDlwLU5RbG5pekxCN2M3Z3M3dm1QNGZFTUR5aERjakRPUEdtcHBYcGNiZVJZXzdPc2FrYkFObWhMazVpTi10NVlQWmJoX0RnbjZYTjU0SVdFaWtGTFVPc3Z5ajRMYkZGWllMVmVVV0tmTnpjWmEzeDVXbDlmU2JlZGtBRHM3Wk5WVXZ6ZVFsaVZsWGtBdXAtbnVvV3VqdzdvOTBsVDlkeVhXTmdTVjlySVRXb1V1SWxtcHg3TkE3U1d0YVpaYTE4MXJyTE5xUDY2bktaVE5TTDM3SQ?oc=5",
 "summary": "Singapore's Changi Airport data breach exposes 1.7 million passengers' data The Economic Times",
 "india": true
+},
+{
+"title": "Japan AI Cyberattack Simulations Planned as PHP Flaws Disrupt Services",
+"source": "The Cyber Express",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ONkFvaHZXeUhOek16NVZuV1lZVkFSMFVkUGd2WTdkUG1ycUNjYjRnZHd4SzgyNWdpd05mV2ZHc3RmNzEyTm1sSWNWdWVQTHVEOGJlLWctWWdvWHVOVGZqXzY3RV9JbF9vd1ZNSU1n?oc=5",
+"summary": "Japan AI Cyberattack Simulations Planned as PHP Flaws Disrupt Services The Cyber Express",
+"india": null
 }
 ],
 "last_digest": "2026-12-12"

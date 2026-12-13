@@ -1161,6 +1161,160 @@
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2FBdjdwWUFyN29paWF5MGNNdDlTR3Fwc3d1M0tzTWNlOFVwMlZhOXl5OFhIb0RWWm1FR3NkRnhRcFJYQmk4eW1wQmdXX1pkbDN1UVFkWnpNYlVYeUJ5VUd0UWRwNndReFZObnU1ZmpGdDJzdEpqRXppV2JPcEtNSUFSZjBqTDIzNmt3SnlqeHNQWTlfUzdQSFd4OHd0RThsQjkzRnBxVGszOHkwbHI0S1ZB0gGyAUFVX3lxTE5zYUF2N3BZQXI3b2lpYXkwY010OVNHcXBzd3UzS3NNY2U4VXAyVmE5eXk4WEhvRFZabUVHc2RGeFFwUlhCaTh5bXBCZ1dfWmRsM3VRUWRaek1iVVh5QnlVR3RRZHA2d1F4Vk5udTVmakZ0MnN0SmpFemlXYk9wS01JQVJmMGpMMjM2a3dKeWp4c1BZOV9TN1BIV3g4d3RFOGxCOTNGcHFUazM4eTBscjRLVkE?oc=5",
 "summary": "Anant Singh daughter account hacked amid divorce rumours Mathrubhumi English",
 "india": true
+},
+{
+"title": "RuneScape Developer Jagex Urges Password Changes After Breach",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
+"summary": "Jagex said emails, hashed passwords and authenticator token data may have been accessed",
+"india": null
+},
+{
+"title": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/",
+"summary": "College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid",
+"india": null
+},
+{
+"title": "Boston Scientific Notifies Customers About Personal Data Breach",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+"summary": "Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack",
+"india": null
+},
+{
+"title": "FIFA Confirms Cyber-Attack, Personal and Business Information Compromised",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/",
+"summary": "A cyber-attack targeting FIFA has exposed a “limited set of personal and business information”",
+"india": null
+},
+{
+"title": "CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/",
+"summary": "Food retailers are in the firing line again after manufacturer Danfoss issued an alert about a critical new flaw",
+"india": null
+},
+{
+"title": "Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/",
+"summary": "Microsoft has confirmed nation-state actors’ deployment of the ARTEX in their tooling, while the CSA described the emergence of the tool as part of a “third wave” of AI-driven threats",
+"india": null
+},
+{
+"title": "1Password Hit by Backend Breach via Hijacked Employee GitHub Account",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/1password-github-account-backend/",
+"summary": "An attacker used a 1Password employee's GitHub account to take customer data, but not vaults",
+"india": null
+},
+{
+"title": "Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/",
+"summary": "Palo Alto fixed Fragnesia after attackers chained it with PHP2Shell to root firewalls",
+"india": null
+},
+{
+"title": "Ransomware Attacks Surge 23% in October Following Record Quarter",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ransomware-surge-october-record/",
+"summary": "The continued rise in ransomware attacks may reflect a new cyber environment, NCC Group researchers have warned",
+"india": null
+},
+{
+"title": "New Inception Extortion Brand Tied to SSO Vishing Campaign",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/inception-extortion-sso-vishing/",
+"summary": "Okta and ReversingLabs linked Inception to an SSO vishing campaign targeting employee credentials",
+"india": null
+},
+{
+"title": "Chinese Open-Weight AI Models Top Closed Ones at Vulnerability Discovery in New Test",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/chinese-ai-models-top/",
+"summary": "In a vulnerability discovery test, DeepSeek outperformed five American closed-source AI models while costing far less to run",
+"india": null
+},
+{
+"title": "LaLiga Says Football Fans’ Personal Data Stolen",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/la-liga-says-football-fans/",
+"summary": "Spanish football league LaLiga has revealed a breach of personally identifiable information",
+"india": null
+},
+{
+"title": "Researchers Find a New AI Attack Path: Agent Instructions",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/researchers-new-ai-attack-path/",
+"summary": "Ox Security warns that agents are being manipulated without the need for executable malware",
+"india": null
+},
+{
+"title": "Critical Cisco Expressway Flaw Exploited in Attacks",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/critical-cisco-expressway-flaw/",
+"summary": "Researchers warn that CVE-2026-76466, with a CVSS score of 9.8, is being actively exploited",
+"india": null
+},
+{
+"title": "JPMorgan Confirms Customer Data Breach Following Third-Party Compromise",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/jpmorgan-data-breach-third-party/",
+"summary": "Ransomware actor N0n has claimed attacks on JPMorgan, Visa and Mastercard, reportedly leaking customer data on its dark web site",
+"india": null
+},
+{
+"title": "Ransomware Recovery Takes 20 Days for the Typical Victim, Report Finds",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ransomware-recovery-20-days/",
+"summary": "A new Rubrik report has shown that ransomware victims face 20-day median recovery time, with 28% of recovery cases taking longer than six weeks",
+"india": null
+},
+{
+"title": "Eve Online Data Breach Compromises Real Names Connected To Player Accounts",
+"source": "Polygon.com",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tRnltUXFGcTdZaF84YllwY05MVmNmWE9YeHcyaGlHRFd4OUh3MVBseU9WQk5rSTV5ckhFVHlDYllNQ0ljcXlwS0RHU1BCMXFWcU01ZURTSjZsWXQ3RUc4bGNB?oc=5",
+"summary": "Eve Online Data Breach Compromises Real Names Connected To Player Accounts Polygon.com",
+"india": null
+},
+{
+"title": "Data breach at Australia Post exposes millions of records and prompts government investigation",
+"source": "Digital Watch Observatory",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SWGZzUnppQ2lic1NaWVpJeU0yY0hGN2pjemFNbWhZZF9RX05rZm9OQWNQUnp4VlEya3I2RDVHdXNHUXFETjBlTXp2dHhfVEgtSUp2LXFSNThpd3lqNHRyYk9BY2pJU3A5TVppS09fZWpLbHVLRGJzWlBsRQ?oc=5",
+"summary": "Data breach at Australia Post exposes millions of records and prompts government investigation Digital Watch Observatory",
+"india": null
+},
+{
+"title": "U.S. State Networks Hit by AI Cyber Attack; Maryland Declares Emergency",
+"source": "조선일보",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjVZYTJCSi02Mk41SnEtRERhUmtBQ1BJZGlvT3dxbVdobUZLTGxRdlFLRXpjUFl4Sk1uYV9zWWZVMkhHNE5tWFZyU2h4eTNIZnhaZlJhb0FYZkFjd1Y5eXM4OGE3S25lTmd5bVBYNDBNc0NuWGVUc2JHTnJJa3JpZWtBRmxQLTNH?oc=5",
+"summary": "U.S. State Networks Hit by AI Cyber Attack; Maryland Declares Emergency 조선일보",
+"india": null
+},
+{
+"title": "EVE Online’s secret alts have a new enemy: a data breach",
+"source": "Digg",
+"link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hSHNMMmJCdXctQWVFcHRPMW5TZ0FSc05BN0QzaXVMOGt3UjUzZk5RNVNsM3NaTDRSQkdlaFdtRTM4TjVxWlBr?oc=5",
+"summary": "EVE Online’s secret alts have a new enemy: a data breach Digg",
+"india": null
+},
+{
+"title": "Daughter’s account hacked to malign her, alleges Anant Singh",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMEpWU1J2OXFoeEpvZkFOMFZReFRCUjhXeHdpeXZPdjdUSEtab0tiYkVDQ0JwZWlFcXNBODhha1JlSGRnN2MxQld2WHBROURjQllqUHpTUVZrcXNfaTFXazhxLW1ENW03M3BwbkpEWGhzWC10S1F0RXhkd1p0NnZSOEkzV0hxVmdNR2RWUTZIM0ZVYUNxbEFqbm5wdVNsT1dUZ0lFd1pYdFNERUVUemxuSkR3QjZzM2NLRlYwbnZGYkdTazNWZjZfTnpORdIB0AFBVV95cUxNdDNNTG43TDd2Y1JtQUVCZGRVckF5X1BKdTZOV3VxOGhoa0dNa3BtdHR0MkNHSDh6eUhGN2NxbGpsMUw4UHhJOUZybk13RnlLak1RTGJHM3gwaXFJdUVHQU1nR3FGM0R1SjhMMUlNY2V3SmJSWE04Vm5wTU90N0JucWxCT2VoQWpxWkxjYTBjckZRbGFUWGhMYzNPU3AyZXdVVmZhUk55UDZnNnFlNU82bFItWU5QZERVS19UcUhjMXFCUDNkcHA2MVgxSkdKN0Uw?oc=5",
+"summary": "Daughter’s account hacked to malign her, alleges Anant Singh The Times of India",
+"india": null
+},
+{
+"title": "Anant Singh claims daughter Shivangi's Instagram account hacked amid rumours about her marriage | India News",
+"source": "Hindustan Times",
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUUdFZ2xLODhWTXFLUFlnaDg1SkpQSzBrNHZnRWN3YmsxT0NsX1kyZng1SEt1NEpUb0FNU2RhY2VUYWdyd0Z1Nk1tMGZ3U21mSDRIRGVGUDFHcUlXM1VDNXJ6dS1qLXhtVkpLMi1FcUd1clBZQ0NoUEhmd3k2U2gwMHB1eEpLWGEtUUE0N2piRFRnUjFBVWtGVmk3S2RlR3ZQT2xiNlNpUm9WT3U3ZmlDaGJUQ0xsZ0FxcDN6SFlWTzhJRDhHaWVyYmgxaGRzOUwtMGtjT2VaM1FCS19ka1dEelZwYWtFN09fSF84UlNn0gHzAUFVX3lxTFBsU2NCaW5ldjNiaWIwR2FYN052NS1qbW1IU2RwLUxmSEp2MV9RaGMyVmdjcTB3UHJyRnVxcURfdlJCcndhU2VScmNuX2tXZjNYOXAyRGZ3ejhQOXN3cXdiUmpBdW45eEhaZ1N2NWJhRzBqa2gwNXBRUGwyY1lNWE9NemFCRk05VWx0WjRZX0otemJYSDdMWndvanZTTGVWVzRIM29kaGxpQXNOOS10cEZiTUw0dTFObUExMUZoZXdRaGNRMnhFcnpYUjdueU1IQkNZclhxNGFCLXNWZkRrV1U4Q2lfbU1XRkI0OXNYZUxQS2ZVbw?oc=5",
+"summary": "Anant Singh claims daughter Shivangi's Instagram account hacked amid rumours about her marriage | India News Hindustan Times",
+"india": null
 }
 ],
 "OT": [
@@ -1358,6 +1512,13 @@
 "source": "Infosecurity Magazine",
 "link": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
 "summary": "Japanese energy company JERA has reported a breach of internal data",
+"india": null
+},
+{
+"title": "Changi Airport Data Breach: How to Dodge the Scams That Follow",
+"source": "DANAMIC",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMm1ERlZ1NXVoR252Z1RLTVVuMUt2MlFhc3FHeU1VQWRQM0dvMWhrMUpSTHVheXh4WW03RHhFLXdpM2RCLXNCb0s4ZkpvSXQ2S2ZPbGhBeTl6VFlueUhpdHlVNS1XdzN3Um9CdnNkR2JzNGxmeGMtZXRLLWVBM2RQb1c2d2Z4V3piNk50TlJQQ0pSX2hUM0tnTkVjY0V6bVhLY2k2aGhhUGRtbjhDQkZr?oc=5",
+"summary": "Changi Airport Data Breach: How to Dodge the Scams That Follow DANAMIC",
 "india": null
 }
 ],

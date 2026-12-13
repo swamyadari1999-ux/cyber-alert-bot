@@ -1084,6 +1084,83 @@
 "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOYldxMm5sRi1TLVlHa3Fic1E3RjJEY00xUWJRNUQxVDNyMnVHcVIxVjZKazhFM3lqSVJPRTVHdXh3UnVzLXdXVkZBbXVfTDZNRGRPd3lnck1HLWFETzNsZDNKUGNqR3VDNkhOZVRBU2hJYV8xMDY4ZnhqODBlSk9oZzVpcHZkU1FyR2pUV19SNDlnN0k2Wmt2RW14aFdBQ2Rua3dILU0wSUlXMlc5elloN3hsajVnRkRKekxQY3Eyc2l6SzJuanJOX1p4dEM2WGNxMFgzbVJBWTdWTm0yRGxlSXB0WEZJS0lXV1hHUllzbkZoV2UyVU5ZWTJjbnBXdkxFNlBHdFBEZFdqdDloUmtv0gGUAkFVX3lxTE8tc3pwMk9WQ0pFZ2pOcU1QVFdyaGRiVTdTZUhobkl0NzZtV0ltVE9BRDdKU05tRXJCTU90bGpIN0ljeC1jbWZqd3FsYXk1ZGJZMzd3RFF6clRfSzFBaUZMV25SMlJhZ3V6bUZ2QXZDUTJicjBJdjlCQl9qbFpOZ0RZRGNraVdXWnl3R2R2MERSSXYtMDBFaml0SFFjejJFVHBXcjJsUEF1TjVvOEhwcFdCeG1lU29FMjkzRGFuSDVtVE9ZaFVGYjB6WXR5MC1JVFROUEFDcFZORGxycU8zUk1wamdFVFI5TTJrUUwzOXA5MTNhYjcyYktqUms0MVhSWVIzZzktQXZKcnY1R2F1RVY2Vy1Tbw?oc=5",
 "summary": "'Daughter’s Instagram account hacked': Anant Singh after viral divorce lawyer request sparks... Moneycontrol.com",
 "india": true
+},
+{
+"title": "U.S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+"summary": "U.S. CISA adds Vite vulnerability CVE-2026-140097 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Vite flaw, tracked as CVE-2026-140097 (CVSS score of 9.1), to its Known Exploited Vulnerabilities (KEV) catalog. CVE-2026-140097 is a critical remote code execution vulnerability affecting Vite, an open-source development framewo",
+"india": null
+},
+{
+"title": "DevGating PyPI Malware Hides Until it Reaches Developers",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/",
+"summary": "PyPI malware campaign hides its payload until a developer's own dependencies unlock it",
+"india": null
+},
+{
+"title": "Canada Says Export Permit Breach Affected 125,000 Documents",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
+"summary": "Canada says about 4,600 individuals or organizations were affected by its export system breach",
+"india": null
+},
+{
+"title": "New TZRat Android Malware Abuses Debugging to Stream Screens",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/",
+"summary": "New TZRat Android RAT abuses wireless debugging to stream victims' screens without consent",
+"india": null
+},
+{
+"title": "Eve Online's data breach could link players' secret alts to their real identities",
+"source": "Eurogamer.net",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkhSbW9ZUmFCcjVzOVloOTBzcEp2VERiYVpIYWQ2UXNnU0RlS1paN0JnWU9yYWxoT3dEYVUwZHpzQnVMRWh1NzdzSEJlUzlqakxDLUV1enRvT0c0MFd6NjlkRms2VHl3dW5YajNGZUp1OEVnNWhEazB6Mk01aDZ6MVZDbzd6UFVx?oc=5",
+"summary": "Eve Online's data breach could link players' secret alts to their real identities Eurogamer.net",
+"india": null
+},
+{
+"title": "What travellers need to know after passport data breach",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORFY1dTVDQzhQZ3hwMkh0VlJlZ1N3WnZnSjROYlF0UTVSUmR6U3A1OHFSV0JhaXI3THNxMzNBdmdYZ1BqdXM5Z1FFM2hmSVhmNnJ2ZFNSMVVxb1FBa3BYVkNRVjVHM0ZGQ1I0MS1wLUFiRkJLdktVRk1RVHE4MVNPcEZENzNuSUR0ejhta0wxbTVDLVlsWnRrbHo0T0ZrUQ?oc=5",
+"summary": "What travellers need to know after passport data breach The Independent",
+"india": null
+},
+{
+"title": "Russian hackers claimed to have stolen data belonging to Sandu and another 750,000 Moldovan citizens",
+"source": "Українські Національні Новини (УНН)",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWdWckxDOEFNdGw1NUd6N09KaUliei12QnFMOEVERFRWX1p2R0paRm45X1pMbGRHOXQ5cmdVb1pyMnI5MXBoY1daUU1TRGtIQzBhVnlRNHpENnB0bC1XU1lmTExwX08tdjZzdzFvcHVVd1RLR0Z4VjRkNm16UDN2bnNCSk1GaXR3QU11enNPanNUMF9rZjNsQjNqUjlVX1J1Q2RONlctNDhqUXhHTmxVMG5HeWZHM1JwQUVma09hQdIBvgFBVV95cUxPUEstMmVPSDB4bjNDWUR4OHBTQ3F3NWp6UXhHQVN2Z2k3enh5N2w5OXI4ejVOUjhaTFJjYVZmWUxQZnA5WXpvbkZCTlY0SGhaS0xGTkEzZVJGR21BX2RscjRPclZ4SEhmYlpOTnhPYXlQQ0h2bGViOGZtcVVqOU55ZWlqNkozbF9xWWhod25uZ2diT3VuTjN4b2llT0wxR0dJdWFyS0tETE94UGhlLXJfXzFCVVpTYmhQVjl6SHJn?oc=5",
+"summary": "Russian hackers claimed to have stolen data belonging to Sandu and another 750,000 Moldovan citizens Українські Національні Новини (УНН)",
+"india": null
+},
+{
+"title": "Pick n Pay pauses ASAP! after customer data breach",
+"source": "Cape Town ETC",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSzNwcDBxdkQ4bXlCemhsZ1ZCZW9xX3NXOWx6UXZZU0pfS1luNTBybkVYYVNQbDlHVGVVOUtGZmNBdGtSV0VoX3YyZVdwcWxJSlA0VWxNdHpaTUMzUTZpV1VOWFFhOFYwRVBvaDJhSEVZOEZIUnpNU21Ba0VyMlpZWE9hU0RWd0lZLUhodHA4dE4?oc=5",
+"summary": "Pick n Pay pauses ASAP! after customer data breach Cape Town ETC",
+"india": null
+},
+{
+"title": "Bihar: MLA Anant Singh claims daughter's social media account hacked amid divorce rumours",
+"source": "Deccan Herald",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa0d4cmZnbDBPQzVHTnBpS0xldXQ1LUZEZHZ3ZFM3Y3lHTVIyLTlkbTBMUGNINU56SHJiWElTNnRhTTRHU1RZYTBnczd4YXlkTEJraEl1MDBoRVlNeHZEOThTSjVuSHAzWkg4a2pKVl9yVXMwQmdETEhMSTk4STd6bW9NTjY4dVFFZ083U29WTVV4ZEkzX1YzYlRNcFE1emw0UEwtbS0xZnVfbExQQ0t1SF9xb0lwZ29VU2hJNDRraG1YRzltNWc3SkV4V1dUOXhBUXc?oc=5",
+"summary": "Bihar: MLA Anant Singh claims daughter's social media account hacked amid divorce rumours Deccan Herald",
+"india": null
+},
+{
+"title": "Woolies’ crisis deepens as cyber attack paralyses key systems",
+"source": "The Australian",
+"link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNOWljLWppWHZ5TUNLRnhMLTdmdTVKNTlkR0RkUVdQRmMxVk9wUFpLXzFxN2Fwd0UxM3lYNms1emVjOTFvVDJ2NmpGaGlzNGcyX2o4Zzg5X1Q4UkZiLTU0SDZIUG9Zekk3LVBqZGhzQkZHRWt0QUc5a0xCemp2QXFpUGd5RldsMHhJRUpKbGU2S25pb2F5aGtOa0c3NXdGakZfbkR1OTBNVzRVUDAxYWFJSm9qdlhQWkp5eGJucEFtV0tGbXJfV2wyajJrcVVVQnFlMlVTUDdmaFBjQ1YydTJSZUF6QndzbkpkYzhIYkVmdjJyOFNmYXVTUHVjNnVQV0dzcmIzZlBpT2E?oc=5",
+"summary": "Woolies’ crisis deepens as cyber attack paralyses key systems The Australian",
+"india": null
+},
+{
+"title": "Anant Singh daughter account hacked amid divorce rumours",
+"source": "Mathrubhumi English",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2FBdjdwWUFyN29paWF5MGNNdDlTR3Fwc3d1M0tzTWNlOFVwMlZhOXl5OFhIb0RWWm1FR3NkRnhRcFJYQmk4eW1wQmdXX1pkbDN1UVFkWnpNYlVYeUJ5VUd0UWRwNndReFZObnU1ZmpGdDJzdEpqRXppV2JPcEtNSUFSZjBqTDIzNmt3SnlqeHNQWTlfUzdQSFd4OHd0RThsQjkzRnBxVGszOHkwbHI0S1ZB0gGyAUFVX3lxTE5zYUF2N3BZQXI3b2lpYXkwY010OVNHcXBzd3UzS3NNY2U4VXAyVmE5eXk4WEhvRFZabUVHc2RGeFFwUlhCaTh5bXBCZ1dfWmRsM3VRUWRaek1iVVh5QnlVR3RRZHA2d1F4Vk5udTVmakZ0MnN0SmpFemlXYk9wS01JQVJmMGpMMjM2a3dKeWp4c1BZOV9TN1BIV3g4d3RFOGxCOTNGcHFUazM4eTBscjRLVkE?oc=5",
+"summary": "Anant Singh daughter account hacked amid divorce rumours Mathrubhumi English",
+"india": true
 }
 ],
 "OT": [
@@ -1274,6 +1351,13 @@
 "source": "LinkedIn",
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjUxMl9nQ3pIa0dJLW5uaGd0NnJmWVF5eGVWMlo3dGJRRE84eGl4NEVnSnUzYUhxcEVmQ0pMU2V6ZkVhcEk0UEtjWHRldmJ4TXZjQjVPLWFOdnFJc0hWZUtGNlRIVllHNy1GX1pfVk1GSWxncFNqeVkzdHdaaUxGZmhIUU1xX2h6RmdRREpQbVI?oc=5",
 "summary": "UK Launches National Cyber Action Plan With £194 Million for AI Defences and a Proposed Ransomware Payment Ban LinkedIn",
+"india": null
+},
+{
+"title": "Japanese Power Generation Giant JERA Reveals Breach",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
+"summary": "Japanese energy company JERA has reported a breach of internal data",
 "india": null
 }
 ],

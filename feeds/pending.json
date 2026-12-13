@@ -1,104 +1,6 @@
 {
 "IT": [
 {
-"title": "Saturday Security: Avant Data Breach — Nearly 11 Million People Affected",
-"source": "Security Boulevard",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTdzQXRVeDVlTVoxY1FNb2dRX0kxVGRNZXFhWEc5UHgtem1uMC1jZ1NTOGtBQU9DazdSVXJxanBOSXlfenBvTk1nZVNqMUZSN25CWUZQVWpqUEZBd1ZhZ3ZrWDBabEhyeTFVTGtZRkc0X0dScW9HRWx5Q3N1V0NSakpla2JFT2Qxb2J6TExpMS1tYUFjR01vNzBRUkpKRFdpNnltUEU2bVJzMXhx?oc=5",
-"summary": "Saturday Security: Avant Data Breach — Nearly 11 Million People Affected Security Boulevard",
-"india": null
-},
-{
-"title": "KAZU Ransomware Suspect Arrested in Morocco Over ManageMyHealth Breach",
-"source": "Hackread",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Uc1prRGRPdGI5eEpJLTBvMzUtNENoaFljRmhDWkQ2Y2E0WDdXdVV2b2dwdmxfVFpyM3E1VWNPODhlVHY4bUUtd2VVYjd6NHhDYkFQX3p3NEVRYzdJRVBMTld1THJnZGNieGloQjR0MnpqaWpyYkV2b2lWSVA5b0E?oc=5",
-"summary": "KAZU Ransomware Suspect Arrested in Morocco Over ManageMyHealth Breach Hackread",
-"india": null
-},
-{
-"title": "Deloitte sells cybersecurity advice, yet hackers got into its own payroll records. 5 questions every worke",
-"source": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQLXpRMkFMY3hOYk1BbUc3a3JoNk4xQmpoQk5lb283ZTNEb2cxWDRFb01yRnNqa29teGg1MVVMZktDTWRuT2dLS2FzSng1Y05xcmtGVllEb2g3NTdTNHdwYk9jLVBVWms2aTZLaTc5c1pfX2hGR1IzWS1TUHlfVGlxbFVNc1g2d1p2MVFkNE12Rnp2UFpJZXNRX1ZIallMbEVNbUUza0tIMHRuMUZmU1BBRmIydk1iaThXejRENnVVbTFnVkNFbTRHMWxlWm5VVU40ODBWRFZ4dzRNMm4xU09NTUJaUjhqeVpSdXE2RW5ia2dzOHQzbEFYaGxPYTZLckFMMV80RlNLcDNtRU9kOXlaMnhuLWtXLVNZT1hOS3JHSdIBpAJBVV95cUxPcVcxcFRWczd6ajhEQlZrd3RTVjhDVVBmaU9DMkx6MHN6SGNEVFpIUlJUMVVuRmdLbzB3STlIM2h3RXpCbnhSZi1rU2lJMVcweW1ldWp3M3hSWmdmWllGbl9RWTF5UjVuMkdYbExoRzY2bVB1QmNuS3plY1lrQzhTZHI0ZnVrZ29NT0dBMHpiZnlRVUlfcTlSNGZ2YThBMHN3MlRGVlBtOFZOMmU1eUIwc19lSWRDNjQ3VzBPWHhBaWRWUVF0SHgtX2RUWFNQWjlNYXJUYURZMndIS1lOdHo2bEZrRUFuNWhraXVHR3VwUklWd1VmcGhBamZjU0lEVU5KdVBwN3E0MzBTcnZyZmptM040enBfRU9vUXhZQWljeWxPeDQ5?oc=5",
-"summary": "Deloitte sells cybersecurity advice, yet hackers got into its own payroll records. 5 questions every worke The Economic Times",
-"india": null
-},
-{
-"title": "SOCRadar Links LostTrust Ransomware Revival to Eclipse and Uncovers AI-Assisted Attacks Targeting US Organizations",
-"source": "Cybersecurity Insiders",
-"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSzhWcVkwWU1ubmJNVnFMUUdnY0xpNkVwcGJfMnJYSlhYT1ZQUG4ydjJmUnRoaGM1NmVLT1N1Z2NpUE9iYmNjWjRpOUdlTHVVM2dOc3VWSjhGREZFNjJqNTBSbk1Dd214UUhrQUwxbkM0M3pKYnF6WmtsYkdjOWJiYV9WSHZ5cks1MER0aDZ0MjdNMjJOenNFSmdjTU1ENW14a1RFU3F3WU8tVzdrQVUtaVNnb2NPZkpsNV9pNEhSY1VmZTJDR01sZ1l2R1VoeTRoVkg4aG9WUUFwdkdBbldVZ2taMndIN2lzTUE?oc=5",
-"summary": "SOCRadar Links LostTrust Ransomware Revival to Eclipse and Uncovers AI-Assisted Attacks Targeting US Organizations Cybersecurity Insiders",
-"india": null
-},
-{
-"title": "Data breach at Avant exposes personal information of 11 million people",
-"source": "SC Media",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY21vV0g0REc2NmRxY21UZWZBZkpxNDFySFZIQkI1Y21vVWlja2lyOF9DUnFneGplUTR5aWlXNXRmS1RwWTQwbGRQOWMxLXVSMnFucXVGT215TUZpdTRZMVhEY2ExeWlCazNDLUp6Vk1qWU5ON05DMVh4MldKbThaVHlTY3BndnVqbVFnWHd5SGpZZDFZVUdaOGtMaUh0cEwtQlE?oc=5",
-"summary": "Data breach at Avant exposes personal information of 11 million people SC Media",
-"india": null
-},
-{
-"title": "Deloitte Confirms Data Breach Exposing US Employees",
-"source": "LinkedIn",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5TTDY3dXA2ZXJZUFdOMFdXSzJZenl2cVBLaHViM1VtMmpnZURoWlhrWWRHb3FmVkc3VF9KaS05N0FWamhkaFRuNG9sNDh3OW8xMlFsWFZzNWxhY1BaZm04UXoyVXRIZE1BczJ4THJsd1BJWkpWbDc2OTNGQ0J5OW1Ec0NaR1ZfY0d4MVhqT0Mwdw?oc=5",
-"summary": "Deloitte Confirms Data Breach Exposing US Employees LinkedIn",
-"india": null
-},
-{
-"title": "Ryanair Confirms Data Breach Affects 500,000 Passengers",
-"source": "PinkNews",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMa1Y3SWFCRW42QTBVZVNjVThCakMxOWxtZEswZk5RMHlpX1JMWGVMdVliQWZHYlNReEMwUFR2VGg3ZWIzVGh6QkJROEt5QnNYRkdKdzVXTGZIc1F6ZHhUUm5OSGd1UWEyS2RCaGJzcWw0Zw?oc=5",
-"summary": "Ryanair Confirms Data Breach Affects 500,000 Passengers PinkNews",
-"india": null
-},
-{
-"title": "Deloitte Payroll Data Breach Exposed Staff Records",
-"source": "Briefs Finance",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XUVFzM1ZwTzdxZW1jTUFRZHNYbmN2ZWszMWZaSXJUTkNIMTdETmluZ1IxRkMtVzBHNWlfaUJnZGZfSEVTZG5aRVR1TVZzVkdqSEhUVXVtWDJESHZ4ZXZqMVlGU2FqNzk3dXgyQW5YOGotV3Y4OVRDOW1GVS1GZw?oc=5",
-"summary": "Deloitte Payroll Data Breach Exposed Staff Records Briefs Finance",
-"india": null
-},
-{
-"title": "Airlines say data from over half a million customers has been compromised",
-"source": "AP News",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbU1jTnFyV2thMXRxQVU3YmRuX1RpYS04OEhxc2FwZnkzRnpRVndxVEhXa3VJV242WExrUkYzYkdNN1N2UXdLVW5wOU5fUUJPNDZCeG5MYjdmWW1MTnF3UnRFU2hDdzFpVGoyWW4yUnZCcERCeDdIT2p6NjZmUWNTeU50djc1RmlENExKSlpNMnlHcXlMZjJ0dg?oc=5",
-"summary": "Airlines say data from over half a million customers has been compromised AP News",
-"india": null
-},
-{
-"title": "Op-Ed: The Great Australian Hackathon: hacked every 6 minutes. World asleep as usual.",
-"source": "Digital Journal",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnFHdTVraDBoS2xKMFJ6MnZjMGcwY0x5am5tWGdjSl8xYjh4ODlCVzFwaHQzSlJFZWRFMWltVEl6MXdUNl80TGZJSm1VZjNhOGhqT1J6Rk1VQklxTGxuZzZreTltV3hJTUxrcXJ6WGI1Mk4tbHFKUS04bHp3Vnl3VVlLQ0lqMVA1a2ZuV2dycENCNDhuUEh2bVU0STdScm56dXZKRmIzMDFFa2NVZU4tS3F3dzBaVzNxNjYwUHJ3?oc=5",
-"summary": "Op-Ed: The Great Australian Hackathon: hacked every 6 minutes. World asleep as usual. Digital Journal",
-"india": null
-},
-{
-"title": "Hackers demand ransom for Monash IVF data; Bunnings hit by cyberattack",
-"source": "Herald Sun",
-"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSlhvREFpNFhTdU5DMjVLRjVLNXVteEE5NmpsOE1fYlljVGVqYkNwemQ2eGJNUzY4VDdQZ2VZdzVUNkVGUndRbUdxY1N3NDZkWFhpZFlwZFI1ZlFfak1nTy1UbjJ0UmNadEp5SkJud2ZiZW5JcFZ0LWlhT1ZNTHBHN1d3MkpUa05RT1BFdnFSQ0l4VzV1b2lRRjg5SzU2QmNUX0dUOEJhMWFscXA3UWZoQW8wZGNGMV9kWkd3YWtEemQ1N05lMnVDQ2VwTFZqeWxGUkRUc3RERlQ3VTNqbkRadlJVR3RkZFkxWjQxRUZiSXZFeFlsZ0JnNkZDWmYxVEVPZmZr?oc=5",
-"summary": "Hackers demand ransom for Monash IVF data; Bunnings hit by cyberattack Herald Sun",
-"india": null
-},
-{
-"title": "AXA Hong Kong unit reports data breach affecting customer info",
-"source": "China Labour Bulletin",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQzA1VHJKM0IzWTF5aFlfX0ZSMmhMVlg2QzVpUXNOZ3JLNnB5d3A3dlcwMzktaXpyQmRibEN6bVpDZ3ktT3RMU1k4bktHNVZYZGtyOGhOUDVXSmdqclRtdHljeXV6emxZQmNSZEg4dVdJLWpVMnZyV3p0LXlnWUEzclJUWG9ZRDZNREdNTTdsbW1HeUN0b3hfMk5zMjVPRGdY?oc=5",
-"summary": "AXA Hong Kong unit reports data breach affecting customer info China Labour Bulletin",
-"india": null
-},
-{
-"title": "'Instagram ID Hacked': Anant Singh Dismisses Speculation Over Daughter Shivangi's Marriage",
-"source": "Oneindia",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaVlocEFFeTFGTWFFZENmUmNLU3FqRk1YanhqajFOdDFjaGhqb2dqYkVQeHlVRE9GMm1jUjA2QkpxXy1YSS1mY1NhQ2Q5NUVUdGwtOVZjV1ExWlhmVUNBbS1BMUZxREV5V215U2FJcU9tcW1uWnp4dkp0TnV6SW9SSVFpazlGdWdEQllRUTJCLTlpZWVpZTIwblN0OEJ3RnVHczVmbGt1ZWxHZXc0M0ticWFwZmdLaVFvc3d1YjlaeWVWYkxhaDJTcG9pWjBiZw?oc=5",
-"summary": "'Instagram ID Hacked': Anant Singh Dismisses Speculation Over Daughter Shivangi's Marriage Oneindia",
-"india": true
-},
-{
-"title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-"source": "The New York Times",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN1dUQ3dhaHE2bU4yNWppd3FjaXlwM1VMNUQtem02dzBsek95VkFIY2VRWkNYTkk3ZVdUdFltd2lha0xXa0VQVjlBaGFtLVB1bXJVZElKaVMwcGEzRmdDMExpTktwMGx2ZzFIVno0SzBZeUVlTFJVakNnZjFzeHA3R2hvXzEzTk5DbWFIYnlnNnR5M2YxLVhzWERKS3FJM2xMSEVIM0YwQ3RVUQ?oc=5",
-"summary": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders The New York Times",
-"india": null
-},
-{
 "title": "NCD Agency Data Breach Exposes Health and Financial Data",
 "source": "Claim Depot",
 "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rdmM0d0NfX0JKZ25ZSmt6ekYwLUlUTTBSeldBVjllWEpjY19wRG40b1UyTEttNkhya1pMQ3VVTUlmSXhuQlBUeE5uYnlfblB4RHNNbTJSUUxvZ1hEOWVB?oc=5",
@@ -1399,6 +1301,104 @@
 "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9adUItbUgtV0tBMUE0ckFVbUhoUV9NQlJzS1Q5SDJFOWd5Z2hJM2d1ZTktcG85STVZX3ptc2U4aENmd0VkVHpwVnF4bU1MSWJPcTdzUFZIZFZMYVlO?oc=5",
 "summary": "EVE Online hacked, massive user data leaked 게임메카",
 "india": null
+},
+{
+"title": "Attackers Hide AI Prompt Injections Inside Phishing Emails",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/attackers-hide-ai-prompt/",
+"summary": "Barracuda finds phishing emails designed to manipulate both human users and AI assistants",
+"india": null
+},
+{
+"title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+"source": "UK NCSC",
+"link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+"summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+"india": null
+},
+{
+"title": "Artificial intelligence and cyber intrusion",
+"source": "UK NCSC",
+"link": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+"summary": "An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028.",
+"india": null
+},
+{
+"title": "Help the NCSC understand how organisations approach external attack surface risk",
+"source": "UK NCSC",
+"link": "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
+"summary": "We're looking to hear from people involved in evaluating, selecting or adopting EASM.",
+"india": null
+},
+{
+"title": "MDOT assessing cybersecurity incident with potential data breach",
+"source": "WDAM-TV",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXpTVml2TU5pOVllRUowVlEzTWM0SDc4MzZ3XzFKNVY1dXlQZDRYWlRHdk5kaFlzUXJ1dkhjTEIxQmlGTUpCVURlS2J2ZVloMlV3WFd1X250YjdyTUhRYzgwUzRuMkx6Zm1CUFBIREtmVE1tUk1HUGVMLWd5SkxneXZVR0s1eFN4eFdfd29KUGNmamQ2WXU1b21RYWdtZw?oc=5",
+"summary": "MDOT assessing cybersecurity incident with potential data breach WDAM-TV",
+"india": null
+},
+{
+"title": "What's The Difference Between Malware, Spyware And Ransomware?",
+"source": "Engadget",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rYUtlSGMyeFE5ckhIdU9rZWkzQ084T3lwQUNCTWdVekd3QVFvODZFNXJwMW1meXljMk5OLUxBZlJadGFnc3h0c3FPQlRrX1NLMmZQUXNuQ245UDh6YWVnWUhCd0VNV0tEMGtpaFNwRTA1NXpSOGpka1FmMTM?oc=5",
+"summary": "What's The Difference Between Malware, Spyware And Ransomware? Engadget",
+"india": null
+},
+{
+"title": "MDOT Investigating Possible Data Breach After Cybersecurity Incident",
+"source": "DeSoto County News",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRVRGMGl3VEtpNXZtUGphQ05OdTdkbzVmUG1FVEJVd1ZZREhlNjRId1dOZnY5N1Z6dl9wQ1BUZmk5cjVhNDBneWNjd3lIdkVaczVvSW5JdkhMbk5hbGdJb05sNnNUYjN1VTBUd2FESW5SUjZUX1I4TEtNNGVWX09IcDJyWTM2QlZJYmJ0aXczNlZUejdjYWU5LUNUYlh4T1NwQWc2MEp5aDVwZlFONFZoeXQ4Y3F6THQy?oc=5",
+"summary": "MDOT Investigating Possible Data Breach After Cybersecurity Incident DeSoto County News",
+"india": null
+},
+{
+"title": "MDOT investigating possible cybersecurity data breach",
+"source": "WXXV News 25",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzFkeXR6VXhKVGtGd2FjOG55Yl8yX0l0d1R1R2NKRkJ4VkFNMjlGUkkxMmUybFZoZkFCSEZJRkNXSWpiUXpEd19MaWVkcUlUUXV3NnhXMXBxMFNnTEVKVGJUR1hBWHJKaUUzdm41OGhIdFlGYnF1RDFaUllPbTFkbGdWNA?oc=5",
+"summary": "MDOT investigating possible cybersecurity data breach WXXV News 25",
+"india": null
+},
+{
+"title": "Hargreaves Lansdown Data Breach : National Insurance Numbers and Account Details Exposed in Cyberattack on UK Investment Platform",
+"source": "Crowdfund Insider",
+"link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMm51UnlhMjRSdVFoTXFZZENCTEhiVHhUdGZCNi1sUHJlcVBheG8xdDNoLWZ6bDJfRjQxLWh5dl90QWU2Ums2ZEd2cndLQkpmOGVKUTJEZlQ0TWJHU2VZWjcyQVF1ZlZRWGJXR2FHSUJpZUE1TmF5d0VTOUxUc3lLOTZMNXRXcGJrUHRySTduSG40RHlIX2dCOUZCYk1iNURncG1MNlJGR3JMMUl3WHVFSFlaQ2VrQkpOckpNdDFFZVFuam45QTJKeVBSbEJZQWk1V0dWNEcwcEZ1V2N6ZmVyZDJYR0ZqcnpDVDlJYjQ0MDhGa19vUmNwNWRaM1N0X1ZhRWxXU3huMA?oc=5",
+"summary": "Hargreaves Lansdown Data Breach : National Insurance Numbers and Account Details Exposed in Cyberattack on UK Investment Platform Crowdfund Insider",
+"india": null
+},
+{
+"title": "Woolworths cyber hack: Will customers punish Woolies over cyberattack? Probably not",
+"source": "شبكة تواصل الإخبارية",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZUnZkNEEtTEFYRVBZeXlFX2pHVmNpTlBnNGgwcVhXUlZFb0FETThiY2JRTHlUNm83NWI0akpqSWItd3VNVWlNdFBTYUMyblp5dUxB?oc=5",
+"summary": "Woolworths cyber hack: Will customers punish Woolies over cyberattack? Probably not شبكة تواصل الإخبارية",
+"india": null
+},
+{
+"title": "MeitY Contacts Nigerian Government To Trace Source Of PM Modi's Visa Data Breach",
+"source": "NDTV Profit",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObXI2cnpMM0VXOWRkX3NSbVE2LTVEY0NCWnV0bFNQVFljVG4xYUdiQ0lud2FNVndMdWtwZVZEbjR2dXJDU1gyYkRQdk9lRDItNnB1bnlPMXdEMUg4YzZRRUJXclJQVEkwRjQ3MEVGaTlfMjdNZHBSaDlNMkpjNzVRcTdkcWU5SEd2VUpWTlVJWDlJaVYwUzZkQ2h3UFhLdjVFNUZJX2N0RnI2S2pnTzFaa3pRS29IRGxnUE93b2lzVlY0UQ?oc=5",
+"summary": "MeitY Contacts Nigerian Government To Trace Source Of PM Modi's Visa Data Breach NDTV Profit",
+"india": true
+},
+{
+"title": "Deloitte Hacked: How Cyberattack Exposed Sensitive Employee Records At Global Consulting Giant",
+"source": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU1RSQWFsQjNGV1J5MHNRTk1wMW1tbXJram43MEoxMzJnUmFHaDMtNlk4ejlHaU43aUItQUVvQVdzM2lvcU16b2N5TExyS1RHT3JlTmpGV3ZzZm9OYU8yczFFVUxWYU1VeElWRm9vZEhJY3lzb2N2X2g5OTROVHpSdzg2ZTFuTkFYZGRVZTNXLTV0TDB4eURPRzczLTZhaUFwRm1vbzhSeDlEQmo5dV80UTNfTXpRVkFwNG9NLUdIS2JReDJXZlAtWmU3ZWQ1U0xsaTQ5eFRNd1hOSkpLYkHSAeMBQVVfeXFMTTFIZzByY3UtcU1aaDh4VEIzYVktOHc4eUVRY2haQS1QWmpHMUxJYTEzVnlZcmlrVVgxQXBVMXI3bHVrSkgtaklLSFlRX0tYLVItNkhhcjVtQmFxekpNZlh4RVFGZ3RQc0hiNEFlOG12Mno3Mm83b3JReUZnZTI5SjZCc2NqLXpfOGl5blUtems3UmR3b1VtTU1jVmlnYzd3YkpBbkU0V2VDcWtIVlVaZUJoN2ZmWGUxX3pLLWZZd3ZsRzJqVzRxa2pYVEY3WVR2U1JMbGhOVXcwYjM1NDZQczdFM1E?oc=5",
+"summary": "Deloitte Hacked: How Cyberattack Exposed Sensitive Employee Records At Global Consulting Giant Livemint",
+"india": true
+},
+{
+"title": "Anant Singh’s daughter Shivangi’s Instagram posts mention infidelity, seek divorce lawyer; MLA claims account hacked",
+"source": "News24Online",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa1p0MjdjblkybUZ3Q2NSN29wbjBORkRsNDhWczJvWHQyeG5OeVlJLXJleENxNUhoZ2k3c3g0TVNYN0pQUWwxaXpHd2t1MWJJQUVIbFNVUEVoTHdxclNRY1ptbkVYVlRqQ3QxeDZBTWtOajRIcXg0QWt5NVljUkJ2UVJlLVVYSGxwZ2I3WHkxTlRsQnA3SGRJdlU0MlNlamFNcmlyd21YeDNjeHJjZzU0OTdMRFI0VjNDYU9HSUhBUm1oaDJmSGt3WUhZWjhqZy1HYUhUSC11a0s0Wm9XYjhJSHNmNEFKUdIB6gFBVV95cUxPazFTUnptalp6dEZ2Q3VyTjF6bDFiSHVMeTlvR0JNTnlRUXlkYi1DMjRUb3F6QnVTdlFPZUpaa2ZxeDFScXl3T25QNWFIdmNYbHF3Tm5reFFXNmZrOEdheFZ2Vnl1dVl0aDhoN2g1bnN0T0dxa1FmMXp5OWpEczRObXpGWTFqb01VYzdIdGNKbE1NalNLbTVCbDNldDh0YVVNaVFQaGxFWENjYUlDRTFhWm5EMzFTdG52RG9oTnpMMDFCRVdKWHhmNG1yMlFVdFpRZ3dkam84Z0k4Y0wtd1g0eGFSa2c3eXdJT3c?oc=5",
+"summary": "Anant Singh’s daughter Shivangi’s Instagram posts mention infidelity, seek divorce lawyer; MLA claims account hacked News24Online",
+"india": true
+},
+{
+"title": "Kiddopia Data Breach: Nazara Flags Card Details",
+"source": "Bharat Fast",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2VQalkxcExhQTVublVoS0hSRFU0bTFiNUdPR1V6YlVLenB0bHhoYUVBZkw5TEoySHNKYmNQVEtpMmxXWFlFMFJuLWwtSGdDRWp6WXAzMDRmaUJNM1VQQWM2c0U4aW92S1J0cWo5TVpDZTZJbzRZUUJwaFhIMUgxdzBSeUY?oc=5",
+"summary": "Kiddopia Data Breach: Nazara Flags Card Details Bharat Fast",
+"india": true
 }
 ],
 "OT": [
@@ -1645,6 +1645,76 @@
 "source": "Infosecurity Magazine",
 "link": "https://www.infosecurity-magazine.com/news/siemens-clickfix-exploiting-side/",
 "summary": "Siemens identified the activity to be from the Romulus multi-platform ClickFix campaign, with Siemens Software Center users urged to apply an update",
+"india": null
+},
+{
+"title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
+"source": "UK NCSC",
+"link": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
+"summary": "The NCSC warns that ‘tech on the cheap’ has left UK organisations exposed to AI uncovering and exploiting longstanding cyber security weaknesses and calls for urgent investment in resilience.",
+"india": null
+},
+{
+"title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
+"source": "SecurityWeek ICS/OT",
+"link": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
+"summary": "Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents. The post Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers",
+"source": "SecurityWeek ICS/OT",
+"link": "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/",
+"summary": "Vulncheck disclosed 14 vulnerabilities affecting Copeland XWEB EVO controllers, including two that threat actors quickly targeted. The post Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "ICS Patch Tuesday: Siemens Flags High-Severity Flaws, Node2Shell Exposure",
+"source": "SecurityWeek ICS/OT",
+"link": "https://www.securityweek.com/ics-patch-tuesday-siemens-flags-high-severity-flaws-node2shell-exposure/",
+"summary": "Pre-Patch Tuesday advisories were published by VDE CERT, Phoenix Contact, Johnson Controls, and Hitachi Energy. The post ICS Patch Tuesday: Siemens Flags High-Severity Flaws, Node2Shell Exposure appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Cyberattack Hits French Blood Bank Site but No Blood Products Are Compromised",
+"source": "SecurityWeek ICS/OT",
+"link": "https://www.securityweek.com/cyberattack-hits-french-blood-bank-site-but-no-blood-products-are-compromised/",
+"summary": "The incident comes after supermarkets in a number of European countries reported this week that their fridges and freezers warmed up after they were remotely hacked. The post Cyberattack Hits French Blood Bank Site but No Blood Products Are Compromised appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Siemens SIMATIC WinCC",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
+"summary": "View CSAF Summary Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC WinCC are affect",
+"india": null
+},
+{
+"title": "Siemens ROS#",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
+"summary": "View CSAF Summary ROS# before version 2.3.1 contains a code injection vulnerability that could allow an attacker that is able to pass a crafted message definition file to the user to inject arbitrary code into the generated program. Siemens has released a new version for ROS# and recommends to update to the latest version. The following versions of Siemens ROS# are affected: ROS# vers:intdot/<2.3.",
+"india": null
+},
+{
+"title": "Siemens Simcenter Femap",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
+"summary": "View CSAF Summary Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Simcenter Femap and recommends to update to the latest version. The following versions of Siemens Simcenter Femap are affec",
+"india": null
+},
+{
+"title": "UK Nuclear Agency Cyber Attack hits UK Atomic Energy Authority",
+"source": "شبكة تواصل الإخبارية",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xVGxWZF92OFE2OXAzdVg1ZGZ4RmZyR3hXUGx1cjFzajlTcm1GTWljb0VpdUxtcktQbzVjMDVsMU16Vi1nUU1KaHlwdUxZU2xXaG1z?oc=5",
+"summary": "UK Nuclear Agency Cyber Attack hits UK Atomic Energy Authority شبكة تواصل الإخبارية",
+"india": null
+},
+{
+"title": "Suspected KAZU Ransomware Operator Arrested in Morocco Over ManageMyHealth Patient Data Theft",
+"source": "Wisevoter",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcm1qaWRpZ05UaWZaY3A2VERoNEUwbWZQcWdYVXVPaUJWTndWekhtdlRuaF9xRU4zaDMwdFowWnF2NXF1SEdTcFNnUjRnQ1ltV2xtU1Q4VkVPMERZSy03b292b0RNUGRFdm5NWm9aazNSMjd2S3pSa2NpQmo0YWtxbU9WelpuUQ?oc=5",
+"summary": "Suspected KAZU Ransomware Operator Arrested in Morocco Over ManageMyHealth Patient Data Theft Wisevoter",
 "india": null
 }
 ],

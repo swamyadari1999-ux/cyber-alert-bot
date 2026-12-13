@@ -1,4 +1,38 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (2 new) - 13 Dec 14:29 IST</title><link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KQ1otbXRTUENzV1JqYjRybmtlTkZjcm1nRXdXMUkyajdETVNOR1oyUmZIbTg4aGJ4YlZUNnNVWHM5UzRNT1lnaFl2cHhjeWNUV1RjUmQ3c3Y?oc=5</link><description>• If Small Suppliers Are Hacked, Big Companies Are at Risk Too... SMEs’ Security Investment ‘Blind Spot’ [AI-Powered Hacking Has Manufacturing on Edge] (파이낸셜뉴스)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (12 new) - 13 Dec 15:59 IST</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03</link><description>• Danfoss AK-SM 8xxA Series (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03
+
+• Schneider Electric EcoStruxure Power Build Rapsody software (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02
+
+• AutomationDirect C-More EA9 Programming Software (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01
+
+• Elecbrakes EB2, VM1, ELBC2000 (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02
+
+• libumqtt (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03
+
+• Autonomy Logic OpenPLC Runtime (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01
+
+• Siemens SIMATIC (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08
+
+• Dorsett Controls InfoScan (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01
+
+• Siemens RUGGEDCOM APE1808 (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07
+
+• Siemens meta-iot2050 (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11
+
+• Siemens Mendix Studio Pro (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05
+
+• As fears of cyber attacks on banks, power and water plants and other critical infrastructure brought top (The Times of India)
+  https://news.google.com/rss/articles/CBMirwNBVV95cUxQeXVfekVfTU9ZV2k5a1FNWG83RmExbllYNWhjZS1zZzJ0YzRiZm8wblI0VzZwQUJJMC1Mek9aNEo5dkd0N0Q3dGVwTHVDTklKb0RaWjhPRW5KM0c5Zkh0OWYza183eWYyV2JHU3JkOHcyNWVFUTFQY3UzbHJFUWVkV29XaE1fV1ZwQU53OGtRbDkwQlhkYUo1RnZ1MGVuNnNWMXNNNkFTV3NVVXpYVjN1V19aVmtpcnVZbEdYeUpldVAxc3h3dmllVU5Qa3RmZnVUaDZDR1BXZVRJX2NlUE8wQ280R1FaX0ZvSnE0cTVXMnhnamhxQmU3V2lubHZLZTZ6NE04OHFZS2RzMThWaVM1QVZaMEdCRGJWWDZjdkxwVEpZYzRnSlA4eElUWGYxS1ZoM0phdXpjWjZKcEM3azY3SW9EX1FtZmFzUnRaZFRTanJac3RDX09tQXVCWnc0TzFfVXlNLTRFdmpTTWZ3ZlQ1MU1Pa2Z1UmdlbE40c0czdFFYdHVCNTVzNG1uc2RMSmpINlVPXzItbExhcUZBaVZVV0pnNG5ONXpLNUdHTDlWTdIBtANBVV95cUxPeFk5SXFhYS00eTNyaVVOcEJBa2xKOUJBTFFIZmp6ZnZfamJQNUhUODZ6LU5NZ09ZQ1UyMTRxOE5lYzBXUGZaM3ljclV3X0dkSnV3bDAzbHpFWGZNbmN1TTBHeHUyeXFfS0hUNmtSTVUxRldKWm10dW1nLUJGZkQ5Z1BJbXZsSlpSckpTVHRVaWl4WktESXAtVTNZNk4zZFZndGFGX1R6bV9NM3c4c2VxRnFGbmNVMWFROUpiYjdSZ2ZiUU9sdUE5bC1lQkxpWC1jV3kwbldxYUoxcmcwRWJoNE12RTZZZDZnLXlHd0p6aHVROGdocHoxbVRSMWdxaENBYm5fQnZnQjNUY1p5QTRsdXB0a1FScURQbW8wV1dmWXM5b1RQdkk0V3BkU3U3Ul9EQ1ZHeTVlUU9KSlVkLTMzQy15TVYwVTVVdk02U3JYVk1YS1BSUXBsa0VYYzJjTjF2N3Utc19pM21UWlo4ME9mamxtbFUzbjJSVlNxWG5ycHlmNDdIYWlHLTR2TlJpR0RWUXFjNExxQkhSQ1cwNVFoTFduem1WeWgxZTVHVW5EeDgzRUg0?oc=5</description><guid isPermaLink="false">OT-1797157761-30</guid><pubDate>Sun, 13 Dec 2026 10:29:21 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (2 new) - 13 Dec 14:29 IST</title><link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KQ1otbXRTUENzV1JqYjRybmtlTkZjcm1nRXdXMUkyajdETVNOR1oyUmZIbTg4aGJ4YlZUNnNVWHM5UzRNT1lnaFl2cHhjeWNUV1RjUmQ3c3Y?oc=5</link><description>• If Small Suppliers Are Hacked, Big Companies Are at Risk Too... SMEs’ Security Investment ‘Blind Spot’ [AI-Powered Hacking Has Manufacturing on Edge] (파이낸셜뉴스)
   https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KQ1otbXRTUENzV1JqYjRybmtlTkZjcm1nRXdXMUkyajdETVNOR1oyUmZIbTg4aGJ4YlZUNnNVWHM5UzRNT1lnaFl2cHhjeWNUV1RjUmQ3c3Y?oc=5
 
 • Trump orders federal cybersecurity review as attacks disrupt payroll, unemployment systems in 17 states (CEO Economy)
@@ -117,17 +151,4 @@
   https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYXJtbktTellVRi0zOE94N1BKMmFyU09jdVpfZzhkZ182NjBVX3JDX0VBc1U3NUhXQTVjdnhMXzU0TW10b2dNM0lzc1oyZXJNMWJsUWVYcmhsNk5lQUVyYXJGNEtnbmZpMjZFamlpNno4bDhMcGdpNWF4SHhKYlY5OUZhSllxWHByc3RsU2k4VmZ4UGZZM1NzTDZ6MjFsZElKX0hKUldhUTBSX3M4eVRLU2NhQXRUNnlLUldSLWZ5ZHlSQnJiTUJ5YWgtVXA4YW1GRHlzM0h3S0cwdS1IUmpB0gHkAUFVX3lxTE1Ud1A3XzMycVVOcUoxWUM2VmlNeGpueDI4Vm5pczVERXdpejgtMGcwdVo4dFFXeURCalh2YzV6YWxrc0l1S2MyNG9oSkd3V1RuTHZEdFYzSmlYQkp3R0NHQWJ6MlZtdERBWjl6MlotQ2c1eTdPZEtOeUsyY1dkTU14U0FCQ0hDYUVrMEN0cVRHcE9HOTdhV1NNajZvNDRRNjM2S0ljRG9Oa1hWaEtmbXFfZmNES1I0aWVDb1pILVRVeXk1ZVFaTlpHelhCNldUQXJfdDNCMnp4bkRzb2gtZ0Z0LWZoeQ?oc=5
 
 • Singapore’s Changi Airport Probes Data Breach Affecting 1.7 Million Passengers (News Mobile)
-  https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVpnb1VaMGR1eFlRN2xMMFhKNV80V2g3VG1MZzJnRXZHM05tS1BvUkVuZkFBOEh5RzVXUHBJWHI2eC03NnIzQ0RiajhIZERUVS1IX3NLcFZ5UE5mempDV21sU0RyeVFlcEVZaC16cWhIN2ZBYWUyeUZ4Z0htcDMyeFZrWEg3dFZJWlA0aVdFYnNBRkh4czFsRkFVQkJGaDlKaTdheUtSajN3X1ItdDE4?oc=5</description><guid isPermaLink="false">OT-1796909765-30</guid><pubDate>Thu, 10 Dec 2026 13:36:05 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (5 new) - 10 Dec 17:07 IST</title><link>https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html</link><description>• TURNTAG Malware Targets US Water Utilities Through Exposed Industrial Controllers (Security Affairs)
-  https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html
-
-• Singapore's Changi Airport Says Data of 1.7 Million Passengers Stolen in Cyberattack (U.S. News &amp; World Report)
-  https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWFRIWVVJZVdpb1FqMWowR3BvTnQ0SWRoeUxKaGh5NV9ST1ZfZjNnX3NxRjBfVXpuTW1fSGhYUi1kN1ZIejgwSDhBWVJaY3loc1FKUUFpT0ZQaTFpUEdvcUYzQ3BOSlhkZ0pheFRadDlkZWFqNkhpQnd3ZUhBdXcyS0lEd0Y0ZThnQzNHeVF1RUpZeEhXMThKS29QM3hQbUo2ZHIwNDNTdWZ6dlBkMzMzYjVCb1JwVXR1RzI0aWYyUDNtT01aZUduNnJuNnhRMzVCc01J?oc=5
-
-• NRG Energy (NRG) Discloses Customer Data Breach While Operations Remain Unaffected (Yahoo Finance)
-  https://news.google.com/rss/articles/CBMinwFBVV95cUxOM3ZsR0k1RkJLOFBlTHlsUUVsdjRUTUhWOG5lekxhaXh6QUh2eGlvU3hUdG1GUTE0MldTdWhnSTg3cWtRb2w0R28wV3BxcmVmV1AyMW1ra0lYN19Nd0ZjUmJpWDNTT1k3MkNBand6RWlPNFVCLVNZajZZd0NXbWc5T1NSMHk4RmFJT1ZpNmc4QjVLQ2ZUVnBqcGpoNm5jNmM?oc=5
-
-• UK unveils £2.5bn National Cyber Action Plan and public sector ransomware ban (ADS Advance)
-  https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMDVpSVZPQUFBZXgwTGxYOUtuNXpHWm8wa0tzRmxkY1VaYXpWV29WN0g0YWlseWdWTzlLRXFVdVM3eHdGNFNrOHY4UGlvOG9KQkNsN1lwSE9qRFNsYUxhOVNjeUFrVndFTTdXcTJ1bmhPeGRPUzkxTnFhS0FRRnltVExuV2FEM1V5UUQw?oc=5
-
-• Changi Airport Data Breach: Passport Information of 1.7 Million Passengers Stolen, Flights Unaffected (Open Magazine)
-  https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZUNFNWtlN0piUkZ1STJiQm1OZ3J6bU96YU1pUjRTQmVIVjJxX0NWTDZIbU1aUEpCNmVGSGRUQ3M3TlhHNVY2Rl9EamlMWEs4OWhNNVE1ald6YllpRkVYZmpPUGs3Q1EtUm8zUWN1QlowYWtqajRfNlZsdDFuSnlyUHROUmhoTWNlWDEwRlJ3Z1pYelNjbkRvcDZtRWZlS1UzNUtqRjZJbm5pVXFuNXUwZmF5RkkyMWJKaG03akFoZFFFSXplejV6SExwZlpVN2RERWZiTjYxUkpUODZvYjVzYWM0TTVRZw?oc=5</description><guid isPermaLink="false">OT-1796902679-30</guid><pubDate>Thu, 10 Dec 2026 11:37:59 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVpnb1VaMGR1eFlRN2xMMFhKNV80V2g3VG1MZzJnRXZHM05tS1BvUkVuZkFBOEh5RzVXUHBJWHI2eC03NnIzQ0RiajhIZERUVS1IX3NLcFZ5UE5mempDV21sU0RyeVFlcEVZaC16cWhIN2ZBYWUyeUZ4Z0htcDMyeFZrWEg3dFZJWlA0aVdFYnNBRkh4czFsRkFVQkJGaDlKaTdheUtSajN3X1ItdDE4?oc=5</description><guid isPermaLink="false">OT-1796909765-30</guid><pubDate>Thu, 10 Dec 2026 13:36:05 +0000</pubDate></item></channel></rss>

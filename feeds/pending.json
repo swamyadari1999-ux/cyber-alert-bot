@@ -902,6 +902,41 @@
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTURtOWJSWmZTTGt2c3BrZjNZcUNrdng4d08tVFJ4X1ZsYnh5czBxTngyVkpyTXpod0dlZUZBYVN0Q2xTdXpXWTZzVXhnQkJFcHQ4bkcyVEdwOUdocF9IV3NpZjNEd0ZybXJQMjhIOHJNdGpOOG5BUjlWRHZmZ3NCYkNvTExVTFJVZnNPZm5IT1FVZUNZQ25ZU0xkWXB3REJmTFNjU1JHMkxvbzFUUzZZX2dRUlNwMV9T0gHGAUFVX3lxTE1IMVlfWS1xc1dJOWhIT21mMHB4cDR1cFY0S3R4Y2hDWDdodlpIMGdkdkRfMU9tcXV3QlFNcktBbzZIS0xiR2hKQlFoZUpoTzYydXJCQVFONFNpbVgxLTA1QW1xS2xLTUJKenFrckktbXNtVE1qX1lpYWt4el9xWnUxVGZCUzBLM3JxOTRnMGlJaGV3MlI4eEcwWks0WjhvTWVlZ0V3RFpkdEVkd0JRdDlRQlFQNzJYTzNhakJuMHJ4UkFTeEFQZw?oc=5",
 "summary": "CERT-In issues critical Chrome warning, flags security flaws in Microsoft products The Pioneer",
 "india": true
+},
+{
+"title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability CVE-2026-136858 JetBrains TeamCity Authorization Bypass Through User-Controlled K",
+"india": null
+},
+{
+"title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious",
+"india": null
+},
+{
+"title": "Samsung Data Breach: 10+ GB Leaked via Partner",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjFwai1sTmRiZjI4Rk1XYjdUX3VnSFFfZHl5cGRSRzkwZVlSTWZ2VXQxSk1hZ0xLUzRmM0xmOVctUWdDaEhCcEljTExPZHZkaVk2RGpBcDZBZGxreGhwdFVuM2U4MnJ0T2Y1Tk41dHNmb05aWjF0NUNreUdkNWZxN1VlY002SGJTQ0hPUVo3NE9CNFJKN1kyUjBoTHNUNG1J?oc=5",
+"summary": "Samsung Data Breach: 10+ GB Leaked via Partner shattered.io",
+"india": null
+},
+{
+"title": "Data breach exposes information of 575,000 airline passengers",
+"source": "سانا",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxc1UzUUZKejJJMUlwdEZ1ME0xb2ZNc2ZCNEFtaXdpdjB0WVI3U0xrcTk5Y0dVSnVENjZ0MGRSV0tFMTVERFhNa0wtS3RraEtYd3NB?oc=5",
+"summary": "Data breach exposes information of 575,000 airline passengers سانا",
+"india": null
+},
+{
+"title": "Morocco Arrests Ransomware Suspect Over New Zealand Health Data Breach",
+"source": "Barlaman Today",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1CbDIyWGJybUJWWUV3UTdfc0lFcWpCMjEzcklZNjVVR2JWdVJvZTFqeDhPX3lZY2VBRUxxRkpaZHdzcVRtOUxWeDJkNUloTWpiZW9fOGJEVHhRMEVXYV9CZUlqamhoSDBOUU5GazZobXFGZ0ZaRlM0UTBteUg2WmV4U1dVZkJpNVFDbWU3SjBzYlhHNURiVjI3QnhUZGNnMzVnOTl6U2x0eWNP?oc=5",
+"summary": "Morocco Arrests Ransomware Suspect Over New Zealand Health Data Breach Barlaman Today",
+"india": null
 }
 ],
 "OT": [
@@ -994,6 +1029,90 @@
 "source": "CEO Economy",
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHJPWThQcXdQYTFPWWphLWRSd1JqRkJlVVAyUHBXRm9jRnFIc195SVU3NnlFSVhOenRNa0FxR2RSUVA4Z3dJTHhWU09RSlJfNWViQVVoMjA0ZEF1ZnNkdEkzQUNhN2VmaUZaQk9ieTE1TllVY2w2dEk3RXhDbFNLTUtHSmtxRzNQbXl6ZHhQZ3ZlMFkyb0lZRGpHenNJbk1w?oc=5",
 "summary": "Trump orders federal cybersecurity review as attacks disrupt payroll, unemployment systems in 17 states CEO Economy",
+"india": null
+},
+{
+"title": "Danfoss AK-SM 8xxA Series",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+"summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA <=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.8 Danfoss AK-SM8xxA 1 Vulnerability Stack-based Buffer Overflow Background Critical Infrastructure Sectors: Commercial Facilities ",
+"india": null
+},
+{
+"title": "Schneider Electric EcoStruxure Power Build Rapsody software",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
+"summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection items, and mounting components. Failure to apply the remediations provided below may risk memory corrupt",
+"india": null
+},
+{
+"title": "AutomationDirect C-More EA9 Programming Software",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+"summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of AutomationDirect C-More EA9 Programming Software are affected: C-More EA9 Programming Software <=V6.80 (CVE-2026-127280) CVSS ",
+"india": null
+},
+{
+"title": "Elecbrakes EB2, VM1, ELBC2000",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
+"summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features. The following versions of Elecbrakes EB2, VM1, ELBC2000 are affected: EB2 <=3.0.4.2.0 (CVE-2026-124281, CVE-2026-125273, CVE-2026-96805) ELBC2000 v",
+"india": null
+},
+{
+"title": "libumqtt",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+"summary": "View CSAF Summary Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. The following versions of libumqtt are affected: libumqtt <=1.1.1 (CVE-2026-125132) CVSS Vendor Equipment v3 8.6 libumqtt libumqtt 1 Vulnerability Integer Underflow (Wrap or Wraparound) Background Critical Infrastructure Sectors: ",
+"india": null
+},
+{
+"title": "Autonomy Logic OpenPLC Runtime",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
+"summary": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC Runtime 1 Vulnerability Concurrent Execution using Shared Resource with Improper Synchronization ('Race C",
+"india": null
+},
+{
+"title": "Siemens SIMATIC",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
+"summary": "View CSAF Summary The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC",
+"india": null
+},
+{
+"title": "Dorsett Controls InfoScan",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
+"summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett Controls InfoScan are affected: InfoScan <=1.45.0 (CVE-2026-117659, CVE-2026-120157, CVE-2026-120255, CVE-",
+"india": null
+},
+{
+"title": "Siemens RUGGEDCOM APE1808",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
+"summary": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information The following versions of Siemens RUGGEDCOM APE1808 are affected: RUG",
+"india": null
+},
+{
+"title": "Siemens meta-iot2050",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
+"summary": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following ",
+"india": null
+},
+{
+"title": "Siemens Mendix Studio Pro",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
+"summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution, or system compromise. Siemens has released new versions for the affected products and recommends t",
+"india": null
+},
+{
+"title": "As fears of cyber attacks on banks, power and water plants and other critical infrastructure brought top",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQeXVfekVfTU9ZV2k5a1FNWG83RmExbllYNWhjZS1zZzJ0YzRiZm8wblI0VzZwQUJJMC1Mek9aNEo5dkd0N0Q3dGVwTHVDTklKb0RaWjhPRW5KM0c5Zkh0OWYza183eWYyV2JHU3JkOHcyNWVFUTFQY3UzbHJFUWVkV29XaE1fV1ZwQU53OGtRbDkwQlhkYUo1RnZ1MGVuNnNWMXNNNkFTV3NVVXpYVjN1V19aVmtpcnVZbEdYeUpldVAxc3h3dmllVU5Qa3RmZnVUaDZDR1BXZVRJX2NlUE8wQ280R1FaX0ZvSnE0cTVXMnhnamhxQmU3V2lubHZLZTZ6NE04OHFZS2RzMThWaVM1QVZaMEdCRGJWWDZjdkxwVEpZYzRnSlA4eElUWGYxS1ZoM0phdXpjWjZKcEM3azY3SW9EX1FtZmFzUnRaZFRTanJac3RDX09tQXVCWnc0TzFfVXlNLTRFdmpTTWZ3ZlQ1MU1Pa2Z1UmdlbE40c0czdFFYdHVCNTVzNG1uc2RMSmpINlVPXzItbExhcUZBaVZVV0pnNG5ONXpLNUdHTDlWTdIBtANBVV95cUxPeFk5SXFhYS00eTNyaVVOcEJBa2xKOUJBTFFIZmp6ZnZfamJQNUhUODZ6LU5NZ09ZQ1UyMTRxOE5lYzBXUGZaM3ljclV3X0dkSnV3bDAzbHpFWGZNbmN1TTBHeHUyeXFfS0hUNmtSTVUxRldKWm10dW1nLUJGZkQ5Z1BJbXZsSlpSckpTVHRVaWl4WktESXAtVTNZNk4zZFZndGFGX1R6bV9NM3c4c2VxRnFGbmNVMWFROUpiYjdSZ2ZiUU9sdUE5bC1lQkxpWC1jV3kwbldxYUoxcmcwRWJoNE12RTZZZDZnLXlHd0p6aHVROGdocHoxbVRSMWdxaENBYm5fQnZnQjNUY1p5QTRsdXB0a1FScURQbW8wV1dmWXM5b1RQdkk0V3BkU3U3Ul9EQ1ZHeTVlUU9KSlVkLTMzQy15TVYwVTVVdk02U3JYVk1YS1BSUXBsa0VYYzJjTjF2N3Utc19pM21UWlo4ME9mamxtbFUzbjJSVlNxWG5ycHlmNDdIYWlHLTR2TlJpR0RWUXFjNExxQkhSQ1cwNVFoTFduem1WeWgxZTVHVW5EeDgzRUg0?oc=5",
+"summary": "As fears of cyber attacks on banks, power and water plants and other critical infrastructure brought top The Times of India",
 "india": null
 }
 ],

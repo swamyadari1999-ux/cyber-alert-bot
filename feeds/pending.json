@@ -825,6 +825,83 @@
 "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95bGJtLTF5NC00QXMzLThhek5oS2RFMVBsUEJqVTlmVlNRZS1GNm1xa2Vwb3hXenNDek5GRktNZk1RS2FPNEJFZGszdVE4UXhiWHo0dUh3R1RxMlozUWFmeUZjLVgxcUVnWFM3djFMekYwWkxDU3hsbDBEOA?oc=5",
 "summary": "Why Hong Kong Firms Stay Quiet About Data Breach Victims ИФЗ РАН",
 "india": null
+},
+{
+"title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+"summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and",
+"india": null
+},
+{
+"title": "Who Runs the Ransomware Group Qilin?",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+"summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
+"india": null
+},
+{
+"title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+"summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
+"india": null
+},
+{
+"title": "Widespread PHP Flaw May Cause Many Site Outages Today",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
+"summary": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaws, and that these critical bugs are already being exploited in the wild.",
+"india": null
+},
+{
+"title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+"summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizin",
+"india": null
+},
+{
+"title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorizatio",
+"india": null
+},
+{
+"title": "EVE Online Data Breach Exposes Account Details and Real Names",
+"source": "Techaeris",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zajRLc2tsRlE3dU9qeGh0UWhjYWc5QUtFNWFHVk9ZWnlXV1dlVDY1eUl0TG1iMkdQTGtUZFJqUlJEWk1sOHNQWGJBT0R6aGt6RXl1MlRyVUtWdTZiZDZ2QzRYTHBlNTJ4UDBGTFBQbmFJQTRDQTNXM3cxeVo?oc=5",
+"summary": "EVE Online Data Breach Exposes Account Details and Real Names Techaeris",
+"india": null
+},
+{
+"title": "States activate emergency delivery rules after Woolworths cyber attack",
+"source": "Ticker News",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU9yaVVqcFMwbjhGMThBTVBSY0hBY3o0TTdCU1UybTlwNTh1UWVVZEYyRXVLS0JyQWNPdWlHN2ZTQ19XUk9DcVd0bUtYSm9ncm9FWjd4cGprTXRhaVNXeUN6MFNQcWNhTHJlQ3A0eTBHYUM5OVpQLVNmZ3czWnk1ejhCUVZiOGtYX2dOQmhmc015VXlWUGstZlhOUTFaam5hVHB1aFpR?oc=5",
+"summary": "States activate emergency delivery rules after Woolworths cyber attack Ticker News",
+"india": null
+},
+{
+"title": "Government issues advice for British passport holders after data breach",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVJzZlZneE9GQVdWa2djYldpLUkzdWxSYTUwV3hzeGdsR3dCYkV2LXZZNjNlWjFfUXpDTU84aW8xWWJRbkh1TEZZWFB1dUlBWXpLM2FEWU9HQW0yXzc1aWFGWTVCbVk4bmpwRGR2cjlUM0V5eUFJSUJYRHl1d1NCOXNiTDJNSzZkSXJvT1RsZkIxTlU5cUh4cFRuSlI?oc=5",
+"summary": "Government issues advice for British passport holders after data breach The Independent",
+"india": null
+},
+{
+"title": "Japan's largest airline suspends some services after servers hacked",
+"source": "1News.az",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPel9FemV1eXQxZ0hvMDMxQVJKNWlwdVQ2TEZNbmR4dlJMdTkzLV9DNFo5SE5fbTJoSXBidmZlTU1KRVZZQnJZNEhmbl8tQjljY3R5bGF5cXZqOF9TZ2dUZExGR1RzRm9VVEVzSGxYVXVoSm55WlFZNlZIMWpqNnR5UlFKSVBKSjZFU1ZxNjBERGdVUnNMYVkzeERVcmZPZHZlOVRhN1NZMEhoM0JVNWQ0?oc=5",
+"summary": "Japan's largest airline suspends some services after servers hacked 1News.az",
+"india": null
+},
+{
+"title": "CERT-In issues critical Chrome warning, flags security flaws in Microsoft products",
+"source": "The Pioneer",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTURtOWJSWmZTTGt2c3BrZjNZcUNrdng4d08tVFJ4X1ZsYnh5czBxTngyVkpyTXpod0dlZUZBYVN0Q2xTdXpXWTZzVXhnQkJFcHQ4bkcyVEdwOUdocF9IV3NpZjNEd0ZybXJQMjhIOHJNdGpOOG5BUjlWRHZmZ3NCYkNvTExVTFJVZnNPZm5IT1FVZUNZQ25ZU0xkWXB3REJmTFNjU1JHMkxvbzFUUzZZX2dRUlNwMV9T0gHGAUFVX3lxTE1IMVlfWS1xc1dJOWhIT21mMHB4cDR1cFY0S3R4Y2hDWDdodlpIMGdkdkRfMU9tcXV3QlFNcktBbzZIS0xiR2hKQlFoZUpoTzYydXJCQVFONFNpbVgxLTA1QW1xS2xLTUJKenFrckktbXNtVE1qX1lpYWt4el9xWnUxVGZCUzBLM3JxOTRnMGlJaGV3MlI4eEcwWks0WjhvTWVlZ0V3RFpkdEVkd0JRdDlRQlFQNzJYTzNhakJuMHJ4UkFTeEFQZw?oc=5",
+"summary": "CERT-In issues critical Chrome warning, flags security flaws in Microsoft products The Pioneer",
+"india": true
 }
 ],
 "OT": [
@@ -903,6 +980,20 @@
 "source": "디지털투데이",
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOHlBRTN1bDZKUDF4LXFDekVVTG9SVFRoczBZQUotMHZJZnYxaVB3Z1U0cHl3eFpPY2pfZGxVWmNMVlhxVjZUd3h3N293RzdEdHBOQTdUSVp5ZXlkcmEtUjYtUjExLVdlTk50LUphaWJJSE9xdlRQVjVFSHNJMWxreXN1c2J5NnJLSFdzNDRqUFRNVDdwYzZDRTRJZEZhTGNodnhCY3Q2dXY5MjRreVVWUjV4WUxiS3c?oc=5",
 "summary": "UK Atomic Energy Authority blocks some Microsoft services after cyber attack 디지털투데이",
+"india": null
+},
+{
+"title": "If Small Suppliers Are Hacked, Big Companies Are at Risk Too... SMEs’ Security Investment ‘Blind Spot’ [AI-Powered Hacking Has Manufacturing on Edge]",
+"source": "파이낸셜뉴스",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KQ1otbXRTUENzV1JqYjRybmtlTkZjcm1nRXdXMUkyajdETVNOR1oyUmZIbTg4aGJ4YlZUNnNVWHM5UzRNT1lnaFl2cHhjeWNUV1RjUmQ3c3Y?oc=5",
+"summary": "If Small Suppliers Are Hacked, Big Companies Are at Risk Too... SMEs’ Security Investment ‘Blind Spot’ [AI-Powered Hacking Has Manufacturing on Edge] 파이낸셜뉴스",
+"india": null
+},
+{
+"title": "Trump orders federal cybersecurity review as attacks disrupt payroll, unemployment systems in 17 states",
+"source": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHJPWThQcXdQYTFPWWphLWRSd1JqRkJlVVAyUHBXRm9jRnFIc195SVU3NnlFSVhOenRNa0FxR2RSUVA4Z3dJTHhWU09RSlJfNWViQVVoMjA0ZEF1ZnNkdEkzQUNhN2VmaUZaQk9ieTE1TllVY2w2dEk3RXhDbFNLTUtHSmtxRzNQbXl6ZHhQZ3ZlMFkyb0lZRGpHenNJbk1w?oc=5",
+"summary": "Trump orders federal cybersecurity review as attacks disrupt payroll, unemployment systems in 17 states CEO Economy",
 "india": null
 }
 ],

@@ -1,125 +1,6 @@
 {
 "IT": [
 {
-"title": "Ryanair Data Breach: 500,000 Passengers Hit via APEXX",
-"source": "shattered.io",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb215b2xnN1BMM3ROXzBxTkpDc1lrNU1lbkZhUDBpbE5xZllLaDN5amROeVZra3Qwbk9yMlNXRUszSGRoMDF4RXdOREZucy02X2RPX2x5U1JDOWFTczBSTmNWcG96dU12azl1Tl9MN2ZBM2dGTm1jd0l6UmdRMkgzVjVuSnZRY3RidE13TnF2Yw?oc=5",
-"summary": "Ryanair Data Breach: 500,000 Passengers Hit via APEXX shattered.io",
-"india": null
-},
-{
-"title": "Henrico County Schools Data Breach Exposes Personal Information of 42,500 Current and Former Students",
-"source": "The Legacy Newspaper",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWk4N3Awd0pwWkNjdjFxelVULVdGRTJYbW1nUU1mY0lFLTMyNzNINERmOWtzdG9XamMybkpiTS1LQlFEYVRmUXNrekRnZmNGY1lMUEJWeW1aTW4tdTlaT2tyamlLb2t2Y3hISE5qTG1DMGp4MElwUXdZQzNza0NHTUxTZ1NDT1RGWHpGaDJ4RDdET09lZGNScGdqaWZ3SDRkRXBLaGpVM0p2QTJuYU5sT05XdzBVUU1vMGl5Vm1Td3BGM0l0XzNodG5hZzFxUQ?oc=5",
-"summary": "Henrico County Schools Data Breach Exposes Personal Information of 42,500 Current and Former Students The Legacy Newspaper",
-"india": null
-},
-{
-"title": "Woolworths begins restoring services after cyber attack",
-"source": "Ticker News",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNm9HTGtwRWlqb0JKYVNLU1NvVmw2M2NJS3BmZ1p6cmhTOWJ0NVhZaEFZTmtfUFl1Um0wQ0NYeWIyd2hsQ2daMHNPaUJFU1d5YTItOGV5UXJSN0RZWW9mUWw3QV9KU3JqdzdDRWFVU0RrVHcyMTY5alM0WHBfOXBkN0JGMXI?oc=5",
-"summary": "Woolworths begins restoring services after cyber attack Ticker News",
-"india": null
-},
-{
-"title": "Baofeng DM-32 Radio Hacked Over-the-Air",
-"source": "Hackaday",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1od2xva2VxdnEyS1FNZWNWYnVJcWg2cnh6ZFFrR3o3a0VLQ1NrT0dPYjBVZUhkWkVtOGU0VTZSWm1BMFdsMTlDMFZqdVlzZnFVMmEybkZZMzY2SmY1Um11XzFfZDE2NzFxN0JaLW5hSXVSYVVhUUlzLThCMXQ?oc=5",
-"summary": "Baofeng DM-32 Radio Hacked Over-the-Air Hackaday",
-"india": null
-},
-{
-"title": "Has Wizz Air been hacked? Yes: some account email addresses were accessed; change passwords",
-"source": "Nacionale",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRUVGd2k4U3pJSmJ4R2podkc3MF9SZENfcTBpVDUtTTF4WGlEWlYzYVBGU0t2NElJQzZZYU9ITi1TdVRXSVNqNkFhQ3hLTXRrQmRxS1FqdE1PcjlBanZfb21mMUNVNEtVOW1RejVDXzF3T3Z4Tld1RksxLU9HaWduWXpwekRLNFBBR1YybE5TTXVDNW1rU0NVaUEyQzFrR3ljQmlB?oc=5",
-"summary": "Has Wizz Air been hacked? Yes: some account email addresses were accessed; change passwords Nacionale",
-"india": null
-},
-{
-"title": "Prince Harry, Meghan, Modi, Sam Altman named in global passport data breach",
-"source": "www.connectedtoindia.com",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWE2OW42MDVjUjhGLUJtU0dFUFp3YWFZZ1VzR2xzOFRKVURGY040RkZEQ3h3X3RkbVBBQ0R3eUNib1dDQTROTkg4ZmtpdURIeUd4ZkgxTnN3X0VUUFBFN0Z5X2JQZnhLcWZVV0RsTGkxZkIyTXktcU54ejZjMVF2Q3UyTXdOelRTS2Q3azhlQnlHOV9yZzgxcUVtM2VKLXBBTk9NcGNMcDhuZw?oc=5",
-"summary": "Prince Harry, Meghan, Modi, Sam Altman named in global passport data breach www.connectedtoindia.com",
-"india": true
-},
-{
-"title": "Deloitte hacked, payroll records and personal data of employees exposed in breach",
-"source": "India Today",
-"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNVhVZ0ZnS1ptT1JwTlZ4TEI0WlFtVURtY2loaHl3d0ZUcEFwOGFOVVFiVWprWHUxUlhrdEpqREpidERXS2N3NlVoQzFERDZ0eDQtbGY5bFZxM2RRb1hnR2VhMG51M0hrZjR6Tkg4d0RFQjZ1MGpFd0wwbDBMUVc0WlJfWnhTamxQYWJwb05remplYUQtRXhYZVlLVDJMa2VUWXp6ckItOEl6TXU0RFVDYmVPd1ctUmRuemotSmNZREE2Qnd6N09GMVBxenBZU29RRTRMMm95TmxaOXpOTW5CQdIB5gFBVV95cUxQb0JwLVJLNnZ6MzFUM1RiMnFTX0NBZTZWTi00N0U4NzMxdHJoYXZIRkpsTWpEN3RKelhjMUpZX0NqY2ZaLV82YXdROF9oOVcwbFhTVzFZeWJ2TDBfVGxtdjNzRXdubmxMR1dWMU05a2FnNXNJVU5YM3pzZkxZc2JJQ2tTYl9WN29LTE10eG0wcks4V2hxYThCUzRZTTVpUEtBR1VzUnYxZTVjaVR0S05vb2l0MXlSV3ZJQld3VWFIMVMxbkNsbXAtMWJsNFZibG5hTjNFSE1sejZDVTRrTDRjczlKSDBCdw?oc=5",
-"summary": "Deloitte hacked, payroll records and personal data of employees exposed in breach India Today",
-"india": null
-},
-{
-"title": "Tennis TV alerts users to data breach after cyberattack on technology provider Stream AMG - CNBC TV18",
-"source": "LinkedIn",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMUd4YVUwazFxc3FfLTFlVTlZS1N6Njh6QVVtS1pYYV9pZENOQUM0ZDQwTlJRek1BWWJCR3p3Y2UycmR0SFV3M2Q4TzZLSThRUkhVdTRxT1lsV3V1M1IwUkJ2N2NqaVhhMGNfcTlIcTdBMnFGZmw2aHc0ZWNjTnM2dUV4Q0p1c2c2V3JWdUpNTWJnSXpZeHdZdUtaLWNoLWpDU3E0Rkt6ckwxdlg0OHFzNmFlZ0dESDJVU3c?oc=5",
-"summary": "Tennis TV alerts users to data breach after cyberattack on technology provider Stream AMG - CNBC TV18 LinkedIn",
-"india": null
-},
-{
-"title": "Two more airlines hit by data breach after Ryanair cyber attack",
-"source": "The Independent",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGRKaDdlUU5oUlVtbDRxV0JyVVJpYVNQR3hiWE55ak05SEJIRjMyMGsyQmR1Q3FiRlZqdzk4YXVVd2pDM0FtVEVqLTBudWVwcXROVEFjaFN0T1lzT2piNmxPaklFcDdHa0c3T1dPZ1hoVlg0S09YSlBRa21OME9TWQ?oc=5",
-"summary": "Two more airlines hit by data breach after Ryanair cyber attack The Independent",
-"india": null
-},
-{
-"title": "Nestlé confirms cyberattack exposing employee, consumer data as hackers reportedly demand $80 million ransom - CNBC TV18",
-"source": "LinkedIn",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGdhaWkyVVZoc1AxVURJUkRsVTZ1ZGlnSlF4VzFzaW1zeHdBSHA5R1lWZVphSnZtbE5fVGlJWkU3VGNlN0xoZzc5cmlQV2t1b0t3VnVDWk02ejh0T1dCY0hHYUxfeGtZQ2JTWGdvYnlHcWpxUUpVb3ZtVFhTRVE2X2VLY280MllpQk9vWW8zUmVEWXJGQ1pUaWVqTFJkdk5lZHBIaUxNUkJLUGREa2h3dUMxZXJ6blowWW5TZVFWZ0xYWGc?oc=5",
-"summary": "Nestlé confirms cyberattack exposing employee, consumer data as hackers reportedly demand $80 million ransom - CNBC TV18 LinkedIn",
-"india": null
-},
-{
-"title": "Weekly Review: FXCM Reports Third-Party Data Breach; Brokers Adopt Four Models to Enter Prediction Markets",
-"source": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLTl3Zy1IQmhBaWQxV1lTekpBY3NITVo3VWlUZjNEX2VWUVozYjY3WTFkWWZuTU5Wd1h6N2VBQllPdTh0SlE0Nllxb0pXSHk2aVZHdk11aE0xRGdLdW9zQnV0cXJhRmF3SGZFazlmRnNDTmJPRl9LaDhvcm45cHJwWnhqSllCdU1xUTFDYkJULTVpcTV1alBNMENkMkdtb2RsV0s4cEJEaW1JNmVNLUw5SmVKYnhPYlp2TEFZMUZ6Yk9rVzV2WVN3RFBhbjFtWVhVYjZBemxFb1RIRWhodW9QTHptMUZkMWRTS1lLeWRyX0NxaGRBNXBqV1pLbmNuNU0?oc=5",
-"summary": "Weekly Review: FXCM Reports Third-Party Data Breach; Brokers Adopt Four Models to Enter Prediction Markets TradingView",
-"india": null
-},
-{
-"title": "India Reaches Out To Nigerian Government To Trace PM Modi's Visa Data Breach",
-"source": "NDTV",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZjZNcVFCWjl1VldFb2FYU3hMTldtSnFMdXBiT3JRSFR2Y3VBcnJ1d1o3OV8yY1JNUnl4OGpYX1dNQUlzSk5reDlVTHNpbFZ6amZIOGdqS3M1clpEak1qdjdza0h2QWpwTjFuN041Rlp6Wnh1WWRjMjNuZ2lXdjV3X2h3d1FfRHBxRFNkRVRVWFpucG9MWk9oOWZrS3lVU25MMmxuaVpndzVrUUotTUhyMTJNNTc2Uk3SAb8BQVVfeXFMTXVvaTRUY0hwWU9JYndoQzNWRWJsSDlWbS1MWXFCbUVET3N3WnZOZEZicDhmT0tyUzBVNnI1ZnhzVWFVYTBwZG41bk1HN2xwWUxPTW5mcXFkS253ZW9LMTBXQlZ0V1BCcHlNT1NLNENtb3BWaWJfRmQtdHgyOUdJWWgtbDZWMHgyeExiR181Y0JqbkNmM0RfbHZZVU16eTAwQjV0TG9Pc3hfcUFsakdVTENTenF2cDdOSTJSS01WZm8?oc=5",
-"summary": "India Reaches Out To Nigerian Government To Trace PM Modi's Visa Data Breach NDTV",
-"india": true
-},
-{
-"title": "Video | PM Modi's Visa Data Breach: India Reaches Out To Nigerian Government To Trace The Breach",
-"source": "NDTV",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZlJ1dmJkbUltdllhR0RGZjNNY2NTbGJweW15RURlNXVJYlA5ZWd0a2w4UWJQWDNlQXF0eHJaM3lZSEYtbW9YLWtMTVZKS210YWJpMlc0czd4WTBJOGlGR2NscGVrN1U3bmdOWG5kVlI2cnc4YUx0QVNaZ2ROb0VnOXdiWXpaT2Ryek5keVBXNFdWcWk1RkdqNmJLbnUzRjc5UHlkU0JyOVRnMUVFMzBzZk14bElhT0dMOG9USkVKYw?oc=5",
-"summary": "Video | PM Modi's Visa Data Breach: India Reaches Out To Nigerian Government To Trace The Breach NDTV",
-"india": true
-},
-{
-"title": "'Leak From Third-Country System': MeitY Examining Report On PM Modi's Visa Data Breach",
-"source": "Times Now",
-"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaG40X0hPZjk1ZVgzTHFMVzZWdXlUcEFCNzRZWDE0cy1fOEtWRk1OaUpaTVN5azFHc2ZPQ20tOXZTQ3FPdURGMUpOUVZ6ODE0d092SWhVV0JYSk45WEZlNHdndXdMTktQMXJKUDNndjdjNUFJcVhWNkdMYjBZVnhoZXZUQ09SaGVkQ19XVm0wNHh0UF9jLVE2aHlrS2xvaHZ5RGE2WndDMGkzdWxwRkJHUzMtVTV2NllPblQ2YnpRNm4wOUkzRzJva0V1OHk1anBZ0gHWAUFVX3lxTE00eE55cHgwUnpXX3Q3ci1FVGhNb1l4bjU0c2dtRVJnMzF0VkRtdHJlSlEtM3pSaDAwS3owSHF2bTdWOW9jdGZ3d1BJQzRmVWZuUU9JcGwzMzZDMng4YkxXVHZVS0NuSVRndHkwZ0h5eG41X1NkN0VPOWtkaG9ZOFBjSnk1YkhoRDJHQ2pRQndHaGlDZjNVTk9vVEVxdmJjZTVSSHlyVnJkak42QmNUNkVoZkRYbnJFTHpGdjdzdUFfT0NKVG9KaDlDUVFyaFg5aVc5cXh2TlE?oc=5",
-"summary": "'Leak From Third-Country System': MeitY Examining Report On PM Modi's Visa Data Breach Times Now",
-"india": true
-},
-{
-"title": "Major Data Breach! Passport Details Of PM Modi, Macron, Prince Harry And Other Global Personalities Leaked Onl",
-"source": "Times Now",
-"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcHlpbGZjejdNYkFqQ09pWndic2JZcDJZd2tKNUVQR19LeS1YM1R4Zld2ZmozdGkycnR0bm9wUGlkcDNwaEVuT0hzMTgzWTdQOGUyV2lGdjNVem9GaWVlUnlocWV4RGtaQnR4U2NsOEttY2NYcEtaTlhSd1FlR0FoamxoWmRIQy11bjFObGxTMFhEX1dvQUV0U0tHVzkwMEFNQ01FUDkzZ2c3Z1lKNXZ0Z2lMcHctM1NOVmFjeExzYlVrdDdYUnlaQ1htaUtEME1mbWFPS2NiaTdZRXJYZFIxaWprRWVYYjBSTjlfdm96VHNha3ZkaHfSAfsBQVVfeXFMUDRDNkVKNTRGQ0c0VERCOTdPMElCWDhxb2FPQTBKUk5zYlotZHp2Qng4c0VHdkN6c0p2LXBYdG9pQlM5UVBWTDZLYlZJb2htY0N4MmdsdDA3THA3SGdHSGx2UW9DQzRwS3Azd21mTnItX3dzRVhPMlZzUEpOUUVfYVROTUYwdFpJbmZhVjd5cDlMV2dQWTY1eFNhUzd6RzlxUmNZS0xFcGIxX0lTSzgwalIyWjRMS3BwSl82VTlVMFNmcFRFQ2ZOUjlPUUc1RklrUGJXWEV3Mnlab1pCTWFkbU0wUHR4UWFKcWNqZkJQVXZXQjNxcUZDSi1RREU?oc=5",
-"summary": "Major Data Breach! Passport Details Of PM Modi, Macron, Prince Harry And Other Global Personalities Leaked Onl Times Now",
-"india": true
-},
-{
-"title": "Hong Kong retailer Pricerite hit by data breach affecting 1.3 million members",
-"source": "South China Morning Post",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMnZueUlGTzRDbGpjdlV3dE9PamlkOUJfSGdRd054eXhXWWQtcWpqTkVpcVNidzBFY3FocnJlcmdkc08tZEdTekJUWjFLVFE3T2VqZTZoa3djZ1pxbTB1eU45WDhfRzEtZmlTWTlMRmZiN3lId2Q5VHRsWk9DZGtFbC1SNTl4ZUlUbHhUcUhxZ18yb3J2dVlITVlBeXYwU0pzOWJfbVZUbF80MGFXSVZlZE81b0gtTjNSWTJ3ODRvZ0hOVzZud1BTVkdkNE1YZ9IBzgFBVV95cUxPVEpZY3BFV3FhUDVONDhyclNma0ZIcmhsSmVKYU9saFI5UEJndk41VUhJckJ1c2dMeEhidndzUWVMdmVkenQzbldmMVNXQS1CdGYyRDhUUmVyTXhGdC1ETTkwckN3MXZZQkd5SWdEMHBqcDZZaFdXVFBDSktESFA0VmttYWpXNHFHUmZ5OTl1dkpZOGZZeVV1MlVFWHQ2SUNNZFpWX0xPUlQtY1c4M00wbjJza2Ffa01yT25MYjUwZERJSGlSLUxwYVJqYXFSQQ?oc=5",
-"summary": "Hong Kong retailer Pricerite hit by data breach affecting 1.3 million members South China Morning Post",
-"india": null
-},
-{
-"title": "Ryanair Reports Data Breach Affecting 500,000 Passengers",
-"source": "REFORM.news",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObzRfRk92R0pZNGszRjU3MlZpS3JyNUNQX01aZVVGc2o0NWxTdU5DakpfZFY0UmJBLUw3Skh1NUQ0d3ZydTZZU1BXTW5fMWZXckFqcEw5UkoyR1dtcThKMlozalVQcWd1NDhlcTZmanJpbnNHWERubEtrYmxyekZPYzBzUEJaVjTSAYwBQVVfeXFMUFg1REYwZ0RVd3ZwWTBGQkgwYU44T05yN1VLdGM4T0FWY3ZETU1wNG1TSXdwQXluNjNrNlV1dkwzMGVaNFhFNjJhYmVacGxmT1ExaEVYdjZJdnNGcWNIY0dVVHV6Ti1tblo4T19QV3JoNEI5Tkl6SUI0VndRcEdNSUVqR2t0U19CZ0s0UWk?oc=5",
-"summary": "Ryanair Reports Data Breach Affecting 500,000 Passengers REFORM.news",
-"india": null
-},
-{
 "title": "Deloitte US payroll records accessed in September cyberattack, employee data compromised",
 "source": "Storyboard18",
 "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaklJX0VraDBSam9VLW5va3BpVFctMlRuWVh5V1Z1UDZtQVlXNWVaTEZqeUl4aWxJOXZBcjZoYjBibEo3cWpyYkwwUDhyUG9Ybm9oUzhDMjZMeGl2N3p1cVVuU3ZwNDFxMUdVbzZEcmZRbFNmdjYtdFNoYXVaUVctM3JXT2dna2dhTjBiRG51T2NEbkJyU0dScHJoM2dzcmlLZXItVVV5bW1kOEZBeTVRdFVWU01FajZqcDJSZERvZi02WGszT0F1UXRJdUIwb2xIa0VkRHZTTHN2ak3SAeABQVVfeXFMTnhJT2pFdDJvNmZOZG9pLXhyZGpncmRxZm9lUlBlbUlYb0NwWmxIMWp4eEhjaW9qUlB0UFdMM2Nhd1RyV1QwVGtWMXZlRWxlQTdEV3JaaEFGd3dpUkl2b2dwZEZQNU9NYi1BZHVWRVFyTXlWaDBIRWJ6Nzg2Z1JWd1JheXFSb3ZHY0JETlc5SFcwUThIcjcyTE1tR05MbTdXR29zdUEwNmlIRVJ0S0FwM1R2YUFYd2ZDdHVSN193cnVvby1ZaU5FekZKZU1RNElkelB0QXhPWTRyaGhNZnhjYUY?oc=5",
@@ -1315,6 +1196,209 @@
 "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUUdFZ2xLODhWTXFLUFlnaDg1SkpQSzBrNHZnRWN3YmsxT0NsX1kyZng1SEt1NEpUb0FNU2RhY2VUYWdyd0Z1Nk1tMGZ3U21mSDRIRGVGUDFHcUlXM1VDNXJ6dS1qLXhtVkpLMi1FcUd1clBZQ0NoUEhmd3k2U2gwMHB1eEpLWGEtUUE0N2piRFRnUjFBVWtGVmk3S2RlR3ZQT2xiNlNpUm9WT3U3ZmlDaGJUQ0xsZ0FxcDN6SFlWTzhJRDhHaWVyYmgxaGRzOUwtMGtjT2VaM1FCS19ka1dEelZwYWtFN09fSF84UlNn0gHzAUFVX3lxTFBsU2NCaW5ldjNiaWIwR2FYN052NS1qbW1IU2RwLUxmSEp2MV9RaGMyVmdjcTB3UHJyRnVxcURfdlJCcndhU2VScmNuX2tXZjNYOXAyRGZ3ejhQOXN3cXdiUmpBdW45eEhaZ1N2NWJhRzBqa2gwNXBRUGwyY1lNWE9NemFCRk05VWx0WjRZX0otemJYSDdMWndvanZTTGVWVzRIM29kaGxpQXNOOS10cEZiTUw0dTFObUExMUZoZXdRaGNRMnhFcnpYUjdueU1IQkNZclhxNGFCLXNWZkRrV1U4Q2lfbU1XRkI0OXNYZUxQS2ZVbw?oc=5",
 "summary": "Anant Singh claims daughter Shivangi's Instagram account hacked amid rumours about her marriage | India News Hindustan Times",
 "india": null
+},
+{
+"title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 126",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205420/malware/security-affairs-malware-newsletter-round-126.html",
+"summary": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter Patchwork Exposed: Revealing the Tradecraft and Operations LawfulRAT: a Rust-based macOS RAT that labels its remote control sessions as lawful support One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company PSA: Supply […]",
+"india": null
+},
+{
+"title": "Mail Bombing Attacks Fuel IT Helpdesk Impersonation Scams",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/mail-bombing-attacks-it-helpdesk/",
+"summary": "Researchers have uncovered a large-scale campaign in which attackers flood inboxes with emails before impersonating IT helpdesk staff to gain access to user accounts",
+"india": null
+},
+{
+"title": "CyberPower PowerPanel Exploited to Run Malicious Code on Domain Controller",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ups-software-abused-domain/",
+"summary": "Symantec found an attacker using CyberPower’s UPS software to run scripts on a domain controller",
+"india": null
+},
+{
+"title": "PHP Releases Patches to Fix 18 Vulnerabilities",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/php-releases-patches-fix-18/",
+"summary": "PHP has released security updates addressing 18 vulnerabilities, including critical remote code execution flaws affecting session handling",
+"india": null
+},
+{
+"title": "Rakuten Securities Breach Could Impact 15 Million Customers",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/rakuten-securities-breach-15/",
+"summary": "Japanese broker Rakuten Securities has revealed a data breach involving the account details of 15 million customers",
+"india": null
+},
+{
+"title": "Five Critical Vulnerabilities Found in World's Most Widely Used Open-Source Web Server",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/five-critical-vulnerabilities/",
+"summary": "Five critical NGINX vulnerabilities could allow unauthenticated attackers to remotely execute code and potentially take control of affected servers",
+"india": null
+},
+{
+"title": "Suspected Chinese APT Rebuilds EggStreme Malware After Exposure",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/eggstreme-malware-rebuilt-after/",
+"summary": "Suspected Chinese APT rebuilt EggStreme malware and infrastructure after Bitdefender exposure",
+"india": null
+},
+{
+"title": "Java4Shell Vulnerability Allows Remote Attacks on Major Java Apps",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/java4shell-vulnerability-remote/",
+"summary": "A critical OpenJDK vulnerability could expose major Java applications to remote code execution, prompting CISA to urge organizations implement mitigations",
+"india": null
+},
+{
+"title": "Russian Espionage Actor Star Blizzard Focuses on Cloud Identities for Mass Data Theft",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/russian-star-blizzard-cloud-data/",
+"summary": "New Google analysis of Star Blizzard, aka Cold Relic, highlighted the group’s growing focus on compromising cloud environments to steal data and facilitate further attacks",
+"india": null
+},
+{
+"title": "Three AI Models Agree on Just One of 121 Potential Code Flaws",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ai-models-vulnerability-findings/",
+"summary": "Echo tested Claude Mythos, GPT-5.6 Sol and GLM-5.3 on the same code and found little overlap",
+"india": null
+},
+{
+"title": "Microsoft Warns of Coordinated Phishing Campaign Leveraging M365 Service Outage",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/microsoft-phishing-service-outage/",
+"summary": "Microsoft said the high volume campaign was likely designed to capture user credentials, and urged organizations to investigate signs of compromise",
+"india": null
+},
+{
+"title": "Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/fully-autonomous-agentic-attacks/",
+"summary": "Google Threat Intelligence Group warns of “paradigm shift” in use of agentic pen-test frameworks",
+"india": null
+},
+{
+"title": "La Poste Subsidiary Maileva Breach Exposes 22 Million People",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/maileva-docaposte-22-million-breach/",
+"summary": "Maileva breach exposed names and postal addresses of 22 million people",
+"india": null
+},
+{
+"title": "AI Cuts Vulnerability Discovery from Nine Months to 90 Hours",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ai-cut-vulnerability-discover-nine/",
+"summary": "Forescout report claims to have found 66 new flaws in just 90 hours using AI",
+"india": null
+},
+{
+"title": "Hackers' Overreliance on AI Can Result in Weaker Cyber-Attacks, Proofpoint Researcher Says",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/hackers-ai-weaker-cyber-attacks/",
+"summary": "Proofpoint’s Selena Larson notes that threat actors’ reliance on AI has led to lots of mistakes being made, with little evidence of increased sophistication",
+"india": null
+},
+{
+"title": "Microsoft 365 Outage Set to Ramp up Security Risks to Organizations",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/microsoft-365-outage-security/",
+"summary": "While Microsoft resolves the global M365 and Outlook outage, cybersecurity teams remain on high alert as cybercriminals prepare to exploit the chaos",
+"india": null
+},
+{
+"title": "Phishing Rises Three Times Faster in Europe Than Globally, Proofpoint Finds",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/phishing-rises-faster-europe/",
+"summary": "New Proofpoint research reveals phishing detections surged 4.5x across Europe year over year, compared with 1.5x globally",
+"india": null
+},
+{
+"title": "AI Set to Revolutionize Ransomware Following “Stagnant” Few Years",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ai-revolutionize-ransomware/",
+"summary": "TrendAI’s Bob McArdle said ransomware techniques will change significantly in the next year, with AI making attacks more dangerous and profitable",
+"india": null
+},
+{
+"title": "Hacked Asian Telcos Used to Intercept Taiwanese Calls and Texts",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/silentair-liminal-panda-telco/",
+"summary": "Enea linked SilentAir and Liminal Panda to attacks on Asian mobile operators",
+"india": null
+},
+{
+"title": "Maersk Reveals Data Breach as Extortion Group Demands $5m",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/maersk-data-breach-extortion-group/",
+"summary": "Maersk has revealed a threat actor extracted data from one of its legacy systems",
+"india": null
+},
+{
+"title": "Anthropic's Glasswing Finds Many Vulnerabilities Yet Delivers Few Fixes, Researcher Says",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/anthropic-glasswing/",
+"summary": "VulnCheck’s Patrick Garrity has found that seven months on, Project Glasswing resulted in only 217 vulnerabilities getting fixed, despite thousands reported",
+"india": null
+},
+{
+"title": "Suspected Chinese Malware Supplier Tied to Three Hacking Campaigns",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/chinese-malware-tied-three-hacking/",
+"summary": "Check Point links three China-nexus clusters through a shared Sparrow malware framework",
+"india": null
+},
+{
+"title": "Microsoft Fixes 1235 Flaws in Another Record Patch Tuesday",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/microsoft-fixes-1235-flaws-record/",
+"summary": "Microsoft patched a record-breaking 1235 CVEs in November’s Patch Tuesday",
+"india": null
+},
+{
+"title": "Cloud Vulnerabilities Surge Fourfold in Less Than a Year",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/cloud-vulnerabilities-surge/",
+"summary": "AI is amplifying the impact of vulnerabilities, long-lived credentials and other cloud risks, says Datadog",
+"india": null
+},
+{
+"title": "Hackers Steal Skier Data From Ticketing Company Used By 150 Ski Resorts",
+"source": "Unofficial Networks",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWJpb3ZCZGYzVEg2VDU4Y25oX2pfVkVIbWRaOU9FYzFLZ1NSN3o2cExBOXhJRUJhaWFZUUx5RzJQNmhvdUx1R0JUSjFXV2RzQzR5dXNiVnJKWWN3Qnd6enRleFVUU3JmOFBDamctTHN4eHp2TFVBM3kwcVVRZnFkdVJMRkxSd1praW4yemYwM3NsODA?oc=5",
+"summary": "Hackers Steal Skier Data From Ticketing Company Used By 150 Ski Resorts Unofficial Networks",
+"india": null
+},
+{
+"title": "Hackers steal data of over 575,000 airline passengers in cyberattack",
+"source": "Peoples Gazette Nigeria",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOTNvSkJVcldDak91bXkyUUFBOHZob1cxU1Y5a2ZsczZCVW40bElsLXZvemRHd29RWERzX0FFb3pWZjViUnItZU56a21nTmw3bUlKWXdyeDFpMU9EdV9pWTNEd3VCbFBLVDNkNVlpaTk5YWxjeThHbG42cmIzc01ZR1VvRzNaY0JTSUxmNnJrWUk2cXlMbEE?oc=5",
+"summary": "Hackers steal data of over 575,000 airline passengers in cyberattack Peoples Gazette Nigeria",
+"india": null
+},
+{
+"title": "Pick n Pay ASAP! offline after hackers access customers’ private details",
+"source": "MyBroadband",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdlNURS1PSWpzcTdieWE5NnRPRWpGaXBTaS1yM3FaVVFHeDlNOWE2Q1BuYS1yNTRKRUtreGU5Y1AzelprcWF6S1RFMzhqOVVEeHkwZHJqZFpWRmFYTENNUVBPSHItQzNSZnBDWTRlNUtUNGJFQ0ZYcmJwTEtGeVZVWlZhMVI5WnBJN0N0YlMyZXlqYjdCUW1rYXUwTFBGVk1Jb2xEc1cwWWJlNmZyeV81QTdNLWxQcGtsby1GelQyUQ?oc=5",
+"summary": "Pick n Pay ASAP! offline after hackers access customers’ private details MyBroadband",
+"india": null
+},
+{
+"title": "Anant Singh claims daughter's Instagram account hacked amid divorce rumours",
+"source": "National Herald",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQmhaS09Td0JLWEc5aFJ1blpESDF5NHc4RlBrT1F3RWRfOUpzTGdHalRWWHc4WXBfamNPaU9Zc2U1OV84M0tzMmZpQm9wenhjWmJPdEtJWjV3QzBPck1iWFZKYlVIdXpDdk1lakpsUklubXV0Wk9hZ1lHUmR4WFpVTUc4OUdERG5faXpmbG5sRTlqMkp2ZDB6azBnaExGY095QnpLVHUwZUdldUdXMUlBU0k3TFZCQ21mZHRv0gHIAUFVX3lxTFBwTFZFdTFzZmhzLUtlNk1zdDktUWdWMlNaNTlwcVotSWJjbHo3LXNYeVpGUEswb3FwOENodjFUV0RzczJqb0RVTVE1Qjh4Q0ZGVHF6eWo5TXFETWxIOVJKdVQ2RjI1cU5wZmtuMVFQX3NQQzB5aV9QWW9UZHdhRlRwVUZqT3FEMTRZVFcxVWg5NGNoMG9OOVJtcW9HYnJnOE1saEJSajRRbHNnTUptdGJiZksweHVFWUhqWkdQelZfUnVROHpZMnN3?oc=5",
+"summary": "Anant Singh claims daughter's Instagram account hacked amid divorce rumours National Herald",
+"india": null
+},
+{
+"title": "Bihar MLA Anant Singh Claims Daughter Shivangi’s Instagram Account Was Hacked, Warns of Legal Action",
+"source": "Pragativadi",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmNPcmQ3UjFwZ1FCZHlyRHV0UF83RlAxdmN3dGJtU01JQUhwMl8ydmNhb0JPbXVGbjN2b3FpbkJ3bk5DNnRPbU15TU8zQ0RnNGpEYll2T3g2bS05eG1qaTJvQXI4eUlENGhwZ2FXTnBKbnFKbk9IU0FkYUtQSkF0dzliZmVvUVJUUFByWUdxVFR3b1JYbXRocHZNZ2hHWW8xR0pIWVNENUdOc1BpaGQ5R1VLY2dONXRRd245dFFOSXM?oc=5",
+"summary": "Bihar MLA Anant Singh Claims Daughter Shivangi’s Instagram Account Was Hacked, Warns of Legal Action Pragativadi",
+"india": true
 }
 ],
 "OT": [
@@ -1519,6 +1603,13 @@
 "source": "DANAMIC",
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMm1ERlZ1NXVoR252Z1RLTVVuMUt2MlFhc3FHeU1VQWRQM0dvMWhrMUpSTHVheXh4WW03RHhFLXdpM2RCLXNCb0s4ZkpvSXQ2S2ZPbGhBeTl6VFlueUhpdHlVNS1XdzN3Um9CdnNkR2JzNGxmeGMtZXRLLWVBM2RQb1c2d2Z4V3piNk50TlJQQ0pSX2hUM0tnTkVjY0V6bVhLY2k2aGhhUGRtbjhDQkZr?oc=5",
 "summary": "Changi Airport Data Breach: How to Dodge the Scams That Follow DANAMIC",
+"india": null
+},
+{
+"title": "Optimizely Flaw Exploited to Serve Malicious Code to Visitors of 178 Organizations",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/optimizely-hack-malware-178-orgs/",
+"summary": "An attacker abused an Optimizely flaw to plant malicious code on websites of 178 organizations",
 "india": null
 }
 ],

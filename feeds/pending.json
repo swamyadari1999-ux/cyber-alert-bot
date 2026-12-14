@@ -251,6 +251,335 @@
 "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZndCbzdnX01zbWpmVWNmcnYya2dmV2Njek5iMUZrakhEc3dsT1BRRnhEbEVKQ0pndHlVM3NOdlB3MnlFdXdYb1BNNHp2Uld1STBHQXFWZ0R5dHAySDMybmEtdXpQLW8wdUpMR3pQRDByM25STFRJbUtPeGs3cTlUZDUtM0x0eGUxa1NRcURTVmFyZHBGd3pJYVl0Y2NlQlZFMy1GcFZwbVptQUpyTTlOdjkyLTVQeG1DeUdxa2x6dGdvSXEwM21ZV1d1QkxHY1BPM0pVWTNqWXVuYms3eVZha3ExTG92bjlmQzVVYnpnTWJXUXROeWdwREF30gGAAkFVX3lxTE9PbFQ3TUdVVE83VlRHMUxFcGRWYk1WNnB5THhFNW1PdWFjZTZzVGFFaGx1LWVTenM5U28xb25BaF9paVZXUFpiOGRQT0RoWmRzc2RqVFA1N2hfVERvQUtaWlowYVg1Q1RNTHhyTno2R0xWVmlxMng5c24xbGs3ZWpyOTBFem94SDVTcENfOVJkVUFtVXhRREtGMFhIVXZHcmZEU0JVZjc4REdOU3NPcUtCSzlxYk52T1h2MjZiMTFRczZwcWFmc2FRd3lyUmVMeHlPNEk1LVB0N2F3cWl2anNtSlU1X3plWDBVSEd3TFloZTB6Z1k3OVFINGY5WXBpRHY?oc=5",
 "summary": "Row Hits Mokama MLA's Family After Newlywed Daughter’s 'Cheated On' Story Goes Viral; MLA Says 'Account Hacked' The Daily Jagran",
 "india": true
+},
+{
+"title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+"summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+"india": null
+},
+{
+"title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+"summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+"india": null
+},
+{
+"title": "Deloitte discloses data breach affecting employee payroll info",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+"summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+"india": null
+},
+{
+"title": "International Law Enforcement Dismantles Kazu Ransomware Operation",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/",
+"summary": "An international law enforcement effort led to the arrest of an individual linked to the Kazu ransomware group",
+"india": null
+},
+{
+"title": "EU Adopts Sanctions Against Iran Over French Supermarket Cyber Attack",
+"source": "U.S. News & World Report",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0NJTERRNEZoRUxwdlY3STFyV2N2LWtkV21xdjdaNnZoTGZVX3FLbWVnd2RvODRJZWc2TU1aUnB6OGRNa215a2lnY0xidEZaMlkzXzZIQ2pySkZ5cGdXX2lpTno4OTRXRHVmMG5qbDRINEFhcTNLOU5TVmJZY2NGUHhlZ2d2V3Z1R2x4M0RXSEM5d0w5dWs2eUhGZTlBRmozTzlJUFBwZGZTcW9ITk9BRzM0dWlhQkkzLTY0cm52VDI?oc=5",
+"summary": "EU Adopts Sanctions Against Iran Over French Supermarket Cyber Attack U.S. News & World Report",
+"india": null
+},
+{
+"title": "Cybersecurity News: Another Microsoft IIS zero-day, DHS admonishes CISA, UK passport breach",
+"source": "CISO Series",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOTBwckFiUTV3NXpTcTk4a2podENCbjQxWkthb2xHckpydUFSMDcyZmNTSzhjdlBORjF3cDV1NU5qOGNQTVRGZW9ZZlM4WnJEdjNwSndTcGRDSGhzYTBoN1pTN2xQcTd3bWxDOE51LTlZZXh3N1ctY1VSUUhlcmFLWmkxWGQzVlJBbVI3N1MxME8zV091Q2N2YnQ0WGVuWFNKdmYyOTY1SlNUUE9GS2Fyci13?oc=5",
+"summary": "Cybersecurity News: Another Microsoft IIS zero-day, DHS admonishes CISA, UK passport breach CISO Series",
+"india": null
+},
+{
+"title": "Australia’s Woolworths investigating cyber attack incident",
+"source": "Retail Customer Experience",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmJKVmVfR2RrQUx4dkdJSE1aY19XZkpwdmF2dDFfT0V1TXd5OWRUdHNrSmFNQml1N2x0OVNWT1lvbVd2b08tVVQwLVE4TDcxdExfMHJieUdXUzFURFRLYjRNU2x4Qmdubnl1N2t1RGRtajJ6ZTBqSjN6T0d3bWRacjN3TEtJZVhwUnA2cnZDQjR2TElyWkZfQmR5QnUwZFJYeVJxdkZvaw?oc=5",
+"summary": "Australia’s Woolworths investigating cyber attack incident Retail Customer Experience",
+"india": null
+},
+{
+"title": "ANA Cargo suspends domestic cargo acceptance after cyber attack",
+"source": "Air Cargo News",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzAyTXNJYVFBQ2VkeVdVemIwLUYzZ0pPRnNlZXNkZERwRVgycDlZN1hLc3JTQjk0WTBVQTFsZkxac2VZY28zb0dIbzNfOUdSWUhIMFVxWDJSQ1FXblFlLVo3czdFTUllZV94bjQzZWppSWZuQmFMNlZwTDFkSUhGV01OM2FzQUc1MWZ2Um9TTkJXcUN3S2QtaU9GTzFtU2tYLWZNdlNQWG1iWlhBZVQ0?oc=5",
+"summary": "ANA Cargo suspends domestic cargo acceptance after cyber attack Air Cargo News",
+"india": null
+},
+{
+"title": "MDOT investigates possible data breach after cybersecurity incident",
+"source": "Darkhorse Press",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0RtWjBPNkpGay1VYnItZkdKSWpTWThvQXk2UzBQekVhckFRTkNBNmJkQjNzMm5kWjJrRzU1ekxBTkJtc1FzeEl3N0c1cEpSSUhnSFExSFhoWFF0a2FlYXNuU2JjRU9RVDktVERGQnZXWV94M1cyQ2d6UnpMbW1ZQVRaWW4yRkp6b01Sb2FheTA2MDlTaGw4R09weE56RVpQclQ0WmdoQmlmSUo2WjI1OHFJLXE?oc=5",
+"summary": "MDOT investigates possible data breach after cybersecurity incident Darkhorse Press",
+"india": null
+},
+{
+"title": "New Look hit by suspected cyber attack as Christmas orders halted",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNemNrTTA5NmQwcVFtTmRoVko4NUQ0a2NROFdNS2ZMbU9LMmdJNlRfUU9pU04ydFAtV0ZESm1YOVFrT3ZUR0Nob2Y0ekkxWllPM1hTLTlWd0tjSlAzY2JWaUVLckd1QnA3S18tQ0FLVDVHTWx5dnBPdlktd1VZaTF4VnZ6blBDd3B4M0xV?oc=5",
+"summary": "New Look hit by suspected cyber attack as Christmas orders halted The Independent",
+"india": null
+},
+{
+"title": "Atlas Copco under cyber attack",
+"source": "Cooling Post",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yajFsWWJUajh4WHpMTWkwTHFjTjZocENySWpid1NHZ21CUHZDeDllYk41WDI2d0dPcEFBbG9sem5DLXp2NTNYM3Y4TmxfMEJ1dl9qbWRGNUFETTlLdHFXZGRVZmlGdURGVmdDbzA5RDZyUTl6eEpkOHJR?oc=5",
+"summary": "Atlas Copco under cyber attack Cooling Post",
+"india": null
+},
+{
+"title": "Cyber attack: Kansas unemployment website down for a 2nd week",
+"source": "JC Post",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81ajBhMURoT1ZPRkdfOTFxVmYtemZqZnQ1Yi1GX2llRE5FdDdfZUJPZWNlZFV1TlBmbUtkNmFCVHJMS0FjaS0tWGVacnAyd2tLU0pzeTFNQ2E2a21rNzNGRDdfWXdwcElaMFVYX0p3?oc=5",
+"summary": "Cyber attack: Kansas unemployment website down for a 2nd week JC Post",
+"india": null
+},
+{
+"title": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing",
+"source": "Rock Paper Shotgun",
+"link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQLUtGYWNwYzJQOWZYXzJySmZCTlJKaW9lb3UtRnNzZHpVeVVvdkE0eUJFR01YVjhONHAzM1l0SGVNa2JhdURjUUR3eExlWktsUUxHWnFDOGQwSlE1UTZUU2lIUWtLNlpiRlBTQ01ibjlnanNEbE9EMzFxVjFIUDM5Vk10TjRNbEpiWjNGdllPc3FQSzA3ZjllN3pKTllfaWZvbjd5TVN4ZUhyMU1rbER6ZjIwdS1MSi1mV2Q2NEEtUDBKOXl2OEFWUzYzanFIMFFOaDlHZTFWNzFVdkpNV0FHUkZac3hvd2xCY2FZYUNZTUZseWNHTkZxZm5rU3VCeU5VOW9aLU1n?oc=5",
+"summary": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing Rock Paper Shotgun",
+"india": null
+},
+{
+"title": "Coupang Interim CEO Stresses Cooperation with Korean Government 1 Year after Data Breach",
+"source": "Businesskorea",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VM1kyZGdjXzEzWjZvQUE4VFlCN2ZveHlWbGM5ZTc3WDh6YXJEZWx2bTQza1piMjFTQnNCdUREOWM4MldaOHpyLUVNSTlueGJTRmVNTlVPYTNxYS1PUVVucm50bzRwQ3RoRHVsRklfam5nSDVf?oc=5",
+"summary": "Coupang Interim CEO Stresses Cooperation with Korean Government 1 Year after Data Breach Businesskorea",
+"india": null
+},
+{
+"title": "Australian fertility provider says patient data leaked online following cyberattack",
+"source": "Anadolu Ajansı",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdlhyZzEyX2VOVFNqS1JKeHBjZGpDYWJMaEU1bVZVSG0yQ2ZzU05ZZ1o5TFBBejVTODd2dEpuX0dIUEtkVF9Wa1I3cWY0ZlpVYlZkaC1LNkd3OVJTbm1aZlUwSVRobjVGTWdvX0FqdUVMNEFaLWxPd05CTDhnU3NUZk1zNlFWN1hxVlFaV0JJWllqcDdWLWJqSFZLMVYyeGZRSnR0cVZYdXBkNXJOOFA0b3dRbFROTktoN0NFZndvVFVtZ2p5Q3NsOQ?oc=5",
+"summary": "Australian fertility provider says patient data leaked online following cyberattack Anadolu Ajansı",
+"india": null
+},
+{
+"title": "News - Nestlé confirms data breach exposed employee and partner data",
+"source": "teiss",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLUxwakVXRjhnWUFqVnJfdlE0UkloNWlxRzU0eVpybUFNdUViUnpMWUNaRzJUWHhuSTVSX19PLTBYbmJsTlJ2YU44SGpVYTd3NDJ4ODFJbVZCSjlfT0xIRUluaVphS3hDZnFyQkR0ellnajMxY0lGendMOFViYl9QOUV1Y3hWTUZ5VEEzWHJVMTMxZktVZVRJWS1jYnc?oc=5",
+"summary": "News - Nestlé confirms data breach exposed employee and partner data teiss",
+"india": null
+},
+{
+"title": "Hackers Exploit Critical Microsoft IIS Flaw on 3,395 Servers as Ransomware Attacks Emerge",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BX1RDYVBRU3hyTnU1VDlodlM5RkJjS01UU0xNNkdCaVJfZ3N0UXR6TzJ3Z0MzV1g3ZC1ibTBlM21nX21WYW1ib0NGZDdJZkFlZU05Q1NIZmlBNFFMb0HSAWNBVV95cUxNdno2eVY5VURSWURVOGhGeDBXLTU4SkRDUktrazl5YWttamRMTU5JLW1mTnhObGo2akIwSExORG1PbmxrbU5KcVdEeGczQnZRNG43bEhwcjBQS2c3STVxazJmbHM?oc=5",
+"summary": "Hackers Exploit Critical Microsoft IIS Flaw on 3,395 Servers as Ransomware Attacks Emerge CyberSecurityNews",
+"india": null
+},
+{
+"title": "NBC News was Hacked",
+"source": "FTVLive",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sblVNWlRxQWx2NmZMR0IxQnVXa184MzRTNm04R3RCU3lmWC1xbHJzNXMxU0RwbFpzVGdaMEx5ZDhRVHl6X2wzcDZQMk1Kd2EyeTNFSGFqMy1QdFJUQjUza3J0LVZWZTBkYUZKVW1jN2xtZw?oc=5",
+"summary": "NBC News was Hacked FTVLive",
+"india": null
+},
+{
+"title": "New Look pulls website and app offline amid potential cyber attack",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNUdrenZ4VkU0bHlfeXhJbUhUTlgzVkxZdnhrSklJbnN3b0owcENPTHZZOVc5Vmx3V1RkZVNiWkZlNFJlUHNNZEVfdkhUZTV1WGpDMGpuRUFubnFnVkE2RXIza1F4MUVSTmV6NXFZNlBqcHh5WEdWMWlMQVN4Sl9xT1RKc3hrbm1hOUs2RGphcXh2Mk1aQzVv?oc=5",
+"summary": "New Look pulls website and app offline amid potential cyber attack The Independent",
+"india": null
+},
+{
+"title": "EVE Online Data Breach Exposes Links Between Players' Characters And Real Identities",
+"source": "The Otaku's Study",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkFuZlJRYUNPSmpaQ3FZVTUyX3lpbjFaVVk3OGEzbGdveWM4YjR3M1J5YlFyU0xQTW5iVC1UcTFDWnJvZVlNa1piNzIxM0pWc1hlcFEtc2xJSExIeUZhc0RrdkNJWGRVUzM3VV9lN0VCSmd3UXBoT2ZuWVBRN2x5VkxrRkxyYkZPcDB4Wnc2RjZUQUdIX1ZkMjlEOWU1eDBxdWhoS3BZbkwzVGpKZ3ZLUXpXaVNYU1dhNlpzYUxB?oc=5",
+"summary": "EVE Online Data Breach Exposes Links Between Players' Characters And Real Identities The Otaku's Study",
+"india": null
+},
+{
+"title": "Another day, another aviation data breach?",
+"source": "Travel Weekly Asia",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNejB2SlhXVHBMUDZ0REpvQ2s5aTZNRDF4R28yZ2VSaDFyaUVyUG5oNUpLMjhaQ1Zac2lCVEpMSm1MSHA2bDBtbkd6eE9YaTBPNDFpYzVJRFRWNEdwd2E3VmZIRVdxN283R2dRV3hsVy1PTkxES1ZVRm80ejE1X09JUEo1cUtNNHkydGFEWjZGa1A3ekxzTWtMR0o5RmVUaU83?oc=5",
+"summary": "Another day, another aviation data breach? Travel Weekly Asia",
+"india": null
+},
+{
+"title": "New Apple iOS Zero-Day Vulnerability Lets Hackers Escape Sandbox and Access Sensitive App Data",
+"source": "GBHackers News",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FZGJZN0xyM1JfT09yd1lzQ0djaloxblJoME5ncFliNGJacVp2bWhmUXJraU9vQlJPVWZjbmlyRHBMclhNU1IxUDAzcWwzMk1FczAyamk1NWJuYkZPSDllTHR2WmRxZXg1eG040gFwQVVfeXFMUHpNU3haV0h5UWxQdDg1SDBlQWR5WklNLW41YW5rdWdTNUpYdVpDY2JIZ2hyT3BzVXdnWGhWdVd1MzR4WDliXy1id1V2RTYySG1nVWc2d29MS0NUU2ZJT2tjcmJpdlJvQTk3dXhpV1hKbA?oc=5",
+"summary": "New Apple iOS Zero-Day Vulnerability Lets Hackers Escape Sandbox and Access Sensitive App Data GBHackers News",
+"india": null
+},
+{
+"title": "Banks to face AI cyber attack ‘war game’ under government plan",
+"source": "Scottish Financial News",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmNpSUs1Ml9qUFhrMGRsQjhFbTNwVjkxMS1raF9wSHhoYUNOd1B6NEpMSDF3ekV0eUd3MElVeXppUEJtLVJ6VDhWZDlCa2hldEpwT0IwVlRQa3UybDFTZk5uX1dQRnhoSTMtam1SOVhzNmxNVDFPWHBiZkF4Z0hLWV9HLUxaRTh6RDc4SU1MNmVhTW5kTFpFT2VpQWNUNnJITWlhbnBWcVhqeFU?oc=5",
+"summary": "Banks to face AI cyber attack ‘war game’ under government plan Scottish Financial News",
+"india": null
+},
+{
+"title": "Kremlin hits back after Burnham says Russia ‘almost certainly’ behind cyber attack",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkk0cTJEak83T3Rnd1R3QmhTRkFpWGtUa1hiM3hsbTE2eUJOcDJyUnVSQkhjZjJieFV2YUZFdjJlRjFaUmtSendEaDdzV2ZKSEtMMHVjd2Q4TVlBSGdBVnhGR3V3bldKaGdzWGtDM0Rwc1gxZXVxUkswLVJiblhUYktFZ3NmUFJ1aUUxYks4TnBXRTFIYXN0QWdhMnlqUGpEMENwUGJkalprTGd0T1E?oc=5",
+"summary": "Kremlin hits back after Burnham says Russia ‘almost certainly’ behind cyber attack The Independent",
+"india": null
+},
+{
+"title": "Credit freezes jump 120-fold in HK as data breach fears lift monitoring demand: TransUnion",
+"source": "The Standard (HK)",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFlISWlNWWUyUVJfM09ra1NMQTZJaEcteVNJcGowdzZ3WjdPWUhHZXEtVEtMZmEwbEVrZUF1c1ZtZnZjeFREc1BPNlU2dklzZlBpdm1mRHdhWWM2VmRfZFRMYnVod1NQR2lkbno4MzE3ekdCemRTa01McDFFQzhDMFI2ajFfSTdGV1ZoWkpfSTBEVDZCclpKUXFHckxjdVpJeGhIT1NlWUk3RGk5ell1X1ZkTHJMMjRXdFhfTUFmSmp6a1VmN1VudFByVERyaVRnRUNXWkQ3UE1iS00?oc=5",
+"summary": "Credit freezes jump 120-fold in HK as data breach fears lift monitoring demand: TransUnion The Standard (HK)",
+"india": null
+},
+{
+"title": "Can Bitcoin Be Hacked? Tom Lee Says BTC Would Be Stolen, Not Broken",
+"source": "CoinMarketCap",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON1B2R25iRnh1UGFoN2xfS1lHU3poa2NVNG5udUJmYU5TWGs0WDdGX2xFdHdYX1lyR0dKaVB1aElROVJHUVJUbFBTc2t3MW1laFRSY1Z6YXNldHc5RDlGUFBKbUpXZkxhYThMczhoUldULXVDUFlRMUw0RGZsLXRVT2Fja2tSSVlVNzlnMDZ1VHU?oc=5",
+"summary": "Can Bitcoin Be Hacked? Tom Lee Says BTC Would Be Stolen, Not Broken CoinMarketCap",
+"india": null
+},
+{
+"title": "Russia 'firmly rejects' UK accusation of cyber attack, spokesman tells Sky News",
+"source": "Sky News",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDIxWl94NFZBbDdVeHM1MXNleVdPYmhRa0RuWHFiVldxSjRYS1dBNW9QS0k3SjJCVGczWk9Td2NmR2VUUElZTGVsekJXaGZqdHdwVnRPSDlUMXdfeEV1TWtIdnNyVzUyRVlYWGxkb0FuaXBwY3pKRTNtVGQzWV9fdTBVRnBDd2I1dWNRNDd4UWlsb3B4ZlNYMmNCOEFGa1BYYk8yM0FrUWlvd1FBdDA2VVlB?oc=5",
+"summary": "Russia 'firmly rejects' UK accusation of cyber attack, spokesman tells Sky News Sky News",
+"india": null
+},
+{
+"title": "Data Breach Hits 3 European Airlines, Over 500,000 Impacted; Passenger Information Compromised",
+"source": "Times Now",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbXI3bWJ6dlplTWpoV1JhNHRaUk95Rm9Kc2dsc0VJcHk3dXQzcnhFYzdGQklqdnl0WmEtcFZ4MHRSalAyTlM2SU1ZbHhyWGN2aGVwT0N2N2NUSXdzWnVjVVFNV29qNVRnczd6dERpeFpVbnpVMHZTYWhTb244bWtDc3ZPU1pUZmUyb2JpNFNrXzVZQTJ4WHpxSnNvZVphbHByV0ZpMzBRUkFxN1hKckZxY0lvVXItdXdmVE55ZTB5NklIN0JCWHVjZ1ByWXVENDVYS2dhTkpuSkx3ajFNLTlDQ2J0Tm1Kd9IB6wFBVV95cUxOZ1ZBQU9TLTI2TFoza3AxREFKeDVQV2l4UHQwMlFkQUphTUwwSzRJOG9ZbmJIUkFscUdkRVg5aUc3ZHJfQ21BRmd6N0Z5dUU4andLS01SM2l4RlZfQ1J2OEh2SnV0TDdPOE9rampaUEpqRWFsWjhMcXpmYklYUXIxZHU2V0hrcHNWcVlFSkFKdVdYbzVMdDlIM0kzMkU5N2pjaVlzZXY0OEpKckxadlVWZnhpSGhDMzJ0MXJaRjRwUWhIZXBYX05hQ2JOUmYxbXFfV0FEWENINEFVWlh2amc3UjZ5NnJiVXpDdHpV?oc=5",
+"summary": "Data Breach Hits 3 European Airlines, Over 500,000 Impacted; Passenger Information Compromised Times Now",
+"india": true
+},
+{
+"title": "Windows 11 and 10 users alert: Hackers can access your PC and steal sensitive data, govt warns",
+"source": "Digit",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1hydjlkUFRvU2VWUGJHU2FJZENYYjBNUnZKYzlvaUtNVDVqZzVtTzFveW1JUjdFQnVlUkRhMjJrNlVIT1hsMXBlU09sVUdHOVhLS2ZLV2hkRVhTc0E2U3dLdWNyN2pid3RJZ1J5TmtEMWwtVG5CQ1ZrNjA0ZGZhTmNmT3hURl9EaDdGQTVPZWt3UVI4TG83MzRkamNkc1JGQ20tVlE2cmhqMm1aSVphUUNmZ9IBugFBVV95cUxNZzNnc1hLT2pMVXNQbXZsWG1qYVhLdDRhdVJES3l1a2hIWnV3ZFpGVXRUZHpVSG44Q3lfSngySnhGT0RVODJLVmg5Tl9yblpERkVfa181QlZsa2ZPWUZVQ3hWVmI4LXJ0MF9fbTRVczlQT2lCR1JkNHpMNGRMR08tZndpZlhtSUcyZFU5akpIREhUY1l1SXA0dzNyVWZJS2dJbzEwd2NZOVAwMkhUTjhMb0k2Y1ZrWmlFNUE?oc=5",
+"summary": "Windows 11 and 10 users alert: Hackers can access your PC and steal sensitive data, govt warns Digit",
+"india": true
+},
+{
+"title": "Actively exploited: Microsoft Azure API Management (APIM) (CVE-2026-139934) - Microsoft Azure API Management Incorrect Authorization Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+"summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+"india": null
+},
+{
+"title": "Actively exploited: Ping Identity PingIDM (CVE-2026-80325) - Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+"summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+"india": null
+},
+{
+"title": "Actively exploited: Ping Identity PingIDM (CVE-2026-80326) - Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+"summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+"india": null
+},
+{
+"title": "Actively exploited: Acronis Acronis Backup (CVE-2026-87887) - Acronis Acronis Backup Incorrect Authorization Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+"summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+"india": null
+},
+{
+"title": "Actively exploited: TYPO3 TYPO3 CMS (CVE-2026-125160) - TYPO3 CMS Information Disclosure Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+"summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+"india": null
+},
+{
+"title": "Actively exploited: Rejetto HTTP File Server (HFS) (CVE-2026-61500) - Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+"summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+"india": null
+},
+{
+"title": "Actively exploited: OSGeo GeoServer (CVE-2026-120705) - OSGeo GeoServer XML Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+"summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+"india": null
+},
+{
+"title": "Actively exploited: OSGeo GeoServer (CVE-2026-129243) - OSGeo GeoServer Incorrect Authorization Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+"summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+"india": null
+},
+{
+"title": "Actively exploited: Drupal Core (CVE-2026-136716) - Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+"summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
+"india": null
+},
+{
+"title": "Actively exploited: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router (CVE-2026-103406) - Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
+"summary": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
+"india": null
+},
+{
+"title": "Actively exploited: Vates Xen Orchestra (CVE-2026-133469) - Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
+"summary": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
+"india": null
+},
+{
+"title": "Actively exploited: Danfoss AK-SM 800A Series (CVE-2025-41450) - Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
+"summary": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
+"india": null
+},
+{
+"title": "Actively exploited: Danfoss AK-SM 800A Series (CVE-2023-25914) - Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
+"summary": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
+"india": null
+},
+{
+"title": "Actively exploited: Danfoss AK-SM 800A Series (CVE-2023-25915) - Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
+"summary": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-133324) - Mitel MiCollab Not Failing Securely Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
+"summary": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-133275) - Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
+"summary": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-133311) - Mitel MiCollab Weak Authentication Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311",
+"summary": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-133303) - Mitel MiCollab XML Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
+"summary": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
+"india": null
 }
 ],
 "OT": [
@@ -322,6 +651,62 @@
 "source": "Latest news from Azerbaijan",
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWt3ZXAzZzNSYnVaMG5KLW03WnFjdl9idVU2WnA5RC0zaG1OTmtGZ2E1dTdtNWtCMXYxSDB2TzVqTDM5Y24ybG1UNUZKUmJ5VHIxN0k3RlBnZ2poU1NaNWUzWm44YlBMQU9YZ254aXJpeVBCUHg4TFlaV2pYTmNFdkJTQ1FRQXhXNVE4Wg?oc=5",
 "summary": "Russia was behind cyber attack on UK energy sector, Burnham says Latest news from Azerbaijan",
+"india": null
+},
+{
+"title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+"summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Russia issues four-word response after being accused of energy cyber attack against UK",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdF9wUGdYclR1OW1nTkVPTWxSVFRqSGdoV29ua3M5ZDV1TUVhZGxPdm8yOU90UVhoNjBqQlBUd29BSURLZXJFbklhU2Ywa3pIMWVZVzZISWJTVXNULTdHajF0cWh4YTZ2eWlmTHhENUpYTlE0alRPSVZxMnhoZ19tT3cxNm1hNldkQm5TdEZzSllYdE45TWc?oc=5",
+"summary": "Russia issues four-word response after being accused of energy cyber attack against UK The Independent",
+"india": null
+},
+{
+"title": "British PM accuses Russia of cyber attack on the UK's energy infrastructure",
+"source": "ABC News & Headlines – Australian Broadcasting Corporation",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT0t0azN0bmJPclM3bk9JVnFYblAzOVU3bWlQUjRFTnUxUWpFUUFkcEpDaEkxNVRGQzg0NUE3alJVSXdRMjctOV9jaFFnQi1pckdWSGQ4T09sY0pGdnpPanFFcXdWYTRPYVJKT01jVGZEQUJaMVpZSy03bWJyZDMxZEZEdTEyWHBZSnk1WkM5cGJBNkE?oc=5",
+"summary": "British PM accuses Russia of cyber attack on the UK's energy infrastructure ABC News & Headlines – Australian Broadcasting Corporation",
+"india": null
+},
+{
+"title": "Russia denies energy cyber attack against UK ahead of G20",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOODBjUkpFVjMxWDR6bjVTRFJmVjNZWngtQi00VlhYSUM0cndmVGgxMEJZcjhESjExNDVNZWhQQVhseWxpNXVuM3VjZF9RZUNYVFd2VHh1aHVPQk1sQXlNWFFaanYzRjI0RE5iT3RBTi1rODNON2RrVGRnd242aHJRQ2c1U1pBZzFGd1FuQ3hMNG9rQzUyb3c?oc=5",
+"summary": "Russia denies energy cyber attack against UK ahead of G20 The Independent",
+"india": null
+},
+{
+"title": "UK Sanctions Russian FSB Cyber Unit Over Energy Grid Attacks - Oj",
+"source": "Odessa Journal",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSS1ETGpsSTYzWUVsdjNFM2xuOEtQWW01eWI4dUI3V0FmMmNIQVQ4V1ZKSjZMeEJTamxHTTBIczdGb20takN6RGVhcXZPamR4NXY4X0EtNjVLNXpIMk9XZWpDZ1RWamdjTnY0ZWg2TUN6NVJjaGdLMi1tVnJvZHA1b19XRmlXc0dDalpWbnNpQzF0cUVfaThZOHNFV1l2aFg5?oc=5",
+"summary": "UK Sanctions Russian FSB Cyber Unit Over Energy Grid Attacks - Oj Odessa Journal",
+"india": null
+},
+{
+"title": "Russian FSB Hackers Target UK Energy Infrastructure in First State-Backed Cyberattack",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9seG5uWVpOZVE3NnRpZlJ3X3d4alFOd01PN0NSLW5Bejd4TUZfLUpHTWYwUXMzWjJwUmRXeGdzakFvemxJNTVBRi05b1ppNGI4RHYydHNLTC14MHQ3QTBneDFBMGjSAWpBVV95cUxQbFNKNzdMdkdFMEZwSVE5SThqUFB5RTNOTVNtdmpzTXdyODlybzh4dUM1aEdVVW0tQ1I2a2huZVkzRjJEaVJHbzN3WjRJZUhCMWYwU3ZKXzV4Vm9HbVVTcGtEbHc3ai1fUzBB?oc=5",
+"summary": "Russian FSB Hackers Target UK Energy Infrastructure in First State-Backed Cyberattack CyberSecurityNews",
+"india": null
+},
+{
+"title": "Adobe Ticket Claim, IHG Leak & Vexy RaaS Launch",
+"source": "SOCRadar",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pYng1QU5oR2YwdUxSX3RvWUxnOGo0Q2c0X3JVY3Q5UUdVTzQwMEVpWWlnVzlFTWNibnZ0SHVZU1UzNEJqRW80X2QxX1JMRjBSaEFFZkxsLVRzYlltOGtRTjZZRGF0RENQUkd4YWZvWGVnaWM?oc=5",
+"summary": "Adobe Ticket Claim, IHG Leak & Vexy RaaS Launch SOCRadar",
+"india": null
+},
+{
+"title": "Kaspersky: Ransomware Predictions Targeting Companies in Asia Pacific by 2027",
+"source": "VOI.ID",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jQVBNb1BjSFgtdzM3X2lFNTlIdnMwY3BaN0w5N2hfQUppM2NJZ3ZiUlZaak9FZVJvb0dFR2JFZlowSWhoYTllajVKNA?oc=5",
+"summary": "Kaspersky: Ransomware Predictions Targeting Companies in Asia Pacific by 2027 VOI.ID",
 "india": null
 }
 ],

@@ -958,6 +958,174 @@
 "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNanpEalRsVWlQblZic1d3d0FhR25GbHVqSThvSWNoa2xhMm9LalJ3Ujlyczl6ZXE5dnZ5T3dZM2laNkotd2FIYUxUV2E4N0k4bTVDX2h4b3hMZFJYNkZGNUhqVmNrRHJ1N2JlTVBLS284TVdlWTJtU3hMRFhsRVJGOTV5SGs4YmJVZE5MVDJqLVJUN0Z6M2hOWXpRRmQwejN0MU1NX2VrX0c3TU5uM09Vczg2MEpOakFadExrNmQ1MDd3Ni1EdzFjYUNBV1JGRGdSYWpPRHJEaW5pVkdWVmR1OTBVeDRHNzJNNl90b0JIUHNSbXdL0gH6AUFVX3lxTFBuclhPdmwwXzVZaEYwTTZrSzVmbWU0cFpUZ0tNQ0FZOF9pTnY1dEMxLXVuaXpqLWx4TlRrUUcwYmg4WkVxaVp5SV9SR1VYbHZfcVR5a2NmRjRNVHN0TS1MMVpTVXY4TjR1LTFpdjNMQzh4NjFlelN5YUVQUFNnQ1FMb3d0aGtDTVNRQ3BkZThGV0IzVmJyY3I3M2pnMEFBOEJwOHdiMWNtOUhpMjJ1S0pfZkNLMmlVWFZDUHVZeHNIZFZEc2l3SUZFczZQWjhyMGpWcGhnLWF4NnNsN25MTzdiM1dPcFJSUUgxLXZDZ2V6QVNIRkZTamRHY0E?oc=5",
 "summary": "Microsoft Users In India Get Two Fresh Govt Security Alerts In 5 Days Amid Another Global Outage Times Now",
 "india": true
+},
+{
+"title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+"summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+"india": null
+},
+{
+"title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+"summary": "An international law enforcement operation has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of an individual in Romania in connection with operating a bulletproof hosting provider for",
+"india": null
+},
+{
+"title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+"summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
+"india": null
+},
+{
+"title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+"summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+"india": null
+},
+{
+"title": "International law enforcement maneuver takes down Akira ransomware gang",
+"source": "The Record",
+"link": "https://therecord.media/akira-ransomware-takedown",
+"summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+"india": null
+},
+{
+"title": "Vite Flaw Exploited to Steal AI Coding Tool Logins",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/",
+"summary": "A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins",
+"india": null
+},
+{
+"title": "Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/microsoft-exchange-server/",
+"summary": "A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release",
+"india": null
+},
+{
+"title": "Multistate outage hits Utah’s state employee payroll system after cyberattack",
+"source": "Utah News Dispatch",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV2NaQU8zenQ0dzQ2Y1loZmpQM1MtM3l4MHVTWVFoemhiZzBtSnRUREx3MHVyVDR5ZTZzcW94d2w2a3FDekVkWVlEVGdSOWxXOGVscFBLcGVxbk91V3l0ejFaLWw5NjB1UnExQlNnR0VaSlF2ZWtQTk43djlfLW50SUZfREE0bkVwLUhUaGI5MWxjT0h3UFE4Y2Zn?oc=5",
+"summary": "Multistate outage hits Utah’s state employee payroll system after cyberattack Utah News Dispatch",
+"india": null
+},
+{
+"title": "Bigfork Valley Hospital Settles Class Action Data Breach Lawsuit",
+"source": "The HIPAA Journal",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZElWdENOMEp6Rnc0czRRMEh4RFFmYmhneDViSDBGTzRkbS0yOFZsWk1HdlFZVEFsTFBCbVRnNndsVl9mY1VvOEFhdC1PU09weWdoVk1PSGxKRDlycjdpVXZmdDFXTEVDZEl4VlAwUnA3ZHY3Q21sVVZXTUNxdTZKOA?oc=5",
+"summary": "Bigfork Valley Hospital Settles Class Action Data Breach Lawsuit The HIPAA Journal",
+"india": null
+},
+{
+"title": "RevSpring Data Breach Affects 2.2 Million Patients",
+"source": "The HIPAA Journal",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80Q01GTlY3cE1EcDhTSks4cGJKOV9DOEZsZExsMnVjT2pvbFk1VGZSNHVoVk9zaGdCTmVOZWhCU0VadDhSVzBBZ1RmSlN5dzBKZ0pkR2h6RzRMOVJ6ZjhNdw?oc=5",
+"summary": "RevSpring Data Breach Affects 2.2 Million Patients The HIPAA Journal",
+"india": null
+},
+{
+"title": "42,500 Henrico students' personal information exposed in data breach",
+"source": "Henrico Citizen",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT2w5OXBCS1ZGVTBUd1l4NjVfaDdrX1Y0U0x2RW5CdkhfN2RSd0gybDNhai03aHQyRTVnVUdIUUpsNWIzQ29hOXhoeXVnZGp2R3hTQ0FSY0JmaGgxVkxBak1WWUdfeDNmS2llREM1RTB2U0EtTlVxdDBqXzFOWXJOM1dKZ2ZLb283ZTV6UEhlUHB3OUdSSzUtVVY4Z2d6TFlV?oc=5",
+"summary": "42,500 Henrico students' personal information exposed in data breach Henrico Citizen",
+"india": null
+},
+{
+"title": "Fairmont Federal Credit Union reaches proposed settlement over 2023 data breach",
+"source": "WDTV 5",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQODNlLW9YRmhGeW5adFVTdFZiV2RWak41VE5oVkhxYlctLXlSYmRsNFRiU05LMGRrX0htWXlScGtselhQcVN0NlQ4WHdHM0RtTGkwYlRKNGVvOHMyUkVVTVUxSUNxWk1rNXFjZDQzLTRBVnVHblhhVC0zUWlJYTlWZWc5UUpONl9KV3cyYVZTaGw2bXJRQnFWSXdaRk5WVXlnUXF0QVRfcW41cUh0aDdCVHFn0gHGAUFVX3lxTFBNMjFkZk9mVVhpVTNIYW1qV1pRSFRmNHRGMGFJVE9EdTJqVmVsNDRaOExvaExxR0FZWWtXdVhxdnBFZk5XcHp2VkVnMTBRTUN5MTNLVklJbGxBNENRVU5xQzFYWDhyOEVJWENmMFlzSGtPTG5QX0dMU3E3cU9ya1FfS0owV2hvOERnRlVXRThncEFycFZIaUtQZTdVWXRSa191YXFtUVY5ZHdncWZ3RnZSaVlxd2xoWnYtbWZZVHRSUEY5dHozQQ?oc=5",
+"summary": "Fairmont Federal Credit Union reaches proposed settlement over 2023 data breach WDTV 5",
+"india": null
+},
+{
+"title": "Apollo Global’s Athene Says Customer Data Accessed in Hack",
+"source": "WSJ",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPblgzYWNENU5nWDI3Ykh3b2hFbDhkQzlsTmVleF9QcEI5bFhKaklpV2xiRTRzU2IxQ0xoY2RjSktUa3FlUHVBX0pPRGt3cnRkX09ZeDBGYTRLOGVvcmpJOXBvQWw3Z00tUEhpUmppTi05UkRLNXdjeUg2NUpueTMtQUpCWWY5ejVadVU4TGthNVZ2YzFJZnlTcmxn?oc=5",
+"summary": "Apollo Global’s Athene Says Customer Data Accessed in Hack WSJ",
+"india": null
+},
+{
+"title": "Lithuania probes data breach affecting 25,000 Artea Bank customers: Report",
+"source": "Anadolu Ajansı",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0JZcmZieFNSUDEtTnk3UjBtYjF2aVZLeDVWZHU0d1VfQWdiTmRiM0ZmR2xIVFJibFduOTlFMndZNnI3WFEzMk5qNXFhUjNMYmltQTQzeWcxRXlrbkVNTXlTdFRpUFJzczJYWFFtazlBNk9HaWR4dVFrUHdwZl9pN2M3djhmdXVSYjdXTXNuZUdsODV0SDdaMWxUQlljYmFZb242aTFCbzZTMEJzQ1E?oc=5",
+"summary": "Lithuania probes data breach affecting 25,000 Artea Bank customers: Report Anadolu Ajansı",
+"india": null
+},
+{
+"title": "First Dental Data Breach Exposes SSNs and Dental Records",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10dXgwYXFFbkVXTmM4WXdrY2hyc1NpRFVKRm9UMTJKWHctbnNrNzNNU1pLRUt1MXJybjZLYUZzbUJDQ0xSbF9reENJSndkSVpXZTZzdDFab2tCdDhMUXBDVU1ZUGZmU1hQ?oc=5",
+"summary": "First Dental Data Breach Exposes SSNs and Dental Records Claim Depot",
+"india": null
+},
+{
+"title": "Gio Dental Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wX3RaY1BYak8xLXFxSmo0NVB3cjBBVU1zbnhLbV9XMVVrOWtYM1RWemNtaXgyNFRra2dJajd2T05kTDN3QmxVVWVQQTRxS3B2TDVjU3laLVRRUEY0NHFsOHl5ZHdOWEtYTjllV05INkNjd2V3LW9GSA?oc=5",
+"summary": "Gio Dental Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "International Operation Against Akira Ransomware Disrupts More Than 300 Servers and Domains",
+"source": "CircleID",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVRXMGRMdXpQd0RTU3ZfcFlqR3JaaHY1X052ck1hSWtST3R6OTlIajhvZThvajRsTWJmUmZxU0JkczFXaVhoMFE1SF9iZk41UVM2cUdRc091akNpREhjVHQwMzk0bGR6N1g4bVROSU5NeE5nMF9lYWtOTVJXLVdJWWd3Y2tqWXBuZHlwTTVDdHc2a0F6S1BNQ0k0aVR1RU55QkJDdFhnOTEyZGUxbmU3eUVVNGZlQVp6RWc?oc=5",
+"summary": "International Operation Against Akira Ransomware Disrupts More Than 300 Servers and Domains CircleID",
+"india": null
+},
+{
+"title": "Intel hit by ransomware attack linked to The Gentlemen",
+"source": "Escudo Digital",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHU1dFhZWTdIYVZLOXM1T0dqTllEZEhWdmltb3pqbm96bG1VeXdjd29wWWI3Ml83aWpWWFQwS2dJWC01QW5fSTNwZGVDUURTUThBX09Ka1dkbXpYdGtUZVFmZ3lyd2FRSG1FZWdwMDBDTzJfeWJRWVQ0MGd6cDYzeVljUEJhbEtYTEFsanM0WEsta3plZkdOM191YktjYVlGYmZBTzBOR1NFZw?oc=5",
+"summary": "Intel hit by ransomware attack linked to The Gentlemen Escudo Digital",
+"india": null
+},
+{
+"title": "Akira ransomware crackdown seizes €3M after €355M extortion spree",
+"source": "Crypto News",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PUlJMa3p4WU9qdmN0eXlNN0JCSlRkVnB5UWZtU25OZWZpU3hCa3N1ZWdEbThBWHdwR1BtcDlmcHlQeDkzb2FhbjljNkVObVp5c1pfdGUwWUx0cmRuWVRBMDhGLThYZlVGbktzVDlQcw?oc=5",
+"summary": "Akira ransomware crackdown seizes €3M after €355M extortion spree Crypto News",
+"india": null
+},
+{
+"title": "Marathon Health sued over data breach impacting nearly 6 million people",
+"source": "Inside INdiana Business",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlo0c3dRajF3TEU3YWRwdWEwR2lPRjRMaEJtay12dmZMY0V3Rk42VGYzZ0p3SVdZQ2JJSElKTThtd2hSVHcyay03ZF9PaDNuYVRNTkdva0FqbTlmOGVfa29xbThyOHh1XzFHZEw5OFFNWlpUZmlsU1plN1BuUmRkWEtuUWtWQmxmeUNfS014bTFxcnJsaGVzTWJtek9vTzFYR3JITzBPN1hfQ2N1R1pNc05DSTFYbGRhNlE?oc=5",
+"summary": "Marathon Health sued over data breach impacting nearly 6 million people Inside INdiana Business",
+"india": null
+},
+{
+"title": "Nestlé discloses data breach affecting employee, consumer and partner information",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZm1MUUlRbTkxdjcwYS1FOGtBa2hoeGxqUF81V3NlZFNjOEx3andSQmVoRFNvZkRGcnFjQ3N2UGwwbWhyeFVDYm9WTTR1NEgzT3VwRmhYU2VjT3NwenZYcTFFSjM3ZHBlTnJmTjgwSzIxbTRXMTB3bUdZTDRsLVpEQ0ZnQzI3OE9XODlTcFpsUk5DSzN1U1E?oc=5",
+"summary": "Nestlé discloses data breach affecting employee, consumer and partner information Yahoo",
+"india": null
+},
+{
+"title": "CBI arrests 3 in alleged Rs 26 cr AI attack",
+"source": "MediaNama",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JOFpQOGVmajZmZUpFV1A3ZFB3bF9DSF84ZExLRVFoTFJOdG5uN2U1bDQ4Y1k5Q1JMVGt5LUtOaURjVnZ6djBaZ1NMcUhMa1FUYnZGLWw4TmxrcFE2Q0pBbWlSV3IyR2FseEU0QXRkSEFlcDA?oc=5",
+"summary": "CBI arrests 3 in alleged Rs 26 cr AI attack MediaNama",
+"india": true
+},
+{
+"title": "Microsoft denies cyberattack after another global outage",
+"source": "Computing UK",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjlGcjQ5T1pXeU45amFrLWM1MjQ1VGpLMXd4RFRWUi1uazhFTzlaUlRtN21zeVVZQUFxdTZOUW9vbmhSZUcyVUIyOURyTGdTRVpZbE5kYV9UVUpKMHpYN3lURkRnbjdFeDFWMnRCZ1lJcS1GaVNlWkxzakllLXZmVk9VRlNaN0VUbHEwNnhBRTFXNHM?oc=5",
+"summary": "Microsoft denies cyberattack after another global outage Computing UK",
+"india": true
+},
+{
+"title": "Meta blames internal technical issue, not cyberattack, for Instagram, WhatsApp and Facebook outage",
+"source": "The Tech Portal",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelFLc2ZaMElIUjJJLVhKX3BJcE0tOE51cHNJUU5xczZXcE5kOVJySVpoUDdHWUNNOGt6NURvTnhQSnRqLVQwa0FrRXB3VjlyR3ZyY3B1VEl4eEZKLWVTcVFIU0s4ZDNVbEhKMDc0eXVRaW5CLU8zWEN6OTN0RlN5Njh1NkRHbXN2R0RDdTBJWGo5aG0yXzh4eA?oc=5",
+"summary": "Meta blames internal technical issue, not cyberattack, for Instagram, WhatsApp and Facebook outage The Tech Portal",
+"india": true
 }
 ],
 "OT": [
@@ -1120,6 +1288,27 @@
 "source": "MLQ.ai",
 "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0lPd2ZyNU5NVExzN0dTVjAwS1JRYVBGaFhhZjV0bnJ0WFZnc2VmaUtWcHFya2dWNmhoajROcmpOVUhtUEctcFVTU0JoZUhVcDdCaVF6VjkxYWVFYXBZdGY0UlptMnVIaTE1Q0Q3dzJncWVHa3lSUi1mU3JTdVBlV3RsLTdGV0ZtdVJlR3FlYlJuZldNMDZlQ25EMzc?oc=5",
 "summary": "Morocco arrests suspected KAZU ransomware operator over ManageMyHealth hack MLQ.ai",
+"india": null
+},
+{
+"title": "UK Accuses Russia Of June Cyber Attack On Energy Sector | Cyber attacks russia - YouTube",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lREJlUFc3bkw4cWpjMjVWVXNCUFZpMGtqSDUzWW5tRHdzaUZYX2liMGJseXNTMkM5NC1B?oc=5",
+"summary": "UK Accuses Russia Of June Cyber Attack On Energy Sector | Cyber attacks russia - YouTube Howl.Link",
+"india": null
+},
+{
+"title": "Russian cyber attack on non-nuclear power plant a ‘stress test’ of UK critical infrastructure",
+"source": "New Civil Engineer",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPME1FNURPLVlMNUVzWEs1OUp3c0NVdVM0MG8xbUNjQWxET184TDRlbldPMnlBX1BNZmhBcG9kQkZxYzJ4X1BwM1hFT3pGbWc3bEJRa2FnN0ZjN2dMbHRLLUlzOXRsMUppZVhYTElQZmx6M1BicHM4WTRFUE0zRVZuVDFQUFpmR1lwOU1hdnNOZEw2c0pQOU41dXdVU3lweG1HZkVxX2xzNnkxUDd2TTdZMkxEMnN3cC1XM0h1V3lSYlBhejRCZVByQU5RZnJiUzhiRW1LdUR2bWZjems?oc=5",
+"summary": "Russian cyber attack on non-nuclear power plant a ‘stress test’ of UK critical infrastructure New Civil Engineer",
+"india": null
+},
+{
+"title": "U.S. and 11 partner nations disrupt Akira ransomware network behind $400M in extortion",
+"source": "MLQ.ai",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU0ZKbUs0Yldtc3hvNnQ4VWx6bTlIMWtlNkNIR1lBRU55aE9BTzdZNl9CRXNWLUZxRFBDLUhPdFJXSlcxZ3Nhc21XYVczWUlxdE44Xzl0OUlMV2FIa1NwR08zRmJjd0lwZnE0dWQ3eXU3eWRwLTJEeUFSSFJIa1NlMDBub0xPSk14dVFIWEt0MVBWdnZFUnRya0lQYmF5M25iVjkycTNhVQ?oc=5",
+"summary": "U.S. and 11 partner nations disrupt Akira ransomware network behind $400M in extortion MLQ.ai",
 "india": null
 }
 ],

@@ -580,6 +580,167 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
 "summary": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
 "india": null
+},
+{
+"title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+"summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "MedCom Solutions Data Breach Affects 500,000 People",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+"summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Deloitte Notifies US Employees of Payroll Data Breach",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+"summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "AJ Bell latest firm hit by suspected cyber attack",
+"source": "BBC",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WOHpILVZaZ3hzeUVNNWxZRTZLSEJScS1iNnV6SEtkeDI3Mkh3MDVRUmtaUU8tWDRKclBSQUJyeG5fdG5LemtxNmNmbjdRcVI5ckVOREdOeU1CZ2c?oc=5",
+"summary": "AJ Bell latest firm hit by suspected cyber attack BBC",
+"india": null
+},
+{
+"title": "Meta says global outage was not 'cyberattack' as services recover",
+"source": "Anadolu Ajansı",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDRyRmVpenNqbHZyb2s0aUVPRzBMSWg2MFFWWENGdEs4ZUt0UGkwV01sZlE4dkxkMU12S1k3NHgyX0RkNUlidklWemx0U1BPMWEyUXBaV3dJanZnYjBWeGpMZUFxbm1SVjF2dEI2X2YxQVdIdHc1aTZ3a3RHUHhvVUZYYWtqOUlhTU9adm5aUG1jN1d3LVcyaXlOaDZTV2c?oc=5",
+"summary": "Meta says global outage was not 'cyberattack' as services recover Anadolu Ajansı",
+"india": null
+},
+{
+"title": "UK's AJ Bell hit by customer data breach",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSUhUd2hScW0tVmxrLUlSNTZ4REhfUjR3OXRmUFdtOUlzV2UzQVVJWHhSQU1QOFAtVVUtM0ZxQkZYWFl2bVlBd2NCYThhZDJENlZIVjlvNzBLNldfb2FCclBvOElpa3RRaU1KQjhhRmR0TkNiZy1rSXhXaTlCLW9PMHUzc3pvNVBTbGpTVA?oc=5",
+"summary": "UK's AJ Bell hit by customer data breach Reuters",
+"india": null
+},
+{
+"title": "Nestlé attack exposes hidden dangers of digitalisation",
+"source": "FoodNavigator.com",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkJ6QlAzcHpCc0ZMODFULU9tX2N4NXN0RVFpNkhpLXIzM004YlNzVlU1T0FGQUZVdzd0aTl5ZlZEVDZtUlBRbHcxZmtjaHRWUUNLX2I2S0pMc3lBUXdnZ3NibktabU5CaFhOM1JNRjBvczlqaGtsSDUxbFNpUDk3YndVZDJ6WEhfQTh2YzZCSElTd1hjNnZ4azBJWld5NGdHTERwZFpMYnhWcHc?oc=5",
+"summary": "Nestlé attack exposes hidden dangers of digitalisation FoodNavigator.com",
+"india": null
+},
+{
+"title": "EVE Online data breach exposes some players’ real names",
+"source": "Bitdefender",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkNqcV9wY085T05kTGRhQVU5YURrNUdtUDJxbG9FUmN3cURJLVRJaEtFTEtEbWxqcEN1VjY5MFVQWk9IZ3dpcVZDWTNILTMweW9ST2ZTWjIwZldvNUNFbEVWSVBMek5RYVNtSE1JbklrMFZ1RHAyLTRxV3pSRUxTMlNuM2FVaHdIcUJfSEI1TFBXRE9FWWdud2tR?oc=5",
+"summary": "EVE Online data breach exposes some players’ real names Bitdefender",
+"india": null
+},
+{
+"title": "Major pension company hit by cyber attack as customer data stolen",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUowVTVsUlhmWWdWWUtZaVpZek1UN29hdUtCdlY3MnpLTDRzQUF2dUtValRWYklsRFFRdzBndGpKLWFYOU1ZcHFrcDBQM09YRHFkWkFXY18zUjBlZzBWSWNyRzB2UUNiZDdRUmlscWlGdXZoUjZFOGdBNG5XdmM2eVQzYTJnNWVBZFBaVzdlNEY3MGVn?oc=5",
+"summary": "Major pension company hit by cyber attack as customer data stolen The Independent",
+"india": null
+},
+{
+"title": "The Spyware Supply Chain: behind Intellexa’s zero-day arsenal",
+"source": "Amnesty International Security Lab",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnBOcGM0NEk5SmoxVVVwc0U4ZFBBUHdxNG9pRS13eHRza2d4RFphc2ZuMzdfZ01uSnlVTTE5OU5Pa1p0cVppaDNWcV9rSkh0SWh6aUZua1NrQmZYWlhSNmlDOWpPb0NrcFhyTkt2TnBBOWplSGFkaTJMMnRMblZQeFNXSU04QnlRVHhicmhfMEUzNkpudXhacktHbU1yRW9ib0ozXzFYZFFqa1k?oc=5",
+"summary": "The Spyware Supply Chain: behind Intellexa’s zero-day arsenal Amnesty International Security Lab",
+"india": null
+},
+{
+"title": "Cyber attack halts Suntory alcohol shipments",
+"source": "The Spirits Business",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFFaNVFCWkdkOGdQVXBpbnI5U2trNjhuRVItb3RGekozSXZmeUNTaGN5cEhqUmVzNGl3Sk1sdUNjYXVuQUpIaXZSTDAwT1RmdjFfR3kzeVhXaVFLdVhPSVVZVExOdmlOMVRfQmVyb01GcGpIdE5HalBiSy1uRkhBOThjLTRaQVhlbFRiYklreXNqdw?oc=5",
+"summary": "Cyber attack halts Suntory alcohol shipments The Spirits Business",
+"india": null
+},
+{
+"title": "How can you stop your smart home from being hacked?",
+"source": "The Times",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUllDaktzYnBRTWFKTEF6bTByU0lnR3pUcnFleHh0TjdfVXJGUFZZXzN5cUw3QllBZjFVT20tUkRtZW5vb3VNRGViWTBGSVFEdWZab2tydHc2V3lCa3BVU21WMlYtNXpWX2RLWnA0cFNuRmEzLU1vNjZUcEx4b0N4OWQ0RGxHZmE0YnY4aklueXN0dFJvWktNN1lJZHM3QU9IaGI2NWt3N0F6WjdJNDFwSE45RHNqOVgtQVAtYU5reEhkSmpHQXdWRHZ3?oc=5",
+"summary": "How can you stop your smart home from being hacked? The Times",
+"india": null
+},
+{
+"title": "University of Rochester faces more data breach lawsuits",
+"source": "Democrat and Chronicle",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQk5ka2daZVhHZ1JuUlNKTmpWY29OY2U3T0h4dGc0QTZWejhrUUxwMFhSRndaMGlsME93MDZmcTNXUVF5SXEzN1ZNakRrYU93YmtkYUxBZXZ3S0tHeTZ2ZzJjZGN6ZTBZN1BBVDUwSFRKaFF2OEtNdDlVVzBDckktN1FLVUgxZ2hGNUdSYTdMa0lUZl9VN2ZzNGZTbVcyVkttdG91aDAtWWpYUU5XWDhGQThoOGNmRTNaRnVOZnAwSng3bmtXN1R6TTNwQVhlQ3JFbU43Mk52Z05fLVBlU0dEcDB2NA?oc=5",
+"summary": "University of Rochester faces more data breach lawsuits Democrat and Chronicle",
+"india": null
+},
+{
+"title": "Qilin Ransomware: Tactics, Timeline and Defense",
+"source": "Cyfirma",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54ZzBOU1dXWGlKQ3ZtUzJVRERFUWZUakFVcjVIWV9xRE5yRU1BTXBzX1NLTElneDJqaVlyVUdiam5NZnVfdmhKQm1sVGZldlhBeDJCNWd3NkpEbHNBSk1keDk4T1NUUVBhZ2c?oc=5",
+"summary": "Qilin Ransomware: Tactics, Timeline and Defense Cyfirma",
+"india": null
+},
+{
+"title": "EVE Online confirms data breach – Account info exposed",
+"source": "OC3D",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkVkZWJMV3hkNlBlSXdoS2lFYTh3NFlyaXBDR3NCaTRSNXdadnhvWHpsSzFQSEg5MTRnUXcxZURZTW0tX2lid1E0UzNpX2RLaEI5WUs3aXFrZEZ6NXFuMndoWUd4Z1g0VC1zODN0ZVJubENGVHJPMlFTRGR6elMwbGR3QXNLRkdZemQxQ1A3VkZkcTBTUUE?oc=5",
+"summary": "EVE Online confirms data breach – Account info exposed OC3D",
+"india": null
+},
+{
+"title": "Meta says its outages were not caused by a cyber attack, according to spokesman Andy Stone",
+"source": "marketscreener.com",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFk2YnZiY292STZxSVZicXZxQTliREIzNkMtSTcwTFhqd21sYnZZS0xGVkozQXluSmpaTUtGSTVxbkc4cnc5SE5SVl91dTlyeE9KQUV4Rk5KQWlTZm9GNnZMdUV2VEVuZnBEWW90X3dwUGxqME9ma1BKODR2RkpRdzRERDh1dk81M2VKc2hZYThURGZXRzg5N25oWGxKV2lFVXNYR3dUQ25vX0xTWnlBbEprNUtyYVhSSkw0UTBINWtlZzBlaU9fUU5FM2Fha1BtVl9lMVl3eFo2dw?oc=5",
+"summary": "Meta says its outages were not caused by a cyber attack, according to spokesman Andy Stone marketscreener.com",
+"india": null
+},
+{
+"title": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZndwcEI4NGJpbWI0Q0d6UzllblZHc0ItWFJKaXA0RG8tMVFxdURQTzBrX1NJMjE4NC1tSl9TZTk4WFkwQ2lOSC11ZHY0Z0VIMUowNVBaYml2SVp0aktFWklJN1MtblZ1QUFDZndJTi0yQndjV0YwMzFIVGJSM2ZtTTd1WnBXUUI0VjI2bG9qdGZkM1UwQWcybGhwM3pGaWNwaVB2ZDJsMVZ3ZklNbFhweHZ3cFdVWHZkWFJVNHJvMUlySlpaOFNjaG4wOA?oc=5",
+"summary": "Apollo's Athene reveals data breach as AI-fuelled hacks surge TradingView",
+"india": null
+},
+{
+"title": "Ryanair reveals data breach at payment provider may have affected 500,000 customers",
+"source": "TechRadar",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTlIa0xrWTh3QXhmb08td2l0NG5jSXFyeHFjZ3hqc2cwbUh5ckJycGhkcUpQdmlFMF9mbThwYkNGMXpFakJlLWFseFgzRlEwbG9BX3RsdkxJS3N5WG9pX1RLaEpYSmE1Nm9GVmk4Ri1XQ1VoZlZnaVR4ZXJnOWVBM1J2dGZ2R0JTT3E4MnIydTVhWnpZOWJSczZtS3FLZ3pkdlhYenRnNndCT3ZiaUM2QW9rYnFZdmNOdS1qT2Jraw?oc=5",
+"summary": "Ryanair reveals data breach at payment provider may have affected 500,000 customers TechRadar",
+"india": null
+},
+{
+"title": "MDOT investigates data breach after cyberattack",
+"source": "WREG.com",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOExlcFNELThOOGZiRmFVNl9aY2x1ZXpJZFZxMlFsTXB2QWFVOENSaTcxblNVMVJuaHdoUXl3M19YR2pRZkxuVTZMT1ppRFg4RGF2ODB2dGZjSm51QU96VGtHZTk5OFlFR1VyUjlyRlo0MWRmeGNvMGYxSTRxcV9NU0Z5NTZmdFRLcmU4STl3OTM2dVZheDh1X2pFTTllQdIBowFBVV95cUxQckNnbUVoZlMyaTlZNFE5aHRDd2tJSWJ5REtjdk1DSEM3Q19yZ3NzdlEzS0dGV21DZkRMLUpDMmZyb0JnZTZQMFQ2dXFWeUQwOGhmOTJvRXpOWmZiY3E2dUpaNlk3N3pCaGRhbDJLbHhvWWx3U0tJaUZJWkFZMEFHU2VyRWtYNjJoNE12V1Y2bHAyQS1JaE1rcWdfNDF2NDFwbXIw?oc=5",
+"summary": "MDOT investigates data breach after cyberattack WREG.com",
+"india": null
+},
+{
+"title": "Microsoft fixes Azure outage that grounded 297 IndiGo flights, rules out cyberattack",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTldNdEU0b0RkbWRfUjBnVXVfbm5YX21DODV0NTFOX1Q1VmVfak5JNERQV1hBTGJqbWpqNnJtYlJ3SVY3akZTRHZyWEdoQ2ZJT1VFbTlBaGdoOGVIQ1FtNThBd2NaTDItNVJERDVmcktlSjFYcDFFWUFFLTRrbGRPbGNVQ3YzaWJKR2tYTUtLSGZOVjZLU04zc1owelVwMDctaFBLVGFvMmpvZXJWT1A0S3ZDa2FhTzVpRkJRNWR4NGttWnQ4T2pHbVp4R09OTEwxQUpwNEFad3Fsaml0d1ljWdIB5gFBVV95cUxQeGVieUxQYk42ZjZQM0dXSWsya1JtdEJ2WlYtX3VLTXJsYlI2YUp5QVdPLUZiUGdWUW5EakUtbkRpTWhVdUJVN2hFalFZNUg2cDg2MGFfLW9CWjQ1dUFaSE1WOGxueFhYX0htSlpoaVlFUzdxeG9pdTlPNzNQd3dGUkNLbWgxeGxCWXhLSWFjODZpQTN5akd3N1dIQ0lUNGduN19uTHFMR0hMSzN2NUUtOVh0OFRTSGYyMTRSR1RDVFVKVmw0dnppcTRkVGk4YVJnVUNhMUNrcTJ3YURiRjg1UkducmUwdw?oc=5",
+"summary": "Microsoft fixes Azure outage that grounded 297 IndiGo flights, rules out cyberattack India Today",
+"india": true
+},
+{
+"title": "Putin's Spies Targeted UK Power Hub? Burnham Accuses Russia Of June Cyber Attack, Kremlin Fires Back",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMEFxMk5SZWo0R09VNHFoRHJlakh3eXNDY053LUsxdl9TVHc0YnhFZTN5aEYwdjd1QUZfdzlaR3Z6RG9fUDV6enFYaUt3bllfaU1WT3hNcFE2WnpOcDRxLW5QeEw4SVpBRWNDLTNtR2hGeW00VTE4TVktWEZ3ZFB2UWNYNGVJeExHcHJMZFZNTHY2T0RBREJlS3QwMm9aVW9LMjdwdmM3QTZ4NHNlVFRQWkNQemE5Y3pZQklEeXcwMVZnamVTZ1pFa2J1Yk5IT09LSnI2cVc4dUFKTDB1dTBQQXZqREYxVjE0RDdsNXdqVS1iRE8xVlI4bTRrVzNqbUY3S2JuOUdOQU9mZ9IBjwJBVV95cUxOVzZDZEVzTHduUzJZR2hvY0NEaTJPbGxQeWNSdnBDVmRMZDY2d3Y4VmRZM28tcXFha3NPQndMZ1pzUFJLd1ZNTU94LUhaazh1OGM2S1FIMWtaR0hzMkF0YXdkaThoNXRBcEhyMmVIak9VU25rMHFVQkw0TzZjWkFNYUpNU202RVJVZE9BNTVoSnBDbmJmSm5GLTcxNzZtWVAydXdXR2pIMUVFUmhyUjJkck1WUDZneGhUaDdXWjlBLXAyd2k4ZnY3dm5wc3NtbDhNTmZxeGJkLThURUJKOHQ1ZVhFSW5IdTVXY1UzVHM2Qm5Vb09jY3pzaWtGMmVVNlU0b19TSnd5eHg5TkdHc2tn?oc=5",
+"summary": "Putin's Spies Targeted UK Power Hub? Burnham Accuses Russia Of June Cyber Attack, Kremlin Fires Back The Times of India",
+"india": true
+},
+{
+"title": "Azure outage: Services restored, residual impact being fixed",
+"source": "The Siasat Daily",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdm44aHV5a2lpczVxenBxd0hUM3ROZkpUNjQ0R3F1LTl6TllTSnpsOEtnbmFWcXF2dnd0R0FNbl9vcUJuSjdibGE3dnF4LVlHd0lkb0VTNVRfa1RKV1VLbjR2a0JqWlBVRWRTUzZrVlJ5aThvRnBhdy15bnlKempSeGs2VHJaRVdfejVJYUt2UFVsd1N60gGaAUFVX3lxTFB5UFBCd1BYV0dmazMzRTRoZ0Rwek9mREJDckhITWlYYmhPa2llbFVTQ1A2MlBvcm9nOF9DZmRWLTFESnQwUy1TcE1qVWhRZ3lXWHNYdF8yR2psbVZGUXJYaDBKZlctVlpmMk4xbGFFdEhNVFJlc3dfckVfcFd0R1pWckZIWTJTME1uSXp0RnJ6R0h1SVlKbmJPdXc?oc=5",
+"summary": "Azure outage: Services restored, residual impact being fixed The Siasat Daily",
+"india": true
+},
+{
+"title": "TerraClaim Reports Data Breach at Official Portal for $45B Terra Collapse Claims",
+"source": "The Crypto Times",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjl2LTc4cWNEY244eUhHYm92ZUNzTXpxTEtLTlJEM1EzVE05S2VYMEdLdjZFVUZQZmlhSGFxU3JtdlpiZFhqMFdBekZtNkJtc29pRDBHdG12Y2RjVTR0VmhPSmF4TXlrMHZ2bUotRDlNOTBfTE5iUEZxY01CM2RVcTN2dVVFX1BfYmdvUEd3UURQWnk2dGFfa2xiSzBtMFBjd3ZEOUlXYVpQWV9vcnNJc05VejJ6LXF4WWc?oc=5",
+"summary": "TerraClaim Reports Data Breach at Official Portal for $45B Terra Collapse Claims The Crypto Times",
+"india": true
 }
 ],
 "OT": [
@@ -707,6 +868,34 @@
 "source": "VOI.ID",
 "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jQVBNb1BjSFgtdzM3X2lFNTlIdnMwY3BaN0w5N2hfQUppM2NJZ3ZiUlZaak9FZVJvb0dFR2JFZlowSWhoYTllajVKNA?oc=5",
 "summary": "Kaspersky: Ransomware Predictions Targeting Companies in Asia Pacific by 2027 VOI.ID",
+"india": null
+},
+{
+"title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+"source": "The New York Times",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno?oc=5",
+"summary": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector The New York Times",
+"india": null
+},
+{
+"title": "Why Burnham is blaming Putin for this energy cyber attack",
+"source": "The Spectator",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUW5wMlBBUjV5eVdjMU5iSzU4M09DTjJoUmNSc0h4Vk1wRDNsa2RfNV83b3lvaHNYOWk1d1kyVUFoeUhnbm9SVVRybnBla3hscnZlM1VuRlhwR2IyVTR3UnloclJsNDBGSEw2VlhTdmJjbktMSE5iX0dfZEp6VHdQUGtLaVl4MzBWRTU3VmpiXzEtZw?oc=5",
+"summary": "Why Burnham is blaming Putin for this energy cyber attack The Spectator",
+"india": null
+},
+{
+"title": "UK Blames FSB for Russian Cyber Attack on Energy Sector: What Can Britain Lawfully Do?",
+"source": "Diplomacy and Law",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Bbnp5NGpVZGRta092SkVPTjgzZ0g3a3BSdVE3bjNyUDRPNWtTSFdneTFERkUtVnZBWnd4TENsRXNwNjBFbFlKNkdZUE1lMzNfZXhUVExSOHc3UnRZTG51R1BOc1hFV2h0NjBFM2I0VXhKYWlENWdMR3ZIc2g2Ukk?oc=5",
+"summary": "UK Blames FSB for Russian Cyber Attack on Energy Sector: What Can Britain Lawfully Do? Diplomacy and Law",
+"india": null
+},
+{
+"title": "UK Blames Russia’s FSB Hackers for Cyberattack Targeting Critical Energy Infrastructure",
+"source": "GBHackers News",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ickFwb0FQWWd6dkYtczh2dzdCZ2pnbHFoWnpld191VGlSWEtmSC13Vjl0ZU02aWd3TldpNldGYVpVdC1yNUFpdmQ4Rm9UaTdhMkxUdUZwaWN3Q0kwZG83SzVTLVpxekZEWUFFRjR3cEVxS3JIWW1J?oc=5",
+"summary": "UK Blames Russia’s FSB Hackers for Cyberattack Targeting Critical Energy Infrastructure GBHackers News",
 "india": null
 }
 ],

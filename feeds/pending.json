@@ -741,6 +741,223 @@
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjl2LTc4cWNEY244eUhHYm92ZUNzTXpxTEtLTlJEM1EzVE05S2VYMEdLdjZFVUZQZmlhSGFxU3JtdlpiZFhqMFdBekZtNkJtc29pRDBHdG12Y2RjVTR0VmhPSmF4TXlrMHZ2bUotRDlNOTBfTE5iUEZxY01CM2RVcTN2dVVFX1BfYmdvUEd3UURQWnk2dGFfa2xiSzBtMFBjd3ZEOUlXYVpQWV9vcnNJc05VejJ6LXF4WWc?oc=5",
 "summary": "TerraClaim Reports Data Breach at Official Portal for $45B Terra Collapse Claims The Crypto Times",
 "india": true
+},
+{
+"title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+"summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+"india": null
+},
+{
+"title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+"summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+"india": null
+},
+{
+"title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+"summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+"india": null
+},
+{
+"title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+"summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+"source": "The Record",
+"link": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+"summary": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.",
+"india": null
+},
+{
+"title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+"source": "The Record",
+"link": "https://therecord.media/iran-cyberattacks-france-eu",
+"summary": "The European Union sanctioned a military cyber unit of Iran’s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.",
+"india": null
+},
+{
+"title": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/",
+"summary": "The operation resulted in the seizure of over 300 servers used for hosting Akira’s operations and the arrest of an individual suspected of providing bulletproof hosting services to the group",
+"india": null
+},
+{
+"title": "Ransomware group ‘Akira’ targeted in global operation",
+"source": "Europol",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHViMGQwS3F0cHdTaTR4QVJYbWNSc2x0S0d5YjVFN0VSY1BJQUk5VG5JMUtpNjdZYXV6Qi1QZGduOE1ndVNLRW5DdHhUeHF4aC1tcThFRHQ5WlBic19lTzJxZ2NXRlF4TlpjTllidkU2eG9oV3hhelEtZnNkTU8yVG9SbWdvWEF0cHdDTGcySzJFbTc1MDh6M2FqcW9aeXVULTN3M1BNbWZRMjA?oc=5",
+"summary": "Ransomware group ‘Akira’ targeted in global operation Europol",
+"india": null
+},
+{
+"title": "Apollo’s Athene reveals data breach as AI-fueled hacks surge",
+"source": "Business Insurance",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWERDU3dLQ2x4T0J5emU0Uy1Ic3dsc1RMRkpvZE9FQzZjQmUwWlBQRDFOZ0tiQ2pZeG8wSFBEdHpWYkVRZWpkRUN3bmFSaDlwU1Z5WEhqcFZQWmFzeHVTQVFMdS16dGE3Rm9RZHNwQnJ2UnhZRVhnVlRVeHVhSExtX190blBCZjhiZ2ZpNkNqWUJ0TjB0OUdVVV9n?oc=5",
+"summary": "Apollo’s Athene reveals data breach as AI-fueled hacks surge Business Insurance",
+"india": null
+},
+{
+"title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+"source": "Help Net Security",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0hxMjNheDkzZjZBUllBdmg1M0FpRHREYm9iaW5tbnhiVmNadzgzbk1RTl9rYVJuQXF6RzJpa2R2ZXBSWTZra2c0UHdiWkNxVWlVWmZxYi12U202TjNHQ25TYVpnSWtrd1ZOOG0yb0ZQZlp3Vm95QXo5RW5wVEVNUTdublR0WGJRZkNB?oc=5",
+"summary": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers Help Net Security",
+"india": null
+},
+{
+"title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+"source": "The Register",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUpEMTNkTGVyaDlTTnpJakxSVmZOLVMtODhLeWRnc2wzRlljOUx4OVlWSEV0cTFUdTEzbWxndF94cHFKYmxFd0g4MTYzWXZjMUd0TS1sbnZ2dDlfemJWR2pXR05IQXVVYm51X256UUs2MDdzdFc4aTdRNklDRjVMc1dzVmFwMUNLNlJzMlZlMXp1a1E1TTJ1SVZSdVI4RzdqQ284ekkxdkVXU3dFd19RM3JFZ3BnS0U2bWI3cGVNclZaQQ?oc=5",
+"summary": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in The Register",
+"india": null
+},
+{
+"title": "Aurora Ransomware: From VPN Access to Encryption",
+"source": "Huntress",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RcVJlZm5taGpUWm1hRTRHa0V4Umo4czEySzhTdW00bEg0aG5CcXVLYjJ6YldJTnQzTElEMVFzWDZSaGdaWExBcEJPN01jVGNkUDRJUVAwcEYxQ0k?oc=5",
+"summary": "Aurora Ransomware: From VPN Access to Encryption Huntress",
+"india": null
+},
+{
+"title": "More Major Companies Report Retirement-Plan Blackouts After Principal Financial Hack",
+"source": "Forbes",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV3hwYVRySDRPYjNyRVlKVURFUmtTVmY5ejFWcVBEWGlUNlVEN3RVQU5wZGl5UjFBUmVHN0g4a2ZkSk5EbGdHbDRUM3RFSGhHRHJ4QmlyYmxCR3U1UmhicFFMOENtY2NhR3NVYkxaVWplejl0QXltV1AzTVVheG5RYlFIVmZsUjdaQWNuaVNYejgzZUhyU0lTTE5OaW1qaUN4a203aFM5Z0NZUHBrNzZDSEp3S1F3ZnBRR0t3VVd5dkNaeEFWLUxJZlZXSDVZT0pNNHlwUg?oc=5",
+"summary": "More Major Companies Report Retirement-Plan Blackouts After Principal Financial Hack Forbes",
+"india": null
+},
+{
+"title": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
+"source": "CyberScoop",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVNtblJmZ3NacERqRWtmbTZ1amtqdE9rS1h4R0NOQ3BXczUtczNVNHF1NC01WC0tQjVnemgxNGtqWFpQQ1FrSjIyVE9zNnctdEswLUs4NGZ0c3h4MHZBUU93UVQzdWEzM0NhUDRyelU0dVF6QUgxeWJLbk1JQks1eWd5TS1lZmtINnVNNnFOREptVjUzdVBJ?oc=5",
+"summary": "Akira ransomware gang’s infrastructure seized in 12-country crackdown CyberScoop",
+"india": null
+},
+{
+"title": "Police disrupt over 300 servers and domains used by Akira ransomware",
+"source": "Help Net Security",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcV8xTllRTHJKS0VVYTVVZXpaOThybFl0ZEtOSGRscUlfODQ3aTQza1M2YkpmSFZLeXF4ZHV6cTFBNUFBMnN0Z1NZX3FBSVNhcUdSNVNGWWx3U1h1aWVBMVNSdDF5OC0tZDh2TTVmdmpqbk85N19xZHZwcW1hNkVWMS1hTQ?oc=5",
+"summary": "Police disrupt over 300 servers and domains used by Akira ransomware Help Net Security",
+"india": null
+},
+{
+"title": "International police operation disrupts Akira ransomware network, UK police say",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkFMeDlsTjNGRUlBLXFNMFBPa201dS1QTmNIdEtqV252Sjk5eWRWcFBXX3B4QVNFSDVKbzBhUjM4cGRZWVVwZU14cEJBWWhQaVRpdGRyN2UxbmUxbk1IcVB3dmNLRjhaeHo2anhJS2NhdUl2Y295QkRtbmlIcDJ6d05aR2M2YmVZbkYtTXBtS0xDX0I4OW1QdEdTWnNJZ1dCWUZWTGppTzIzeVJyNXZWa05kQWZVeldCTlFwSGM5b3BmQW5VSXJNY3NaOA?oc=5",
+"summary": "International police operation disrupts Akira ransomware network, UK police say Reuters",
+"india": null
+},
+{
+"title": "Data Breach Exposes Personal Information Of 42,500 Virginia Students: Reports",
+"source": "Patch",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0gxTzl5NUp2ejduWmx6VzRTMGwwdi1mNmpfYzVLeHVxWmQ5ai1hOVlYSGFVcC1LVm9TT3lpQ3JQUHBfTTBobFB4NHNRbm1wNkt0b0xaME5UUkMxZU1hc2h4aTBMbHJXOWlQTGQ1M1BhUUczX2NjYVNBWkZ2SFNlQlRvRkZYRHNxdjIxUXJxN3JqNFllLTVoN0RBUjd3bWcwNE5sNzdvQTRDVldQR3RZ0gHEAUFVX3lxTFB0bUMyNnhaOGVEXzNkdk93UFRhdUU4cWNhODlKd0dNSzFWSVM0SVVLRHFCdEt1QzZtS3lwQWtFcFhVOE1HdmVNYnpMaVc0c0VGQWtEcW1fOEg4dnA0VGprbFZuTElzcUFNdS1raFQyNmtwZ3BzNTJhV1A5VHZWQnM5YWJXR1pIdnpNS2tESWNydWt2am55N0Ffam1HcUl4OWVVa1MzQVRKWHZTU0ZLaXY2SmpEWG4tTzZCMXdibUtPTjRvY3o?oc=5",
+"summary": "Data Breach Exposes Personal Information Of 42,500 Virginia Students: Reports Patch",
+"india": null
+},
+{
+"title": "EVE Online players warned their secret identities are no longer safe after data breach",
+"source": "Help Net Security",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUEF3ejdBNHNDblRxUHRhWHNVaV8tbGhvczlNUm45TUVGSERqVmRRTHQ0elFaOXJ1MTBOQnV6NVJWR1NvUXF2T1dBaDJ6OFdCeUZVWXptRTBqWW5UbzJpUjBLdGZPcTFBZkJaX01rY2dSSDVveXZsSXBid2lOYWYxQXZzOWpQVWk3ckRfTg?oc=5",
+"summary": "EVE Online players warned their secret identities are no longer safe after data breach Help Net Security",
+"india": null
+},
+{
+"title": "International Operation Dystopia hits moonservice, ransomware group Akira’s hosting provider",
+"source": "DataBreaches.Net",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT095UU9yUlp0QzN1VGFGbHdMR3dPbWFMZWlGY01MTkpLZWZNazg5WlllelNWNlNYRHExRWZiS3NnVHhHTy10OWxFWFNWZ3dQMTh2WW91ZmxIeXZ2cU5UUE9FdUlKNXZYVkhtZ1dIbDNMUDRFWFZtX0J0SmRHSVJ2S2U4M2lsWmVUYTV1YWpUbnltYkdhVEpGRFF6cFpjMTM5Szc1aXl3RDF5U01CTWE4dTlaRlVhRU9tV1dFUTNWbzAyQXVWLVE?oc=5",
+"summary": "International Operation Dystopia hits moonservice, ransomware group Akira’s hosting provider DataBreaches.Net",
+"india": null
+},
+{
+"title": "AJ Bell reports customer data breach",
+"source": "Finextra Research",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPelpwQkt4ajhvV3RJZENVdWY0VXBqekFCT3RWOTR0c2NhT01FdFEyd0tLTUNaUlhjbXA0QmZCNzA2cklSTXBWUExSVGl3UjYycFhvc1lvbjR3TTNaWFJ4QjBMbFNlenBaZGt1YUFrRXZmX01tUWEzNEE3U1FieU5IWC00akIzQQ?oc=5",
+"summary": "AJ Bell reports customer data breach Finextra Research",
+"india": null
+},
+{
+"title": "Another Microsoft IIS zero-day, DHS admonishes CISA, UK passport breach",
+"source": "LinkedIn",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdE9BeUx6SzVhOHUzTGtqXzJEZE9CN2tGd3lEYW1ZZG1NVXZTOXV2VGxhb1Zna29vRmFoalhlUGVSMjBkN1BfLXFGYWFidVJpUVNxdXBLZERnZUQwN2VKTVR6dHQ1WXZsMTQ1TmJ0eXFGSFN1WVJlMmN6MEptZm15d244d0ZoOXREdG9ldVRObkdwMXNwZ0VhaEJ1UmUzM2Qt?oc=5",
+"summary": "Another Microsoft IIS zero-day, DHS admonishes CISA, UK passport breach LinkedIn",
+"india": null
+},
+{
+"title": "Microsoft’s NemesIIS flaw now used to deploy ransomware, The Register reports",
+"source": "Crypto Briefing",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEFOamRJSVFHb1R2UEdmY1Vmazl5WjhMSlNhT1ZyanJNa0RHWW1Kc3pjZHBiczRZR2tqb2hONExxMUJsOWF6WnFDZEdVOEJoZEJrOHI5VG85STdnZGUtamhfWkpQNjhYb2w4WjhDZGZHdW5jRmtmUElmdTdwU1FiR3pDenVmZTJo?oc=5",
+"summary": "Microsoft’s NemesIIS flaw now used to deploy ransomware, The Register reports Crypto Briefing",
+"india": null
+},
+{
+"title": "Meta: Previous outage not cyberattack",
+"source": "Breakingthenews.net",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcVZVMnJqMDJOelo1bm40eXIycjNGQWI3UHp3ZkFfaHlQQ1oxNW90ZlJDQUtUai13cmVORlJTdmJRNnRub3lfdHMwcEZfNGwyV3ZCX0lHa3FIT1lSejhYZUpnUDBFcWlUanNLY1J4cmlNZld4NGdNU1J2V1NlWGZ0RXF6b3l5UXZGcGc?oc=5",
+"summary": "Meta: Previous outage not cyberattack Breakingthenews.net",
+"india": null
+},
+{
+"title": "EVE Online and EVE Vanguard Hit With Data Breach",
+"source": "VGChartz",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDJ5NTdwcnljQkpCUGtPVjNfZEtLbXFkaVZ5UUJtZGx0RGNsT3ZWWWI2ODY2QXcySndCVWFWM2NmMGJMcEc3V0dDV1ROUl9wQmk2MHpncEtMZG1iRDZGeklMOVJrbzdpUEFlcDJBdlllNC1wQkVmYWFWQ1JpanpMRWFnMFZlRjhLUWJ6UUVxRWJUNWM?oc=5",
+"summary": "EVE Online and EVE Vanguard Hit With Data Breach VGChartz",
+"india": null
+},
+{
+"title": "'Not Cyber Attack': Meta After Facebook, Instagram And WhatsApp Face Outage",
+"source": "NDTV",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb0NhLTZxYXhtZTJUa2VSeXQyb3Zkd2p6S3NpeEprUVdsN1B2dXpxT2VjMHFfR3NjLV9mWk00anZQRF9KdE4tT1NvRFdCUDYxYkljLXFTYW1qbThYejdsMl94MVlqd1hZQ3NQVVhud0pIUzF3ZVRDeG8zOFJ4YkQ5UHhwb3NSZGhyaVJFeXBxakJ5dDRTZkJ2NG9Vb1pGaGxtbWp3OXhuVUVDaUJMdENPQW51MFVQaUdLZmREd2QtVE5ZeTdXclZ0WjRRVnJybE94YWpfOHZmZWNCV0dxQ1HSAeYBQVVfeXFMT2dzWl9HRFNYM2tjOWtCQWtnWHRma1RhRnJRMWlFOWZPdnFvUW5pc0UxSm9TR0wtR1R0M3ZKczJsR1BEbFdlci1hbFNodTFaWk9LOThPUHBpR0EyMElRVTVsRHZJanprLV81X1h6R1pZUlFOa0xKN24xaEwtbXU3SmJBZ0Y2RGoyM3c2THZZejYtQWQ1VE5meVZHMHViWUY1WGxibU9KRmc2VXJSamVlaHUxWWFBRjNkZUZ3bXhjLWZEMzhmVGNPazdnRXUyLWk5V2thWUc3c0VmcGxfYmFpT1ZsV0V4ekE?oc=5",
+"summary": "'Not Cyber Attack': Meta After Facebook, Instagram And WhatsApp Face Outage NDTV",
+"india": null
+},
+{
+"title": "Kotak Mahindra Bank says no customer data breach or financial loss after service disruption; services res",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOM2hCX1prVmc0cXdMZUhEYzcwVEJrNFpFUnpSRkVQUHhOWnNYYkh2ZkN2WDVPaWlFZjFzX3NWM3BHVXRReG56cU1nX25STU1uSnVFMkhxTDBYSmJUQ0stVXU0T1NZSzdaOXlXTmdJc3FrNlBBQXZicDR0WXBLWm1MVGFEbGlJa0JXcFdYVEFJVUk0aDcxTVZoQTBsRVJsMkFMTTZPYjZONW1yMDNqN1RMeWRXaE1lRmRVWThyTnEtX3lLcnNiQjB2dEI3ejBIZnk4VzVQdVc1dGJZc0N2VHZBektKenM4MHY3ZERNX3hONVZNSlR0U1Y4T3p6U0ZKWEdvbVFlUzRkU0puZlRDcGViNmgzcEExQlUwUGg4RHFxRmPSAaYCQVVfeXFMTmFERk9pcDBoYkt4QWtRM1RBenE4WG9IZnFzNUJqeGE0bFNyb1NzU2N1M2Y4Vl96UXlyRWFMWjVGdjZmamhNUWNmbkNwV2MzRVNWdVcyOXFZWDJ0ZmZIUkFHbV9kcng2eFNTUFBQUzdjVk1RVmdhalNvRjRpM2p0NFZ6WmFrT2FLR2pBN0ZoV09nV3VaZlRSUHJnbmptOHVIRS1va2RDM1pfa0k3WmNQQ296aHZ5emwybUpqbmZNVEItVlJpSlVYb1RYNTJGMExseGZvYXVYUHpQR05obnA2aXNVNmdEVm9aZVRPTU1xRmhuZV9Mb0ZYb09Wc3VGdDVieTVTTFRfSG9iYTlFR0hmT2hpY2JxZzRWT1dPMmxueFVDb0NLQlJR?oc=5",
+"summary": "Kotak Mahindra Bank says no customer data breach or financial loss after service disruption; services res The Times of India",
+"india": true
+},
+{
+"title": "Meta rules out cyber attack in services outage",
+"source": "Gulf News",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS0VzdV9hV1RjR0JILXFoNFFIeVdBVHNTdHhEaVpFNDZzN2xudDlOcFZsbjdvbkpkbS1WWW9EYm5aZm9xMjMxSDRBMjlIZHRZTV94cms2MmNmb1RaaVNHcllOcEY4QkJpWHJaV3pmaERjRXNIV2RMUExxNGhBSFV3MlhEanJmRUtlMjRIVkZQdmF1UdIBogFBVV95cUxPUkhHMG5BQTlDSnVUdDV6S0dEdjdaTUl4ZFAxM093cDVaLWoxV1ZRQ1p2a1RVVENQZVZscGdKTG4zRjVvNlg0SmNjV1BGQzVRZnFEbEhVRDVERUZQRjlLb1MzZjEza0tKUVNnN0wydk5MNWk2VmdVd3VraTcxTkg3TmZaMzdjMzNNZFNYOUtLOS1faGNjMzVpNWNmMmp6YlQ4aGc?oc=5",
+"summary": "Meta rules out cyber attack in services outage Gulf News",
+"india": true
+},
+{
+"title": "‘Not a cyber attack': Meta spokesperson says outage caused by ‘technical issue’ | World News",
+"source": "Hindustan Times",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXRCSkR4eGFBaEFzbHpWVDRUS19rbTI2RE9uMGtNNVY4UFQ4YXJuMUZsMTB0NmFyRy1RMjZiR09oalhiZUZaS3A4ekJEaktDLUtfUlp3MTZWcFE4NEEtNlJaRnF6SXYwWlotc1BwSE9EZlI2emhUR0Q2U2NhWFFUZExrNUVKMG1lMkxCcnF2RWR6RmtIWE5XbTh1T3R3U1c0U1NmamZOWGcyNmt5NFRkUU5lYlZ5U1d6OFVOcTVMOFg3QmpPVDRjN0VQRmxfc1lYY0dj0gHYAUFVX3lxTFB4TUprcG9zRWtxTV9YVFcteXNHUU9TNUNSME1OQkR6ZVBmV3Z6RjdZbWZFQ2NiOW1GUjh3ekw2ci1OSngzcmFLSGx3RmI5UU9PdlBQekZ4eWVzWklFczNmMnZVNEZnTXlmOEYydDBXdDVjU3o5dEVlM2JBYVhRUGMzbFZSdl9qVm9YeDJwN1BCUlQtbGVpS1RSMzBlNDMzc3NNaThDMVFyLUtvM0FmM3V2eUQ1a2J0WHZ4c1ExMVJLSm9HMmpYdWRyZ0VlRmtid21pSVVlcTU4OA?oc=5",
+"summary": "‘Not a cyber attack': Meta spokesperson says outage caused by ‘technical issue’ | World News Hindustan Times",
+"india": true
+},
+{
+"title": "Meta says internal technical glitch, not cyberattack, caused global outage",
+"source": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU05FM0J3UDlOcnlfamwwZWQxSDVORHd4OXdJT2Zjd1ZtUGMyVUxZMHRXaktURlpxdUpVajgwck4wRVpPWnZKWDBCbUU5SEVRbGtWdTdmVVlEdW4tdjZNVnRLbW9JaXlHR0Q3emN0NXdTa2VUanptV0RxR3NteUVpSVEwUl9ldk9RQWp2UjgxeVpoVmJqeW9jNE05ZDVrazBad0N6MVhWbnpsREZxS1dPeEVFa1BrWV9FeUNqdHdOOFV3X0NwbWhMUUFOeXY0Um5WSXMxS291a3RmMWxNVXozUXBmRkRTM2JicTd1RNIB8gFBVV95cUxOUU5Gc0x2aGJDc1ZSLUhGOWx0bFd4ZWF0UWc1MWVUQk0zbkhPSkI4WGpYcGd0Nng3NDRaVVcyWmRNdjk4dXNJX0dYZGdFaVZxT0JZVzRnYkNzcnpYeTdna2NSNktaMFNSa2FXT0NmalZHalNqdk9CLUZlY2Jib1c4RFp6TzR6Z1lfbU8zRlBYRnVtRU53YUhPVGFDMGlVR2lGcEtLNEJvMncwOEtnVWtZZDd2cHB3c1FEb25rTTBtUmoxbzE0T3pyV05pNWs4X1RqWEJIUUJ4VkkyU0FLME0yeTVhTWExaWdqSUt0Y1BFNG5zZw?oc=5",
+"summary": "Meta says internal technical glitch, not cyberattack, caused global outage The Economic Times",
+"india": true
+},
+{
+"title": "'Not A Cyberattack': Meta Issues Clarification On Earlier Outage",
+"source": "Times Now",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1R0OVZjNHZjbFBPM1BlYnpWNnFpRkZnOExWTnM4azlVS0lfUmxITlJ3Q3R3cjZfUlRWNDkxcC1jbmUzYXRnYjdHYkFncWdWWkJvN25JVmFUTS1obzcxTUxZWUF4eHd4ay1kWkpBTG1NdDYxUzdmbG01M1Jsa2hBU1AzRFZKaWdGQ3dGako0NjNXUC0zLXl0bmo3Y2ZFbm9PSUdaWkFPSjZWQ2NLRU1ZbGp1Ym5CdlVtdnFsOGZkRWlYWlZ4QnfSAcsBQVVfeXFMTlphNFUyNERRQjBYbzRvR0p6WGZ5WklQam8tUE1neEhmLUpfcVV6TE1uU2taNl9Xb3ltYkdLMmpBQzUya1Y3b3pQeEN4S1ZYMHBkWG00TGNRWHdidEVuZWJuckxPbTJaVHowOHRkeG5XempzVC1JZ3BmM3dPZkVVUWVVM01SVVNsc1ZzQjhucjQzRmpMeWJfWEFGZXpSNjZzWjJVNk1QTDBZdW1qa1U4a3ZieHJZXzZwTGNkZV9fME1ZTVVjWlZ0a2k4LWM?oc=5",
+"summary": "'Not A Cyberattack': Meta Issues Clarification On Earlier Outage Times Now",
+"india": true
+},
+{
+"title": "Microsoft Users In India Get Two Fresh Govt Security Alerts In 5 Days Amid Another Global Outage",
+"source": "Times Now",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNanpEalRsVWlQblZic1d3d0FhR25GbHVqSThvSWNoa2xhMm9LalJ3Ujlyczl6ZXE5dnZ5T3dZM2laNkotd2FIYUxUV2E4N0k4bTVDX2h4b3hMZFJYNkZGNUhqVmNrRHJ1N2JlTVBLS284TVdlWTJtU3hMRFhsRVJGOTV5SGs4YmJVZE5MVDJqLVJUN0Z6M2hOWXpRRmQwejN0MU1NX2VrX0c3TU5uM09Vczg2MEpOakFadExrNmQ1MDd3Ni1EdzFjYUNBV1JGRGdSYWpPRHJEaW5pVkdWVmR1OTBVeDRHNzJNNl90b0JIUHNSbXdL0gH6AUFVX3lxTFBuclhPdmwwXzVZaEYwTTZrSzVmbWU0cFpUZ0tNQ0FZOF9pTnY1dEMxLXVuaXpqLWx4TlRrUUcwYmg4WkVxaVp5SV9SR1VYbHZfcVR5a2NmRjRNVHN0TS1MMVpTVXY4TjR1LTFpdjNMQzh4NjFlelN5YUVQUFNnQ1FMb3d0aGtDTVNRQ3BkZThGV0IzVmJyY3I3M2pnMEFBOEJwOHdiMWNtOUhpMjJ1S0pfZkNLMmlVWFZDUHVZeHNIZFZEc2l3SUZFczZQWjhyMGpWcGhnLWF4NnNsN25MTzdiM1dPcFJSUUgxLXZDZ2V6QVNIRkZTamRHY0E?oc=5",
+"summary": "Microsoft Users In India Get Two Fresh Govt Security Alerts In 5 Days Amid Another Global Outage Times Now",
+"india": true
 }
 ],
 "OT": [
@@ -896,6 +1113,13 @@
 "source": "GBHackers News",
 "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ickFwb0FQWWd6dkYtczh2dzdCZ2pnbHFoWnpld191VGlSWEtmSC13Vjl0ZU02aWd3TldpNldGYVpVdC1yNUFpdmQ4Rm9UaTdhMkxUdUZwaWN3Q0kwZG83SzVTLVpxekZEWUFFRjR3cEVxS3JIWW1J?oc=5",
 "summary": "UK Blames Russia’s FSB Hackers for Cyberattack Targeting Critical Energy Infrastructure GBHackers News",
+"india": null
+},
+{
+"title": "Morocco arrests suspected KAZU ransomware operator over ManageMyHealth hack",
+"source": "MLQ.ai",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0lPd2ZyNU5NVExzN0dTVjAwS1JRYVBGaFhhZjV0bnJ0WFZnc2VmaUtWcHFya2dWNmhoajROcmpOVUhtUEctcFVTU0JoZUhVcDdCaVF6VjkxYWVFYXBZdGY0UlptMnVIaTE1Q0Q3dzJncWVHa3lSUi1mU3JTdVBlV3RsLTdGV0ZtdVJlR3FlYlJuZldNMDZlQ25EMzc?oc=5",
+"summary": "Morocco arrests suspected KAZU ransomware operator over ManageMyHealth hack MLQ.ai",
 "india": null
 }
 ],

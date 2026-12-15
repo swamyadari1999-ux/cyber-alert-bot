@@ -1,13 +1,6 @@
 {
 "IT": [
 {
-"title": "Businesses could lose $50k a week due to Woolworths cyber attack",
-"source": "ABC News & Headlines – Australian Broadcasting Corporation",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUnMtVXl2dDNCVjNkeVJ2NzlXQk92bURPMFdaQmI5YXZkNHVXTjBQZEdhZVlXMW5kaHV0Mko5ejNqd3d3OFVQMFZDWmtRcFJkYlVsVVRFNHE4V2lGbWdVdlI4VkVVNDlja1A2WTdwQ3gwNzlfZ3Rfa3JmNlRjQVNlMXB1YVVrWW9uTGdVaThrR1NpZG40Xy1ad3dzdWk?oc=5",
-"summary": "Businesses could lose $50k a week due to Woolworths cyber attack ABC News & Headlines – Australian Broadcasting Corporation",
-"india": null
-},
-{
 "title": "Bunnings hack worsens as more consumer data exposed",
 "source": "Yahoo Finance Australia",
 "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3FkeW9ESWstS2ktVjZ3XzBTTDczTkRaM21hTGlkMkwxSERGOEZ0V1hhMkJOQUFrSjhUOHZ3YVRlcWNzOW9oNEFxUjFCRGhLWW9IODk2OWtNaEY3cXotUU9pekJqaTNIOEEza2JlcndYcnFRQW9WQTVaU0JZc2tDTFFHNGJxbE5EemFNMko4VDJxZTVqMVFGNkQ5Vm5LLUUxRXc?oc=5",
@@ -1399,6 +1392,13 @@
 "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wSEFfZU15a2VQSTZORmpTbFVJbFVpWFdrN0pua21wMk9zUlR4dHhFNURQVmlBb1ZuaUZJ?oc=5",
 "summary": "Tech News: India Tightens Whatsapp Rules, OpenAI Launches AI Model, Ryanair Reports Data Breach - YouTube Howl.Link",
 "india": true
+},
+{
+"title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+"summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+"india": null
 }
 ],
 "OT": [

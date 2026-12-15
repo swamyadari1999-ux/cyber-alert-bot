@@ -13,6 +13,34 @@
 "link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
 "summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
 "india": null
+},
+{
+"title": "Japan, Europe and U.S. crack down on Akira ransomware group",
+"source": "The Japan Times",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMVpSUmNnMG4weF9MNUxiUGZTWEVvR1R0YUhTME1nRjJiVEZfMDZrV0YyRm1LdUJBSVZWRnNBV28tUHpaT3VCZWp0WnZUeUt5MTF4aVVhVmJma2toSVhZQnlfcm03aG1fZE9CWWd2azE5eWZBWkVzNkgwRVhBd2NQQzhGV2lITklaZ1NWbU1UeEtNZ0plZ3cw?oc=5",
+"summary": "Japan, Europe and U.S. crack down on Akira ransomware group The Japan Times",
+"india": null
+},
+{
+"title": "Authorities seized or disrupted 300+ Akira-linked servers, but the ransomware gang's leak site remained online",
+"source": "Latin Times",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkxRRzV3M2tvRF9qbWxRcTNPakZrMHJVWHIxTzBYZWtKWExZYkdTbVBRbl9uSnoyQTBLU1QtM3p5TzRja1A0U1RVdUlIY1d5eTdGeEsyQUFDMl9xSTVCT0s1UmwxMWJMMWtEelZvS3dWXzNWMFBDMDBvTy1PbTdSS3c3eFZ3MENxQnFHcTN3?oc=5",
+"summary": "Authorities seized or disrupted 300+ Akira-linked servers, but the ransomware gang's leak site remained online Latin Times",
+"india": null
+},
+{
+"title": "Incompetence, Cyberattack or Glitch, What's Wrong With Microsoft? After Azure Outage, 365 Impacted, Who's to Blame",
+"source": "Dailyhunt",
+"link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZjQtMm5wTUw1RVNlNjcwQy1mZURvaWRYOG9qdF9QXzBYOWhCa3R1OVZGa1VmZm4yV3N6cVYzWGV2QVVraWdXc18wTVdnREZKcE9qa2NDWlFCaUJsS1VZaWE0SUE2bnpTMDZObnR3MFpFOWdrbWZLVEVURU4yOUNfX3pSaEpFZC1rbmFsVmo4bWVwdnVtUmdad1ltUVhZN3NNWDh6Vml0RTR4S2xPWHRDLVFYNWJLN0kweHZ0Y3FXWkc1dkdlelB3U01hcWdxWDdYd2RCTE1Jd0ExdWM3d2lFMjFvNmZaSFowUUUwRnR2QVJOcTV3YVUxQWwwVTQ0a0czd0tNOGxxMk5BMUFWWFpLVHlZbl9sTnlTUTFWRk5R?oc=5",
+"summary": "Incompetence, Cyberattack or Glitch, What's Wrong With Microsoft? After Azure Outage, 365 Impacted, Who's to Blame Dailyhunt",
+"india": true
+},
+{
+"title": "CERT-In urges immediate patching of Microsoft IIS vulnerability on Windows",
+"source": "NewsBytes",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdmFKTXRfQnc4TGV4bFF6YnFYYlhIWFhzS201YlFXLUdEOHYtRXkxYmZJUlhWaUFjTVA3cWgzUXp1RFdpdHpPUC1aYk5IT1N3RUhaaWNRU1otVGhYRkdZTmVtX0xkWUY2RkJpNVN2alk2V0p1NGdpZWw2aG1wMHEybmo4bFVpaldXYWlod2hJWldPTWpmR3RJc0JENk1TWXZRY2s0a2oxWnRtUFNxWXlwaHNMblZHMmQwc2V2djdB?oc=5",
+"summary": "CERT-In urges immediate patching of Microsoft IIS vulnerability on Windows NewsBytes",
+"india": true
 }
 ],
 "OT": [
@@ -21,6 +49,13 @@
 "source": "Newsmax",
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUtQYVBWSUpSYXJOUWVYLUwzMmZQY2NTenprcWlNNm4yUzBxb1BjWXYzT25rQ2UwUDh3QnlUQnpaUG14Zl92dmVfN3ZDc3dNMlpEQWIwSG9ISnR5bXZtb19yM21zZldDSHpOZ083ZWdlN09hVlRjMHRxamRpTVZ2Qk4tYzl4RW9VZ0luZWhyMnpjVTJ6UnlyNmdaUzFnMDQ1?oc=5",
 "summary": "DOJ Disrupts $400 Million Ransomware Operation Newsmax",
+"india": null
+},
+{
+"title": "REALITY CHECK | Trezor Data Breach Expands to Over 100K Customers After Shipping Partner Leak",
+"source": "BitKE",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2aUhncXdycFBBZG1WcXBpaC1fOUtTZV9vSERlQ2pSZDFMTW5NRDBjOE93MDdUMFFBRVEyVUZxOVFlSGY0THVJZVNtZ1AxeEVXYW9nU3VXS043Qzh3a1ZlVXdRWnhyVFpGQnFPS1AyS2pybFgwd0c1YXF4dVVBQU0?oc=5",
+"summary": "REALITY CHECK | Trezor Data Breach Expands to Over 100K Customers After Shipping Partner Leak BitKE",
 "india": null
 }
 ],

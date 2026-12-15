@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (20 new) - 15 Dec 16:13 IST</title><link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link><description>• Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers (The Hacker News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (18 new) - 15 Dec 17:54 IST</title><link>https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/</link><description>• Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested (SecurityWeek)
+  https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/
+
+• CISA Adds Critical Azure API Flaw to KEV Catalog (Dark Reading)
+  https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog
+
+• Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/
+
+• Cyberattacks drive nearly tenfold rise in data breach reports in Norway (Anadolu Ajansı)
+  https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjNvRFgybkR3VDRhTV9BQkg2cE9mb1hrRzlUT3d1QnI5ZGNKT3loTVlkYm5SSVEzUWRJZXpmUlg0a0dzNlJ2eFllODVCeFpfSGQ3cEQ2OW9TbXNZU0hPOGNyNnFRMFEtVVJpeDctNE9YYjZuY1BtaG5xZWdacjl4U094azVEUlpKeXdqSHl6T1hFSDdfUnBKMUFrOFRWSUlKQTdWazJKUTBpZmpBR3Jtdg?oc=5
+
+• The age of the ‘Gentlemen’ attacker: Why countering ransomware demands a new defence playbook (Intelligent CISO)
+  https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1dMNkZYMXVfNDM1X3MwRE1kTERJeXFZVGQzNGpMSjJwa3BaNEJUZ0gwaDR5bU5nclI0ZWZQenljMGNfdHAzbkNrZnhyWVNxVERzeG1hY2h0VVhXMnZLaUlMUTBMUW9Oa3NKSmszZXZYeE9SZl8zYV9wd0pMS1FlV3hna0RpbkZnMFpLNVlHOEgtajFvOV9SbFozUTFYNWZ4Nmtnd0M5cFR4aGVrNGswOXJnbkNsMHdzRkJxZWRjTkI2WkhDaUtDRXhuWkZGaWM?oc=5
+
+• MetLife reveals data breach as cyber hacks surge (Reuters)
+  https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5
+
+• AJ Bell cyber attack: What we know so far as investment firm confirms breach (IT Pro)
+  https://news.google.com/rss/articles/CBMixwFBVV95cUxOOVZIc0JMclJueFFHWi0tWUFfY1AxNGdCQ3l0dnRMNWxxbDlQWFY3UDdOcl9wSHM2MjJXQnFsUXJUMS1OUGxNaVZVTDlVbGExeDlDaXBsZ3VDVUZpX3c1clRFNnlURHVYZ3pPWHJCMHp1eHloMVBVMnB4R1JNbTIwVVFLSnpWdUFOMVFHMlpkbk5hVjRpYUdfMGFRUDhNV3VGZ1U1WFJVSS1ZS2JXaGZyNnZXbS1vVHhDcXdLZ1BkQS1ZU05xdGI4?oc=5
+
+• News - Preparing for a future without ransomware payments (teiss)
+  https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkpzNHMyaDdUaHNoaFd1TldWd0ZyRjFjQ2dCZXE4UkVkby0zdDhiZnNLM19rOHhIS2FjSTNVeGd3NWtSd1prSmNxRmV1RHZCNzlWZG1RcWxGZHVHYTlNUkdJZzA1c0lJRXR4OTNScHZONzFOTmM1S3JidEczZWdDUGxWcUVPbURPMFE0NEln?oc=5
+
+• Cyber attack on state vendor delays paychecks for upwards of 7,500 workers (AdVantageNews.com)
+  https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSEtXdS1DMjNNR3FPYVhxT0ZPOUg3R2t4cWtlLWFaYmtPM0I1UXBWRVcwOGl1cGtIZ29SM1dnZ09FZi14WUMwNWtQUGdaTjZJREpkTTh1dDJlSkVLQUtRQmxpOVRReS1QLWo5NVJfODF6NHlJbU53WDM4U29ZenRqOFE5bXA2SFBuSm12UnJHdE42QzY2bnpnOWdqdmEwTTVRY19yalhtYkhVT3M2ZlRUQ1ZicmdtZ1o1aXNuSVBaWnBDVlI5SFc3Vm5CWHcwNEFTMFpoQzFHOWNndVhLZ3RRb2NIakdYaDhQdjc4blpwbTBPaHNaU2ZtQw?oc=5
+
+• Could A Cyber Attack Freeze Banks And Markets? Kotak Neo Flags It As A Big 2027 Risk (NDTV Profit)
+  https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWVnMGVkMERkTW9rNkU0eHZPMWJ0UmhteVVqUlhfLTExbTZET20zWFItVlM2c004QlZqcHZ6RHJUaWd0aE4yYXdwTHF3blV1R1BSTjhpZGxQRkNXcmR1d09lalpzNDZUS1UwVkdGMzBnT0hBM3hrYlhOemtiSFBkMnNtVm95YUtNVFBCTmVxLVl1NEtJTVFaLWo2NWcySDF4aE1oWEt2N25sd3dySHk1ZGlXTy1jazFZRERlT19PeHA1SEk0dGlF?oc=5
+
+• Data breach at a supplier (Norges forskningsråd)
+  https://news.google.com/rss/articles/CBMic0FVX3lxTE1zYXZ0RDMtSEJwY2d0QTFqMFJVRHlGcExYOEpoVUtiX1dFaWo5Slp3QXhvZkV6U1dWX1BQVjJ5NU1YOVkwdnBVVTZMOFpIbHUwQm5JQTQwbFRwaVYwNUlMWGZWLUF3WkZiMzV1d2xGejhOWTQ?oc=5
+
+• Major pension company hit by a cyber attack as customer data is stolen | The Independent - newspaper (Magzter)
+  https://news.google.com/rss/articles/CBMixwFBVV95cUxOYUMwX01aVUhXNlJmVGczdjd0cVFRRkhIZDI4b0RyNUVoUmVyNGtFcGZOY0NiMG9UX1VnbjEtc1RFb0Z3Zm5iaHpReEthcUVrYTlhdHhOTEREMllPVk9sYjUzZlR1MGo5MWlnSExUeWFaOHJVU3AyaEVQMTN1STBQUW5aeXdqSFEzU0liR0taWkEtUmd2OVVob0JGQ3MzM19NZi1LYmNmZXZiRnd2WnM3R2sxdUtHUVNUdjRMX3g2dmE2ck41V1pV?oc=5
+
+• Almost all businesses say they've had a printer hacked during the past two years (TechRadar)
+  https://news.google.com/rss/articles/CBMiugFBVV95cUxNVlFpaFBTdko4d19lTHc0MXNZNWQwUTg0T0QwLVZZZmV1c0dkZ0FybFlJUkJhTE1tMERJZ3N0aDRDVW50TUFmSTZyVndXaDIxQ0F6MF8xc0hYc09tUHRNNmZVVUhROHVDdjZKNzFUMFhSam83QmtObVlLVUd4RnlnS1NndnhHMEhNMEpfdzRrOW1rQVVfdFV2VHpzbnhYQzZBWHZQX3Nzek5VUjkzQnpsMVNCdTRDVC05enc?oc=5
+
+• MetLife reveals data breach as cyber hacks surge By Reuters (Investing.com)
+  https://news.google.com/rss/articles/CBMiqAFBVV95cUxNamFWaF9xd1cya2JiSkREZXp4SWdieGhvbmc4TjBZNTNHRXg0WWh6Ri1haXZPSGplalR4YS1ZUW1SM1VLVmZvRTNCYXhYVVNkZ1RHb3NXaUdWV0YzZkFnSWRBVDc4ckx6NUNwQ0tGQTZvaVZVVjNTanlhNEF4YlZCeFlEWmNlcy0wZ3gyamV3Tk1yU2hXMmgyeUJnTS1JOTZCMVZYRjc0UEE?oc=5
+
+• Barnes and Noble customer data exposed in Yotpo breach (Cybernews)
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RSE1GR2ZOUUhMSjVSR3RGby1YUEsxYmxjdEQ3V0twOXdNalZ6aFJiU185S0F4eG1rNlhaV19FYk9oSDBlUnpGSmwxR3NFbXZ3TXh6LWpnZUlGOGpnc0hsc2piMjFBZ00?oc=5
+
+…and 3 more.</description><guid isPermaLink="false">IT-1797337476-30</guid><pubDate>Tue, 15 Dec 2026 12:24:36 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (20 new) - 15 Dec 16:13 IST</title><link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link><description>• Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers (The Hacker News)
   https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
 
 • ESET identified a self-spreading worm that exploits the NemesIIS vulnerability (Security Affairs)
@@ -973,17 +1018,4 @@
   https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1hROUJ5OEVsOEktN09LSHlpcDE4UFU2dk1ROHM3Z2FoUDFtN1l6aDNtRGhMQnk0Sms4Rk5sQUdMZGY5U2Q2TllEbHpQY3NSbjh6SHhVNnBNT3h5ODZZcFNZcVkzUVU3WUh5bWhMX25zS2pDWXR4WEdpV1BpcVh4NnlMU2REVk1GNGd3dGVreVBRc3pibkdySElSMzNQWVNwVG9XbGJqVmE2U1RMRXhJ?oc=5
 
 • Deloitte hacked: Employees' salary records and personal data exposed in major cyberattack (News24Online)
-  https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVkJXa3BCSUhFMHk1bUplaWxxeC1JU0RIQ2JYeEl4NkRTaEhYRE81bmFxUWRCTUNMQkZYeG83TG5oM0U4TnBzaS1sdmJQRUVqNUF0ZFJBMTRwVHJpRGRDTFVVN2NqZ3dSZUJycFVHVDAwVE9HOFdjMkl5OXAzTlpYOGRYYjNyb0oyNHJMM1VjY296RDJGU0sxcy1lN1NFZVh1S3ozc0V6UVBhc2dJdjRoSlMxc1pEaWdoUnV1a21xbXo3RDDSAccBQVVfeXFMT25FbkM2UzJoMV9NeEVLb3Q1Qk56S3R1UDlUcVdmemViMkh3RlRDN2docEhvZ3gwTGxDQVBMN0FlbmlHbW9uRTkxNDNQU2VYMVNmXzlObUdxSUhhdE1CWHN3bjFuQjVRTld1UDRYNzJtNUg4VW5LR0NVaHhtNUg3dzhSVGd0emZPSUpfX2VfNDBON3dkQXJYMXlfcjJKM1FTa0hRS0xickI4bzNiTkJ5NGEycmI4MHpWaW5jS2ZfNDBpY2x4RDJkWQ?oc=5</description><guid isPermaLink="false">IT-1797162516-30</guid><pubDate>Sun, 13 Dec 2026 11:48:36 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (5 new) - 13 Dec 15:59 IST</title><link>https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog</link><description>• CISA Adds Four Known Exploited Vulnerabilities to Catalog (CISA Advisories)
-  https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog
-
-• CISA Adds Two Known Exploited Vulnerabilities to Catalog (CISA Advisories)
-  https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog
-
-• Samsung Data Breach: 10+ GB Leaked via Partner (shattered.io)
-  https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjFwai1sTmRiZjI4Rk1XYjdUX3VnSFFfZHl5cGRSRzkwZVlSTWZ2VXQxSk1hZ0xLUzRmM0xmOVctUWdDaEhCcEljTExPZHZkaVk2RGpBcDZBZGxreGhwdFVuM2U4MnJ0T2Y1Tk41dHNmb05aWjF0NUNreUdkNWZxN1VlY002SGJTQ0hPUVo3NE9CNFJKN1kyUjBoTHNUNG1J?oc=5
-
-• Data breach exposes information of 575,000 airline passengers (سانا)
-  https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxc1UzUUZKejJJMUlwdEZ1ME0xb2ZNc2ZCNEFtaXdpdjB0WVI3U0xrcTk5Y0dVSnVENjZ0MGRSV0tFMTVERFhNa0wtS3RraEtYd3NB?oc=5
-
-• Morocco Arrests Ransomware Suspect Over New Zealand Health Data Breach (Barlaman Today)
-  https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1CbDIyWGJybUJWWUV3UTdfc0lFcWpCMjEzcklZNjVVR2JWdVJvZTFqeDhPX3lZY2VBRUxxRkpaZHdzcVRtOUxWeDJkNUloTWpiZW9fOGJEVHhRMEVXYV9CZUlqamhoSDBOUU5GazZobXFGZ0ZaRlM0UTBteUg2WmV4U1dVZkJpNVFDbWU3SjBzYlhHNURiVjI3QnhUZGNnMzVnOTl6U2x0eWNP?oc=5</description><guid isPermaLink="false">IT-1797157761-30</guid><pubDate>Sun, 13 Dec 2026 10:29:21 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVkJXa3BCSUhFMHk1bUplaWxxeC1JU0RIQ2JYeEl4NkRTaEhYRE81bmFxUWRCTUNMQkZYeG83TG5oM0U4TnBzaS1sdmJQRUVqNUF0ZFJBMTRwVHJpRGRDTFVVN2NqZ3dSZUJycFVHVDAwVE9HOFdjMkl5OXAzTlpYOGRYYjNyb0oyNHJMM1VjY296RDJGU0sxcy1lN1NFZVh1S3ozc0V6UVBhc2dJdjRoSlMxc1pEaWdoUnV1a21xbXo3RDDSAccBQVVfeXFMT25FbkM2UzJoMV9NeEVLb3Q1Qk56S3R1UDlUcVdmemViMkh3RlRDN2docEhvZ3gwTGxDQVBMN0FlbmlHbW9uRTkxNDNQU2VYMVNmXzlObUdxSUhhdE1CWHN3bjFuQjVRTld1UDRYNzJtNUg4VW5LR0NVaHhtNUg3dzhSVGd0emZPSUpfX2VfNDBON3dkQXJYMXlfcjJKM1FTa0hRS0xickI4bzNiTkJ5NGEycmI4MHpWaW5jS2ZfNDBpY2x4RDJkWQ?oc=5</description><guid isPermaLink="false">IT-1797162516-30</guid><pubDate>Sun, 13 Dec 2026 11:48:36 +0000</pubDate></item></channel></rss>

@@ -853,6 +853,104 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
 "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
 "india": null
+},
+{
+"title": "South African Port Giant Transnet Reboots After Malware Incident",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/",
+"summary": "Transnet declared a major incident impacting its NAVIS terminal operating system",
+"india": null
+},
+{
+"title": "Spokane Colleges Go Offline Following Data Breach",
+"source": "GovTech",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdy1FcHlDT2VkTDBLaUY5X01ycEdRQ1p6ZzVBbVEzQjJWVzdWWmF3Y3JVak1FbC1IbjVxaktuR1JZYWN5ckdiVkJRMGwwck1qVHNxRVJleVp1Und4Mjl6eXlJRVhqNlg5VnQ4dHdpMzhDQTdqOGdJNzYydXpoMTZScFgxUXR1SmdSZWl3ekJYRmRaQW41azVrOA?oc=5",
+"summary": "Spokane Colleges Go Offline Following Data Breach GovTech",
+"india": null
+},
+{
+"title": "Kirkland & Ellis says personal information stolen in data breach",
+"source": "Crain's Chicago Business",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSnJuS2M5NjhQdGVQTm1wREMySk1qWloxX1cxS0l4SmJ5a0h5dl94Y1YtX0s2Tm11UVNnM1h4Nk1MUVFlWXl6SDF0VE0yX2R2ams2NGFxc3F3amI4djB1M1Y3OXNqMGhqZzE5Q04tS3p2MmNNOE1XV1pBdER0SEh5UG53?oc=5",
+"summary": "Kirkland & Ellis says personal information stolen in data breach Crain's Chicago Business",
+"india": null
+},
+{
+"title": "Hackers turn NemesIIS exploit into ransomware attack in 57 seconds",
+"source": "CSO Online",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZTJiLXA1eHNOOW9BdjRvYS15SWE0OVVGbUlWSkdGeW5ERHBEZ3p5TUZXVG5UYjVwajJlZmRPbUNoWWpLd2pST2RPWjVOaGFJQ1pJTVEyeGVocExiUWR3aWJqMWZhVHBLaEYyT29DMUJIQjdJVF80Y3J3TDZBcEt0VUdZUGdTbmJqOFZraHNLdTJoajBfMUM2VHB0LXhwRG9HU0lFTVJ3am9ibVcwdHdQWnJZYw?oc=5",
+"summary": "Hackers turn NemesIIS exploit into ransomware attack in 57 seconds CSO Online",
+"india": null
+},
+{
+"title": "Sainsbury’s data breach: What to do if your information is stolen in a cyber attack",
+"source": "Yahoo Finance UK",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTnREbk1Icm9NaFc0SlVPTHFadlJUYXRnZG1ZQnVNZzZEbFNveFktLUVpSFRWUHJnZ1MzWEpoY0JGMkMzX0VReXhnaDRWUEw5QWo5SlZibWg5SXNJN0xTYkxNZFFNYl9aZmhILVppMGVVLTVjek9JTTNURVFHVEhpaVFic1dMM0lOaWFrcXVwM2Q3aVE?oc=5",
+"summary": "Sainsbury’s data breach: What to do if your information is stolen in a cyber attack Yahoo Finance UK",
+"india": null
+},
+{
+"title": "FYE Data Breach: Social Security Numbers Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Yb3JNY1d0UUlKYkQ1WXdsZ19FbzBGVFE0MWwydUtPUVVRRV9pQ0czanNsZWF5cGw0aFNuVm9Fbncyd0M2OHZsYkdxMl9ad1k2cWtQYlE1QUhReVVadWZn?oc=5",
+"summary": "FYE Data Breach: Social Security Numbers Exposed Claim Depot",
+"india": null
+},
+{
+"title": "Nassau man files proposed class action lawsuit against DoorDash over massive data breach",
+"source": "News12 | Long Island",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbl9Gb0cwZjA3UVA3eDRuREl0b0UyRURzWm0tR3p4eXhYUkZXeUJ0bldodW9kSW05NVVKb1UweE5fZFNWb1RWWlJqQTlPR3VHeWtvbElIaHp1S2c3QVNXVjBnVVdtNVppdmZvWE9McXBBa3V3ZHZxeEFzM3JQYnlPX2ZUSFRvR3hCNXlGWmc1bk1WNkVxZGw0aU9PS0NIX3ZTWjE3ZThDUWVXa2NnYUZONmFLRFg1ejROTm1hUDMxdG5JT21OZzJvWUJIbllLRzh0Z1UwVmlSb3MyclpSQnFHcmhNZUIzSTg?oc=5",
+"summary": "Nassau man files proposed class action lawsuit against DoorDash over massive data breach News12 | Long Island",
+"india": null
+},
+{
+"title": "Infoblox Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zUWZYeFktVUFkQ2tkTVZ2dlFtRVZVNnR5MjRub0g2ZEoyM01MNm9wUmQySHRiTnhLem9RODFON0Vsd2JCYlRrdnhvd1JacERRRThrZkV0QzFoNkVFVmU4SDYzOENOTm81d0tvWDRtYlNTV2owNlE?oc=5",
+"summary": "Infoblox Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Major Data Breach Exposes Prince William County Students' Information",
+"source": "Patch",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa0NxLWk5M0RiMzVDTWU4SkUwOU02bnQtQVkyMWJUZnhIVzhMVk1pWk5nMG9rQW5jb1dIamgya1phbzBFdkFBOXNmcExnRkJGUWdjR2tyRVpONTRlaWhnQmRpT1pjdFZzeGJQcjFjeHZxclA3bFMxZllwQ2FjRDhoUGNRVjl5UHQzaktrS3RORWNQd3ZwQVdrZGd6cnFYa05ocE1ILXk0Z9IBuAFBVV95cUxPT0xadW1Sc3NGTVVHVF9xUHZmLWJPcmdjWnJXVUxPdnJ0SFJNR3V0WGVleTAxYmdXa2VBdWk2c0J0NmNFaDY2Q0xuZWFGd1NPUDgwd0xjbjlBdFAtVFRLOURmSDFWcUpUNmlaQ1ZVYnBxdUZmcGNNenpTdnFyREFXWF9yRTQ0T2tXU1h5QzljYnJOcElJVHBrc3hLMG9FRDhMdnR2Nm1YX0l0X0RwenFPdmtpbjR6aVN1?oc=5",
+"summary": "Major Data Breach Exposes Prince William County Students' Information Patch",
+"india": null
+},
+{
+"title": "FYE Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ORVUtNGVOa2xnOHkxRnlGVjRVN18wY2RmRnNUanhiZFRBOC0yR1N0d0tKWXpDU0thQzBINVZHUkM5VEtRUlc3MW1yWUNjbzNiNHpOdkhiZ3N1cTBkaTFfSVhFbFNDcVRGRy1tdmVFOA?oc=5",
+"summary": "FYE Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Hackers allegedly targeted 1,800 U.S. victims. Now the FBI has made a major move",
+"source": "Syracuse.com",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMEVwcXl4WDJINkJrU3pUd1JGcGxsd2pvTTZOS2pyM3QwZXAzaDNTY0JYTHg0NjFJcmR2dG5Rb2RkUVI5ZGNuQkVMVC1zeXpVMmhsaVI1MEd6MU1nYTlQN2xhcFRfTEg2anVPdkoyOUw5WlZYYWk5am0tRlVIM0F3WUhuQUVFZUswLUl2Sy1LUTF1ckZtSUpMZzhpU01UY1F6QUNHTmFqRlk5U29XSndYZlBOaWQxLU51ci1ieW9CV1NjQ29aNmQtZzgzdlRRNUpi?oc=5",
+"summary": "Hackers allegedly targeted 1,800 U.S. victims. Now the FBI has made a major move Syracuse.com",
+"india": null
+},
+{
+"title": "Cox HealthPlans Data Breach Affects Nearly 5,000 People",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wV21Gb3ZLbHZpX1JuQzAxRmdMVFFMN09EZDdMT3FjZV9NT1BKOWNON2dhallCME5WRS1ZWF9rclNBdEF0T2NLdDNqLUlqNGpaTWlTZXZSRDgzUnVzZW4wZE5YeEVmNTNjNUhMQWdiaw?oc=5",
+"summary": "Cox HealthPlans Data Breach Affects Nearly 5,000 People Claim Depot",
+"india": null
+},
+{
+"title": "Hackers accessed employee records in MDOT cyberattack, official says",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOblFBUDczR3dPSENwRGhaU0lkSXcxUUtDY0Q5ejhYcFNiOUJ3UXI1ZHc5WWp4TGN4alpHSV94dy1jcFpCbHplV3JPNGZsNWhvOUI3eWJSUHNSZDQ0MXVwaFhqZUpLZGg1dWloeFF3aXoxUGhzckNrRFdMcjdqRWppX2k2dFFQVmtLYjlsaXNSdER4UWY0Zjdn?oc=5",
+"summary": "Hackers accessed employee records in MDOT cyberattack, official says Yahoo",
+"india": null
+},
+{
+"title": "Cox HealthPlans Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40a2pweXlsbUtPa2tUcGY1OXo2azBpZDVQZ0g0RFBSOGIwNjBUZmMyM0x2WHE5NXJqajRTdGxjM0F1ZUVIUkRWVmhPNzNnaFU2NHJTVnFHLXV4ZWFWMmZQby1WSFdtTTd6M21yT01NcUpMVHF1MG5RTEtYOUN5em8?oc=5",
+"summary": "Cox HealthPlans Data Breach Lawsuit Investigation Claim Depot",
+"india": null
 }
 ],
 "OT": [
@@ -1009,6 +1107,13 @@
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWJTVHpsZ1J2YWJYdk9rYU96b3JZSHhRckZ1Qmw2cDBPWUVhSkNtUUpJZTJ4SmZmRmNFeXFDT2dpOWdIUGV2QzRWOHl5OVlUTHh6NV9nMUFOY1Bpbk1sZ25rUEJSSWhqNXVuMmtzeDFxYW5oU1B6Smh6Ty1CUVMwLVMtbVVvQjZkWjJkb2tRczU?oc=5",
 "summary": "UK cyber plan would force medium and large firms to report ransomware PPC Land",
 "india": null
+},
+{
+"title": "Wolves TV streaming platform affected by third-party cyber attack",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHZG5oY3BUOTFiNjlNZkZoTHdnX1RnU3JvcWxFS2hRNWZUb2JWMXY1OUxDQnVWdXplWjAw?oc=5",
+"summary": "Wolves TV streaming platform affected by third-party cyber attack Howl.Link",
+"india": true
 }
 ],
 "last_digest": "2026-12-15"

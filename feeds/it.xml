@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (12 new) - 15 Dec 14:27 IST</title><link>https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/</link><description>• Hackers automate NemesIIS exploitation with self-spreading malware (BleepingComputer)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (20 new) - 15 Dec 16:13 IST</title><link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link><description>• Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers (The Hacker News)
+  https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
+
+• ESET identified a self-spreading worm that exploits the NemesIIS vulnerability (Security Affairs)
+  https://securityaffairs.com/205607/hacking/eset-identified-a-self-spreading-worm-that-exploits-the-nemesiis-vulnerability.html
+
+• New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation (Security Affairs)
+  https://securityaffairs.com/205588/cyber-crime/new-zealand-police-seize-infrastructure-in-kazu-ransomware-investigation.html
+
+• AJ Bell reports client data breach following cyber-attack (Private Banker International)
+  https://news.google.com/rss/articles/CBMigAFBVV95cUxPcUExWEJOVE13ZUliS29LNDFvTDlTM0dkS19SRngxY2N2dFBzdVY2bGxnT3VTc0RJWnNxYy16Q09iSzk3WlNGYmR6NWlVTEFyMTk0YmxBRzN0d0JQb3JVTkpzY1J5dmJFOHdsdFVObElfbEdLMVoxTWdYVzFUMVQyOQ?oc=5
+
+• International operation disrupts prolific Russian ransomware group Akira (The Kyiv Independent)
+  https://news.google.com/rss/articles/CBMiowFBVV95cUxObWg2MWtKbEVud0VlZmNLbG9xQ2k0Y0pYMVhsTUFaVTVkZWNnVzVheUtLejFnRjhYdF9PM3ZmM2dqT3VfX0h3dmVLdk9NZmhCSnpEOHo4bWhEMk45Zl96bHlOeHNLUlpiRWJ2eWlYYTRvTGR1blpUTFUzdjhub3JGY01FaGN5eGY4ZndZR0Nvb2hjcmRVaG00MlNZdTZ2ckwydlA0?oc=5
+
+• Operator of servers used by ransomware group detained (朝日新聞)
+  https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCUTN5S0N4X3FoRDdlU1owNkYyX0VpSjgzZWU0eklfZEd1WGhoY09SSGdnN0M3Y3lPYUNzSHJOb2NVRl9aTzdTdlVNTk5RMHdSSnBhVWd3?oc=5
+
+• Kirkland &amp; Ellis discloses data breach after unauthorised third party accesses network files (ETLegalWorld)
+  https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNlBTQ2hadDZRTVpMbWRBUF9YaV93VnA5OF9GSWp2QTNiQ29xaExqcUJEOTlpTnM5NVktOHdtaGpQVWNPOTZFWlY4OEhhMXNiOTFfUm9wVnpiUXBCbGVfXzh1am12Qm51Zk9GRGUxY2pIZ0hBZWx0dGd0Z19IWURIRDRQRzNRWTVtRk9pTmNHVFlhWnhQUENUMWNsR1IyY3dCc1hrQTRGUmFQOXRPemx6YXVOYUplczB5TXJram0tRnZBaHNSNlNEZmctbFlFcmxpS0pDUHBZeUF1cjNsV1A0WGt4Zk1lUEo0azBjZGhHLU5hWkRk0gH6AUFVX3lxTE55U1ZqeS1pb0V0TE0zLVhqRmFocFQ3S3p6clhwY2NmN0hmeTVmdzZOalMyWlp4OVE2RXBxMEtIdGdnZDVDVWJtdWV1Tzg1azlKNTlqdHFZOXpfd0ZOZFgzRG16R0JTcWh4STRVQlppT1gtV0FOYlUxQzhVTV9WSG1sbGRMbEFJMDFScFl1NGNxM2p2eFd6aE9OYlpQbEl0QkNGd3FqZ19rLXBEME81c3k4S2R5TzFkMWRsX2VZa01sa3k3T1RISmZfclM3S2M0SnFwVHpPeVY1MUk1ZU42WVVheFhFNTd0SVRSMVZZd1J4a3Z0SHlsYWUyS3c?oc=5
+
+• ‘Major’: NSW Legal Aid, Police hacked (News.com.au)
+  https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOFotN09zRHdIUkZIVlA3ZkY5Ty1xdGl5bzBEYTczSHBTS3NIWVY0WmF2dGRTbDZLWlFRUTZjZHgtUjQtSVhrc2hJTUliaXBjQkgzSHZsU2VZTHJpWU1HNmo1Y3NFOEpPaDU2dkFyWC0xT0RuYVJEa3lKNUktYk1OakRFOFVVM1MwZEh0WXBIQmY2VnFzdFVrNkhWeDhuRTNrMmdxRm4xSzhuV0VjQl9JMVY5NkxueFNJRHRqMUoyaGNHN21uOWpBa3lkeHRFdWxGR256UU1ham5scElqNXV2X215aXo1bUJHREM4Z1VWdl9naHJ4WjF0eNIB_gFBVV95cUxNQzlxckttSmVsdEJiSTVnamw4NTlKUVlRSFE0aGxVMnFWWlk4d1dMVFg3VnJEVFc3VFJWQjBTMEtIWm1EemJMZU1RX2RjNWljU3FaT0hxV3ZhdHFtZ2U5T211TjlpRnljLVBxbWRXdFZ5SGFPaV9LS0NTbVdHTFE5cWxkc3RLTFgzRVEwSnV3M3V2RVdDSkpBVmJXYkxKdWRXbk44TmVRQlFCTW1sT3ZOUmk5Q05wenBpdGsyQmYybUhOajAxcTRCemJRZmJ3WmtNRVhkTF9vWnBlaXFIenBVMnlEbzkxZWhJSGhoaC1IdnBDaV9sNFJCVFc1QW1CUQ?oc=5
+
+• Data breach at marketing firm affects Marie-Stella-Maris, Barnes &amp; Noble, and other retailers (RetailDetail EU)
+  https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXJhZ1U5SnhMTjhqVHFsVW5iTXQ5b0h6V3VkR2RpRXZEQkZMT0JyTzlNSWo1V2N4ZTRTVzNPMkZoVU1QWm5abUNCSnhPVzVYUXpKYmFsMkw2S3Fsb1N0TkZaTS03V2JsMUtDYWJpRUdMVGU4S09DOW4tRlRIZWFJajdORjZJclJWRFhaWmk3NFFNWVdjMVhqR2tFenBtVUVjNHFQa3prYnZRZ3hCN1BBVXFQRFREWVRtU0lpeFhacDlTLVI0VUxjMnZMQQ?oc=5
+
+• Hacked fridges, tank gauges and chargers: why cybersecurity is everyone's problem (Mobility Plaza)
+  https://news.google.com/rss/articles/CBMitAFBVV95cUxNVFpLRUNCM3FGOUVzY0RSMlRkTzN5T1IzNDF3d2NldUtXM3k5c3BFLWY4TzVZVmtyejVzekpDbTAyTGQ0cmlPd3h4dHh6OW95MnNoMGdBcnptbGtLWnZURGNHV0VNNzBpTkw1MV9LVmxwQ1JLZER6cFlfVXlVVFR0V3NRUUFZQWoxR1h2QnFQSklYOXJVQ19taGl4T0hlZG0yTHpwZ0c1NHZDUVFaV0ZPYVdNLUw?oc=5
+
+• Veeam research finds AI-generated attacks overtake ransomware as leading data threat for 2027 (Intelligent CIO)
+  https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMURKM0FoeW55R180aGFJWG5YaGkzdU9xYXFSclJaWngtTHlUNXFOeWhVVEdxMDFwd0FJVUtMQjV2RE1zLWtGbFFRWjV4bnhleF9YWDJGNnVhRGF6SDV0em5oYzVlZENUYm00ekZ6R1hkNTh2MXV1bXNRR0tRNGI5SXFxczlYdUd2R2theXlkd0pKdTdIQkJIN1J2TnIyMENfVXRJcGpvbjdTRUVWVkNRUWZnMS1WWXAySWdEcHIyblkwaGRsVnBKSnQwRFRzQU4wUmZRUnZB?oc=5
+
+• Key member of global ransomware group Akira arrested in Romania during international operation (Romania Insider)
+  https://news.google.com/rss/articles/CBMingFBVV95cUxNZWlDRnZYVkE2MzBSb0tFZTRua1VWNlk0YTZGQmZiUHNtWGVrclY2RVRNczV3MWFXaVlITWpaajJTYTJ6NXFQSWF3XzB1blhoQU5sVDZBSHBQUWdkaGFsU00zVV9GcDB1NVR1N09ReVR2MmJjOE1SeFdIVUFIODNFYnJuQU1NZkh3elRwdGNaWVpRcU1YU3VwdWFiRThQUQ?oc=5
+
+• Police Disrupt Akira Ransomware Network in Operation Dystopia (Gridinsoft)
+  https://news.google.com/rss/articles/CBMickFVX3lxTE5MVHpSU21XVGl3WXNYSkl3ZFZkWjlhNmJNb1Q1V2JnR18ycGZ1SmpOQnRTeGVoWTViZmc5WmxzbFhfQWtYTUd4RGVSZ0VKbEE0WmhuWTBtbU1VRG1uRFRjMndheWNGODI3aDVleE1taW1qdw?oc=5
+
+• Singapore supports international law enforcement operation targeting Akira Ransomware Group (TNGlobal)
+  https://news.google.com/rss/articles/CBMixgFBVV95cUxPRmgzc1NRS0Z3RjFIUkNzNlNmV21XdFJQeWpiYjZ1RTVtbU05eDZaWlJqTld0bzU1QkRqdHBVbEVDUVM2VzZOUDRmbVVqVGhMd2VuZTdkQWU0VDNoV2RCNHBzUUxpbjRXakJobWlFcDk3TFhPUkZEUWM0bHc1OEVXck1Ialh3Vm8wMlBBUnZRVG5TNENyczhvQ2ZlRXNrdUFVZHNadGtEeVAzLUMxZmxzVlBQQUhRQnNfR2tfYTlhRExTdVRpSUE?oc=5
+
+• Murli Manohar Joshi claims X account hacked after post questioning Modi’s Canada visit surfaces (The Indian Express)
+  https://news.google.com/rss/articles/CBMipwFBVV95cUxOdHFaMTZLYUZxZERXaFBBSmNrc1ZXTzFnQmZXMUllclhVZXp6a3RtTk04RGtQQlNuUDczYzl3bjZtTlpvMmt4MEZ1MVFncWRoLVMxb3JSODhqMUJqYkRWdEFsUERtNE9lTTFPQVJ1c2lCQ0dRUExWQmhnVnBaX1ZXVi1UNkwxeThsN2tQNmZ5TEwxMk9UMFljbnh3dnFUV00yTHVrdlZsb9IBrgFBVV95cUxObWd2ZzJOUFZpWjM1MFRCRmlPeW1RTUJ3LUJrQlpuMzVXRnl1Q05zV0k0OWJzYmVWQUVLRHJEVnUtcUoxZm5YOGJyTkJNR0hlQ0l3QWJKNHpOT29FM05JU2hpNFZ0TWdieVU0cFBqNnIyekdpaS1rcnRSQjQ1MF9idGRtYlpNSFdPMk5pcU1WTjVFTl9INHpsVEk4bW1QSjRlbDVDbkVtcDZsOHFBZEE?oc=5
+
+…and 5 more.</description><guid isPermaLink="false">IT-1797331402-30</guid><pubDate>Tue, 15 Dec 2026 10:43:22 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (12 new) - 15 Dec 14:27 IST</title><link>https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/</link><description>• Hackers automate NemesIIS exploitation with self-spreading malware (BleepingComputer)
   https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
 
 • Barnes &amp; Noble discloses data breach exposing customer info (BleepingComputer)
@@ -941,35 +986,4 @@
   https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxc1UzUUZKejJJMUlwdEZ1ME0xb2ZNc2ZCNEFtaXdpdjB0WVI3U0xrcTk5Y0dVSnVENjZ0MGRSV0tFMTVERFhNa0wtS3RraEtYd3NB?oc=5
 
 • Morocco Arrests Ransomware Suspect Over New Zealand Health Data Breach (Barlaman Today)
-  https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1CbDIyWGJybUJWWUV3UTdfc0lFcWpCMjEzcklZNjVVR2JWdVJvZTFqeDhPX3lZY2VBRUxxRkpaZHdzcVRtOUxWeDJkNUloTWpiZW9fOGJEVHhRMEVXYV9CZUlqamhoSDBOUU5GazZobXFGZ0ZaRlM0UTBteUg2WmV4U1dVZkJpNVFDbWU3SjBzYlhHNURiVjI3QnhUZGNnMzVnOTl6U2x0eWNP?oc=5</description><guid isPermaLink="false">IT-1797157761-30</guid><pubDate>Sun, 13 Dec 2026 10:29:21 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (11 new) - 13 Dec 14:29 IST</title><link>https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/</link><description>• 🇮🇳 CERT-In issues critical Chrome warning, flags security flaws in Microsoft products (The Pioneer)
-  https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTURtOWJSWmZTTGt2c3BrZjNZcUNrdng4d08tVFJ4X1ZsYnh5czBxTngyVkpyTXpod0dlZUZBYVN0Q2xTdXpXWTZzVXhnQkJFcHQ4bkcyVEdwOUdocF9IV3NpZjNEd0ZybXJQMjhIOHJNdGpOOG5BUjlWRHZmZ3NCYkNvTExVTFJVZnNPZm5IT1FVZUNZQ25ZU0xkWXB3REJmTFNjU1JHMkxvbzFUUzZZX2dRUlNwMV9T0gHGAUFVX3lxTE1IMVlfWS1xc1dJOWhIT21mMHB4cDR1cFY0S3R4Y2hDWDdodlpIMGdkdkRfMU9tcXV3QlFNcktBbzZIS0xiR2hKQlFoZUpoTzYydXJCQVFONFNpbVgxLTA1QW1xS2xLTUJKenFrckktbXNtVE1qX1lpYWt4el9xWnUxVGZCUzBLM3JxOTRnMGlJaGV3MlI4eEcwWks0WjhvTWVlZ0V3RFpkdEVkd0JRdDlRQlFQNzJYTzNhakJuMHJ4UkFTeEFQZw?oc=5
-
-• Attackers Used Optimizely to A/B Test Malware on Top Websites (Krebs on Security)
-  https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/
-
-• Who Runs the Ransomware Group Qilin? (Krebs on Security)
-  https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/
-
-• Microsoft Fixes Nearly 1,100 Security Vulnerabilities (Krebs on Security)
-  https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/
-
-• Widespread PHP Flaw May Cause Many Site Outages Today (Krebs on Security)
-  https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/
-
-• CISA Adds One Known Exploited Vulnerability to Catalog (CISA Advisories)
-  https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog
-
-• CISA Adds Three Known Exploited Vulnerabilities to Catalog (CISA Advisories)
-  https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
-
-• EVE Online Data Breach Exposes Account Details and Real Names (Techaeris)
-  https://news.google.com/rss/articles/CBMifEFVX3lxTE9zajRLc2tsRlE3dU9qeGh0UWhjYWc5QUtFNWFHVk9ZWnlXV1dlVDY1eUl0TG1iMkdQTGtUZFJqUlJEWk1sOHNQWGJBT0R6aGt6RXl1MlRyVUtWdTZiZDZ2QzRYTHBlNTJ4UDBGTFBQbmFJQTRDQTNXM3cxeVo?oc=5
-
-• States activate emergency delivery rules after Woolworths cyber attack (Ticker News)
-  https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU9yaVVqcFMwbjhGMThBTVBSY0hBY3o0TTdCU1UybTlwNTh1UWVVZEYyRXVLS0JyQWNPdWlHN2ZTQ19XUk9DcVd0bUtYSm9ncm9FWjd4cGprTXRhaVNXeUN6MFNQcWNhTHJlQ3A0eTBHYUM5OVpQLVNmZ3czWnk1ejhCUVZiOGtYX2dOQmhmc015VXlWUGstZlhOUTFaam5hVHB1aFpR?oc=5
-
-• Government issues advice for British passport holders after data breach (The Independent)
-  https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVJzZlZneE9GQVdWa2djYldpLUkzdWxSYTUwV3hzeGdsR3dCYkV2LXZZNjNlWjFfUXpDTU84aW8xWWJRbkh1TEZZWFB1dUlBWXpLM2FEWU9HQW0yXzc1aWFGWTVCbVk4bmpwRGR2cjlUM0V5eUFJSUJYRHl1d1NCOXNiTDJNSzZkSXJvT1RsZkIxTlU5cUh4cFRuSlI?oc=5
-
-• Japan's largest airline suspends some services after servers hacked (1News.az)
-  https://news.google.com/rss/articles/CBMirwFBVV95cUxPel9FemV1eXQxZ0hvMDMxQVJKNWlwdVQ2TEZNbmR4dlJMdTkzLV9DNFo5SE5fbTJoSXBidmZlTU1KRVZZQnJZNEhmbl8tQjljY3R5bGF5cXZqOF9TZ2dUZExGR1RzRm9VVEVzSGxYVXVoSm55WlFZNlZIMWpqNnR5UlFKSVBKSjZFU1ZxNjBERGdVUnNMYVkzeERVcmZPZHZlOVRhN1NZMEhoM0JVNWQ0?oc=5</description><guid isPermaLink="false">IT-1797152347-30</guid><pubDate>Sun, 13 Dec 2026 08:59:07 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE1CbDIyWGJybUJWWUV3UTdfc0lFcWpCMjEzcklZNjVVR2JWdVJvZTFqeDhPX3lZY2VBRUxxRkpaZHdzcVRtOUxWeDJkNUloTWpiZW9fOGJEVHhRMEVXYV9CZUlqamhoSDBOUU5GazZobXFGZ0ZaRlM0UTBteUg2WmV4U1dVZkJpNVFDbWU3SjBzYlhHNURiVjI3QnhUZGNnMzVnOTl6U2x0eWNP?oc=5</description><guid isPermaLink="false">IT-1797157761-30</guid><pubDate>Sun, 13 Dec 2026 10:29:21 +0000</pubDate></item></channel></rss>

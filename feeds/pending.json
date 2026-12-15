@@ -125,6 +125,146 @@
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzFqQUVlZXkwRE14Q1hKRThTQXhFaGRyamEzZXlVTmwwTGRhOWh6MEM0ajhxVHkwYzVsWUllem1tMU9oa2V3SGxNMXdieHJ6aDJqaGZHaVkzd0dfZDU4cGV2YzAtR3dtcWRVbmYtUU1jTDI0NklESTR5RjBtbGk3YlF0Z0htaE5kWUtGTWZiUUxDMEFkNDVSdldOX0lsNDU2N01iS2M4bHhMUUpRdmhRWWw3SGk?oc=5",
 "summary": "‘My account hacked’: Murli Manohar Joshi over sharing post on PM Modi’s Canada visit The Hawk",
 "india": true
+},
+{
+"title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+"summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+"india": null
+},
+{
+"title": "ESET identified a self-spreading worm that exploits the NemesIIS vulnerability",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205607/hacking/eset-identified-a-self-spreading-worm-that-exploits-the-nemesiis-vulnerability.html",
+"summary": "ESET found a worm that scans the internet for IIS servers and exploits NemesIIS (CVE-2026-142748). Ransomware, miners and AI agents are already using the flaw. Researchers have disclosed a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw NemesIIS (CVE-2026-142748, CVSS score of 9.8) to break into vulnerable servers. ESET found it. The […]",
+"india": null
+},
+{
+"title": "New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205588/cyber-crime/new-zealand-police-seize-infrastructure-in-kazu-ransomware-investigation.html",
+"summary": "New Zealand police arrest a Moroccan national over the KAZU ransomware attack on health provider ManageMyHealth. Moroccan authorities have arrested a suspect accused of operating the ransomware group behind the 2025 ManageMyHealth cyberattack in New Zealand. The arrest was made under the supervision of the public prosecutor as part of an ongoing investigation. The arrest […]",
+"india": null
+},
+{
+"title": "AJ Bell reports client data breach following cyber-attack",
+"source": "Private Banker International",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcUExWEJOVE13ZUliS29LNDFvTDlTM0dkS19SRngxY2N2dFBzdVY2bGxnT3VTc0RJWnNxYy16Q09iSzk3WlNGYmR6NWlVTEFyMTk0YmxBRzN0d0JQb3JVTkpzY1J5dmJFOHdsdFVObElfbEdLMVoxTWdYVzFUMVQyOQ?oc=5",
+"summary": "AJ Bell reports client data breach following cyber-attack Private Banker International",
+"india": null
+},
+{
+"title": "International operation disrupts prolific Russian ransomware group Akira",
+"source": "The Kyiv Independent",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObWg2MWtKbEVud0VlZmNLbG9xQ2k0Y0pYMVhsTUFaVTVkZWNnVzVheUtLejFnRjhYdF9PM3ZmM2dqT3VfX0h3dmVLdk9NZmhCSnpEOHo4bWhEMk45Zl96bHlOeHNLUlpiRWJ2eWlYYTRvTGR1blpUTFUzdjhub3JGY01FaGN5eGY4ZndZR0Nvb2hjcmRVaG00MlNZdTZ2ckwydlA0?oc=5",
+"summary": "International operation disrupts prolific Russian ransomware group Akira The Kyiv Independent",
+"india": null
+},
+{
+"title": "Operator of servers used by ransomware group detained",
+"source": "朝日新聞",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCUTN5S0N4X3FoRDdlU1owNkYyX0VpSjgzZWU0eklfZEd1WGhoY09SSGdnN0M3Y3lPYUNzSHJOb2NVRl9aTzdTdlVNTk5RMHdSSnBhVWd3?oc=5",
+"summary": "Operator of servers used by ransomware group detained 朝日新聞",
+"india": null
+},
+{
+"title": "Kirkland & Ellis discloses data breach after unauthorised third party accesses network files",
+"source": "ETLegalWorld",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNlBTQ2hadDZRTVpMbWRBUF9YaV93VnA5OF9GSWp2QTNiQ29xaExqcUJEOTlpTnM5NVktOHdtaGpQVWNPOTZFWlY4OEhhMXNiOTFfUm9wVnpiUXBCbGVfXzh1am12Qm51Zk9GRGUxY2pIZ0hBZWx0dGd0Z19IWURIRDRQRzNRWTVtRk9pTmNHVFlhWnhQUENUMWNsR1IyY3dCc1hrQTRGUmFQOXRPemx6YXVOYUplczB5TXJram0tRnZBaHNSNlNEZmctbFlFcmxpS0pDUHBZeUF1cjNsV1A0WGt4Zk1lUEo0azBjZGhHLU5hWkRk0gH6AUFVX3lxTE55U1ZqeS1pb0V0TE0zLVhqRmFocFQ3S3p6clhwY2NmN0hmeTVmdzZOalMyWlp4OVE2RXBxMEtIdGdnZDVDVWJtdWV1Tzg1azlKNTlqdHFZOXpfd0ZOZFgzRG16R0JTcWh4STRVQlppT1gtV0FOYlUxQzhVTV9WSG1sbGRMbEFJMDFScFl1NGNxM2p2eFd6aE9OYlpQbEl0QkNGd3FqZ19rLXBEME81c3k4S2R5TzFkMWRsX2VZa01sa3k3T1RISmZfclM3S2M0SnFwVHpPeVY1MUk1ZU42WVVheFhFNTd0SVRSMVZZd1J4a3Z0SHlsYWUyS3c?oc=5",
+"summary": "Kirkland & Ellis discloses data breach after unauthorised third party accesses network files ETLegalWorld",
+"india": null
+},
+{
+"title": "‘Major’: NSW Legal Aid, Police hacked",
+"source": "News.com.au",
+"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOFotN09zRHdIUkZIVlA3ZkY5Ty1xdGl5bzBEYTczSHBTS3NIWVY0WmF2dGRTbDZLWlFRUTZjZHgtUjQtSVhrc2hJTUliaXBjQkgzSHZsU2VZTHJpWU1HNmo1Y3NFOEpPaDU2dkFyWC0xT0RuYVJEa3lKNUktYk1OakRFOFVVM1MwZEh0WXBIQmY2VnFzdFVrNkhWeDhuRTNrMmdxRm4xSzhuV0VjQl9JMVY5NkxueFNJRHRqMUoyaGNHN21uOWpBa3lkeHRFdWxGR256UU1ham5scElqNXV2X215aXo1bUJHREM4Z1VWdl9naHJ4WjF0eNIB_gFBVV95cUxNQzlxckttSmVsdEJiSTVnamw4NTlKUVlRSFE0aGxVMnFWWlk4d1dMVFg3VnJEVFc3VFJWQjBTMEtIWm1EemJMZU1RX2RjNWljU3FaT0hxV3ZhdHFtZ2U5T211TjlpRnljLVBxbWRXdFZ5SGFPaV9LS0NTbVdHTFE5cWxkc3RLTFgzRVEwSnV3M3V2RVdDSkpBVmJXYkxKdWRXbk44TmVRQlFCTW1sT3ZOUmk5Q05wenBpdGsyQmYybUhOajAxcTRCemJRZmJ3WmtNRVhkTF9vWnBlaXFIenBVMnlEbzkxZWhJSGhoaC1IdnBDaV9sNFJCVFc1QW1CUQ?oc=5",
+"summary": "‘Major’: NSW Legal Aid, Police hacked News.com.au",
+"india": null
+},
+{
+"title": "Data breach at marketing firm affects Marie-Stella-Maris, Barnes & Noble, and other retailers",
+"source": "RetailDetail EU",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXJhZ1U5SnhMTjhqVHFsVW5iTXQ5b0h6V3VkR2RpRXZEQkZMT0JyTzlNSWo1V2N4ZTRTVzNPMkZoVU1QWm5abUNCSnhPVzVYUXpKYmFsMkw2S3Fsb1N0TkZaTS03V2JsMUtDYWJpRUdMVGU4S09DOW4tRlRIZWFJajdORjZJclJWRFhaWmk3NFFNWVdjMVhqR2tFenBtVUVjNHFQa3prYnZRZ3hCN1BBVXFQRFREWVRtU0lpeFhacDlTLVI0VUxjMnZMQQ?oc=5",
+"summary": "Data breach at marketing firm affects Marie-Stella-Maris, Barnes & Noble, and other retailers RetailDetail EU",
+"india": null
+},
+{
+"title": "Hacked fridges, tank gauges and chargers: why cybersecurity is everyone's problem",
+"source": "Mobility Plaza",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVFpLRUNCM3FGOUVzY0RSMlRkTzN5T1IzNDF3d2NldUtXM3k5c3BFLWY4TzVZVmtyejVzekpDbTAyTGQ0cmlPd3h4dHh6OW95MnNoMGdBcnptbGtLWnZURGNHV0VNNzBpTkw1MV9LVmxwQ1JLZER6cFlfVXlVVFR0V3NRUUFZQWoxR1h2QnFQSklYOXJVQ19taGl4T0hlZG0yTHpwZ0c1NHZDUVFaV0ZPYVdNLUw?oc=5",
+"summary": "Hacked fridges, tank gauges and chargers: why cybersecurity is everyone's problem Mobility Plaza",
+"india": null
+},
+{
+"title": "Veeam research finds AI-generated attacks overtake ransomware as leading data threat for 2027",
+"source": "Intelligent CIO",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMURKM0FoeW55R180aGFJWG5YaGkzdU9xYXFSclJaWngtTHlUNXFOeWhVVEdxMDFwd0FJVUtMQjV2RE1zLWtGbFFRWjV4bnhleF9YWDJGNnVhRGF6SDV0em5oYzVlZENUYm00ekZ6R1hkNTh2MXV1bXNRR0tRNGI5SXFxczlYdUd2R2theXlkd0pKdTdIQkJIN1J2TnIyMENfVXRJcGpvbjdTRUVWVkNRUWZnMS1WWXAySWdEcHIyblkwaGRsVnBKSnQwRFRzQU4wUmZRUnZB?oc=5",
+"summary": "Veeam research finds AI-generated attacks overtake ransomware as leading data threat for 2027 Intelligent CIO",
+"india": null
+},
+{
+"title": "Key member of global ransomware group Akira arrested in Romania during international operation",
+"source": "Romania Insider",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWlDRnZYVkE2MzBSb0tFZTRua1VWNlk0YTZGQmZiUHNtWGVrclY2RVRNczV3MWFXaVlITWpaajJTYTJ6NXFQSWF3XzB1blhoQU5sVDZBSHBQUWdkaGFsU00zVV9GcDB1NVR1N09ReVR2MmJjOE1SeFdIVUFIODNFYnJuQU1NZkh3elRwdGNaWVpRcU1YU3VwdWFiRThQUQ?oc=5",
+"summary": "Key member of global ransomware group Akira arrested in Romania during international operation Romania Insider",
+"india": null
+},
+{
+"title": "Police Disrupt Akira Ransomware Network in Operation Dystopia",
+"source": "Gridinsoft",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MVHpSU21XVGl3WXNYSkl3ZFZkWjlhNmJNb1Q1V2JnR18ycGZ1SmpOQnRTeGVoWTViZmc5WmxzbFhfQWtYTUd4RGVSZ0VKbEE0WmhuWTBtbU1VRG1uRFRjMndheWNGODI3aDVleE1taW1qdw?oc=5",
+"summary": "Police Disrupt Akira Ransomware Network in Operation Dystopia Gridinsoft",
+"india": null
+},
+{
+"title": "Singapore supports international law enforcement operation targeting Akira Ransomware Group",
+"source": "TNGlobal",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRmgzc1NRS0Z3RjFIUkNzNlNmV21XdFJQeWpiYjZ1RTVtbU05eDZaWlJqTld0bzU1QkRqdHBVbEVDUVM2VzZOUDRmbVVqVGhMd2VuZTdkQWU0VDNoV2RCNHBzUUxpbjRXakJobWlFcDk3TFhPUkZEUWM0bHc1OEVXck1Ialh3Vm8wMlBBUnZRVG5TNENyczhvQ2ZlRXNrdUFVZHNadGtEeVAzLUMxZmxzVlBQQUhRQnNfR2tfYTlhRExTdVRpSUE?oc=5",
+"summary": "Singapore supports international law enforcement operation targeting Akira Ransomware Group TNGlobal",
+"india": null
+},
+{
+"title": "Murli Manohar Joshi claims X account hacked after post questioning Modi’s Canada visit surfaces",
+"source": "The Indian Express",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdHFaMTZLYUZxZERXaFBBSmNrc1ZXTzFnQmZXMUllclhVZXp6a3RtTk04RGtQQlNuUDczYzl3bjZtTlpvMmt4MEZ1MVFncWRoLVMxb3JSODhqMUJqYkRWdEFsUERtNE9lTTFPQVJ1c2lCQ0dRUExWQmhnVnBaX1ZXVi1UNkwxeThsN2tQNmZ5TEwxMk9UMFljbnh3dnFUV00yTHVrdlZsb9IBrgFBVV95cUxObWd2ZzJOUFZpWjM1MFRCRmlPeW1RTUJ3LUJrQlpuMzVXRnl1Q05zV0k0OWJzYmVWQUVLRHJEVnUtcUoxZm5YOGJyTkJNR0hlQ0l3QWJKNHpOT29FM05JU2hpNFZ0TWdieVU0cFBqNnIyekdpaS1rcnRSQjQ1MF9idGRtYlpNSFdPMk5pcU1WTjVFTl9INHpsVEk4bW1QSjRlbDVDbkVtcDZsOHFBZEE?oc=5",
+"summary": "Murli Manohar Joshi claims X account hacked after post questioning Modi’s Canada visit surfaces The Indian Express",
+"india": true
+},
+{
+"title": "Murli Manohar Joshi claims X account hacked after post criticising PM Modi’s Canada visit",
+"source": "The Tribune",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRDlRN2NHSUp6SkxuVmJJYTE2dVhxVUpVUWowSDhMVncxeHQ3T2ZZUVo5WWw4cF96b3Z2anVEOXVaM0Q0YkVzaFRSUmtkUjlJRGJKSVpZT251SS1fY09rbTZXZVd2dzZGemU3Z2NMak9CaEt5ZkxHbTUxcmFXeTlzQW52a2pSakdNUFFHMUg3YWN3YkxqaHFabWk3TXZXcnM4d3hRYjl4M3Zmb0dSZ0VfbE01ZzhkRm52c3dFT2dYdVVxVE1qQnhpaNIBzAFBVV95cUxQMmdXQWI2U0RXWFRGMWZlWWlpSGl2TzdmMkRLUmV4M3YyVVlDaXpOZnFZNWJGREpiX181WE9iUnVhZEpSM0J6M0pyRV9SalBFNW9rT0U1d0FILUpSY1hCelhEOTg4UzBqOXpod2lwWGJFN25IYUJYX3dHNXA1ejR3R3JGSUFtSUFFMElTREltZnhWOHA0cWhkb3luNlNVcncwSVg3ZUVXOVpEa0MzMWE2Y1ZETFpqOTVPQlpSdlUwVlpTT2pMYVZlVDE4aEw?oc=5",
+"summary": "Murli Manohar Joshi claims X account hacked after post criticising PM Modi’s Canada visit The Tribune",
+"india": true
+},
+{
+"title": "Murli Manohar Joshi claims X account hacked after post flags '10 drawbacks' of PM Modi's Canada visit",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdWswQzBtZWlCNmVFR3JpSl81N1VZRTBGV1hDOG9ZTmVvcDh2azRoN0JLMy1pbU9EeVlLX1BCR2w3dHVxR0pwSWNEMl9qZXNOQVh5NURIWE9RWmY2MDlQb3l1TE03VHFsazRRQmNjQTIyc2JibDBQS2JnZVg0QXdVRFl1SktHSlZ5a3NhMGlWcVc0WERaVGhWamYzRVB5RHpEY0tmelJMcXpDUnhMdkh0eXJjRUNiYnNESHRIUVFKSDYtYVF0dmxtd1UzeHNyZzZsVjgwZFJsYVpVV3o4NFJuZFdTRlMxRUYtMHpaWHNLOEtLUldMVV8xSXFB?oc=5",
+"summary": "Murli Manohar Joshi claims X account hacked after post flags '10 drawbacks' of PM Modi's Canada visit The Times of India",
+"india": true
+},
+{
+"title": "Murli Manohar Joshi says X account was hacked after post lists drawbacks of Modi’s Canada visit",
+"source": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORjdJNXZWanBpOHVUWmpkWnpYRjZqbkotRGNNYjJsalBkdFVYTzg4SG13eFEzY1diRng4WlRUaE9vRGUtZ00zWkI1NHRFcVJsMVdTQzFOQWZubkw0ZXFTT2NYT2JhZldVNFl3Ukh4bFhIaHJqS1p4UkpObWtKNVVSTURwcWdXWTlsZGJYRjdoV28tcV94UE4wYi0xU1VkVy04dFVzQ0d5R1hFWTNKY29XNVNwbWE4ZGQ4eURFaF9fZXdsaFRDRTdpOC1BYnotS2tKRjByWGpHblBPLTYxM0ZRZTNBVnlWLWhYa2hMSzhiY3BaRnBKaUIteFJvQzFjWWxrNWMw0gGIAkFVX3lxTE9HSUxtMnM0RFQxZmYzSVo5Nkh4S19Ca2hKS1JGZ2dTblY0YzljcFhOUFBIb1ZOZkxXaVdMUENNcEdzMmszQkkxWmVJeUcyVWhOM3M0Tld5MVEybGtrWHdHX3NxSkRIQnVOTldlMDAtZDhvMDBaVndYUUNMaDVTLVpTWm42c2xvV1R2UGk1WmRIUDhycV91czBtaklYZ0p5ZmpOVEZGVjBFWFdOa0lHTjVjR1psQi02MXpqcmJEdkpjeHdod0h4NDYwRTBXWVRhdXhad0hUY3I5RmMyaFBWYWlXa1RFMUNCd3ZNTkdXc1JHUk1iVGhVR0tJUWxJU1Azb1RDTkxHVFdUSQ?oc=5",
+"summary": "Murli Manohar Joshi says X account was hacked after post lists drawbacks of Modi’s Canada visit The Economic Times",
+"india": true
+},
+{
+"title": "Murali Manohar Joshi Claims X Account Hacked, Distances Himself from Post Criticising Modi's Canada Visit",
+"source": "Dynamite News",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNW1JTzhDUGNQWlRtNXJKLU03N3liN1BVc092VUt6OUpnS2dYTmR1M2NvY1lUejNERWliczQtRHdYY1ZPb2Y4M21tQThFVEc3WEVGdnczOEFjNVlXN0xndmludWVOR1pkYmVUdXZSNHJHalZzVDN1ZTBXZ2plVW5oanBDZUp2X3hzelRHa0tCUEFaU04zVHdZam1zR01yTDhYc3lGM2wzQWQ2bGRpaGp0cG02QWIzdVBPZzhWWnl2MmlqOVY3Zy1Pd2lSVU4taS1HZk8zX2thbUvSAd4BQVVfeXFMTkVMNjNKUzlNbGdiQWhmQmQwTHI0clR5TkFTYjVZWEJPTjYwNlozZW5tX0dVbWgzWkZzVlU1bXozQ2F4NG1rT1ZIeFowVnFpWUtUbWtrVUl3bXpuc056MmR6ZHZ1Y3NmOFhpUXp6MUpxNmN0YldvV2VIdkJpOVFvZW12RE05XzMzdHc0VXNzdU1CbGdNWThKdkRndFRPcVZDcEFTZmRaM3QwLWZRVW5HYmd4eW8xdmFGUFhmMm5pbjZxUUNLcm55YnJPQ21fU0hXU215UVE5UFZ1cGU4WGtR?oc=5",
+"summary": "Murali Manohar Joshi Claims X Account Hacked, Distances Himself from Post Criticising Modi's Canada Visit Dynamite News",
+"india": true
+},
+{
+"title": "Meta Outage Hits WhatsApp, Instagram and Facebook Across Countries; Over 32,900 Instagram Complaints Reported",
+"source": "Convergence Now",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPT2lhUHBnbldZNEt0TDBMc05rTXQyR0w3RHhodE1kM0FEcjFVRVhkeVFfN2lDM0NpRWhBTlpmYmJFemUxOHZ0UVQzZzBnRnRHWWxzUlFQRGQyYXVkdVlYMXgtcTlOWUpmNmRKVnozbnU2aU0zZTNSdUtSNHVnUEdIMmNHTVpmRmxxbkhxLVBqYm10c25SdlBMbUdhZWdic0pRaXRBRVIzNGhKajh5MHJaTkE1SG9mNGVGc2h6aktnaGRkdEs0U0ZSSm55NUNMTGJXNVNzeGd3WUZGMXFPMC11X2VuUjg?oc=5",
+"summary": "Meta Outage Hits WhatsApp, Instagram and Facebook Across Countries; Over 32,900 Instagram Complaints Reported Convergence Now",
+"india": true
 }
 ],
 "OT": [
@@ -169,6 +309,41 @@
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQenh6RW1DcWl4TDNkcHZma3ZnSzRrLU51WWNaTzRoYmg5cmFsb2J2TkRYUHZOeUphY3lZdzRmb3p3RUtJaERqd1JnY0VQMllYa3Z2ZVB6LUgtdllIb1ZkcW42SVFOQTFlUV85eFFaQ0ZfUFhITTdraWx1VWhTLWhIcURmaU9MUGpLQ01Ma0lTaWhON0R0VWRkNkJMaE13LU4ybU0tRlBJSC1Lelc1b3c?oc=5",
 "summary": "AI Hackers Target NASA, US Energy Department in Campaign Across 80 Agencies Sify News",
 "india": true
+},
+{
+"title": "Energy sector cyber attack attributed to Russia",
+"source": "Counter Terror Business",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3dpcjYzN0pwRGFrRm9rWGQyd1lTTXF5ZWVOYzU1dUJ5a1YwbjlyNklTOEN4NjRJS2RaemZHV2Qxa1FVLXRKd3AwS2V1dEJFUWZqR0pRYk1mNFhzaFM5c2JEZVExclJUcTFINjhTdXdEYVJNLUJ0RVQ1Y0lZVEs0Nm1VaXJ4NmRmUmZfXzJkQVNNbE1jTFZn?oc=5",
+"summary": "Energy sector cyber attack attributed to Russia Counter Terror Business",
+"india": null
+},
+{
+"title": "Iran-Linked Hackers Are Targeting U.S. Infrastructure. The Entry Point Is Alarmingly Ordinary.",
+"source": "Medium",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR2M3T19ZVW91b1hTYVh6WWN6VzVWazJVbjhkTTRTQUxxVjU0MjlhS0FubExiTXFMdkpOekdtN1BYbTZVTG1OanY3ekpXcVFlRFFNQ2dIZ3o3d25ZZm5tWXRxenJyLXl1TEJxaktGSTZNVkVoTFZ2UWRvZEwwY0ZxMWlOamlxUldYWHVtN2VDdllEUnN1YUNYWUoxWHpDMi02c3Jkd2tKMG9jVHN3dzlkV01iVWlzSmc3Y2tmYXJ2NmljaTVLb3R5amNuOXo3MUh3Yk94Sw?oc=5",
+"summary": "Iran-Linked Hackers Are Targeting U.S. Infrastructure. The Entry Point Is Alarmingly Ordinary. Medium",
+"india": null
+},
+{
+"title": "Russian state hackers accused of targeting UK energy sector",
+"source": "Engineering and Technology Magazine",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZURoLS1KV19Ud2tSQTdNMFMtNV8yYmFFUDB5ZnRpWDhhbFVhbTE1MHpsNlEtMmkyME9oWDRfRjdFNEF1MDBrR3hXd2NCV3RzbVh2cHFPVWxKNmQ4M0pfbDRtM0N6M0lGNkt6cFpsLTdaUU1uUE42dXJOYThmeWpINFRJMUpGT3JLRlgtSVNENXRTaG5mVjJUSU84dWJzNTky?oc=5",
+"summary": "Russian state hackers accused of targeting UK energy sector Engineering and Technology Magazine",
+"india": null
+},
+{
+"title": "Russia Accused of Cyber Attack on UK Power Generator in Major Escalation Against British Infrastructure",
+"source": "www.systemtek.co.uk",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVEg5ZzVfN1B0bV9mV2xBcmxsV1VOUVZ1VHhKYnJmcXNHbkgwb0dkdVVUcTJOYlVtZ1JMVGNHaXBTUkxmNUNuT243QVVtN29aZFVMc2tpM2hQNjMzVHNOdXRMVjluTl94dUJPUHdEVW4xUzllUmdGdGhUMXN3MWJPUzlzampvRk9sRHpoOEQ3YmE4dG1XT3UzdlhoOFZkX3pQWEtscHNNRU11bFg5TlAwb0dXWjV1MnhBaTgxX0xYMlpsUjNyVTBLdzhDOHdPc0Vibms4Vkd6SQ?oc=5",
+"summary": "Russia Accused of Cyber Attack on UK Power Generator in Major Escalation Against British Infrastructure www.systemtek.co.uk",
+"india": null
+},
+{
+"title": "US Takes Down Akira Ransomware Network After $3M USDT Seizure",
+"source": "Mena FN",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORmJ6UkRRaFI5SHlRZzNlYVpDS3YtcUV5TEpMbkc0U0N2ak56VGNLaV9RblUzZ3pXOEowYXZtY1BIRVdLanBRU05US1J1XzQ4a0lWYlVyaFE1NG56aGhwbFV3cEZOcFJrR2xZSFVjcVg2ZlVlaW9kTnZsaU1WSDc0YVdaQ1RFT2NTNHZTRk5GSGFfemF1?oc=5",
+"summary": "US Takes Down Akira Ransomware Network After $3M USDT Seizure Mena FN",
+"india": null
 }
 ],
 "last_digest": "2026-12-15"

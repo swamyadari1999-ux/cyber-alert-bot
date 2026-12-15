@@ -41,6 +41,90 @@
 "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdmFKTXRfQnc4TGV4bFF6YnFYYlhIWFhzS201YlFXLUdEOHYtRXkxYmZJUlhWaUFjTVA3cWgzUXp1RFdpdHpPUC1aYk5IT1N3RUhaaWNRU1otVGhYRkdZTmVtX0xkWUY2RkJpNVN2alk2V0p1NGdpZWw2aG1wMHEybmo4bFVpaldXYWlod2hJWldPTWpmR3RJc0JENk1TWXZRY2s0a2oxWnRtUFNxWXlwaHNMblZHMmQwc2V2djdB?oc=5",
 "summary": "CERT-In urges immediate patching of Microsoft IIS vulnerability on Windows NewsBytes",
 "india": true
+},
+{
+"title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+"summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+"india": null
+},
+{
+"title": "Barnes & Noble discloses data breach exposing customer info",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+"summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+"india": null
+},
+{
+"title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+"summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "AI-Assisted Supply Chain Attack Hits Hundreds of Organizations Through DEUTZ Software",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205569/ai/ai-assisted-supply-chain-attack-hits-hundreds-of-organizations-through-deutz-software.html",
+"summary": "Microsoft links an AI-assisted supply-chain attack on DEUTZ software to credential theft across hundreds of organizations, urging rapid containment. In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to hundreds of organizations. Field Effect reported it first. The target was the updater for SerDia, the offic",
+"india": null
+},
+{
+"title": "Police Neutralize Ransomware Group Servers in Int'l Operation",
+"source": "Nippon.com",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FZHZYLWJoa1QzUFJ2TmJ2bTd0blMzdXByR0VndEp4TmJlejlxdmEyaU41N2hfeTZFZkwzbE1STXpJS3RjdENPdDdCSVVtUXQ4bjFDdQ?oc=5",
+"summary": "Police Neutralize Ransomware Group Servers in Int'l Operation Nippon.com",
+"india": null
+},
+{
+"title": "New iOS zero-day exploit allows sandbox bypass on iPhones and iPads",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHY0aTlIMTAyYjlZRDRNRHlqM2xxeFdRb24zZE0yQnozTF9YbkhhUHNoWlh5b0czSDVyTUhOZkVTWkwzNDlNSzZPcFh5c21VdktaUmtzMXBTUV9sVzZPNThNejIyaWxJZnZWWl9XRjBKQlVDRjZTUGtBUUh4WEJ3UzdUU3BCU0g4MmZHRFlRN19oYzZhSGQtSlNaUFp2UQ?oc=5",
+"summary": "New iOS zero-day exploit allows sandbox bypass on iPhones and iPads SC Media",
+"india": null
+},
+{
+"title": "EU Sanctions Iran Hackers Over French Supermarket Cyberattack, Listing Names France Published",
+"source": "Tech Times",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3ZXcXZIX09KYWFCY283YW5qN1BsaVBfNHYtb1B6QnpPU3E4eUZqQ0ZzZ0lTSmtUcWhTUXQ3VkNUX2xlbm11TUw3OXVGOHc2YWtpRUJscnBvYzNIVnpiVlpvY2xHcUo1b1pZZ1VtWFZJbHI3V3VVVDdKcm1aXzh4SDlULWloRjY5OEpoQ3VYZnEyMUROUm1DUlExRVhGTFlZeVU1QXBlcEoxXzBHWDE1Tm5wSXpWempvU21KMWZNMEo4ZGQ3UWhTVGI5QXg3LXJYZ2N5T0xsaFY4Z1d6ZXlRdg?oc=5",
+"summary": "EU Sanctions Iran Hackers Over French Supermarket Cyberattack, Listing Names France Published Tech Times",
+"india": null
+},
+{
+"title": "Government issues advice for UK passport holders after data breach",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzh2WWROcDdPRXVKTlgxT3RkeEd6Q2tzV2NSWVNraERMRFlxaTRMdHhsZTBTSmF5Q0FrWGoyblR3WGI2VUlpbFc4bXlCVkV3bVEwaFVQeHhBdlVtVm9aNU4xNXU2UmhuSGxnVnl2dFhZUUlCRWdPRUpFdTA2MVhYenlVQnFwWWxGQWl6U09rU2pxQVlHQVlhdGROSU9ETlJyZnMzQWRmNGU2MnYx?oc=5",
+"summary": "Government issues advice for UK passport holders after data breach The Independent",
+"india": null
+},
+{
+"title": "DOJ filings: Akira ransomware is Conti reborn, with five names and $400M in US ransoms",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWlcyZmlWaTNkbXpEVjlzakRBQUtkUkVHTTl6YUdQNG51enBwbWR3eWxZYXd2OHJMOTdRa0c1SmRadmE2U0ZsZEphenRJcVplb0sxUW1JdjFMS3pEeUhnSlRXZGk2VUZ4QzlmcEY0NW45T1BOdGJCcE0zWThpUjl6WGlWRGM0ZXJYaGw4X0U3bXprQQ?oc=5",
+"summary": "DOJ filings: Akira ransomware is Conti reborn, with five names and $400M in US ransoms Yahoo",
+"india": null
+},
+{
+"title": "EVE Online Breach: 4 Days From Theft to Discovery",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFdLSFU2cEpCTk1EREtpdFFvZ3NTNnJZWkhHbTRCZ1RWNnEyeldUNVBsRDZDZ2F0WUZHTmdFYjlGekZ0NHNtUzJGTkIwbDdmVzZsSVp4cHlMMkhUUXdYelk5QnZIX2YyUm01THBPeHdhR1phN0dSWG41WHEyd0NfVA?oc=5",
+"summary": "EVE Online Breach: 4 Days From Theft to Discovery shattered.io",
+"india": null
+},
+{
+"title": "Murli Manohar Joshi shares X post listing 'drawbacks' of Modi's Canada visit, later claims account was hacked",
+"source": "The New Indian Express",
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONDEyalhFX1FwT3BaYTVUTjE2anVwMWpSZy0zajJYSkh2Y1FCVmhaN18tSWFJY1RCTWNWNERyZFpWcVJFbWlTMHFMTVdGSjJ3N3NtVW15WkNXRnZhX05heWwyVmNhQjhIZEI0am5IMUE3R3kweU5PbFNTRTF6UXJTejhkcDlzQl9sVm5XM0ZDUXdPenRqa1hLcU43X0ZUQkZSa1BOck4xbjllOFF3bVA5R3VZLXJaVjZTV1gwQ3VSY3pGaFVycWlBNlZOMnJpMUlkRTNQbU1Tenh4blJOZUh2Yk1seXVFa0pwSDlfatIB-gFBVV95cUxQMXcxSG9UX1dYWk44YU5STUJ3QTlwVF9QeTJUZUUwOVZvSEVLRUxNcTZPQ3RWaWFubVVlbEp3ekFMS0FQS0I1OUhaclIza0U4RDl3VkpDUUlpRzlOWmFiYlNZeW1MMVNZVTc0STJCeXpRT1VFaERWNmFSREdieDl4SXpoc005NExWZ1VkTUFuSzBfbEhydElyZUxrN3Y2VXN1Snp0WDZWRUMzajlkWU9oRXg5ZkZVdnh6NC1tZnZmWGVJLUg5dGR4SXY3aTNRRUpqWEdJSU1NYlp5NDZqTHRQR0VlVl9jcUF6aXhlZ3BvSlJKaUZEMHo4SWFB?oc=5",
+"summary": "Murli Manohar Joshi shares X post listing 'drawbacks' of Modi's Canada visit, later claims account was hacked The New Indian Express",
+"india": true
+},
+{
+"title": "‘My account hacked’: Murli Manohar Joshi over sharing post on PM Modi’s Canada visit",
+"source": "The Hawk",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzFqQUVlZXkwRE14Q1hKRThTQXhFaGRyamEzZXlVTmwwTGRhOWh6MEM0ajhxVHkwYzVsWUllem1tMU9oa2V3SGxNMXdieHJ6aDJqaGZHaVkzd0dfZDU4cGV2YzAtR3dtcWRVbmYtUU1jTDI0NklESTR5RjBtbGk3YlF0Z0htaE5kWUtGTWZiUUxDMEFkNDVSdldOX0lsNDU2N01iS2M4bHhMUUpRdmhRWWw3SGk?oc=5",
+"summary": "‘My account hacked’: Murli Manohar Joshi over sharing post on PM Modi’s Canada visit The Hawk",
+"india": true
 }
 ],
 "OT": [
@@ -57,6 +141,34 @@
 "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2aUhncXdycFBBZG1WcXBpaC1fOUtTZV9vSERlQ2pSZDFMTW5NRDBjOE93MDdUMFFBRVEyVUZxOVFlSGY0THVJZVNtZ1AxeEVXYW9nU3VXS043Qzh3a1ZlVXdRWnhyVFpGQnFPS1AyS2pybFgwd0c1YXF4dVVBQU0?oc=5",
 "summary": "REALITY CHECK | Trezor Data Breach Expands to Over 100K Customers After Shipping Partner Leak BitKE",
 "india": null
+},
+{
+"title": "UK Blames Russia for June Cyberattack on Energy Sector but Publishes No Malware or Entry Point",
+"source": "Tech Times",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNklnbmJsUEdCZlRzZHJvWTg0a19IbGpjNXhtYUlJbXBFLUxqenloLUhvTGFFcVpGOEhPTEtpV25sTmtvbC13UWdKRnRFNUd6UDhDZEJvdkNFUUN6OWIyTE1ZQjYxLTJ4M3FxQXF2aUpmYW9FS041RkFxcmZMSjBYZEhHZ2hwTkF3UUR4dXFEa3l3MlFsVGZtek8yZTBEUUJ2N3c4MWpWTFdLa3FjUUxQQTdOcVJDaFh1bW8xVTMyNGNpdFlDTUxwVEJGa2ZFdkZp?oc=5",
+"summary": "UK Blames Russia for June Cyberattack on Energy Sector but Publishes No Malware or Entry Point Tech Times",
+"india": null
+},
+{
+"title": "UK Blames Russia For Energy Infrastructure Attack",
+"source": "Silicon UK",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sTkZzU0ZtaEhkckNfWVRGY0JtMHhidzc2NjQwY05tMVBubnpFSmRHdGI5NXdyZWczZEprdHlUSGZPQnFZdGRqanF3eWl1YWVacVR3UXZCYlVDeHRZbUVVWDhWblNSa0RadEVnNDRZRQ?oc=5",
+"summary": "UK Blames Russia For Energy Infrastructure Attack Silicon UK",
+"india": null
+},
+{
+"title": "Singapore airport hit by cyberattack as IT outage grounds flights in India",
+"source": "Crisis Monitor",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcWY1WTZndVJHX3piaEtteHVkSWJ5NGVGWlJqeXQzaGdZemFqOWdGRTN2T0l5YmV6bVdWbGVsRGtqTmc3cGdoUlFTQmZKNGdRUlYxWS1IS293QmdkSm5CTF9XVEwzSUd2VjRZQXpScjNwM1RvOTZabUFXZEpXSy11c1lfSEhDakJCVmpaOVhxOWpOeDRkQm9nWA?oc=5",
+"summary": "Singapore airport hit by cyberattack as IT outage grounds flights in India Crisis Monitor",
+"india": true
+},
+{
+"title": "AI Hackers Target NASA, US Energy Department in Campaign Across 80 Agencies",
+"source": "Sify News",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQenh6RW1DcWl4TDNkcHZma3ZnSzRrLU51WWNaTzRoYmg5cmFsb2J2TkRYUHZOeUphY3lZdzRmb3p3RUtJaERqd1JnY0VQMllYa3Z2ZVB6LUgtdllIb1ZkcW42SVFOQTFlUV85eFFaQ0ZfUFhITTdraWx1VWhTLWhIcURmaU9MUGpLQ01Ma0lTaWhON0R0VWRkNkJMaE13LU4ybU0tRlBJSC1Lelc1b3c?oc=5",
+"summary": "AI Hackers Target NASA, US Energy Department in Campaign Across 80 Agencies Sify News",
+"india": true
 }
 ],
 "last_digest": "2026-12-15"

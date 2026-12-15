@@ -391,6 +391,188 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
 "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
 "india": null
+},
+{
+"title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+"summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+"india": null
+},
+{
+"title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+"summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+"summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+"summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+"source": "BBC",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MRkw0dkpOWmdFXzZOUENYVEdUcjh5Zl9ZR0dyeFBwanc4bFFpWjdHRGd0X2c0ZVJSRXZ0eFFZRWwzZTR1ZlBWd1NDa1RjbGRVLVA4emV1M1lfejg?oc=5",
+"summary": "Sainsbury's hit by data breach as spate of cyber incidents continues BBC",
+"india": null
+},
+{
+"title": "AJ Bell Data Breach: Cyber Lessons for Investment Firms",
+"source": "Cyber Magazine",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeEFOYV9TNng5VVlJU0RxczNxdnEzckR0d0tZMm1leldVUVNUN0cyMmNwTEdWbThLcy1VV0FJdllhRXFMdVQ3US1rdWYxU2NGSXZaeGZUUHMxUWk4TDU4eWRsQXJzWk44UXRZRHA4aGI3R1FwTmVZM0VIbEpINVFHcFlMODN4MVVxdFYzNGpYalNBSGs5QjdERWxB?oc=5",
+"summary": "AJ Bell Data Breach: Cyber Lessons for Investment Firms Cyber Magazine",
+"india": null
+},
+{
+"title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+"source": "The Guardian",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlBOdHRKSHRtZGxacy01azNZYXUyQnhaSXJxcDFWTERscjBVS3JGSmtzVmF0THVod3h6ZElCeUFhRmNjeWJZWUx1dmdvZXA2U3dUT2JmX0JjS2JhVjhYaFdST1Vxalo5MmptX1owcldIX200NFdvY243ZUxhc1BkdnFXVEM5WUpibE16ZGhjLVEzYUZxUEVoazFnaXdQRHl5czVYVzEtM1J1S0hoQ21EVVc5SS1WLWR0?oc=5",
+"summary": "Hackers access Sainsbury’s customers’ personal data after cyber-attack The Guardian",
+"india": null
+},
+{
+"title": "MetLife hit by data breach affecting US benefits portals amid insurer hacks",
+"source": "The Jerusalem Post",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HaFNzSVVNUFZvaXczYi1ueS1PV3M2SVpvaWcxWTE5YUM0REpzX2VGRlNnOEJVLVF0OVJEd2lkd3poZnpxQ2xhd3pJSkx5TFdHNnA0clo5MjBZb2RicVNJ?oc=5",
+"summary": "MetLife hit by data breach affecting US benefits portals amid insurer hacks The Jerusalem Post",
+"india": null
+},
+{
+"title": "Akira ransomware group disrupted in global operation",
+"source": "IT Pro",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUtpQUFVUDFETm9MR0VPSU5yLXVGYi1SMEtnb28wdk1ybjlUVWdnUEVLUHZPUXFHamhTcENCc3Q2azl1VnV4Ri1sdVBrcERPRWdITTdZMXh1NG5YZE9KOFNGcm12NWZSSDk0aGpOQU95MEdRQzMxZnVEaHc1WUsybm9tejJqTHpEOWJUa0hURzEzUnpyVnhLcEtVeHlPWUYyYjItTg?oc=5",
+"summary": "Akira ransomware group disrupted in global operation IT Pro",
+"india": null
+},
+{
+"title": "Insurer Athene Hacked in Another Cyber Hit to Financial Industry",
+"source": "WSJ",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlN4VzVzcUpyYW1RbDBOZmFpMFNrbEpvYzZhd1NKZ2s1WnU5ZlV6YUxYNG5oaGY5WnFNbmQ4R0RiY1JYWUFBaDFPM3hEUUhkdW1tTWpfOUEwVWdkWkhFbTlQTXc4VzlfcUNubVB3STlOc2FNbHp4emlRZ3kxanJ3UzN1dllsNjFxelhTNklnejRvcm1oeURrN0h3Z1ZDTzJ6UXF5ZmdxeV8zSjZ2dWtfcg?oc=5",
+"summary": "Insurer Athene Hacked in Another Cyber Hit to Financial Industry WSJ",
+"india": null
+},
+{
+"title": "S. Indiana school district goes remote for 2nd day after cyber attack",
+"source": "The Courier-Journal",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRkZSdW81ZEgyanpyNjlzWkhYbzNPNE1JUnJXekM3TjhnNGNZeGtGQ2V5OC1LamtpVWVzU3FSTlFMcENSQmZ1RDNCX0Q5NW5oTUdnLWI0T1hYTmFGY3U2TjR2cGpqOEJlaGVCSTVmVHRRRDF6R3M4ZFI1Q1RTd05rZnBGSzVDQ3h3dWE5MlV4d1NwUldvdGNpMEg1ampadXNzbDdSdVJPOXFKYVpUQ1hMZDZwS04wMi1yR09KZElsbzlLTG1tVFhBeHVpeVQtQ0kwa3pSRk9LVlUxSkJua2h1cFV5VWU1UmMz?oc=5",
+"summary": "S. Indiana school district goes remote for 2nd day after cyber attack The Courier-Journal",
+"india": null
+},
+{
+"title": "DOJ Targets $400 Million Ransomware Network",
+"source": "PYMNTS.com",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTNsYlZNbW8wSEs4ZkZlWnJHdFRPclJrMERBWndWSVB0eXZJUW9kbXNpRGNneEpEVkJ1b2FrVnZ5RG0tbnJ0aTRrc0dYMUFPSGdvRnIyT2JwNVdPWHlvNGhOMkNhTVdrcjBoalYzdlJxMFNoa1FxUllhWjAycGVNYWtRWVZLNHlCdXFoa1NB?oc=5",
+"summary": "DOJ Targets $400 Million Ransomware Network PYMNTS.com",
+"india": null
+},
+{
+"title": "Barnes & Noble warns customers of data breach via third-party provider",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPakstNlFIdWxhaGlWdGFGWWdHSlpZWnJYNFFBSURQYmt0VVpzMW4zMGdXcm9iQVpEand1d0JaUE9TTWt6WU9BeFZPQ2o0bS1Hc19VTFZhVWdjV0NkRG9iSUw3N3VZRHVwSWszbmp3TGtrWWRnb2kxR2NsNmNvS2FYUmt4cS1OcGV0Mks2X0RERFVFM0doMkVvb0gyeW1QVms?oc=5",
+"summary": "Barnes & Noble warns customers of data breach via third-party provider SC Media",
+"india": null
+},
+{
+"title": "Sainsbury’s customer data accessed in cyber attack on food-to-order site",
+"source": "The Times",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRGhwUlpIRDlaWkt3eUZUSENZNzBDR3ZMUG5ldVZEU3JucnJMZjBDRzhjQkMxQTFJOXlVbWdXZmpaWVdXeUwyRUsyOFFoRVRxZnhVTlhBMlFRdlprZF9iM2lTc2RwNzFZdTRqQl9qMEJRUllrOHhNRXNLRHp6b0d3WUo5cUVBbVBNOFFLekhteUlLN1IxZ29wT3lyVjhzN0ZZRzQtSE5TVHNlNnpFMkE?oc=5",
+"summary": "Sainsbury’s customer data accessed in cyber attack on food-to-order site The Times",
+"india": null
+},
+{
+"title": "Sainsbury's latest business to be hit by data breach",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdmN5TWQ5VnJPRUlPYXJ0SFJNLWhZNDJrel9ONkxJTVAzV1Mxc0tMNWk3TDlDTHFqTWRETzJBeWpDX1k2dzQwUGtJRUtKZ0FlcHJpOG14SHpQWjFTT2swbjlpMjBoYUVXcDMyQUlUckJBZFlSZENyTDNDXzZocXpmSVgzRFRsTUd0TFdka3I3anNDSzhLRVlV?oc=5",
+"summary": "Sainsbury's latest business to be hit by data breach Yahoo",
+"india": null
+},
+{
+"title": "FBI, Global Law Enforcement Seize $3 Million in USDT in Massive Ransomware Crackdown",
+"source": "Bitcoin News",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWJMNXdKdUpNZlNIUTFEYlBtUmpuekF6bGFSWVFaV1JveUF0eU9XQ0RuUEVDQmdwM1J0UXZiSlNoTlR2ekcxV2tBQVNreDlTSjNHSTZsRzljYzFVYm1LR3FGbGhnWENGeEw5ZzdnZ1QwY20yelVHYU9zSnVVWC1CdU1taEI1Ym12cGQxRjBjeDd2ZFp3SU1pS3Jqc216OXl2RHJIdVNrRnIwbFRIUk9nYllxb1JUVWhJM0RUOFpaT0F0czBBc1Ntcg?oc=5",
+"summary": "FBI, Global Law Enforcement Seize $3 Million in USDT in Massive Ransomware Crackdown Bitcoin News",
+"india": null
+},
+{
+"title": "MetLife discloses data breach as cyber incidents hit financial services",
+"source": "Investing.com",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGpNek5qQ2lyTnE4X2poZUJ5NmJVYnhWSXR1ZVNVLXdIM3lwaGgzdDFydW10R09LakxPakIxdUVMWU03RTJOaFItVVBKd1llNF81Sk95cUVSZ3ZKZU9peVhMNm9BVEY0ak82R0tjUHFxc3h0cUk1Qi1Qd2RGaHZiZVpmaUh4ampGNzQxOFZRam5kQ2xmR2tuazZOT0NBRW9OMFNIQ1pWcEtwdHk2VUNobTl2M1RnQXhib3JoQkJQVVEyZmdKREJMNg?oc=5",
+"summary": "MetLife discloses data breach as cyber incidents hit financial services Investing.com",
+"india": null
+},
+{
+"title": "Sainsbury's hit by cyber attack with some customer data potentially breached",
+"source": "Sky News",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWERLWVNGNTFOcDRWeHNkWE9wck5LWUZYYlRpWFZxcFNGOHBpZW8wU0xmM1hzM1NUdnB0SUhnd0hISU05TWJ6bEFnVi1feWVLSW1jVllWUFNLdWI2aEZnZU13elY3b01QaFZES0FKY01tcVl3enZpRjZ5RDRValdKQk5scFFmSGhCTElJRGhrVy1YWFFoVk84ZXdtTzZ1cE1NbWZzaWo0ZE5kVEJwX0dHMA?oc=5",
+"summary": "Sainsbury's hit by cyber attack with some customer data potentially breached Sky News",
+"india": null
+},
+{
+"title": "Barnes & Noble Data Breach: What Was Exposed, What to Do",
+"source": "Digital Boom",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PNWpGV0h2WTNianJjX0JkWWtuUVZXcWtQZGItclg4Z20yVHJMVXpUekFfbjZ0bVY2OHhwZkxTYXlJUzIyX3lzblprV3E4c25oN2hjaEhMdjJNRU5kWlYxSWk3aWtfUQ?oc=5",
+"summary": "Barnes & Noble Data Breach: What Was Exposed, What to Do Digital Boom",
+"india": null
+},
+{
+"title": "Ransomware Groups Doubled and Attacks Tripled in 4 Years, Report Shows",
+"source": "The Hacker News",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRnF4T2FlbGF6TGJvS00wY0prLW5Vb040a3lUV0tpNGNpdk1aMWJYbXhabVVfdHFiZGVJV1NtLVV2S1VwaVFvUUhXZTk1dWo2U2QtZnc5bzJ5Z29TWWk5elNHX2xESXNCaW94bVozbllqUmNpYXZGZWxsMkdkcUdJalRVUU1aeWZmVHUwVG12eTQ0M0ZobTZz?oc=5",
+"summary": "Ransomware Groups Doubled and Attacks Tripled in 4 Years, Report Shows The Hacker News",
+"india": null
+},
+{
+"title": "Now Sainsbury's customers become victims of cyber attack as hackers steal personal data",
+"source": "This is Money",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0Z3THZ3Y0lhM1ItdzlXOTBHN3NUeG9veUdWbjJPTjBOWnJiZ0szSUd2c3hVZWlMSUJYczcwRHZ5VDVpTDNQYzE0emlBT25XYjBnVWM4ODV4ckRObXNuTDRUVHhneUEzNjk1dS1QREhweDk2bEhnZFNoSGV2ZldVMDZ6RVA4Q3Nmd1J2M1hlNG9naXFjYkJ6aGpLVWNPbDByWlduX3MwWFQ3RVpmNUN2ZDkxQzhVYXFDbGNITF92aHJLaVd6UExtS3dkbmFMZ0l0YmNMV2hn?oc=5",
+"summary": "Now Sainsbury's customers become victims of cyber attack as hackers steal personal data This is Money",
+"india": null
+},
+{
+"title": "Woolworths battles supply gaps following cyber attacks",
+"source": "just-food.com",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DUXJyeEc0QWNHbVdmUXVjNWlTZVYtRFpsR2F2NUxCLXBER19iMmJYalBIVDJudUtfN1ZDQUM1NUhrc2dsdEdKWUpETHhNa1V0d2ltYl9uLXRjcGpoN1B6UkFBVXJ6MjdkWllFU2FKSURQMWJt?oc=5",
+"summary": "Woolworths battles supply gaps following cyber attacks just-food.com",
+"india": null
+},
+{
+"title": "iOS zero-day hotd0g reportedly bypasses app limits",
+"source": "Cybernews",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91d2VXYzFibFhrWGxDeThrVEFlWXlIY3kweGlWZGFrenZQRVZRanBFT1lHUGNXTWtQdFpBWXBjWDBKeWJhb1Bvd2ZSbXUybHEyU0NyTWdFQnJGbWl6VGdTU1hGd2Nwd1RYRTM3dE82d1c4M1kzTE5NSQ?oc=5",
+"summary": "iOS zero-day hotd0g reportedly bypasses app limits Cybernews",
+"india": null
+},
+{
+"title": "Operation Dystopia: Inside the Akira Ransomware Takedown",
+"source": "SOCRadar",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9seW4ybXNpSUQ1eWY4dUhIemlfbGkwZ3ZVSURZZ0l2RXoydHM5UVFwM0R2UVNiZ3FvbjRSalBsZk9XdXJPak1wZ1FHOFVYQmhXWFdEd1l2RkJMR09xTDlYVU9odHZLVUxtOE90Y2FwVmY5S2lxajg0Tk1n?oc=5",
+"summary": "Operation Dystopia: Inside the Akira Ransomware Takedown SOCRadar",
+"india": null
+},
+{
+"title": "Sainsbury’s warns shoppers’ home addresses may have been accessed in cyber attack",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXJuOTMydEMzSWQ1VFhVeUFnaWxfVzFBR0c2Q2tucG1yclVvd2RNVnJvbEg2THNTNXJNR0hvV1N4TGlRREtOMlpBZTdlOHVBQnVRQXlSWjgwMnVGQVpFLUdXa3ZQTTdkVDY0UnVlY01mT3NGRWlxS2xYVHZ3dVVuWGgtRVBZd2dUZnl0cFpTR19rMmN5ZVZB?oc=5",
+"summary": "Sainsbury’s warns shoppers’ home addresses may have been accessed in cyber attack The Independent",
+"india": null
+},
+{
+"title": "Parx Racing Customers Sue Over Alleged BetMakers Data Breach",
+"source": "PlayPennsylvania",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3BKN1RNbHpHdDBHd2cxRk5zcm1JcC1wTHB3UDNkVUZsOTlZREEzNi0tMTd6dEVHamhOUEViQ1liUEg3T3I5U0RudnMyS2hTc0F6NlRZWGh5VHRMUFZlRDJscDdxa1h6QWJnMGdsM19WcGszZWNKZEtZT3U0alZzMTBvempTRTBCLU56R2V3Nmx5WmgtUUJjQTF1a1RBX3hv?oc=5",
+"summary": "Parx Racing Customers Sue Over Alleged BetMakers Data Breach PlayPennsylvania",
+"india": null
 }
 ],
 "OT": [
@@ -511,6 +693,20 @@
 "source": "Regtechtimes",
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkVKWkxzQlZfLTVDaVVvWGVaZGtKRG9wYi15ajdYenl4RFFHcUloVzhqUW9IcjlCQWlnTEhaOS12Y2MtdTUwMHhrMWpaYVdmTVB3aDNUcWZKajhWZDZGdzdRUHNYSWQ1OW8yOW1RN3VMcmxQZUVCSjM2NHkzUFN1RjAxS19qMXh6SlpaU3pQT1pVTG9ydTRmb09oWUd4X2xVY0dGdDdtcGc3SW95?oc=5",
 "summary": "U.s. and foreign partners disrupt one of the world’s largest ransomware networks — DOJ Regtechtimes",
+"india": null
+},
+{
+"title": "Europol-led operation disrupts Akira ransomware infrastructure, arrests suspect in Romania, seizes over €3 million in crypto",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/ransomware/europol-led-operation-disrupts-akira-ransomware-infrastructure-arrests-suspect-in-romania-seizes-over-e3-million-in-crypto/",
+"summary": "Europol disclosed on Monday coordinated international law enforcement operation targeting the Akira ransomware group resulted in one arrest... The post Europol-led operation disrupts Akira ransomware infrastructure, arrests suspect in Romania, seizes over €3 million in crypto appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "UK sanctions Russia’s FSB over cyber attack on energy sector as G20 opens",
+"source": "Crisis Monitor",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWxIZE04clhpOHNUSllYVk4waXo0QVdlQmxQN0s0MGxBTjk2VGlPWEJtblBBS0Jvamg1eWliQzk2ejJlTmpkWDVUaGZJcDY5a3ZwaWlRN2w0WW9qV185WGc1aFJZOW80UTlTb2N1dXNVYk9BaWV3Q0xZbVVhUFl4MmJUVHh4RlpOM3lGdWlNbW1XQQ?oc=5",
+"summary": "UK sanctions Russia’s FSB over cyber attack on energy sector as G20 opens Crisis Monitor",
 "india": null
 }
 ],

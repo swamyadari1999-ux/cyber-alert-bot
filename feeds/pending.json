@@ -573,6 +573,125 @@
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3BKN1RNbHpHdDBHd2cxRk5zcm1JcC1wTHB3UDNkVUZsOTlZREEzNi0tMTd6dEVHamhOUEViQ1liUEg3T3I5U0RudnMyS2hTc0F6NlRZWGh5VHRMUFZlRDJscDdxa1h6QWJnMGdsM19WcGszZWNKZEtZT3U0alZzMTBvempTRTBCLU56R2V3Nmx5WmgtUUJjQTF1a1RBX3hv?oc=5",
 "summary": "Parx Racing Customers Sue Over Alleged BetMakers Data Breach PlayPennsylvania",
 "india": null
+},
+{
+"title": "Trend Micro discloses data breach after NemesIIS attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+"summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+"india": null
+},
+{
+"title": "Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/",
+"summary": "Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis",
+"india": null
+},
+{
+"title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
+"summary": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
+"india": null
+},
+{
+"title": "MetLife confirms data breach after November cyberattack",
+"source": "TechCrunch",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR01KTFExLVEzRklwMVVFbFl2S1hPOHFFSzFpZUwxSGVGdG5YUUF4bk1JdVhqT3lGVjBSOHY3T1ZHZ0x5endZMjdSQWpBYkk5ZnExdFJIazlUa2FUTi1xeTBDc1htajZvem5ZQmV3WnJac2EzUnI2aDNoNEt6Qmd6WnBDcU4yR1ZWN0lGaExiUXM2TXR3?oc=5",
+"summary": "MetLife confirms data breach after November cyberattack TechCrunch",
+"india": null
+},
+{
+"title": "MetLife reveals data breach - What steps the insurance giant is taking to protect customers",
+"source": "LiveNOW from FOX",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNUXlDNVAtWXdtR181UVRxaUljZERfSXA0OHhJNTJxdFlqbDJpNmVrd3JwZzVRcGkzRkJOQ3ZrcGxncUhWeWxJQ18tdUNnQmVxVWRPckR2U3BsVF92M1UzMHp5SEVKM0pLUXI00gFwQVVfeXFMT0ZyNTBCaUdaYzA2TUdiYkczcDRwM05IOUdQSjZVTk5Vd2htMThCQUFLZklmd0tUMGpOMHA4cjZIMi1OTWtpOGlLMVFJMHI2SVpQNndyVEdxS19FRTFOblNlYjRKU2lPcUp2eDZpN2kwNg?oc=5",
+"summary": "MetLife reveals data breach - What steps the insurance giant is taking to protect customers LiveNOW from FOX",
+"india": null
+},
+{
+"title": "Trumbull nephrology practice notifies patients of data breach affecting 50,000 people",
+"source": "Hartford Business Journal",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOF9zRWwyRDdTUUlzNUtKNDhMMEZoaERNdGtlVXVheElWc0Y3N2w3WTB1UWdCSUUyMjdBY2ZydEFLT2Z4MGpmNlVlWnlUZHFJdWsyR0l4UTlLMHhoRFNVY2laN1gxYTBXYVhtWXEtSHFUWE1hek55a0hMVXo1WXRlUlMyMDE2SVc3ZDhEbUVnbEpKOXE0ZkZjaTlQRVhjbE41ajFnNjFfN3RuV0JZVjVzbkJmdzF6RnhacnpqSGhOVQ?oc=5",
+"summary": "Trumbull nephrology practice notifies patients of data breach affecting 50,000 people Hartford Business Journal",
+"india": null
+},
+{
+"title": "FBI takes down alleged cybercrime network blamed for 1,800 attacks on U.S. schools, hospitals",
+"source": "Cleveland.com",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOalNvS2ZmZzBKSkV0eFlnZFlyaEJidVFKVWZjcjNjeGhZUnhVUHJsUEFSODA5eVJkay1NN08zSEI3eEI3eDJBTlJlcUQwWnVUMkNISEpkM2NjVmpmWnZUU2tJaDFfOGFJTEI2MGU5MVFMTTR1NWZFdjRGZTd0TVZ0YTUzc2ttWFVjQlFMQ2t2d1YwLXlFRXJ4bDhuX2JWNzA1LVVDR2w4ZlVZVmcxaUJpVlV6SVJ4ajE3dEpxNkhGdkc1NlQtVG5aOWNMNnByUdIB4gFBVV95cUxQdW9tbzhoOVNzcmNzRW53cldxbE1NeHltSlRzMC02eWstakdhR3Z5VmhsWmRQUEdzNmZlQi1tdWduR2hWRnI5Ykp2OGF0RlctRFc2Ry1vN0RLLVJuR042VjhWVDNhOEl2aTVPVnZ4M0pzOU1LMjY1aTRvWE5OSWlQNTNUelk0U1pFMGF6by1ERG9ZbWJfRnJnRzdGQ3NRN1ZaTDlsV2VJUVBVa0Q4d3pWa2Z5R0Q5QkZJT2xUT0hFY2xDemRwbXQ5MUNqcUpYTk9PT25fZ1B4QlVxWGFhWUdZN3Vn?oc=5",
+"summary": "FBI takes down alleged cybercrime network blamed for 1,800 attacks on U.S. schools, hospitals Cleveland.com",
+"india": null
+},
+{
+"title": "Sainsbury’s cyber attack: Supermarket chain confirms customer data stolen in cyber attack – here's what we know so far",
+"source": "IT Pro",
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOC1TLS1YaEpXWEIzN3JyeDZYS0xvTE04ank0YWpwSGRJSGpiTm5nVnhVNGVNYTBtdGVpYWNENjR6dXhlV1pMOUh6V0kzenlyN0lGN2RfU0FVY2dYTzRWaWEyWTA5aTZTRUNheENHS2ZoMlRLcGI0QW04Y3o3cDBQQ3ZuVmJtOUpLRDdXbjV6RkhqV3VvU25YUWVyU1k1THVoTmFiQ2NPRTlYQ3FNdGVMQS1VcDBQVXJPdHMzcUppTVlvTHVtRHJlcEh2LXRfaVBPWThicVNOMjVWUEI2VS1SaGlQWjBFbXl3TE1IX0VqOGZPRGFiVlFaeGpn?oc=5",
+"summary": "Sainsbury’s cyber attack: Supermarket chain confirms customer data stolen in cyber attack – here's what we know so far IT Pro",
+"india": null
+},
+{
+"title": "MetLife Breach: Nov. 18 Attack, 0 Victim Counts Given",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZmdWbUtkbS1CTU9Iak1YNlV1SWVHVWxrOHc3dlk2QTk0NVIySjFUNWxoOG0yRng1T0xkSlNqTmh5SGFWYm80anVYMUl6cG9qT1hKb0c4ZjhDOGZQeW9pemhmZFpFUldfSFBNdnlacW1pWDZOeGRiekNSZWphdEdlU3FxbFFuNFAtUVpvMGxZSjcwMXB1YTV0WlJtdzZWQQ?oc=5",
+"summary": "MetLife Breach: Nov. 18 Attack, 0 Victim Counts Given shattered.io",
+"india": null
+},
+{
+"title": "MetLife confirms data breach",
+"source": "Finextra Research",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjSUs4Y1VOSFhXcC1Ja2lMUlNHSkRwUlNwYjQxaHJRMkI4Yzh4V3RXa0xpczYtRVQ0LUpGZU1Pd2ZiRm8zOGlWWE5SSTZBOG9KRG9kVFBLSTdCLW5kZDFmVy1QMVN2WEh6cXo4V0hnNEYtVUdYX0hvRWJPdw?oc=5",
+"summary": "MetLife confirms data breach Finextra Research",
+"india": null
+},
+{
+"title": "Blue Nile Medical Center Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZnZ2Qy03X25sX3kwd3A3MHpTOTVSNGJGcDY4QzZaY2pHQWcyT3g3OWhwY3hOdFBrbkRURWd1SjhSLWY0MjA5QWdtazRteUdKeDQyYko2WGVrdEQ1UTI2ZXhXQnZuaHNhS3dyOHRVZjlpLVlDSS1aaEpSTmFlNjhVMkt6NGhPSDdDWFhB?oc=5",
+"summary": "Blue Nile Medical Center Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Akira Ransomware Servers Disrupted in 13-Country Operation, but Leak Site Reportedly Stayed Online",
+"source": "Tech Times",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWlZxSUE4Q2l0cV8xVW5KUjFmUjBvR1A2S3JIdGtWSXAzM05UUmIwNjVnRHFOQTBwdkhWcDZBNk9fVU50dkdLN3lzNG1yZzI0QmFvbVJNUzR3VjlKY3l1YkRiekhTUmFnYTM0V3lOemo2X2hTWWxrVzltVV81eEQycmpCdzBaay1yY2pHakdMMTI1MGhnZElnNUVVWE11bEV4YUF4bU12QmQ5WW5DbWloX2pkUEgweVFBU1YtTldfZmNLVlNIdjl0Y2ZiVmRaQkhFTHNpUkpfN0MyOWJmSHc?oc=5",
+"summary": "Akira Ransomware Servers Disrupted in 13-Country Operation, but Leak Site Reportedly Stayed Online Tech Times",
+"india": null
+},
+{
+"title": "81 government computers hacked in 13 hours. Mississippi is on the list",
+"source": "Queen City Newsfeed",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZDZuSHlFbWxkY29WbjRxZDE5T0ZBakI4TENzeklOdFR0WExWN1ZtSG1weFZhREdDYzUzZ3pJS3NsU3BtclRJdWMzZUNoS1hxUnpIcFNYa0FsLXJVZXk4cFF6MlpfN2FEQm9GblVHcDZHeFhyZFJub2RwMkFEVWN3aXBnZE5iSnIwdkZMdFpXcjYwN0taWnk5aWk0QnZLdFE2bXBxaW5oZ09UX1VZb1psSHltQWNESHpYTmJPR3ltZ1JCUEk?oc=5",
+"summary": "81 government computers hacked in 13 hours. Mississippi is on the list Queen City Newsfeed",
+"india": null
+},
+{
+"title": "Insurance giant MetLife reveals data breach as cyber hacks surge",
+"source": "The Lufkin Daily News",
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdW03SU1QQ3ZHRTlhcndaOERXSzl6WUFIUVo0aHAyRHZFSnptajI2NFRFWHBLWDZLYXZ1WC0wbElJNGxXdm53eEhGaUg5c0dMcmdsSTM2TmFoZzRSanJGR2czekZtcktscWo2SXVyTUxqQ1kwWC1ucDV1VW9RYWcwWFZKMnl4ZXFHNlZVSWk0N0NXWjZxd0F4d2Jwd1hxdEFZUllSa3lpcDhIck1MZXp2VjVWemJwUHFIY3FWRlRTcHVLb294cXMyc1I5bHZSMnFiUmFuYktYUFQ0WXpMZ1JiZGZCdkNyeUFIMmlEVlZHRjNveWVBUGJr?oc=5",
+"summary": "Insurance giant MetLife reveals data breach as cyber hacks surge The Lufkin Daily News",
+"india": null
+},
+{
+"title": "EVE Online developer warns players following data breach",
+"source": "KitGuru",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaE1uYkJsc3VwUHNqOGtibUU5cmYyUXRzaVV0YTMycTR5ZVJTX0FOWU1pZkt5bTVQMGt3MlZIb29tUjlRYVBmRmlsa2NZZ1g2YUJxR3J4OGlnXzFCZk9vSjdSQ2haM0FPLVBZQmVtWmpjTTl4R2JJX0RkWG83c2lwc3U0Smw2NUJUc0dnTk1aNzhkMkYyY0hucDNydDFnNElKWnlzdml3?oc=5",
+"summary": "EVE Online developer warns players following data breach KitGuru",
+"india": null
+},
+{
+"title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKalJlTlVvMXNMaFNldVU0TGR4REFpZEdPTjRYamMwNjY3MXJOT0lycFV6MHZzc05DVllYVkZOSFdwOFdFa0hGTkswVUxyTjdXQ3FMaE1JS1NxUUFReVJF0gFkQVVfeXFMUGZid25DQmJkNEo5X0g1bnFRenk5X1dkSHJvekFIN21NOHBGYUdGaDU4dlAtMHY3WldJTEw5ckc0NlZBcE5PcDF3YVRXa21XdENkQ0g2UlpYYVlMeFJZcnZUQXYzVg?oc=5",
+"summary": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals CyberSecurityNews",
+"india": null
+},
+{
+"title": "Blue Nile Medical Center Data Breach Impacts 8,227 Individuals",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OM2xUTTVfdGVDWEIxWjJhcU5taEF0YVZHcWdDWnBURV9VdzhfUHNnczFBeGM1TVl3dnBQWjE4MlRIdHlOazNvbTIyX21zSjFUNk5SQjFuZFppeXNrVVVTYm43c3NjTGppTGpGN2l2NkJ6TVYyYm50dUlrMA?oc=5",
+"summary": "Blue Nile Medical Center Data Breach Impacts 8,227 Individuals Claim Depot",
+"india": null
 }
 ],
 "OT": [

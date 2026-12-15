@@ -1,5 +1,28 @@
 {
-"IT": [],
-"OT": [],
+"IT": [
+{
+"title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+"summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+"india": null
+},
+{
+"title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+"summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
+"india": null
+}
+],
+"OT": [
+{
+"title": "DOJ Disrupts $400 Million Ransomware Operation",
+"source": "Newsmax",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUtQYVBWSUpSYXJOUWVYLUwzMmZQY2NTenprcWlNNm4yUzBxb1BjWXYzT25rQ2UwUDh3QnlUQnpaUG14Zl92dmVfN3ZDc3dNMlpEQWIwSG9ISnR5bXZtb19yM21zZldDSHpOZ083ZWdlN09hVlRjMHRxamRpTVZ2Qk4tYzl4RW9VZ0luZWhyMnpjVTJ6UnlyNmdaUzFnMDQ1?oc=5",
+"summary": "DOJ Disrupts $400 Million Ransomware Operation Newsmax",
+"india": null
+}
+],
 "last_digest": "2026-12-15"
 }

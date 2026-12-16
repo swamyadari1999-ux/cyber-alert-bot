@@ -1,4 +1,17 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (3 new) - 16 Dec 05:15 IST</title><link>https://news.google.com/rss/articles/CBMie0FVX3lxTE0ySHdwbk9FeGRKaXRPd19uSDlDOFkxQTUyUkowQmRhRmVxaThpbUVzR1RjN3FWcVZvQ2gydVNyWTlYOXJYMWlPaEltc2RDWUZfZDg1dl8tVGYtaEgwTjRwSXN3OXlTV0NvMHp4ZEg2aEhRVGo3UTZnQkdIaw?oc=5</link><description>• 🇮🇳 India’s banks battle cyber attacks as online scams fuel customer fears (Saudi Gazette)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (5 new) - 16 Dec 06:30 IST</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</link><description>• CEFALY Connected (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01
+
+• Hitachi Energy RTU500 series CMU (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03
+
+• Schneider Electric Oracle Java SE and OpenJDK (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04
+
+• Siemens Desigo CC, Siveillance Control (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05
+
+• Siemens Industrial Edge Management Pro/Virtual (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</description><guid isPermaLink="false">OT-1797382810-30</guid><pubDate>Wed, 16 Dec 2026 01:00:10 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (3 new) - 16 Dec 05:15 IST</title><link>https://news.google.com/rss/articles/CBMie0FVX3lxTE0ySHdwbk9FeGRKaXRPd19uSDlDOFkxQTUyUkowQmRhRmVxaThpbUVzR1RjN3FWcVZvQ2gydVNyWTlYOXJYMWlPaEltc2RDWUZfZDg1dl8tVGYtaEgwTjRwSXN3OXlTV0NvMHp4ZEg2aEhRVGo3UTZnQkdIaw?oc=5</link><description>• 🇮🇳 India’s banks battle cyber attacks as online scams fuel customer fears (Saudi Gazette)
   https://news.google.com/rss/articles/CBMiugFBVV95cUxPWTY1RENHX052Q2xqTGdyZmpUYUFxU1B3ZTRLRC1ld3JySEp2OGZwLVBwZXVROWZXb21vYlVwZ1hDRnBTa1plYU96Uk5qTm5udTNIT0t3UW5wN1JRc3ZOYnVCakV2UlNZS3M4WGEtNWQxbmxiRVpab0NSOFp1YlhQc3BiNV9tZkh3YXpuQ2xueVRMUkNBMk9BNjREX2pnNExjSm84a2tIN3dzRGxhTVVRQ3RWeGE3RU9zLWc?oc=5
 
 • Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 (Unit 42)
@@ -192,5 +205,4 @@
 • Energy Giant Engie Notifies Customers of Supply Chain Breach (Infosecurity Magazine)
   https://www.infosecurity-magazine.com/news/energy-giant-engie-supply-chain/</description><guid isPermaLink="false">OT-1797186161-30</guid><pubDate>Sun, 13 Dec 2026 18:22:41 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (1 new) - 13 Dec 22:37 IST</title><link>https://www.infosecurity-magazine.com/news/optimizely-hack-malware-178-orgs/</link><description>• Optimizely Flaw Exploited to Serve Malicious Code to Visitors of 178 Organizations (Infosecurity Magazine)
   https://www.infosecurity-magazine.com/news/optimizely-hack-malware-178-orgs/</description><guid isPermaLink="false">OT-1797181662-30</guid><pubDate>Sun, 13 Dec 2026 17:07:42 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (1 new) - 13 Dec 21:28 IST</title><link>https://news.google.com/rss/articles/CBMirwFBVV95cUxQMm1ERlZ1NXVoR252Z1RLTVVuMUt2MlFhc3FHeU1VQWRQM0dvMWhrMUpSTHVheXh4WW03RHhFLXdpM2RCLXNCb0s4ZkpvSXQ2S2ZPbGhBeTl6VFlueUhpdHlVNS1XdzN3Um9CdnNkR2JzNGxmeGMtZXRLLWVBM2RQb1c2d2Z4V3piNk50TlJQQ0pSX2hUM0tnTkVjY0V6bVhLY2k2aGhhUGRtbjhDQkZr?oc=5</link><description>• Changi Airport Data Breach: How to Dodge the Scams That Follow (DANAMIC)
-  https://news.google.com/rss/articles/CBMirwFBVV95cUxQMm1ERlZ1NXVoR252Z1RLTVVuMUt2MlFhc3FHeU1VQWRQM0dvMWhrMUpSTHVheXh4WW03RHhFLXdpM2RCLXNCb0s4ZkpvSXQ2S2ZPbGhBeTl6VFlueUhpdHlVNS1XdzN3Um9CdnNkR2JzNGxmeGMtZXRLLWVBM2RQb1c2d2Z4V3piNk50TlJQQ0pSX2hUM0tnTkVjY0V6bVhLY2k2aGhhUGRtbjhDQkZr?oc=5</description><guid isPermaLink="false">OT-1797177527-30</guid><pubDate>Sun, 13 Dec 2026 15:58:47 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (1 new) - 13 Dec 20:13 IST</title><link>https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/</link><description>• Japanese Power Generation Giant JERA Reveals Breach (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/</description><guid isPermaLink="false">OT-1797173037-30</guid><pubDate>Sun, 13 Dec 2026 14:43:57 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMirwFBVV95cUxQMm1ERlZ1NXVoR252Z1RLTVVuMUt2MlFhc3FHeU1VQWRQM0dvMWhrMUpSTHVheXh4WW03RHhFLXdpM2RCLXNCb0s4ZkpvSXQ2S2ZPbGhBeTl6VFlueUhpdHlVNS1XdzN3Um9CdnNkR2JzNGxmeGMtZXRLLWVBM2RQb1c2d2Z4V3piNk50TlJQQ0pSX2hUM0tnTkVjY0V6bVhLY2k2aGhhUGRtbjhDQkZr?oc=5</description><guid isPermaLink="false">OT-1797177527-30</guid><pubDate>Sun, 13 Dec 2026 15:58:47 +0000</pubDate></item></channel></rss>

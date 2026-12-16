@@ -1,48 +1,6 @@
 {
 "IT": [
 {
-"title": "Police launch crackdown on Akira, the ransomware gang behind more than 12,000 attacks since 2023",
-"source": "Escudo Digital",
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX2RzSUVaaUJROTI3RmtYZmNSSFZLd2JHSmNWZnMwdXh3R2hJcGJGV0lJU3hWQk5KdFN3aTBySXAtbjhqb2g0b1Axbk9mT29ZbTlUNnlOTDQtZUFfVjgxY2dTQllXaUFzMHNYdmE3cHMxX3VqLWtYdk5xTGZzekQwWU1kMTA3Szg2S1NQT0FoX3p5R2dSSVJwQ0lNUFN0XzduZFREQ01aenhPOTRfVjExcTlvOERLOElQMXhyakZIRk5icTBYaXlFMURXX2hyRGxHY0RfRzVXSVl3cXdGdE1B?oc=5",
-"summary": "Police launch crackdown on Akira, the ransomware gang behind more than 12,000 attacks since 2023 Escudo Digital",
-"india": null
-},
-{
-"title": "Not ideal: The companies currently getting hacked have literally all our data",
-"source": "The Spinoff",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVkwVUVTQ2xxSk5tQUFTRDFMby1BMHVIbjQwNnJTUEczS3BkSUZGeFVpV0NhZExVQWhraXlNSHNpTWVOOFU2cFFyZjVpSmV2bnktTzlMeUQyeDNNSHVhdDMtT2J5TWk2b2ZIRU1DOGpNYldIb2txb055STQwcmxtNzZGVDllaExYWGdRTFlrb2NycTlUNXRWbzdYa0pHYXgxV3RaZ0g3SE1WUXcyWGFrZXdTSmltYTlSaFBtUG93?oc=5",
-"summary": "Not ideal: The companies currently getting hacked have literally all our data The Spinoff",
-"india": null
-},
-{
-"title": "Eyewitness News Unscripted: Latest on CT unemployment cyber attack",
-"source": "WFSB",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGJld0dXeTVmRzJfcG9YakZUcDhvdWhoT0pfTWwyaE5Ub0NvVllVWkNNN21UUlhoSnlMVWZnZHV6ZlNoTTFiY3FGaUVrX0FNYld1UmdsQVhWU1VPRkliNDFYOXpUVEItWUJhQmlnZGtPX1dGMzktdW5OY0NjalJWMy1HbGd5RXZic0kzdW8yZHZiUEJGeVVCZldZaUc3N0RaRDVB?oc=5",
-"summary": "Eyewitness News Unscripted: Latest on CT unemployment cyber attack WFSB",
-"india": null
-},
-{
-"title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-"source": "BleepingComputer",
-"link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-"summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-"india": null
-},
-{
-"title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-"source": "SecurityWeek",
-"link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-"summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
-"india": null
-},
-{
-"title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-"source": "Krebs on Security",
-"link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-"summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-"india": null
-},
-{
 "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
 "source": "Security Affairs",
 "link": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
@@ -1399,6 +1357,48 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
 "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
 "india": null
+},
+{
+"title": "Hostelworld data breach exposes guest bookings, contact details",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+"summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+"india": null
+},
+{
+"title": "Tabletop Exercise: Ransomware Drill in 12 Steps, 75 Min",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVRGUTRqOUJ4NWRBLWFKSG5QSDJ3SXVRaVZYU1pxdHhLN0ZROVZObEpnTy1ZdUtfdUJqN0RQaGdwcW1ZZFViRmI5WHBMM20tY2c5Szh3anlRRjJoRXpTclF0d3lCSEdjaHBwVUtuWUZyYmdkWF9sRTljNEZzSHU0TlJLTVN6Sk0?oc=5",
+"summary": "Tabletop Exercise: Ransomware Drill in 12 Steps, 75 Min shattered.io",
+"india": null
+},
+{
+"title": "SCU Credit Union Data Breach Exposes SSNs and Financial Data",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxeEpaNExyc3hQMUtUWXRJX0hscm4tY0k1amxqSnRNYjFkckVJX1hmM2VJMWF1aG00WEdwcFNxaDVrX1B6S3kyR0tiTTlRQVJBNGJaamo1d2Nja296Tk1KNjF6OHZZY0xwcWVBbHd6SmE?oc=5",
+"summary": "SCU Credit Union Data Breach Exposes SSNs and Financial Data Claim Depot",
+"india": null
+},
+{
+"title": "SCU Credit Union Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSzI1b3E1RkpVOE9MWXRQOVpQR3gwa093U0tjVENJUTZtVlNsTFBjYTRMdHpnM0lsc1djZEpZM3EwbDdONGplMS1rTVVYZ0FoVlRoRnJUSkNLMklsWnJEVDlobXRNQ1dJbC1oRklfQktJRzkxM0RWVmRTZHNQdWZmMw?oc=5",
+"summary": "SCU Credit Union Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Athene Data Breach Exposed \"Substantial\" Number Of Customers",
+"source": "NewsRadio 600 WMT",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjB5UXlyWTh3SzNMVlBNTkl3c2poSlloc0JvQnBOQ21OX0xnODNvZEpMbi1HdmQyWlpVc3cwc3VndnYwbUlzcEFVaGRkakZkbzFkd3V3cjNWSGh1SU5qQ0x2bGFKajM1aGJpbGdJTWFRcjZ2NC1uYTlFMFl2QVphSjlXWkxjVktEYmw1WnRYWXB5blc1LWlteGZ3U3Rrd0ZvNUYzcHEtaHdVODNsTmc?oc=5",
+"summary": "Athene Data Breach Exposed \"Substantial\" Number Of Customers NewsRadio 600 WMT",
+"india": null
+},
+{
+"title": "Woolworths says hacked websites will be down until 2027 following cyberattack",
+"source": "TechRadar",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSVg3T2ZIazQ5VjZqS3MwUmo3a0x3VWdjZk82X2Y4ZHZYdzNxUDREazZqVnpUdGthTmRJX3ZmdG1yWkx0LUE5czhqT2xNdmFzT0xFRllQV0JBSkpab2o2LWhDX0FheGg4MXZmU2tTY3ZFUzJWdl9YaTNSbmVmNzlzbE90Ui1sSTkzck1kcnVWS0xpd0NEU3pVWlJEenFtY0FKYVdHekxfWjFqQnRpOW0xMk5JQXp2eXM?oc=5",
+"summary": "Woolworths says hacked websites will be down until 2027 following cyberattack TechRadar",
+"india": null
 }
 ],
 "OT": [
@@ -1568,6 +1568,13 @@
 "source": "CyberScoop",
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQnN1dU9pYXBtaHNIMk53bzFGRTBBT1F4bE01azhuODFHSzhIeVZ4THdUcDNDU1VhYTdzdnJfNjdhX1VaXzV4MXBtcEMweTlYbjd1R29NOEJCY29Mck55UFQ5RzJXbkZpUUxvUEdGV1RmVlRMRHJZaUlfVGo2Z3RGRm9yX0Q5SjBqWkZ5dQ?oc=5",
 "summary": "ESET identifies new wiper malware targeting Israeli critical infrastructure CyberScoop",
+"india": null
+},
+{
+"title": "Cyber attack hits government despite repeated warnings to do more",
+"source": "The National Tribune",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFQyazdhemtOX0VNbTV3dmRXOWxwQUlaYXg0a252NDZveUx2OFhUdW9rTmhvZUp2Z20wYXNxd0g3ZEs4Nmw1aFU2eEFETWNxc0dHVkVDU29rM3RULWZ6UnA0VGNEd0JZUWJhNzkyZWlaNHcwVmV4VTltNXRoQWNRN3k2eHViT28zVmhhVDJQOWxpUzU1aWhJeEFTZjhOT09aeWw0?oc=5",
+"summary": "Cyber attack hits government despite repeated warnings to do more The National Tribune",
 "india": null
 }
 ],

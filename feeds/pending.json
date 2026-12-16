@@ -1,27 +1,6 @@
 {
 "IT": [
 {
-"title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-"source": "Krebs on Security",
-"link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-"summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but",
-"india": null
-},
-{
-"title": "iHeartMedia settles data breach class action for $750,000: Who can claim and how to file",
-"source": "Claim Depot",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HbDl6YmpQbjJaR3ZoVTlFbGJNN1JZQ2ViRUxNQllGaTRnTTlvMV9vWFpyQUJPOExLTFE4c0FocEJtTW5KbzkzakxPSS1RMXZpZ0xIQmNCZUZZWEZ0TUxYZVRXc08xVDZpZVE?oc=5",
-"summary": "iHeartMedia settles data breach class action for $750,000: Who can claim and how to file Claim Depot",
-"india": null
-},
-{
-"title": "MetLife Reports Data Breach as Cyberattacks on Insurers Increase",
-"source": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaS1UMXljTU9FX3JzWC1xcWYyQ0ZKUVRQcXZZb1hPQ05PbnZWaWF3N2YzSW9GZk1meWNpc1dURy12SWxrTXE3Uk8teU5lUXZrV3ZrZFFYVVlPLTNtSUxaWk4zS0NwNmJMV2pXd1BLR3QzLXlnZVlzdkZ0Vk55N3pQYWRxeEJ2aXRIeDAwU05la0s0TktKajRHN21nRTFKS0FUdFlpbzRiUERJenBvUktUSlhFdzhjMm9ROFdkcEJ1Nm5LU0htWXc?oc=5",
-"summary": "MetLife Reports Data Breach as Cyberattacks on Insurers Increase TradingView",
-"india": null
-},
-{
 "title": "HACKED: New tech, magic and mentalism show at Mandalay Bay",
 "source": "KLAS 8 News Now",
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZldXS3I2OHZEY0h6NEY3Rk1BallRRTVEeEJ4WlZxVzJRcFk2V3pmYVdEYldCbDk3RkQ0TmRZbE53Y05GaE91MERwYkhCcWxEb1RZSzAtSnlWbEpLUDBxOVgzMGVLTXFjbFppYkdsbEM3RjZSZXYxaWczMlJob0Z6QURiWXFhamlyMDZvaGZWaEl4TDMxeXphSG13NW5CSnNla1lN0gGoAUFVX3lxTE5qSTVnclk1ZnhNTi1iRjgxdk4xZ1BQY0tJand1TUVVNHViY3M4YmgyM0piTG8zREg4emNoMmQzQ3R2bXpFNDNqQkdMUFZJT21YbUoxanY0a3d4cGNVQXQ3Sk5zbmRjd2FhV2dVTkJoam9LUWp3ejFiczJ4SFEtQ2RIRWVKUUprZXdBNnBsRnhFdjhNVjQybjN5Zk9XSjRLRVVwRVdMSlJCOA?oc=5",
@@ -1357,6 +1336,69 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
 "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
 "india": null
+},
+{
+"title": "Labcorp hit with class actions after hackers claim responsibility for data breach",
+"source": "Courthouse News",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2FWUzBHNmJzNEgybjhMOW9wMnd1aVdkN242N2wxR084OVZLVnN0OWdqckNjVHVkZEd6elJVQk81NDNiVDN3TmVzYndFbFJkR2xLcEZodTBkRFpoblotOHhOOHFQSXZQUnFFcnpvdWVZQndUdFJ3SUJlOHBxN0xHUDNhRW4yOWNVWlJHR1JOOE9MekdBVGtXMVZFMnppNnZldG55enFDNjBKRzFkNmJMM29qbw?oc=5",
+"summary": "Labcorp hit with class actions after hackers claim responsibility for data breach Courthouse News",
+"india": null
+},
+{
+"title": "City of Lexington working to resolve network disruption; investigating cyber attack claims",
+"source": "WKYT",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1RXaUVtZHlla1Y1dDFmUTJ1ODVObXRBUXI1dm1keXg1X1lhanN6R0M2azU2Z09FZlZRV2d2QjZqdUxaZjhxZllZblloeENwX3lySE9ERTR6dk1WSTlZZ3hrYnc0enVHY1Y2NVFMMmh5NDVjb0J1WkZYN21xSTNHSllkYTk1aUpQYTBFbTNGMTlrNXRMVi1DalBEdFFDcU5hZWdZenNnZ3MtYnBxTW1xZzg0Q2Z2MEk?oc=5",
+"summary": "City of Lexington working to resolve network disruption; investigating cyber attack claims WKYT",
+"india": null
+},
+{
+"title": "Seabrook Island Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12WnpETlRQbFhUZjh0cFcxcHlZZTZnNzVZZUkzd1ZCZFFMQnJQQXFVYmtFaklJUGFuTzREakp5aDhPVHVIMFJORlVkamN0cnR6eUQ1N3RxTGlfQjd6MHVyUEhQdURZa3MwbmpLSl9uTDc2bXBHdVNqZ0ZjQ0xjN2c?oc=5",
+"summary": "Seabrook Island Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Did a Methodist Home Care data breach expose your private information? You may qualify for a class action settlement.",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tVWFiNTFpR2RJbkg1VTVCT0N6T2ZneUlXWTNteTV4RUM5ZDdNYUNnVlVkMGNHa2RoM0pqN1BRUUNNMFpEVlIzcWFNaW4wMFVRaDJFdUxWNlZSUm44dm5YZlBqWDBzM0RBUjZMbnpZZUUzUQ?oc=5",
+"summary": "Did a Methodist Home Care data breach expose your private information? You may qualify for a class action settlement. Claim Depot",
+"india": null
+},
+{
+"title": "Seabrook Island Club Data Breach Exposes SSNs and Financial Data",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RZEhfSlN6V1l4M0Y5VVBNSUFJOFFGTHhRbmsxRFVKRVdMLTQ3bldmMHJ5WlRMTmNwLXYwNDloamFmamRVck1XeWxNdVg1b3JjSlRaUkR6OFRpWm81VkFJVjJmSzhPMVUxaFZKaG1aTQ?oc=5",
+"summary": "Seabrook Island Club Data Breach Exposes SSNs and Financial Data Claim Depot",
+"india": null
+},
+{
+"title": "Pediatric Ophthalmology of New York Data Breach Affects 6,834",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQazBBUHc1QTBidU1MUnloVkRsLUVlUlE1TDZKY2ZET0RHOTBxWGFqeUZpVThFc0QzSFFHYnVuampCcVFuRWlIdXplWmVkYjlXM1NBSDdtRVdjR3dGVmJhVU10OFM1aU82RjRNRkhlRWFoUkFhNzdGaWZFTS1ZdXdsbzY5bWZCaTFFeWc?oc=5",
+"summary": "Pediatric Ophthalmology of New York Data Breach Affects 6,834 Claim Depot",
+"india": null
+},
+{
+"title": "Trend Micro confirms data breach after NemesIIS flaw exploitation",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1kzNjJBbUZIQzlqWURzaV9TOVdSNWF5Tk9YZk1mUzhNdG9XM0Q5TlN6c3AzZkp5UklnMl92WmlkbUhyVEN6SnE2RnRTVEdIM3RWRjBaT0xCQVp4ZW9NWHZjNnJsR3hDUHBWWENkak10S1lnR1FxNTY0LXpnLW9sOFFYRFdGY2Q1Y3VUQ0dCMUJIZ3RZUzI2VXpB?oc=5",
+"summary": "Trend Micro confirms data breach after NemesIIS flaw exploitation SC Media",
+"india": null
+},
+{
+"title": "Shopped at Barnes & Noble This Christmas? A Data Breach Could Put You at Risk",
+"source": "All About Cookies",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLVQwM0pHWTZqbXpKaDAtNWI0czRNUEw2ajllb3J5anM1LWh5UDcyWHN6Z2xGV1ZRanRFWWtPVkFxclU2QmZsYTNqY25IdGEtQ1RJOUIzU1RnaU0ta1FUNEFtQ1NFWFJTR3lrazVkTnNZQWVYY1JSMEFBOXFEczh0TA?oc=5",
+"summary": "Shopped at Barnes & Noble This Christmas? A Data Breach Could Put You at Risk All About Cookies",
+"india": null
+},
+{
+"title": "WorldLeaks Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+"source": "SOCRadar",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95Y191OFd1RFRtVjA0ZDV6M0hHcnRPeXgwRHBjenpIbkMwYTB2TnppMEdLZ0VHeHFhNTQ2RmpjZG5rSFRhX3VmX2wzdF8ydFhGZ3RRYUFiNzRsdzUxdGFWYk1Ib1gyVVVVT1F1enhGRExBX3NJX0JtQTVMek8?oc=5",
+"summary": "WorldLeaks Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
+"india": true
 }
 ],
 "OT": [

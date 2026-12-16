@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (7 new) - 16 Dec 20:14 IST</title><link>https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html</link><description>• Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key (The Hacker News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (16 new) - 16 Dec 21:06 IST</title><link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/</link><description>• CISA warns of critical VMware vCenter Server flaw exploited in attacks (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/
+
+• Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins (Security Affairs)
+  https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html
+
+• Attacker Rigged Bex Log Redactor to Leak Cloud Secrets (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/
+
+• Sound Physicians Data Breach Possibly Exposes Patient, Employee Info (ClassAction.org)
+  https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDRZVWtaRWptRVNCaDRBR0Z6clBiVmJNbnU5RGxjdzJPRTF4NDJPR0djbDVKSml5a0FoclFPN2pTNnJKNXZ4LW5hT2N2S1Zvc1dKVXM4bnA0NFQ0RVNYYjJTb1BYVnA0VDdZeWRTd0tKYWR4VE50WndIR2FYNFFudWUwbjlidw?oc=5
+
+• MetLife confirms data breach following cyberattack (SC Media)
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxNaVlfOEtYaHFjWENoYklXOF8zUFdnSXRRSmg1NGNQZUdxa0VUM0NBR1hhVHNkaU1rMGVTVE4zdkhMb29lcjNsVVBqZzVsM0tiT2liajZMVW1nQ2k0VXEwU1NjT0JIT0FZZmdtNUw5RnhoY1ZnVkxhVzV3OFdrWWNsRVIwMThBZHM?oc=5
+
+• Bath Fitter Worker Reaches Data Breach Settlement With Affiliate (Bloomberg Law News)
+  https://news.google.com/rss/articles/CBMitwFBVV95cUxQMC1iUndUTmFhVVJ2aDhISnh4R3lIamxqdUU3OUZpbzh1QUhjemoyM2xoRnNvVWszNUNVY2YxMlR0WHRUbm5TcmZHWDZZN1VBRlJOVHJzY05XTDd2QmRtbzlYakFueTN2UkJYSW04OU13SHQ0NHg4WXZ2eENTT19HbVlDeC1QSjBZOGZQWkhnUTR5TUxRS1VzM1E0aUZ0ZWpDSkRodXQ5WWRJYjBuSjVxZHFwOVNqNUk?oc=5
+
+• Spanish payment processor Redsys confirms data breach affecting 500,000 cards (SC Media)
+  https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnFjak51Qy1kbGc5OFhVdWZfTlEwSlRjTU8tZkpybU56bXpXbFJXc2ZYSF9YMHBxNlJ3NVd3dGxiN1RYc1MzWEE1U3lucnpWeXEwNnVyRUFhWlI2azFzUFFHSG1XNWpPMG5WaGR2YWlwdTBmc0dfR2lMVVpOODJuMzgtZHRGaUlVbV91c2E4eHQ2Z3JPZWJsY2dGdnRrUjlkc3l4Qzhoc3NXZw?oc=5
+
+• Sound Physicians Data Breach Exposes Patient and Employee Data (Claim Depot)
+  https://news.google.com/rss/articles/CBMicEFVX3lxTE1EX3JHaU1DekVUdkFIM3JYZkVNNEQtbTRidGZhaExSUi12ZjJkQkpHUGd2djhEVmJnMWRNaVBfWVdZMW5rX0NuRFZMZHZkVEJ2eE9TV3BmSVBDYV9sbjhHaE1uZ2xJRVFnQjkxLTlrNzk?oc=5
+
+• French Treasury Cyberattack Used Microsoft Flaw (App Developer Magazine)
+  https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmVvU0tFWlIxeFBWdTV1alJibTJZVkpvQmpadFZydDZDMHJwamRONVYtclVoUXhnU0RzaE9aSC1WYWkya0g5cVlsUTBBTURKaU90M0lodXJZYmc0Tm1MbDg2VkFnOFJSdzdHTWgzU3paVXJSVUpDZThhd3Vja2pZcUY5ZjBQano2?oc=5
+
+• Australian retailer Woolworths hit by huge cyber attack (France 24)
+  https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2tSQUlBMVZJTnFQRHprRnFOemxUdWk3OW1fSHZPMEUyNllseS1VV0ZRcThzU0tjQkNZQ291Yld2WGQ5dWlDT0g1N0k2Ql8tWExYUkNUOEFwNzB3MU1uMVVKZlplRFRwRi16SXpEcFppeFNfNVpabTY3WFVMSzBLak1Cc0I5V1BXTkFPOXNYU1ltSnNqWjUxOVNfeWhEaXc?oc=5
+
+• Indigo confirms customer data breach (Global News)
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1MRldkdVBTa3h0eTdyN05FWGdsNEdoTjg3TFpEdmN3S2phMWZHeXBrQ21FY0I0VTFxcmRUc3FVYXJheEJyMWhQeEFFYTI2R1ZpQlY2RmYzOTN6OTl2TERRSTBYOUFLSldCNVVFMngzbmt5VWdoUE5WbnAteU1FM1k?oc=5
+
+• VodafoneZiggo customers, employee data impacted in Frontwave cyber attack (Telecompaper)
+  https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0VvaTVDbXpLY1B2aktxckdOb3J4bXFUbXNSM2IxdTEwZkl0SUt6Wmwxdm9SS184OTVwbEZiQTFvQlFSMUdQTVJvczcyaS1GMVNUX3B0Y0YxVGhrM0otV3JSOFZNdnNwTWk1TVA0M2pta0h0cVJUTW9ob0pQMmhNV1RVWGlmTEhYOUhxVGE0a1lvLWo5VGpvRjJFeEpxVkY2ZFAxcFVLMXA4bWI2Sm1SWXB6UjU4QQ?oc=5
+
+• Murli Manohar Joshi claims X hack after ‘10 drawbacks’ post on Modi’s Canada visit (Mathrubhumi English)
+  https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmlaWjBUbDZWbVVHNUxOcXNlODI5VnU2WGZSOHR5bnVITHhuYzhWQWtKVGQxQmhoNndVX0RoR2FFbnJBbWRlWDJhZGI0empSdUdLeWRaeWVFZkpoLU5wTWhjRW1yN1lpNWRIcjRFXzFhRXdWVW1qYm9SV0VvMDNpQkszTHFCajFLU0xLOVhfVUxDNUludFhoOWt5NzZ2eDRfenNWakZqVVdoeHdYMTkyR9IBtgFBVV95cUxNckJYVm5BNVR3cEJ6NnVTSFJ2bmFfQks3azQ3NjFsUWVzc1dYdWRHLVozZG1GNWVFNUMtRVhUekpORTl0UkIxRVhZQzVsYk5PMEpqMEJ2S1V6MzhKY0F6SXpaa1NMblQ4SjFJdmUyNTJLODBrYTVEWHd0b0xKYllOLWhKNWsyX0JQbU1WTlE1dUxCemJhX0pxRGY2NWtMemJKY1ZYNjRnWjFIcDZCUTBySW80YXhRdw?oc=5
+
+• Trezor Data Breach Exposes Over 1.14 Lakh Customers, Raises Physical Security Concerns (The 420.in)
+  https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkNOT0N3SGRQTmxzR2FQazR5a0V0NHlOUnktU1lIZXNwQ3Y0YzhrdW1fTkhwd1NaZlhMSDdvTDJlS3pPRmhFaEI5MU5MSEU1YlduY0RPdF9UYzZpcldxMUltYW9WUTRhWG9HNk96QnBwYXU4YWhyQ2hiSGNEZEh2QWxVMnJRYkN1VlIxYzNEeE9FRExlZjlHZzdDbEF5NlRJNzlhY29VNA?oc=5
+
+• Australia's Grocery Giant Woolworths Hit By Massive Cyberattack: Customer Data Leaked, $116 Million Lost (Times Now)
+  https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcUh2cHhjb3lyX1JGaW9mVWlWdTBYY0pPVkdmWVBPTl90MHlpU3V5UGQzYVNWYnZKNmFWRVhtS1BLbVJ6THh0RHFfRTFUZXA1TUZ1R0QwMUktTXJIQ1JxMmxpYjQtN09BVlctc1FfaHJCdUJsTXZGVFhQaWExMjFyT1N3UzRFcWM3MG4xc1VyT2ZLak5WYUtUbWVXUU9fUmlfUmV0VjJKQ181UHNycWpIMU9mRmN2Q1d4ODJXNWJ5MVdkcU5nVndTeUhybXNpZXU1VS1JVHJWVXBaNnNOYTNZRGxwb0RPc01J0gHuAUFVX3lxTFBRNjdrcy05RmJ6UzNuVmVNWnQxYjk1eWlsa19SdGpLLVc3YU5sUEhYZkdlb21kTTBOZmVlVlNvanJBeDVfUjdOU0lHcDhQT2pKSElJb3pzN0VmX1RLQkZjX09UYkd4UHV0MG5iM25GQ2NrLVlvcGY1WWZzRkhTNW5vRVlKNHRSTDdHYUp5UVgwbU9kcFUxTzQ5aXZNcHNOZzRNeFRrenM4azdoZVlLUWMwVEhId1JaVS14aVpnWExtMW9aNnlIX3UwM1dramNwTW1wX2w4R21OVkJqUjNEWjg2aFZxemlSRFRKaURZZHc?oc=5
+
+…and 1 more.</description><guid isPermaLink="false">IT-1797435390-30</guid><pubDate>Wed, 16 Dec 2026 15:36:30 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (7 new) - 16 Dec 20:14 IST</title><link>https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html</link><description>• Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key (The Hacker News)
   https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
 
 • City lottery players hit by personal data breach (BBC)
@@ -756,38 +801,4 @@
   https://news.google.com/rss/articles/CBMijgJBVV95cUxQOEVaX1NkcFJzMG8xZ0FGbHVCMURpaXBET0QwMTJReXNodVU0NzRRaHo2cndwcHNpbGIxMkd6dXM4V0V4azdTV3FxTWxKY1F3RzQ2SUpueUpTbzF1Sk5MYkJhMV9oak5VSS1aQ0VyTENhOGxZd2xubDRGSURPY05FVDM5REVnMUlBVm1sS1ZyeEZnUGMwQmhaX2hENDFHcEtZZDZ3ZnBqSGVzd1kycVQxbE5oNTZDU0tEU2p0MkJVenRYeHBkSWVkYmNBcGdPSHJzdXRrVXJYLXh2X3d4bTFYRUhIZUN6b1FJdUEyMDNyRVVCQ2VUN2NUTHFGNUt3WG4wWEdSNGlVVG1FdEkyZUHSAZMCQVVfeXFMTmlaMmtMOHhBVF9MbFZpMng3aUNWd04xX2NSakhJZm05bVd2dmNNM3pNR29iUTQ2a29aX3hSZFR2UmlCTHczWk4wUHUtLVlvdkw5am5qMVpOamxzMWQ2WERZcHJ2aXlpWkwtemRKSUtYNW9JSGJEb0N0NUlzMlZmdWpnSXlobTE0dkNTZkNPX1FmeGhyLTZZaHI3LVJGbmJMdEpMX0NWdXAzckhGOFJsOUZtSUlWeG1YbEZjb19IaWVRWUlnUDN3bHZPeDZqcmlTaXp6MWVHOWpQV3dxQ25McENQZDl5ZkZ4VWNZT0h3UWhXYVZlVFZTTVlmT0tQUkJ6Qm9yTV9ZRFlUdW9Cdi1PVnRkYlU?oc=5
 
 …and 1 more.</description><guid isPermaLink="false">IT-1797302330-30</guid><pubDate>Tue, 15 Dec 2026 02:38:50 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (1 new) - 15 Dec 06:12 IST</title><link>https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks</link><description>• US Government Agencies Hit by AI-Driven NemesIIS Attacks (Dark Reading)
-  https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks</description><guid isPermaLink="false">IT-1797295345-30</guid><pubDate>Tue, 15 Dec 2026 00:42:25 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (12 new) - 15 Dec 04:46 IST</title><link>https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</link><description>• 🇮🇳 Tech News: India Tightens Whatsapp Rules, OpenAI Launches AI Model, Ryanair Reports Data Breach - YouTube (Howl.Link)
-  https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wSEFfZU15a2VQSTZORmpTbFVJbFVpWFdrN0pua21wMk9zUlR4dHhFNURQVmlBb1ZuaUZJ?oc=5
-
-• Hackers poison Popup Maker plugin feed to backdoor WordPress websites (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
-
-• Akira Ransomware Gang Disrupted: One Arrest and EUR 3 Million Seized (Security Affairs)
-  https://securityaffairs.com/205549/cyber-crime/akira-ransomware-gang-disrupted-one-arrest-and-eur-3-million-seized.html
-
-• Cyber attack knocks CT’s jobless system off line (CT Mirror)
-  https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3VnM0p5S1dJYW44V0xVNWx6aF84OUppSkxUTHNZaTczVzc3Smo2TGNva1ZHVmxtbGd6QnExRU1TR2RJTUVKMlZNVWhpTThVeExDWF95RHZjdHRVQXFyVlYxbDZIWGlPVmdTVWtPckk4VXlXc3hNV2NBanY1Y0ZvekRfeVdSTjA?oc=5
-
-• NASA Targeted in AI Cyber Attack Along with 80 Other Agencies (People.com)
-  https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2JwRm0ybEs4OUdZV3BQZDUtd29iQWxiem51NkFUZTFpZkRaX1YxWnptQ1E0VXNOaTM3RkxIV0p6bWw1UWx4RFEwRGpWNzJ4RzdUbkNReDBWSERTNzJlb3dXMHZrZ19ySGhQWUs4Wk1QTHVZbkJNNXRXY2RHaVp2WlZyV1hkekNYR1hjZU1OMVBWanc?oc=5
-
-• Justice Department, 12 international agencies disrupt Akira ransomware (upi)
-  https://news.google.com/rss/articles/CBMipwFBVV95cUxOVUpKZGZBazRPSzJMa0M2dzc2UDI2YmZDVldrRWZMb0xUTjdTTkM1cHFOVDhnMU5SMzc5NDZERmNkWWNmTzBIM3ozSHhCa2tQVWU4cnFNWnNYVXQ0OFlnRGYzdDFtQ0hhUmgza3B5QWlyblhUbHpMMTJ0dDljbUlhN1JWZUM4Y0sxS19jbjhWVVNCaDVsUDFvWHl2bnNIN2JJUEhkMEdXb9IBrAFBVV95cUxNeVVjaVdpODB2Q0hSamtpaVVRdzR3WWxRcG15SnpCVXVCWDJwbnVQRzB0Qng0WmRNWnc3elNzV1V0WW9LRjJmNWk3MzQwUVctLXlBZzhDSmhKLTQ3OVVSVmtSeEpmYThvVERGLTgtVXZyUmZ4aGNiaEFWd2Q5XzZ2bkJua1BWSWVMNWNTNlp3djNPYTkxS2lHZXJPbHR5eHdpUWtGdEVwYnZKQkhF?oc=5
-
-• FBI shuts down $400 million Akira ransomware operation (News Channel 5 Nashville)
-  https://news.google.com/rss/articles/CBMiygFBVV95cUxPREphZUdFeGF2VUlCRTctM0Y3RnlxMncxZVEyNTBFZXgxQVplQmFvYmVpa290OWRKNmQwSUVKZVhmejAxN28zNkFYLUZLNVVJdmlpSHAwSTVfeDRKb21ZNVdNcVFDZkRJUHNLMWotaFZIQnBBV0NGd1BDUFAxSVAyVEpKaWdfTDBhUkI4bFVyM1J4WGJ1Y2plOVhVRkRrMkJIbU5TQU84QllNSEJieWhxMEtLcTRQRXEyT0p5NHV0eThCZU1tT2ZrdWZB?oc=5
-
-• Akira ransomware network disrupted after $400M in U.S. payments (TechTarget)
-  https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVJxbEg4WDRrYlZfdFVGVmVDd1FST05hNW9FdHZXZk9LeGJHbk1Mc21hQlBjR2V3aW1lZ00yZnRVVlhyMWlZQ1YydENJQkgyeTZEOXNMX0JLUlZvWERVdFYzTjctSWlUN1FRWUVORUhvV1RNWFU4RzZSV1UwTEpHWFlEanhvaW1zb3JScHNNa09kQlViaDVuRWdyM3JzZEdTQUE?oc=5
-
-• Graphic Packaging Data Breach Lawsuit Investigation (Claim Depot)
-  https://news.google.com/rss/articles/CBMiggFBVV95cUxNOEhzQ3pfVEo3OEtkTV9aMWR2aDZBazZoV29kQWlLS0RfQlJLMWpSd0tLaExlTzRUMHBiSXNXSU9DdXJwSjV2ZzJPNzZqUElJQzBfYWlOTVBlWXUyVlFhU0U1akFxeTJ5d1lkbERpSEJjOFc0SHl6Y1JEYXlaUDZtSW9R?oc=5
-
-• Attackers are Mixing NemesIIS Vulnerability with ARTEX, Ransomware (Security Boulevard)
-  https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEd5dFZaRzNmV0IteFdTbHZsZkQzUmVXYkh2a3d0R2JYMHlGd1dqc2VHTU9iN1VmNTMxLTZvdWplWmdPVmw1RDc3YjZ0UUVxbkhvNzBlQTdmN0FaNlJyOFFXejEtU1hmVWtHRXJSNlZlaHpma1hZczl1cWJoNlQ1aXhremRIZHBvQW9qd1VzQUgzZm9nU2wtWlB4aHFWT3hvOXpydi0zUQ?oc=5
-
-• List of Agencies Reportedly Hacked Via Microsoft Major Flaw (Newsweek)
-  https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeG1VM3JBbkFNMGt5TERWRWhGVUFFMGVZNTc3X3FWZVdLYjZBZmUxbGZadEJnbGZlc0dDaEVNZ0pWRURseTJ5bEtHMnBaLXV4S2tsdTNGSEE5THlJdHZPcERsNEYxNmM3QVVsTlg2SHV2SjNNa2VNbFR2SW9pZUNpY19MS3V6UGNrWUNOTXNVNnp0UGlMLTV3dWRJYmFPZUV2ZmhHMHZSWGt0dmM?oc=5
-
-• Deloitte Data Breach Lawsuit Investigation (Claim Depot)
-  https://news.google.com/rss/articles/CBMidkFVX3lxTFBwUnMyUnpYUlY4OHBfYWJHYXp1QUxDbU11ZDF6ZjFReVNVdWJaZXhMM1RRUVNKYU5pU0NKLVByUWYwbzJZQnRZNVNpTjZIN0tTN01rV2o1WDJ6cXBIQXBoMXpveVgxSUxGUmptcVpwX0hwWE56M0E?oc=5</description><guid isPermaLink="false">IT-1797290194-30</guid><pubDate>Mon, 14 Dec 2026 23:16:34 +0000</pubDate></item></channel></rss>
+  https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks</description><guid isPermaLink="false">IT-1797295345-30</guid><pubDate>Tue, 15 Dec 2026 00:42:25 +0000</pubDate></item></channel></rss>

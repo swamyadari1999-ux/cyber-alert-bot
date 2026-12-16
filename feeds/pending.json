@@ -622,6 +622,118 @@
 "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONU1QaGJTRUNEX0luNXVYdlIySUlQTzRudGQ4MkcwTktTdldVNGJqWEhXVUtsU25sUWFxeTNzSk1jYmRTVF8zU0Ztc19jVlRIcnhoamxUTzJsRUdOR3VSUWRxM3lzMjk2Y2gwV0dMeENBT0lJbXhPQnc0aEVyLS1pcUZoRTRweHp4M1FyLS1lN2dNbFVhc2JFaFpGV0lZemJzV0hxampmT0hMeVpDd2xGZzIteG5YN21NakRreDg4dnQ?oc=5",
 "summary": "BJP veteran Joshi says his X account hacked after post questions Modi’s Canada visit Kashmir Media Service",
 "india": true
+},
+{
+"title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+"india": null
+},
+{
+"title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html",
+"summary": "Attackers exploit a critical SAP NetWeaver flaw to forge SAML logins and impersonate privileged users, Onapsis warns. Attackers are exploiting a patched, maximum-severity flaw, tracked as CVE-2026-120017 (CVSS score: 10.0), in SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The software giant fixed it last month, and the attacks started a few weeks […]",
+"india": null
+},
+{
+"title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+"summary": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
+"india": null
+},
+{
+"title": "Sound Physicians Data Breach Possibly Exposes Patient, Employee Info",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDRZVWtaRWptRVNCaDRBR0Z6clBiVmJNbnU5RGxjdzJPRTF4NDJPR0djbDVKSml5a0FoclFPN2pTNnJKNXZ4LW5hT2N2S1Zvc1dKVXM4bnA0NFQ0RVNYYjJTb1BYVnA0VDdZeWRTd0tKYWR4VE50WndIR2FYNFFudWUwbjlidw?oc=5",
+"summary": "Sound Physicians Data Breach Possibly Exposes Patient, Employee Info ClassAction.org",
+"india": null
+},
+{
+"title": "MetLife confirms data breach following cyberattack",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaVlfOEtYaHFjWENoYklXOF8zUFdnSXRRSmg1NGNQZUdxa0VUM0NBR1hhVHNkaU1rMGVTVE4zdkhMb29lcjNsVVBqZzVsM0tiT2liajZMVW1nQ2k0VXEwU1NjT0JIT0FZZmdtNUw5RnhoY1ZnVkxhVzV3OFdrWWNsRVIwMThBZHM?oc=5",
+"summary": "MetLife confirms data breach following cyberattack SC Media",
+"india": null
+},
+{
+"title": "Bath Fitter Worker Reaches Data Breach Settlement With Affiliate",
+"source": "Bloomberg Law News",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMC1iUndUTmFhVVJ2aDhISnh4R3lIamxqdUU3OUZpbzh1QUhjemoyM2xoRnNvVWszNUNVY2YxMlR0WHRUbm5TcmZHWDZZN1VBRlJOVHJzY05XTDd2QmRtbzlYakFueTN2UkJYSW04OU13SHQ0NHg4WXZ2eENTT19HbVlDeC1QSjBZOGZQWkhnUTR5TUxRS1VzM1E0aUZ0ZWpDSkRodXQ5WWRJYjBuSjVxZHFwOVNqNUk?oc=5",
+"summary": "Bath Fitter Worker Reaches Data Breach Settlement With Affiliate Bloomberg Law News",
+"india": null
+},
+{
+"title": "Spanish payment processor Redsys confirms data breach affecting 500,000 cards",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnFjak51Qy1kbGc5OFhVdWZfTlEwSlRjTU8tZkpybU56bXpXbFJXc2ZYSF9YMHBxNlJ3NVd3dGxiN1RYc1MzWEE1U3lucnpWeXEwNnVyRUFhWlI2azFzUFFHSG1XNWpPMG5WaGR2YWlwdTBmc0dfR2lMVVpOODJuMzgtZHRGaUlVbV91c2E4eHQ2Z3JPZWJsY2dGdnRrUjlkc3l4Qzhoc3NXZw?oc=5",
+"summary": "Spanish payment processor Redsys confirms data breach affecting 500,000 cards SC Media",
+"india": null
+},
+{
+"title": "Sound Physicians Data Breach Exposes Patient and Employee Data",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EX3JHaU1DekVUdkFIM3JYZkVNNEQtbTRidGZhaExSUi12ZjJkQkpHUGd2djhEVmJnMWRNaVBfWVdZMW5rX0NuRFZMZHZkVEJ2eE9TV3BmSVBDYV9sbjhHaE1uZ2xJRVFnQjkxLTlrNzk?oc=5",
+"summary": "Sound Physicians Data Breach Exposes Patient and Employee Data Claim Depot",
+"india": null
+},
+{
+"title": "French Treasury Cyberattack Used Microsoft Flaw",
+"source": "App Developer Magazine",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmVvU0tFWlIxeFBWdTV1alJibTJZVkpvQmpadFZydDZDMHJwamRONVYtclVoUXhnU0RzaE9aSC1WYWkya0g5cVlsUTBBTURKaU90M0lodXJZYmc0Tm1MbDg2VkFnOFJSdzdHTWgzU3paVXJSVUpDZThhd3Vja2pZcUY5ZjBQano2?oc=5",
+"summary": "French Treasury Cyberattack Used Microsoft Flaw App Developer Magazine",
+"india": null
+},
+{
+"title": "Australian retailer Woolworths hit by huge cyber attack",
+"source": "France 24",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2tSQUlBMVZJTnFQRHprRnFOemxUdWk3OW1fSHZPMEUyNllseS1VV0ZRcThzU0tjQkNZQ291Yld2WGQ5dWlDT0g1N0k2Ql8tWExYUkNUOEFwNzB3MU1uMVVKZlplRFRwRi16SXpEcFppeFNfNVpabTY3WFVMSzBLak1Cc0I5V1BXTkFPOXNYU1ltSnNqWjUxOVNfeWhEaXc?oc=5",
+"summary": "Australian retailer Woolworths hit by huge cyber attack France 24",
+"india": null
+},
+{
+"title": "Indigo confirms customer data breach",
+"source": "Global News",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MRldkdVBTa3h0eTdyN05FWGdsNEdoTjg3TFpEdmN3S2phMWZHeXBrQ21FY0I0VTFxcmRUc3FVYXJheEJyMWhQeEFFYTI2R1ZpQlY2RmYzOTN6OTl2TERRSTBYOUFLSldCNVVFMngzbmt5VWdoUE5WbnAteU1FM1k?oc=5",
+"summary": "Indigo confirms customer data breach Global News",
+"india": null
+},
+{
+"title": "VodafoneZiggo customers, employee data impacted in Frontwave cyber attack",
+"source": "Telecompaper",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0VvaTVDbXpLY1B2aktxckdOb3J4bXFUbXNSM2IxdTEwZkl0SUt6Wmwxdm9SS184OTVwbEZiQTFvQlFSMUdQTVJvczcyaS1GMVNUX3B0Y0YxVGhrM0otV3JSOFZNdnNwTWk1TVA0M2pta0h0cVJUTW9ob0pQMmhNV1RVWGlmTEhYOUhxVGE0a1lvLWo5VGpvRjJFeEpxVkY2ZFAxcFVLMXA4bWI2Sm1SWXB6UjU4QQ?oc=5",
+"summary": "VodafoneZiggo customers, employee data impacted in Frontwave cyber attack Telecompaper",
+"india": null
+},
+{
+"title": "Murli Manohar Joshi claims X hack after ‘10 drawbacks’ post on Modi’s Canada visit",
+"source": "Mathrubhumi English",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmlaWjBUbDZWbVVHNUxOcXNlODI5VnU2WGZSOHR5bnVITHhuYzhWQWtKVGQxQmhoNndVX0RoR2FFbnJBbWRlWDJhZGI0empSdUdLeWRaeWVFZkpoLU5wTWhjRW1yN1lpNWRIcjRFXzFhRXdWVW1qYm9SV0VvMDNpQkszTHFCajFLU0xLOVhfVUxDNUludFhoOWt5NzZ2eDRfenNWakZqVVdoeHdYMTkyR9IBtgFBVV95cUxNckJYVm5BNVR3cEJ6NnVTSFJ2bmFfQks3azQ3NjFsUWVzc1dYdWRHLVozZG1GNWVFNUMtRVhUekpORTl0UkIxRVhZQzVsYk5PMEpqMEJ2S1V6MzhKY0F6SXpaa1NMblQ4SjFJdmUyNTJLODBrYTVEWHd0b0xKYllOLWhKNWsyX0JQbU1WTlE1dUxCemJhX0pxRGY2NWtMemJKY1ZYNjRnWjFIcDZCUTBySW80YXhRdw?oc=5",
+"summary": "Murli Manohar Joshi claims X hack after ‘10 drawbacks’ post on Modi’s Canada visit Mathrubhumi English",
+"india": true
+},
+{
+"title": "Trezor Data Breach Exposes Over 1.14 Lakh Customers, Raises Physical Security Concerns",
+"source": "The 420.in",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkNOT0N3SGRQTmxzR2FQazR5a0V0NHlOUnktU1lIZXNwQ3Y0YzhrdW1fTkhwd1NaZlhMSDdvTDJlS3pPRmhFaEI5MU5MSEU1YlduY0RPdF9UYzZpcldxMUltYW9WUTRhWG9HNk96QnBwYXU4YWhyQ2hiSGNEZEh2QWxVMnJRYkN1VlIxYzNEeE9FRExlZjlHZzdDbEF5NlRJNzlhY29VNA?oc=5",
+"summary": "Trezor Data Breach Exposes Over 1.14 Lakh Customers, Raises Physical Security Concerns The 420.in",
+"india": true
+},
+{
+"title": "Australia's Grocery Giant Woolworths Hit By Massive Cyberattack: Customer Data Leaked, $116 Million Lost",
+"source": "Times Now",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcUh2cHhjb3lyX1JGaW9mVWlWdTBYY0pPVkdmWVBPTl90MHlpU3V5UGQzYVNWYnZKNmFWRVhtS1BLbVJ6THh0RHFfRTFUZXA1TUZ1R0QwMUktTXJIQ1JxMmxpYjQtN09BVlctc1FfaHJCdUJsTXZGVFhQaWExMjFyT1N3UzRFcWM3MG4xc1VyT2ZLak5WYUtUbWVXUU9fUmlfUmV0VjJKQ181UHNycWpIMU9mRmN2Q1d4ODJXNWJ5MVdkcU5nVndTeUhybXNpZXU1VS1JVHJWVXBaNnNOYTNZRGxwb0RPc01J0gHuAUFVX3lxTFBRNjdrcy05RmJ6UzNuVmVNWnQxYjk1eWlsa19SdGpLLVc3YU5sUEhYZkdlb21kTTBOZmVlVlNvanJBeDVfUjdOU0lHcDhQT2pKSElJb3pzN0VmX1RLQkZjX09UYkd4UHV0MG5iM25GQ2NrLVlvcGY1WWZzRkhTNW5vRVlKNHRSTDdHYUp5UVgwbU9kcFUxTzQ5aXZNcHNOZzRNeFRrenM4azdoZVlLUWMwVEhId1JaVS14aVpnWExtMW9aNnlIX3UwM1dramNwTW1wX2w4R21OVkJqUjNEWjg2aFZxemlSRFRKaURZZHc?oc=5",
+"summary": "Australia's Grocery Giant Woolworths Hit By Massive Cyberattack: Customer Data Leaked, $116 Million Lost Times Now",
+"india": true
+},
+{
+"title": "Critical Microsoft Security Flaw Triggers Cyberattack Alert as Hackers Target Government Systems",
+"source": "Bold News",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVTl4bVNfd1pzQXFrNkpmVXUycFhwUlpNMFdKZFdHT29iUE1MMU8zdE1xMXI5cHZaaGFLYkdEVTRVcTNJZkxlbjFNREJiS2o4aWpFRkdZZXMxTThPQ1hiT1NlNEozby1GY0ZsclNlQW4tNTVHbmN2TGFCZ25vZVV0T3U2ZFU5REM2U2lGRXFOUkQwdlpLb3RoNXMxZ2MxY3dkcDlONUpuVDdFeFVGMU14VHRhb3ZlcFN2am1sNGx0ek50QQ?oc=5",
+"summary": "Critical Microsoft Security Flaw Triggers Cyberattack Alert as Hackers Target Government Systems Bold News",
+"india": true
 }
 ],
 "OT": [
@@ -735,6 +847,13 @@
 "source": "SecurityWeek",
 "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
 "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Allstate links Thanksgiving insurance outage to suspected cyberattacks",
+"source": "DysruptionHub",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VRXBYNktOQ2k1LUc2c0FxR3UtZmFVQmFoRmNMSnctck5PM1pDT0VHUFQtT21fQnpXdUw0NlZBdEVFYkd2aFpxdl9DODFUZDIySVFqWjF1eEIzRmNza3JrcEtRdUg2MXZWNnhFUVd5eWFqbGh4VDVDOWtn?oc=5",
+"summary": "Allstate links Thanksgiving insurance outage to suspected cyberattacks DysruptionHub",
 "india": null
 }
 ],

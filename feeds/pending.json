@@ -1007,6 +1007,258 @@
 "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbTdnUjBncUFwTXYwM0JETVRBWng2R0hyU1dQd0ZLRzZiYWZUME9CV3JDZC1aTFN3b0hfZ3cxOFk2RlFBS0FmVF90dDBtZV9qSXJCdUlpVUxMRlZGTXJFLVMzZDMycEQ4UVMwOGV2aHNGZ0NSa09uelFBdDJZQ2czbHJIX0Zockd1RWVNMFV1VENiTVVGck5rR05PejF0SEdWdlh4cHNCZXRWZGhTMUplOHhtSTNpSWUyMWFpZHR1VklCMHZFMTFUQWwxNEJFNGFhdmQxUXZKWXFlTklqTnh3c184Z9IB6AFBVV95cUxQWGp4TVJ6dTQxb1Y4VG9DS0RmdExIa3VPR05jUVZjRUVUQlh3OTVqendUQzlnMzgzZGgtbkgxbFBIUVBfNXBha0YxTE1VZENXcE1JTHRUTVpEd2lJZGtmeDNmenlOTjhfYmpnbUxjM0RfU1VudVUtZkhKQV8yNDVIcHg2RDlDTExwOGo5bHFjeUpfWWs4QWQ3ZVZMUXVXRFhOZzBZWXZ3YWUzSVk0WGhvYTNiOVJ4Y2FNanhMTXJoZ0Nub3ZWTXRVZ21BcFJsYUY0c09CMTJ6ZjVhbWh3dElXZmVwbXpDbWFi?oc=5",
 "summary": "‘I think somebody hacked my account’: Murli Manohar Joshi after sharing post on PM Modi’s Canada visit The Statesman",
 "india": true
+},
+{
+"title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+"summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+"india": null
+},
+{
+"title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+"summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+"india": null
+},
+{
+"title": "CT Unemployment System Could Be Down A Week After AI Cyber Attack",
+"source": "CT News Junkie",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNEttWnZ5N2JzQjhtU2s4Vnd5YUNOaFNYQkhjQ1dvVm9FTjlWYmdvVnJVSUVrSHhmSVNRMGppeWxmcWIzTi1sdTR0Q25TRUVJZ3BSd2F6TXZGNTJNNE9qX2ZTUU9tV29xaWRDR1ctQlRNZGdxMXNJUEZtSElhcG5LUFZJUFBlVlFhWmQzZEh3b1BKZXV3VndRZlladm9lZ0Q5TG1EVQ?oc=5",
+"summary": "CT Unemployment System Could Be Down A Week After AI Cyber Attack CT News Junkie",
+"india": null
+},
+{
+"title": "CCS Medical Data Breach? Attorneys Investigate Hackers' Claims",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14bmdKYzcwZ1RwcG1IdVdMVHZkdV9ibXJFb3JXMzVzZVJlRmVzLVoyWlRUSWxrUmF0cTJfZXpmd3dKMFBwNW9hUGtyemgyZTlJUmJ4MUpXNFdGSUc0ZzFZSnJQMDRKNXZUdUNlenViMGRwaTltbDkyc0pzeXU2OHc?oc=5",
+"summary": "CCS Medical Data Breach? Attorneys Investigate Hackers' Claims ClassAction.org",
+"india": null
+},
+{
+"title": "Zendesk Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWVYxVVgwN3BOa3d5bWRPWkZkcFVIbllaZE4xaF9fODRzbk11XzFpeWRKdktNdmNOWjdhUVdWZUpqcWVlQ3JRaEtlX2M3TVZLWVZQcGFsM05wYXJaUmlQbWdhdDB2WGQ2cHl5WXFWOS1iSWpr?oc=5",
+"summary": "Zendesk Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Sainsbury’s Hit by Cyberattack as Hackers Access Customers’ Personal Data",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMkxoYUYzT2dsTjZUZW5UaERzNUV2OUtfUGhtYU5pbmlWWE1VYVV0TFdOV2RNOXRMeDZzWk81YlhEUE41WGFyby1GNko1SHRGaHlnMzM4MkRPWTNidjc2U25TZ0YwT1BhZXZBc2dHSnliYUJKZkdkSDNTbFRIeHJxajhHaFlaTlkzd0FQUnhUWXFuNko2M0ZvUmVjdm1Gdw?oc=5",
+"summary": "Sainsbury’s Hit by Cyberattack as Hackers Access Customers’ Personal Data Yahoo",
+"india": null
+},
+{
+"title": "Payrhealth Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFZlkzUVRaeC1NdVE2dVI2TVE1YWxGNGNOUG1NUTZ5Ri1Gc3RQaWpoeFJjRnlNWDlZbDdsQTV1cklsb0RkOW8yNzdVS1JrR0IxU0loT3pRdDY0cG1NRklCRzNWVnFEUDR4bzF6cnFySk1PVFBxcFhXTw?oc=5",
+"summary": "Payrhealth Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Zendesk Data Breach Exposes Social Security Numbers",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NUXdfMVBMT09pd2ZMaG9GQ2dlUEhLODczNFg4cWcteDZWcHVPUUdlQ05CQVcwX0JheVpyb204LVVMejFxWG8wOTlqTU5wTFc5LWU2QkF0Vm8wM3NZdUNvN1VncEM?oc=5",
+"summary": "Zendesk Data Breach Exposes Social Security Numbers Claim Depot",
+"india": null
+},
+{
+"title": "Nearly 28,000 Vermonters Affected by Data Breach at Maker of Cologuard",
+"source": "Compass Vermont",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XRk9uOWN3RklHZW9tLTdtQ1RsMURwZWlRZEVIVVZuSWs5QTd4NVF6Z3NheTVXNnBoV0JvOGRYaG5tOVZ6aldpam04eTNneVJZT2MxYVVnbkpBWllGQkpFV1FpZTNpVzhmSnNCaWFHd0NrU00?oc=5",
+"summary": "Nearly 28,000 Vermonters Affected by Data Breach at Maker of Cologuard Compass Vermont",
+"india": null
+},
+{
+"title": "The Range Data Breach: Wilko, Homebase Data Accessed",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTDM4Mno0RlhIMkZEdTktb3dfRHNrVlRxVndMLVIwZ2F0TjhDeU1uVW41NWx2aU0yd2tvd2s4TEtzWW53S3dvaThGNFlhY3RaZVFqTTlLQ0I2dUU3QThkbzRIeGhyUFdXVVhYa1FpVkNWVGVfV1RuZ1l3N3RlNXRPbm50ekw5UmMyRFNHQTJodGk0QWhvSzQ3R3hFVjY1MG5BTmNn?oc=5",
+"summary": "The Range Data Breach: Wilko, Homebase Data Accessed shattered.io",
+"india": null
+},
+{
+"title": "PayrHealth Data Breach Exposes PHI and PII of 121,894 Individuals",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42R3hST1haRW1tczBlMjlhVnFGS3F2d3V6TUZvUG9jSEJ1c3l6UC1ZeEQ0U1BxT2c4QjJ0ajF2WjdBM3E3Y0hpelFWdTA1VzJaVE1wZTVMYkk1VVBKeXZ6RjVUOERiMWZk?oc=5",
+"summary": "PayrHealth Data Breach Exposes PHI and PII of 121,894 Individuals Claim Depot",
+"india": null
+},
+{
+"title": "Wild Health Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZTHAxZ3RJOG11ZjI1empQUERRQjlsVW9wZmJFWTEyMEctTUFKOFYtMnJ0c3dDVDB6a0lNZjh5clhESDhrNGJlSnVWdnhpTjFkeTI4QWZTM1BHdHRMMlFiUHZwNnFiVkxQeEs2dWtjZmJNYlozSGVsNWln?oc=5",
+"summary": "Wild Health Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "UK must plan better to combat evolving ransomware threat",
+"source": "Computer Weekly",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDFjOHo0UjZwb1dZb19IS0MySFFxUDl4bncwRG9oeTUtZFU2RWEzcE5sZkZuZ2tCSTdpeFFMVmNiSlFfeVNaT1UtMExMLVRXeG1IeEhSWTlpYUtpMG82SWNiRGw5LXI5LUc5cEhHQi12VFlrS2hqbHRmdFQ3SnpoT1o4VExWVkNFSVdEc3VXZDlTV2MxRUM3UWhmUGM4S1FRbENNNg?oc=5",
+"summary": "UK must plan better to combat evolving ransomware threat Computer Weekly",
+"india": null
+},
+{
+"title": "Was Liverpool FC hacked? No, but fans' names, addresses and orders were taken in the Yotpo breach",
+"source": "Nacionale",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGU2WjNWUFQyNGZsUTRQelBwMDcyeXh6dDNYS3YtY25IbEktVmZ6aHdSRnpLV2VxdHI2emtBUkdYT1M3dEo0b2FhUk9mVWcwUDJUT3RROHVxZ3JsMUQ0MDluc3dLVWQ4eTNVcVdUTzJPSnprbGNwWlRxcXBNYkx3b0dXMzkyRTlhSVE0TlhHdEJsRkVCaXdKaDBvNTg3VzZxQmJHcGxHZUZSVGlra0tvY21Ldm0?oc=5",
+"summary": "Was Liverpool FC hacked? No, but fans' names, addresses and orders were taken in the Yotpo breach Nacionale",
+"india": null
+},
+{
+"title": "Not me, account was hacked: BJP's Murli Manohar on post on 'PM's Canada visit'",
+"source": "Inshorts",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHhELThFMXRFazhDZUxrdXFGRHA4S3ZmM0c3V0dHN1ZVWUtZblQwQnpYMWpMREp2bjY5R2toTGZscGlRQklYSC1PQUpoZXVKay1FY0F0Z1JJc2hLclNLdTg3VXBETlRfOE9ac2NHdER0dFZxUG9tUUpLR0Jhc2hHN1A1SlFOTW1iWWVDRUxFMUMyaTd0aXZhQ3hLNjZ0MGJTejBsa2cwcUczeG9DWENlWVA3OTI1bEJhTWRhWlJ3?oc=5",
+"summary": "Not me, account was hacked: BJP's Murli Manohar on post on 'PM's Canada visit' Inshorts",
+"india": true
+},
+{
+"title": "Actively exploited: Apple Multiple Products (CVE-2022-32793) - Apple Multiple Products Out-of-Bounds Write Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+"summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+"india": null
+},
+{
+"title": "Actively exploited: Apple Multiple Products (CVE-2022-26771) - Apple Multiple Products Out-of-Bounds Write Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+"summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+"india": null
+},
+{
+"title": "Actively exploited: Google Chromium (CVE-2024-3157) - Google Chromium Out-of-Bounds Write Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+"summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+"india": null
+},
+{
+"title": "Actively exploited: SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017) - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+"summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+"india": null
+},
+{
+"title": "Actively exploited: Vercel Next.js (CVE-2025-29927) - Vercel Next.js Improper Authorization Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+"summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+"india": null
+},
+{
+"title": "Actively exploited: Claris FileMaker Server (CVE-2026-86934) - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+"summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+"india": null
+},
+{
+"title": "Actively exploited: Veeam Service Provider Console (CVE-2026-58072) - Veeam Service Provider Console Path Traversal Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+"summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+"india": null
+},
+{
+"title": "Actively exploited: Veeam Service Provider Console (CVE-2026-58073) - Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+"summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+"india": null
+},
+{
+"title": "Actively exploited: F5 BIG-IP (CVE-2026-41225) - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+"summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+"india": null
+},
+{
+"title": "Actively exploited: Adobe Experience Manager (CVE-2025-54249) - Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+"summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+"india": null
+},
+{
+"title": "Actively exploited: Liferay Portal and DXP (CVE-2025-4576) - Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+"summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+"india": null
+},
+{
+"title": "Actively exploited: Grafana Grafana (CVE-2025-4123) - Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+"summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+"india": null
+},
+{
+"title": "Actively exploited: Liferay Portal and DXP (CVE-2025-4388) - Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+"summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+"india": null
+},
+{
+"title": "Actively exploited: ADOdb ADOdb (CVE-2025-46337) - ADOdb SQL Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+"summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+"india": null
+},
+{
+"title": "Actively exploited: Apache HTTP Server (CVE-2024-38474) - Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+"summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+"india": null
+},
+{
+"title": "Actively exploited: Liferay Portal and DXP (CVE-2024-25608) - Liferay Portal and DXP Open Redirect Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+"summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+"india": null
+},
+{
+"title": "Actively exploited: Argo Project Argo CD (CVE-2024-37152) - Argo Project Argo CD Improper Authentication Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+"summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+"india": null
+},
+{
+"title": "Actively exploited: Apache Tomcat (CVE-2023-45648) - Apache Tomcat Improper Input Validation Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+"summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+"india": null
+},
+{
+"title": "Actively exploited: Zyxel Multiple Firewalls (CVE-2022-0342) - Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+"summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+"india": null
+},
+{
+"title": "Actively exploited: Fortinet FortiWeb (CVE-2026-142383) - Fortinet FortiWeb Path Traversal Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+"summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+"india": null
+},
+{
+"title": "Actively exploited: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software (CVE-2026-131524) - Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+"summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+"india": null
 }
 ],
 "OT": [
@@ -1155,6 +1407,13 @@
 "source": "The Hacker News",
 "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
 "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+"india": null
+},
+{
+"title": "Google says Titanium found five times more verified vulnerabilities than competing models in its class",
+"source": "RuntimeWire",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV1VLalNERk1seUtsREl2dXBwUkJ4TWdUT3dia090Wjk5WWxJRVVEWThxSHR5NE1hN3JHQ3FRbW9TZTBxRlQ2RmVQSXVQdVJ5VGkwb1BDNHZUdWVyUmJGekZRcWZEMEFRcVYxbWNUUWVjeHB0d3NSTzYyeTdvM2FNOW4xdUJmYkUzM2RjaFpwd0g0bldBeS1vYnJuY2N0MTcycmFwMU1tVQ?oc=5",
+"summary": "Google says Titanium found five times more verified vulnerabilities than competing models in its class RuntimeWire",
 "india": null
 }
 ],

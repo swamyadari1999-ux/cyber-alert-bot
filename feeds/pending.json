@@ -811,6 +811,125 @@
 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeEFXMnlxSDZDaTI2c0laVE4zOTdoeG85Wm5ULVFRcENKbnBVbEZpY2dPMDBUS19lS1pDcF9lMVp4WkZHeDVOZGJtZ0JHUFIzcUJqT1VnOE1tdUQ4aVAxUnZXSC1qYWpwYWpTd0xHSnVrMmpGTUZSRmVaclhDZFI5bFhxYVUzb0dJTUs3Q2tYSGp5YzRxd0RYbjY2SktHeUJ2TUcxelZCRUlxdw?oc=5",
 "summary": "All the major organisations hit by recent cyber attacks The Independent",
 "india": null
+},
+{
+"title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+"summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+"india": null
+},
+{
+"title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+"summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+"india": null
+},
+{
+"title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+"summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+"india": null
+},
+{
+"title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
+"summary": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers",
+"india": null
+},
+{
+"title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+"source": "UK NCSC",
+"link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+"summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+"india": null
+},
+{
+"title": "Brunello Cucinelli Hit by Cyber Attack, Operations Unaffected",
+"source": "WWD",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVjZqd1BpTDg2NkVLVEJUeGwzV1RQUjVTcjBobmxaZ2NfbUVTVktiX3dOOVY0eGNMYm1PMUxnZzJmMWVSUDlxaVBnSU95ZFdYbF96cjh1TnZXTDN6YldnakhtMU5KTERqZUtmMVgwSlRURktqQlp6RWRQc1F3U2FycUx2OFJpdWVoUWhlZjFDMGtUZzJEWHpkU3dIcFNJdXFSd2RLblJRbVQ2TS0tNEtQN3hUSQ?oc=5",
+"summary": "Brunello Cucinelli Hit by Cyber Attack, Operations Unaffected WWD",
+"india": null
+},
+{
+"title": "Without Paper Records, Where Do Hospitals Turn in a Ransomware Attack?",
+"source": "Healthcare IT Today",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYjZmOFNRRVJtb1hBSERJTTBuXzhtekxkc1Y5UnZDc0lRNHVSZG9pcV82OWV1RlBZLWs5ejNSLUNNa0NNdTBuZ0VjdUxEb1BkUDJWVkZGUnFIWEZEU3BxcU53X3VJSzFTVUFWM1B4MGpEd2FUV3pOcFVjM2U4ODhMQi13TG1hM0E3dkdlUl8zcHRQVkhKa3BudEltdGZ6aUprdENMTVh4QXI0MUpramY4MjlhNjQ?oc=5",
+"summary": "Without Paper Records, Where Do Hospitals Turn in a Ransomware Attack? Healthcare IT Today",
+"india": null
+},
+{
+"title": "Barnes & Noble says data breach exposed customers’ personal information",
+"source": "TribLIVE.com",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmVDcE1TMXJKMVF4SWY1M2o3RzlTSGNqc2lqYVI4MU5qLWw0Zm53LTBEOElZLWVBeXZ1TjVZdDE5N0o2bDBtVkk2TEMwS0dOX0RmekNJNkt1Qmt1S3NQeWpfSE1HZElMa3JSRnRTd05DZ0xTZmYtUTRFclJMTFgxU2xjcUl1a25RdVhydXl4R3JiNHY2djBZUF9oa3dkQ2Nsa2F5ZVlhMl8?oc=5",
+"summary": "Barnes & Noble says data breach exposed customers’ personal information TribLIVE.com",
+"india": null
+},
+{
+"title": "American College of Education Data Breach Exposes SSNs",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42QkVra0FCdVRtR0RGZnh3eHBGVHJQdmVpc0lZdFVCS1dURUNyR183MHNoRjJ6VlcxRDJscFZaNkxDTzJ5dmVfaHN4WVhVN09ZSVdCWVBzRkNlSXpuZWU0?oc=5",
+"summary": "American College of Education Data Breach Exposes SSNs Claim Depot",
+"india": null
+},
+{
+"title": "French e-commerce platform Cdiscount reports data breach affecting some customers",
+"source": "Anadolu Ajansı",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRVVGMHh4YThNSUtUTWhNd1BDazRxZFR4b2ZYdDloa3l5OXVvc3U2T1p2aGs4cEtDakZ5T2wzZi1Ra0JzSjF2bTBFdXg0QmVwUmlQdWZzdk1iMzh5QVNwZEozMnJQZmhMWHhNbUJLMGJEUk5lekZDR0NjczlTVXJvUFlwaUN1OUFzQzZnd0VDTk0ydkxzcHlPS19OVE9LZEdBQWI3c2JJYzN4ZFEyZW1fS01MdWlzVUUt?oc=5",
+"summary": "French e-commerce platform Cdiscount reports data breach affecting some customers Anadolu Ajansı",
+"india": null
+},
+{
+"title": "Fine-Tuned Models Improve Ransomware Detection in Controlled Tests",
+"source": "Bioengineer.org",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX0NONGhuaFo5OFNuc3NYbHczN1d2ZlBZZkgtOFpLT2tHelhoQjlOZm5HVHVveEJLZVM5UnprT2NpZml5S2NpcmZMUUcySFBMb3lUaWd0YTFSQXdwZUVrSG55bjJRaUszRHY0M3ctZHdrcXNpNzJBMk1Nb2RqNUR6elJaODFEYTlfcThYUlVFSWFhR3ZEeFE?oc=5",
+"summary": "Fine-Tuned Models Improve Ransomware Detection in Controlled Tests Bioengineer.org",
+"india": null
+},
+{
+"title": "The Gentlemen Ransomware Group targets Intel, threatens to leak stolen Data",
+"source": "Cybersecurity Insiders",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUhhRENNUmdoUU5mZG8ydVo1Q3pDd2M2STU0Ykt1NTR0X0pRWl90TFl0OUFTbHJuZ2lXdDZ6M2JlZk44Mk5ybUpTMTdNZlJ0TzRWYXBvTTFGZXJPQzZkYUNiQkZ1akRSQUs2akZWbmRJUkpiQkZjemt4M3Y5cnBOY0tCUmx1dXFZM3NCNmZlTy0tN2Vlc2xXb29CbDhzcXJ2bGp4Z2t2SVJHU1puWEhpeVNmTUQ?oc=5",
+"summary": "The Gentlemen Ransomware Group targets Intel, threatens to leak stolen Data Cybersecurity Insiders",
+"india": null
+},
+{
+"title": "International Operation Disrupts Akira Ransomware Group",
+"source": "Security Boulevard",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0c4ZHZSZmtFTmFoTGlxNVcwdE5VMHZocURLb2REcGxPbFI2LXNSMTNkcHJjZTdrVThoYUhpU2swU1E5bmJEaU1MT281SGRBLVN1SGI0bk40X1RVNDBRbXFydzFYX3B3bGhoWTZCNUJZZnMwNHJyVmtHbXg5eGVnQ3k2S25jSW90Y2FiQlVRY2owY2tWNmJ0dGZ3?oc=5",
+"summary": "International Operation Disrupts Akira Ransomware Group Security Boulevard",
+"india": null
+},
+{
+"title": "Liverpool fans and Wimbledon shop customers warned about major data breach",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYVRDTUwxdmNsX2RwVTlpQmd0NVhsUHRxNmg5OWJhT1JWRnVOb0hjdEJXb2J6akZvakJ5MTdNazJ6ZU5JNWloRnB6eFR4MUtINEZuS1lmck8zc1h4STF1NkFrODRYUHlkWVEzek01WG0tdGRyN2ZyNWhjUW1leUpWakZqVzV5M1ROZmctWGE4dUQwa1pTc3pmeE1aWVRybVY2aFpDZ3h6VQ?oc=5",
+"summary": "Liverpool fans and Wimbledon shop customers warned about major data breach The Independent",
+"india": null
+},
+{
+"title": "Reservation Scams: How Hacked Host Accounts Target Guests",
+"source": "RSU by PriceLabs",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Mb3ZYeHk1Szh3RzRfVDJmR1d2Wmh4Smdza3Y4bUducTFYUEF4THowS2pzdHVRMXBBV2VlYXRPb1NoYWVVRktZRU53SDRvMXQwRmNCYnd4Qi1QZHRFNnRXWEZ2NmFDTmRfRkc1RjN4V0k5WnlKM3Y5bE4zSHI?oc=5",
+"summary": "Reservation Scams: How Hacked Host Accounts Target Guests RSU by PriceLabs",
+"india": null
+},
+{
+"title": "Liverpool FC issues warning to fans after data breach",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04QjFwQUUyTlVpVF9yWi1TOGhjMUVjdi0tdFRCWHdDZnJmREhWUDdNUmxlcE5fWjNkODJj?oc=5",
+"summary": "Liverpool FC issues warning to fans after data breach Howl.Link",
+"india": null
+},
+{
+"title": "Initia hacked for third time in three months, losses approach $7M",
+"source": "Protos | Informed crypto news",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR3h1NHZ6MGtjUXhKUHhRS3o2UWsyNXdleFRCNlVyUE9pMGdDRFJ0T3VpV3JfMWl3Ums0ZnhKck1zbW1ReHVuWlB3MnNPU1lWLXhIZE5taUZPQXNxdUIzSU5Va1JGa2dlUjV4bnN6dUZzemRha05jR0lmSVZkUlE2Z0p5VmdaY3dnNFkw?oc=5",
+"summary": "Initia hacked for third time in three months, losses approach $7M Protos | Informed crypto news",
+"india": null
 }
 ],
 "OT": [
@@ -952,6 +1071,13 @@
 "source": "Daily Voice Of Asia",
 "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMy1YbzM0YS04QlJ1UlRod0d2ZlUyUnJycEdqVUxsZVhUWjBMOGlwVkN3NS1INXUxaXp0c0FtUXNZSGVBZVgzYjVFQV9jdFdsLVExTk1hX1R6WmNQV3FMMHFWQnY1Vk4zYXlNSVdhdDhJUWs1ZV9ZRTB1WEVzT3hKRHJ3cjVNRFVSQnFmSEtsejRKR0UzRXRUZE1jbW9UOEYyUkFwZnZmUXlkTjJPT005XzNtUW5xQ3c1MlQ2WVo0MEpJUFk?oc=5",
 "summary": "Canada's cyber agency warns Russia and China are positioning for attacks on infrastructure Daily Voice Of Asia",
+"india": null
+},
+{
+"title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+"summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
 "india": null
 }
 ],

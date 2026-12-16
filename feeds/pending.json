@@ -1,5 +1,20 @@
 {
-"IT": [],
+"IT": [
+{
+"title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+"summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but",
+"india": null
+},
+{
+"title": "iHeartMedia settles data breach class action for $750,000: Who can claim and how to file",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HbDl6YmpQbjJaR3ZoVTlFbGJNN1JZQ2ViRUxNQllGaTRnTTlvMV9vWFpyQUJPOExLTFE4c0FocEJtTW5KbzkzakxPSS1RMXZpZ0xIQmNCZUZZWEZ0TUxYZVRXc08xVDZpZVE?oc=5",
+"summary": "iHeartMedia settles data breach class action for $750,000: Who can claim and how to file Claim Depot",
+"india": null
+}
+],
 "OT": [],
 "last_digest": "2026-12-16"
 }

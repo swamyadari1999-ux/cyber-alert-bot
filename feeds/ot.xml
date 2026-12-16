@@ -1,4 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (3 new) - 16 Dec 14:19 IST</title><link>https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html</link><description>• New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data (The Hacker News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (4 new) - 16 Dec 15:15 IST</title><link>https://industrialcyber.co/reports/enisa-warns-of-firewall-vulnerabilities-as-european-market-expands-amid-ai-adoption-and-regulatory-pressures/</link><description>• ENISA warns of firewall vulnerabilities as European market expands amid AI adoption and regulatory pressures (Industrial Cyber)
+  https://industrialcyber.co/reports/enisa-warns-of-firewall-vulnerabilities-as-european-market-expands-amid-ai-adoption-and-regulatory-pressures/
+
+• Censys validates TURNTAG attacks against industrial PLCs, traces exposed Rockwell controller targets across countries (Industrial Cyber)
+  https://industrialcyber.co/industrial-cyber-attacks/censys-validates-turntag-attacks-against-industrial-plcs-traces-exposed-rockwell-controller-targets-across-countries/
+
+• Sainsbury’s data breach adds to UK cyber threat concerns as government warns of rising state-backed attacks (Industrial Cyber)
+  https://industrialcyber.co/threat-landscape/sainsburys-data-breach-adds-to-uk-cyber-threat-concerns-as-government-warns-of-rising-state-backed-attacks/
+
+• Philippine SMEs at Risk: Limited Cybersecurity Budgets Could Fuel Ransomware Surge in 2027 (Daily Tribune)
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWc1cW0wWFBrTE1lQXBhY1ZXMjlHSlp2eFJsQjE5UkNCOWQ2dDB1NzdiVC1CcEZZOEktZi1pLW1ZODNSaWpwN0hPTjJvY0Y5dWpEZWlpMXJldlRFSmEzWGFWdmVSZlZzc3VIbkpqNGtPUkptemVLZ2VhS2RPMFlJdW1rc1FTbkpRSDRwYw?oc=5</description><guid isPermaLink="false">OT-1797414357-30</guid><pubDate>Wed, 16 Dec 2026 09:45:57 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (3 new) - 16 Dec 14:19 IST</title><link>https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html</link><description>• New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data (The Hacker News)
   https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html
 
 • Trezor Shipping Partner Data Breach Exposes Personal Information of 114,133 Customers (GBHackers News)
@@ -201,11 +211,4 @@
   https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xVGxWZF92OFE2OXAzdVg1ZGZ4RmZyR3hXUGx1cjFzajlTcm1GTWljb0VpdUxtcktQbzVjMDVsMU16Vi1nUU1KaHlwdUxZU2xXaG1z?oc=5
 
 • Suspected KAZU Ransomware Operator Arrested in Morocco Over ManageMyHealth Patient Data Theft (Wisevoter)
-  https://news.google.com/rss/articles/CBMihgFBVV95cUxOcm1qaWRpZ05UaWZaY3A2VERoNEUwbWZQcWdYVXVPaUJWTndWekhtdlRuaF9xRU4zaDMwdFowWnF2NXF1SEdTcFNnUjRnQ1ltV2xtU1Q4VkVPMERZSy03b292b0RNUGRFdm5NWm9aazNSMjd2S3pSa2NpQmo0YWtxbU9WelpuUQ?oc=5</description><guid isPermaLink="false">OT-1797195030-30</guid><pubDate>Sun, 13 Dec 2026 20:50:30 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (3 new) - 14 Dec 01:15 IST</title><link>https://www.infosecurity-magazine.com/news/blue-initiative-maritime/</link><description>• Blue Initiative Offers Maritime Sector Dedicated Vulnerability Database (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/blue-initiative-maritime/
-
-• SafePay Has Compromised 600 Critical Infrastructure Victims Worldwide, CISA Warns (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/safepay-compromised-critical/
-
-• Siemens Customers Targeted by ClickFix Attackers Exploiting DLL Side-Loading Flaw (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/siemens-clickfix-exploiting-side/</description><guid isPermaLink="false">OT-1797191152-30</guid><pubDate>Sun, 13 Dec 2026 19:45:52 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMihgFBVV95cUxOcm1qaWRpZ05UaWZaY3A2VERoNEUwbWZQcWdYVXVPaUJWTndWekhtdlRuaF9xRU4zaDMwdFowWnF2NXF1SEdTcFNnUjRnQ1ltV2xtU1Q4VkVPMERZSy03b292b0RNUGRFdm5NWm9aazNSMjd2S3pSa2NpQmo0YWtxbU9WelpuUQ?oc=5</description><guid isPermaLink="false">OT-1797195030-30</guid><pubDate>Sun, 13 Dec 2026 20:50:30 +0000</pubDate></item></channel></rss>

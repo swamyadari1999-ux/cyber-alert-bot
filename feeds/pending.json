@@ -1,83 +1,6 @@
 {
 "IT": [
 {
-"title": "HACKED: New tech, magic and mentalism show at Mandalay Bay",
-"source": "KLAS 8 News Now",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZldXS3I2OHZEY0h6NEY3Rk1BallRRTVEeEJ4WlZxVzJRcFk2V3pmYVdEYldCbDk3RkQ0TmRZbE53Y05GaE91MERwYkhCcWxEb1RZSzAtSnlWbEpLUDBxOVgzMGVLTXFjbFppYkdsbEM3RjZSZXYxaWczMlJob0Z6QURiWXFhamlyMDZvaGZWaEl4TDMxeXphSG13NW5CSnNla1lN0gGoAUFVX3lxTE5qSTVnclk1ZnhNTi1iRjgxdk4xZ1BQY0tJand1TUVVNHViY3M4YmgyM0piTG8zREg4emNoMmQzQ3R2bXpFNDNqQkdMUFZJT21YbUoxanY0a3d4cGNVQXQ3Sk5zbmRjd2FhV2dVTkJoam9LUWp3ejFiczJ4SFEtQ2RIRWVKUUprZXdBNnBsRnhFdjhNVjQybjN5Zk9XSjRLRVVwRVdMSlJCOA?oc=5",
-"summary": "HACKED: New tech, magic and mentalism show at Mandalay Bay KLAS 8 News Now",
-"india": null
-},
-{
-"title": "Hong Kong proposes 48-hour data breach notification rule with fines up to HK$8m",
-"source": "South China Morning Post",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbV9xUkx3MXkySDJ1NDF0RXJ5aVBjM1l2WFk0WmJRZGF6ZjZkcVo4bzAyeGtNUTlIempjQTF5VXR2WU9NX2plQTBHaWVCUXRRR2l6V015Q3I5VjBZdnJoVEZmeEk2Y28xWFltVWxUMmE1ZHltM19RWEFBM2ZxU0xFOUd0YndacnI2MFpKZzVLdkRldWMtMUhYQWNkQVd6bUp6VWFLSEtJUVFzdFFueV91ZzhtcGsyTy1TY0dhYktBVGd1NFNOM3pJQzlQS0xnd9IBzgFBVV95cUxQTTBqekFqNzN2eG9LVWtBekpDQUtMcXRoeTVKS2swUHJ6VkNEaUh6cldBaFpITmJfeUNxckpHc1VfazZSY0ZyV0pzY092Uy1Uakg4cnVhbVk3TUFfOFV2MlI3QVhhb2otUmNUbDFiOEM2ZUpjaEx2T0pGTElWNDFOZGdIdHM5SDFGLWZNWFlMYVI0S0MyZ2ZhX2dUcGhfVWZxbkNfa0EwWG1INlFwbENkdWMxdlNPNmdBMUtMcXB2SlhReXZybGpLN2NCWGMwZw?oc=5",
-"summary": "Hong Kong proposes 48-hour data breach notification rule with fines up to HK$8m South China Morning Post",
-"india": null
-},
-{
-"title": "The Woolworths cyber attack has hit food supplies hard. Fixing things won’t be easy",
-"source": "The Conversation",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObHFUM3JuTThYRndjUzdvUTN5ckstYkhWTFk4SjNrLTh6N1RVQmY1NFFUYTg1dWhXS25zREtrWjMzYlBvYlpjWElCTDhiUktqMmZkSlhaVVhCUHdfbTFtTEJVZEJvSll5VWhTOVQ1VEt3eFBSS0FEY2tubVpka0JINXUza2pFOG56akt0ckZIOUNFc3lwZUpIM2dUSXdsT1dvd09qanBia3R4ZmR4QjE1RGNzNTFKb1U?oc=5",
-"summary": "The Woolworths cyber attack has hit food supplies hard. Fixing things won’t be easy The Conversation",
-"india": null
-},
-{
-"title": "NSW Police takes online services offline following suspected third-party data breach",
-"source": "Australian Cyber Security Magazine",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUYyMGwtRmstdnUxbHZuZGFCZ3h1dU5TZHBhNDZCa3FYaUxuWTRzRFdOZWl5VmlJVjkybndtMHNXWFlXNHdjTDhaRUN0WjNfYUFNT0lDc1FYd2toRkp5SFFDVXNuTk5zd3dIOXJGZXBCTGRfTTJsVmluSzR4akxGUnpKN0JlZGFlVm5qVjFvNVFOeXRJZVpla3ZPRGNWdzFMQm1SNjRnVE1HYnNOMzRzZWJac3R2SzBPSGk5UktTUXk0d0dsMGJPZGZILXI?oc=5",
-"summary": "NSW Police takes online services offline following suspected third-party data breach Australian Cyber Security Magazine",
-"india": null
-},
-{
-"title": "US government servers hacked in AI-driven attacks exploiting NemesIIS flaw",
-"source": "TechGig",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVGp5ZVZCbldiTm8wdXJjRkc2aWZhcERwVW5UN2RDcXZ1Ti1EWXBGX3ItYW0wRWhkdUtKRDNSY2RkZGk2N0ZCeTRnRlJyU09tekpvLThEWGtMRERBS2hGUUFpYTdlQVZfUktYbUtqb2VLT245aFp1TTYtSFR2bHRjTXREUENUR0xoamlkbFhwVWZ4RzB0aXVfbG5CVFRqNE5wZ2x4VDRyQ2d6cmh3aklEMTlRbWFmbkx6MWF1eFdPZG_SAcYBQVVfeXFMTjRXcHdEZG5zMmRQZEdMTVZhWVdHNkE2UHYybnkwVGw2WGdOVFZmTlhwZUtfcVJhVF9KQTA4Wl9tZ29RRjRGeGZ3cURhUThyLWNvMUR6eGJFRGpyWExYVFNhcUNRTGVHZ05yVFNsVEU0RjFkWUowVGhhQlhQU1hseEIwM1dlZmlQRlRHSXk2V2F4VlF2aXdKYlFJM1oyMFUzUGhSZEV2R1Fxc3h0TzRjZkotWWdyUGthOFdESUtfcFpZY09aMm5n?oc=5",
-"summary": "US government servers hacked in AI-driven attacks exploiting NemesIIS flaw TechGig",
-"india": true
-},
-{
-"title": "Meta outage: WhatsApp, Instagram down, but is your data safe?",
-"source": "Firstpost",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVEJjOWdBN1d0d20ydFRhcTdOVURxeTVmSDdWM2Q2ZW9Sczh5UkdfZDFzMjlqZ01YS01WZS02NXJ0eFlTYmptdVZXZnpYZnBJVE9JTHFrRkNEa3NUS25hckJTUHpIU2xHb2hLb0NFZzJJN0ZaRmxsMWd2eGcyWWVFeU1UV3BySC1PbVkyV29wdmxCTXdXck0yQW9ZT3NGbEVjejluUtIBqgFBVV95cUxNZ1B6R2c4U3NCbGUzLW1iZzVxTDlwMkI1V01qQTFUNzVUbVJ3THdVRlRkSUh2OTVIR29qbnI1RXEtOXo5UGV5OVp3NnBxNk1YakpuR1dFZ2cyMWJ2ZGo3Q2RNV09hM2FiSzJ2a2tobzBwZG1Wb3dzaHc0WVVxLTc1ZGkwZEdNVVJ0N2Q5SVdybUVlMmZUdzRfNFI4M2YyaTdXXzBUdHlPUzBNQQ?oc=5",
-"summary": "Meta outage: WhatsApp, Instagram down, but is your data safe? Firstpost",
-"india": true
-},
-{
-"title": "One of world's largest ransomware groups raided by FBI | Individual aiding Akira was arrested in Romania | Inshorts",
-"source": "Inshorts",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXBsbk1XeE1MVFExYmZXQVFNcFdzd2VHaHZCZmk4cnRlcm8yY01MVGJVYmgyd0ZQMFh4Y2pFNXdhUlJBUFBNMUMxQkdXSm4wVGx2ZFp4OC1rOXVuX3NWVVFjRUN5MXk2VGw5cEZhc1BWOGltdndHbWFqdzBRSVBKQ2dNYUhtM2o3ak42RUl4MEFjUWdZOTNOZlRvNVd4Z9IBowFBVV95cUxNdmF6NVdrLUtkbHNJc3p5MkNZTVgwSkdaMXZ1SDJPQzFiV1NxNUxIbEVJZzM0YzdkbXljSkdVazVwOTJ6eHloY1VrblNNSjFzM0p2N0UyRWRhel94WWpKN0hFZjhPSDFPbVp4Q1psc3ZlZ3IxaGhzX2xuNWlSMmFuaWJmUlR4TzFYRndJUEU2QW5FS2h6RzlkQURWMFlIV3p6XzYw?oc=5",
-"summary": "One of world's largest ransomware groups raided by FBI | Individual aiding Akira was arrested in Romania | Inshorts Inshorts",
-"india": true
-},
-{
-"title": "New Zealand Issues Cyber Attack Alert, Advises Three Days of Supplies",
-"source": "Udaipur Kiran",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVERfZDhnQnROb205YXY1S1ZtZnFzZERIaDhXNmxjRXFSMzNaUUpSdVhWRzdpeExlY2ViQ3QtMVpuQTZ1dlJLc2M2NXdBeTlVX1JhaHJ2amFlN2piejVMSFh6WFRkcTJHQ1VOQVdBay05b1hKbjZvNXNVaV9YTzE0bWYtbkt2NWd0Qmd5NEV2YnJ1RThsSm92SXB3?oc=5",
-"summary": "New Zealand Issues Cyber Attack Alert, Advises Three Days of Supplies Udaipur Kiran",
-"india": true
-},
-{
-"title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-"summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
-"india": null
-},
-{
-"title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
-"india": null
-},
-{
-"title": "Insurance giant MetLife discloses breach of groups benefits portals",
-"source": "BleepingComputer",
-"link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-"summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-"india": null
-},
-{
 "title": "Police launch crackdown on Akira, the ransomware gang behind more than 12,000 attacks since 2023",
 "source": "Escudo Digital",
 "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX2RzSUVaaUJROTI3RmtYZmNSSFZLd2JHSmNWZnMwdXh3R2hJcGJGV0lJU3hWQk5KdFN3aTBySXAtbjhqb2g0b1Axbk9mT29ZbTlUNnlOTDQtZUFfVjgxY2dTQllXaUFzMHNYdmE3cHMxX3VqLWtYdk5xTGZzekQwWU1kMTA3Szg2S1NQT0FoX3p5R2dSSVJwQ0lNUFN0XzduZFREQ01aenhPOTRfVjExcTlvOERLOElQMXhyakZIRk5icTBYaXlFMURXX2hyRGxHY0RfRzVXSVl3cXdGdE1B?oc=5",
@@ -1399,6 +1322,83 @@
 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95Y191OFd1RFRtVjA0ZDV6M0hHcnRPeXgwRHBjenpIbkMwYTB2TnppMEdLZ0VHeHFhNTQ2RmpjZG5rSFRhX3VmX2wzdF8ydFhGZ3RRYUFiNzRsdzUxdGFWYk1Ib1gyVVVVT1F1enhGRExBX3NJX0JtQTVMek8?oc=5",
 "summary": "WorldLeaks Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
 "india": true
+},
+{
+"title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+"summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+"india": null
+},
+{
+"title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Inpu",
+"india": null
+},
+{
+"title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+"summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+"india": null
+},
+{
+"title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+"summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+"india": null
+},
+{
+"title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+"source": "The Record",
+"link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+"summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+"india": null
+},
+{
+"title": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
+"source": "Cybersecurity Dive",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGVyVjdlaTFWdGhtX3JVZjRpOVBWYS1SdnNUMDlMOUYwYmp0YWU5SVJEUHk4SUQ1dTZ5Nk9GMzVoSlFPTHhhMnBxVF9wZ0J1NEtXNWwzYWdINU5iRmFoaTFFVDFIN2FHaUNvb1Nha0RtUE5yTWtCUDBQR3JGeENtckVnUjk0d3liZWk2VTRmRnJ0Mk1vYzBVeTJEYlE0b2NhY3p2cQ?oc=5",
+"summary": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies Cybersecurity Dive",
+"india": null
+},
+{
+"title": "CEENTA Data Breach? Attorneys Investigate Hackers' Claims",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FNWhxcWhBNk9pdU8xeXY5bG92aU9fbG40a201cWQ1elpqZUoyeDdvdEtUeHlqcVp4MGY2c1dDb2hHT2Z0UzVnZjRXcUZFMnRLY20ybmxBQkZ6N253Z2hzeXZmeGIxYTJ0eXNCazM1Wi1TYlBHbjVzbQ?oc=5",
+"summary": "CEENTA Data Breach? Attorneys Investigate Hackers' Claims ClassAction.org",
+"india": null
+},
+{
+"title": "U.S. Justice Department hit by AI-powered cyberattack targeting Microsoft flaw",
+"source": "Ticker News",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVZacEo2ZllrS1dnd2JKUGpOLUJWYmszN1R0RlpWaFU5YmNaSmVkNzZvZ0EtRmZJNXBHa0lfclBYbTI1clNILVU5WHRQQTNEbm41Vk9fWGg2ald5NWJ5eFY0aHB6OHloblczNHJqMkhlNWhFcjFRU2ZvSG9LV1NDUDdfTmFJeHFuODIydDZGRXpLTTRod2FhTWZDaGJxTkhLR0E?oc=5",
+"summary": "U.S. Justice Department hit by AI-powered cyberattack targeting Microsoft flaw Ticker News",
+"india": null
+},
+{
+"title": "Principal Financial CEO says there are signs of AI in cyberattack behind 12-day outage",
+"source": "Quartz",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56SkNvSFFBQnNWdDB4c2Z6cUlhR2tPSDI0QXZSTUdfc1dxbVVPM055eEN1WmVvQkFUZnRGbjNJN2d0d29lZjJRU29LWlNsY3dHc0FSRlhMRTBDRmttSGJDS2xFZnRDaEo3TEpHNTZpcUowVEJJTGc?oc=5",
+"summary": "Principal Financial CEO says there are signs of AI in cyberattack behind 12-day outage Quartz",
+"india": null
+},
+{
+"title": "Hackers had access to Avant's systems for nearly seven months, a new class action alleges.",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcERkWlBpQlo4ZzNiQWpsdVVNRUZreWU4Z3VPTkxSenZMQ3VDSmJnWWRuWnZjQWwwd3ZBWHpDbkdnUEJqcWc1dVIzQlYwMFhxVFFPR09xbTRISWpTTzRlQXlSQ2pNcVNJUmlOR3Z4VVk4bXlERlVoV2tHN1VTQThyZzZtcEdvWTF2TWZodDlEa2t1WTBIQ0dYM2ZmcFJqMTc4RE5EazNYWmZydHNEMjVkLQ?oc=5",
+"summary": "Hackers had access to Avant's systems for nearly seven months, a new class action alleges. Claim Depot",
+"india": null
+},
+{
+"title": "Actively exploited: Microsoft Windows (CVE-2026-145705) - Microsoft Windows Out-of-bounds Read Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+"summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+"india": null
 }
 ],
 "OT": [
@@ -1561,6 +1561,13 @@
 "source": "OFFGRID Survival",
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3FUaWVJZVlKOFBUNVJ0MVEzSEp2OWJ4QUxSSWRfSDhFdlJYLVpNREg2d0hwQVFaeW9ENVMtSENpNGdJV2pXNFU4LUtvZE53Zk5uWldyT2ZSb2JhQ0hqTUVHekdGVVg3Q1U3aVpLYVlvbXlFX0tRWHdKa0RQenR2Q19NbzhIbl85c3hBRExURUxSRkc5RGxYblp1V3U4bFpvMEJYQTlPc3hnU1NqRVY4QkNaYlRpS2p5Rk5fMmprM3VvbmNF?oc=5",
 "summary": "Justice Department Hit by AI Cyberattack as Hackers Target 80 Government Servers in Just 13 Hours OFFGRID Survival",
+"india": null
+},
+{
+"title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+"source": "CyberScoop",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQnN1dU9pYXBtaHNIMk53bzFGRTBBT1F4bE01azhuODFHSzhIeVZ4THdUcDNDU1VhYTdzdnJfNjdhX1VaXzV4MXBtcEMweTlYbjd1R29NOEJCY29Mck55UFQ5RzJXbkZpUUxvUEdGV1RmVlRMRHJZaUlfVGo2Z3RGRm9yX0Q5SjBqWkZ5dQ?oc=5",
+"summary": "ESET identifies new wiper malware targeting Israeli critical infrastructure CyberScoop",
 "india": null
 }
 ],

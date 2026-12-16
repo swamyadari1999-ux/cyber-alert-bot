@@ -573,6 +573,55 @@
 "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMHhsb2tzQWNKRGswMHN0Y1oxNTNjUE9faGc1V3VlMUhNclJidjNDZk9mSXdlOHhRS3M3Q0JmdFVNY1dJY2J5b1RneUM4bVd1YXNhQ1BWSW52LW5jeWdaU0k4bHJYOU9Scmh2V1gtU09nTkhTZmlzb3dTQzJNRGMtQlNEbmxocXNsbFYwLXdILW1LYmg3bGtrNmJTWHFtMVViZnliNlgxZ241b05GbmUwT3gwNGJLaWpnVnNIaklkZ3RvUGRFcFpkNlJjN01CVEpyUXZoUHc3dHA0em05eEs4R1VWNE1aTkJ5VmZfemxTUEd0bmdDMVVr0gH8AUFVX3lxTE1XVHE4QlpBc2xYZUtlZ0UzdzBLOFZ6RUVjQTJGTTJaRUZNSlBKNXk0QTNybVEwa19qWUEwWHlPSW9JVExJWlo4cHI3MHlsd21lOGc4U0h5czVjNzJfeUVxdU5sNEVOZ0lwdTRjLUF1UXFhZnMxWjZhcm5YSXlqUDctZ191TUs5MzhUTXhTZ1p0N3JMMnZJMGI1TWp1ckktTjB3U1M2TU9tdm8wMjZPVC1Lalcwa0hlaVlBd0p5VVdURk91N0ZiY3pxREhvWVdCNVRmNWJ6UGc3WjFkN0Fya3Y1ZlhVMFJTWU1FUHRpa0lHNkEydVRBTllTNVZIaQ?oc=5",
 "summary": "AI-powered hacks hit NASA and nearly 80 government agencies via Microsoft IIS flaw ET CISO",
 "india": true
+},
+{
+"title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+"summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+"india": null
+},
+{
+"title": "City lottery players hit by personal data breach",
+"source": "BBC",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCLUNhNHNSTmwza044S3QtOVlHNWQySUZpVGNGbTZnT1dBTDNGSzBkVDI1VmJ4a2VUXzRYN1psLXB1OHgyNDVXUFVZYjFJb19lMGhkRGZXWEtNaG8?oc=5",
+"summary": "City lottery players hit by personal data breach BBC",
+"india": null
+},
+{
+"title": "Trend Micro confirms data breach following NemesIIS exploitation",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjNJMkxmNUtNb1FrR19PX19ZTlBIMmtidHkyeXZYVURJREhkRlpXVk9xREpvQ21JYUdrWkwyZnlNMkkzQ1A1eWRFN2tJLVJ3RmstMDRDZXlKOTRoUkR1VzM3R2xMTGFNMm95YXJaX3NWSl9fcTYyNmhHXzVEeElHaGRRblFKanRVTlA1TktPQVp2TmRrSHFOcEhB?oc=5",
+"summary": "Trend Micro confirms data breach following NemesIIS exploitation SC Media",
+"india": null
+},
+{
+"title": "CTERA Acquires ITsMine to Expand Data Theft and Ransomware Protection",
+"source": "citybiz",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSi1nbDgxaERSamRrZWlJa3BqSnZ2NzdzbHBUZ2RuVHJRM1ZBWHdhYVBOZ2s2eUtwUWFpSFNyci1WWmo0X0lwUndOQmlIZVNlQnQtaG81cEdzcFBIcHMtRG5weE9VeEIzY09jZ0dCLTM3VXhOeHU3QUlRXzl1X2p2U1RuaERnUFRBaGRJd2w4eGNZZUhDNXdTb0d2RzFmMlFSWlVTa1pyV3VKZUk5?oc=5",
+"summary": "CTERA Acquires ITsMine to Expand Data Theft and Ransomware Protection citybiz",
+"india": null
+},
+{
+"title": "FLOA: Nearly 80,000 Accounts Potentially Affected, the Risks of Your IBAN Being Stolen",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOGU2b3RNOTZEdnJENHdqUFFOaHZuTnV6blFsQnktTFlWcFB3MVpyeGo2S09BSTBTdlFUZnV0cmtQS2VUcTVHN1hYdzRXNEdnSjkzUUROR2lXVlJaZTExNnBSNkh5MzBGZTh2STRBcDJaZzc2OG1sUnBBNlR4VGhfeHYxVQ?oc=5",
+"summary": "FLOA: Nearly 80,000 Accounts Potentially Affected, the Risks of Your IBAN Being Stolen FrenchBreaches",
+"india": null
+},
+{
+"title": "Major supply chain hack at Dutch telco affects 148K customers and employees",
+"source": "Techzine Global",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTjBlbEpXc0IyMl9pWE9yZng3VVZEWF9aWUxqRkdfaFQ0aFY5TUc4SHFldDRZcTM4eWE3V3dzM1ZDdUhyQ1ZvM09LSUh4MFBTb1Z6NjI2czVxN2Z3NnZMS1hrczdjcnBmOTdOSzRVbWdILUdWemUyckNfRlVHQUVVZWhVZl84dkc5UkNsbF9LMDItNEJzb3JDYnVyZFNIY3A4cDJYdUg5X2ZQcFpnUERnQnU1UFNtWjkzWjFfcnV3?oc=5",
+"summary": "Major supply chain hack at Dutch telco affects 148K customers and employees Techzine Global",
+"india": null
+},
+{
+"title": "BJP veteran Joshi says his X account hacked after post questions Modi’s Canada visit",
+"source": "Kashmir Media Service",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONU1QaGJTRUNEX0luNXVYdlIySUlQTzRudGQ4MkcwTktTdldVNGJqWEhXVUtsU25sUWFxeTNzSk1jYmRTVF8zU0Ztc19jVlRIcnhoamxUTzJsRUdOR3VSUWRxM3lzMjk2Y2gwV0dMeENBT0lJbXhPQnc0aEVyLS1pcUZoRTRweHp4M1FyLS1lN2dNbFVhc2JFaFpGV0lZemJzV0hxampmT0hMeVpDd2xGZzIteG5YN21NakRreDg4dnQ?oc=5",
+"summary": "BJP veteran Joshi says his X account hacked after post questions Modi’s Canada visit Kashmir Media Service",
+"india": true
 }
 ],
 "OT": [
@@ -680,6 +729,13 @@
 "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVFNJXzJiSnNmOVBHSHBuamdhVzAwN0FkU1JrOWNnVUxIdmxEUF96elRsS1gzN2F3NE1kd0pkSkc3eURkNzFVaTRoMmVfdTdOMkNhV18zcjdFLWdzcEJESE5kSHhKWHBwSndYNTZENHIzeE5ESFdTTzhpX2ZQUG9fNmhNZUppWk1iNTVNM3lYMTBsSGowLVBobnFKR0NCVzl1VXRibWZ0YTZIb210bUh6NVNtNUc3VElWRVhKNmZtSGZqZHViUWs2RGJDT0d4eExQT1Q0VGVKbms2UlRyYVNwOURB?oc=5",
 "summary": "Massive leak from Tata factories reveals internal secrets and specifications of the iPhone 18 Pro آي-فون إسلام",
 "india": true
+},
+{
+"title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+"summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
+"india": null
 }
 ],
 "last_digest": "2026-12-16"

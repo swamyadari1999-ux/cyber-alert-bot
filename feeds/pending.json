@@ -1,48 +1,6 @@
 {
 "IT": [
 {
-"title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
-"source": "Security Affairs",
-"link": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-"summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE",
-"india": null
-},
-{
-"title": "Trend Micro confirms data breach following exploitation of Microsoft vulnerability",
-"source": "Intelligent CISO",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajhqTFlFYkVXN0FPUnZsWnpqZ21ka2VwbW9LV0gtVWNhREJlaW9XQlVpOVVZdks4NTJnUGRpWnUzdVQxeXBuNzhPbWJqdy1KY1c5R2dFWkx2VE1yNURsMXNTeXV5S0k2WXNPRy1pR1lUc0Y5bllwenFLWmU1VGZQc18xaUZiWTNXS1U4LVBTVHEtX1EycENmTG1QN3JGRVpzX2lJUVJYc3RFSWlkVDlZZmlBSHFPaTJjcF9OQ2dnUUE4MDgt?oc=5",
-"summary": "Trend Micro confirms data breach following exploitation of Microsoft vulnerability Intelligent CISO",
-"india": null
-},
-{
-"title": "Burnham warns cyber attack could cut access to UK bank accounts amid cash stockpile advice",
-"source": "The Independent",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ05WanVxR1lXekx5TDhwMEpPZ1dwSmJmdUJJTWNRSEdXWjM0VGRDaC1pWllMR2pyRWJFeHVCZ01PNDNxNTFQSDY5Ujk5UnBnVFAxZWstcl9PWnZOa1NFRXBpSVdXZm1sODV2M3pVNU12RG1qSlRDQVF2WW9MeHp5N0JKSWpFLVZ6WUxIaUVWQXhyRVc3cHhfaUNlNlBSTGll?oc=5",
-"summary": "Burnham warns cyber attack could cut access to UK bank accounts amid cash stockpile advice The Independent",
-"india": null
-},
-{
-"title": "How to protect your money and personal data during a cyber attack",
-"source": "The Australian",
-"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQREk1U0pjWVRpWUpoZ1BtNkx4cXBQUXJOTWd5YzEtSURGUEotU1V0WENaWlIyMnRoajV2dGszUTNmUGFCVXN2b0V3eDdjNHVXWDF1WWN1N2lkTWNnQ0tCSWktZ0VZaXZIeExKMm1wcEk2cGljTXhrSVpyVHFmVWw4UUxCc09Xb3BkdFVTLThLQlR5alBaTExUMk95VzdxZ3pCTnRIQ2ctTVdGV050UEtOOWRwOVVCa05mSW0xWnNibTFIbFhqRGJsVkNZNFpBcVdqQ1RNWnk3aHJXRnU3eWpUNUxKZkptd1RHSTBjVjJaODM5SDZEMXV1MGZR?oc=5",
-"summary": "How to protect your money and personal data during a cyber attack The Australian",
-"india": null
-},
-{
-"title": "Trend Micro Data Breach Exposes Customer Credentials in Ongoing NemesIIS Attacks",
-"source": "GBHackers News",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01NllZTE1yX3RnZW90LUNRRTZGVFN4MXFaUUVrdVBkNzNDMEFVNm1VSHc3MHpwdUVCZjFOQjJleXp6NGxOa2tROUR6S3NibVY0R29NMHdDODVoZ9IBX0FVX3lxTFAxd1lZN0VScXZPNlZ5STl6ZzRMWWNhSXVqT1JISko4OHBLcFZpRnRzckJwSnI2Qk54RDJFekEzWFNCU2ZkOTEyamdib2RUWlp5NlJJczZJSU45NWVSTlQw?oc=5",
-"summary": "Trend Micro Data Breach Exposes Customer Credentials in Ongoing NemesIIS Attacks GBHackers News",
-"india": null
-},
-{
-"title": "Park24 President Nishikawa to Step Down after Data Breach",
-"source": "Nippon.com",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHRjNrcVpId29LSTVHOTMtS3Z4ZHF2N1YtZEJNT1NRa1ZEcTVQaEJlckdFNmt0RFphNWJRdnZPb25HX29BbGNPc05ueXVGTUJCQ2c3SQ?oc=5",
-"summary": "Park24 President Nishikawa to Step Down after Data Breach Nippon.com",
-"india": null
-},
-{
 "title": "Apollo-owned Athene discloses a data breach; hackers steal clients' info",
 "source": "The Economic Times",
 "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcHp5TVQwNmtSZHBZQWZUckp5UjdwSW04ZTh5ZVNuX2FHem5hVXBGZS1aeWRHM3F2UWpvanZKR09hbWw4a1Uwdmdtc0dlcnZ3S3pXMWkzN0Z1TWVldmpQbWpuWTRHUHk3UkY3bkNUSUl2SHJ0eDJLbTlfX3BwcGVMdjdRcjJBbmdHUk9ETjZPSEx3SWpiZUhqdFRDcGpkMk1BcGo2MndkbXYwNzRNakRnVm4yUkNxQ2pBMDFpOExqbFB6ajhRMURpSW1sX2xBaTgyTzdhU0FzONIB3AFBVV95cUxQM1NCVW5uUUFiUVNrNmlnWDJZUUxlQnc3TURrdTVCZ0tSV3BDbVZPNFdYM1l0UDJIVDVIdmpVTFRoZU5iakJqVERLYkRmMXFzeTlXQTFkYWliUnlOdG5EbFZEcDktU1Q5SkJCU281Zk1oLWNCVldyWmdZNEs5TGQ5WTQ5LUNlMVR0Y3V4cmV0UUZ4NmxvcVpNMDdGSFdxSGlZRExkMlkydkd6N3JhdkpvME9pVy1aaldGTFBPY0FGZlpsWmFHanJRSHBqWE05ZzhGc1R2dENjbXdBdmM4?oc=5",
@@ -1398,6 +1356,48 @@
 "source": "TechRadar",
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSVg3T2ZIazQ5VjZqS3MwUmo3a0x3VWdjZk82X2Y4ZHZYdzNxUDREazZqVnpUdGthTmRJX3ZmdG1yWkx0LUE5czhqT2xNdmFzT0xFRllQV0JBSkpab2o2LWhDX0FheGg4MXZmU2tTY3ZFUzJWdl9YaTNSbmVmNzlzbE90Ui1sSTkzck1kcnVWS0xpd0NEU3pVWlJEenFtY0FKYVdHekxfWjFqQnRpOW0xMk5JQXp2eXM?oc=5",
 "summary": "Woolworths says hacked websites will be down until 2027 following cyberattack TechRadar",
+"india": null
+},
+{
+"title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+"summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+"india": null
+},
+{
+"title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+"summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+"india": null
+},
+{
+"title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
+"summary": "AI-powered hackers reportedly breached a US Justice Department system by exploiting a Microsoft IIS flaw NemesIIS used in widespread attacks. The US Department of Justice has reportedly become the latest victim of AI-powered hackers exploiting recently disclosed Microsoft flaw NemesIIS (CVE-2026-142748, CVSS score of 9.8). According to a Forbes report published Wednesday, the attackers went […]",
+"india": null
+},
+{
+"title": "Cyber Attack Altering The Investment Case For AJ Bell Shares?",
+"source": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbVBOUmhyRE9wNGxlQ3I2MWs0REo4XzU5djVNLWF2UkFFN0poNjVGX1h6RTFEdDRPTEs3UTJHZG8tQ0ZacTBfbkFiRUNPX3VWUElpV2JILWs0MVI0Wk1WNUtMc21pd1c2a1lBWXJXbkNMTDZDUzdjT1ZBV0VyRGNMbGhOVWt3ZHdncTM5RXRqUE5hM0tRTUs0X1U2T25jMEVUdmZVNg?oc=5",
+"summary": "Cyber Attack Altering The Investment Case For AJ Bell Shares? Yahoo Finance",
+"india": null
+},
+{
+"title": "City Confirms Ransomware Attack, Says Residents' and Employees' Personal Information May Have Been Accessed; Commission Meets Thursday With No Agenda Posted",
+"source": "2nd Life Media Alamogordo Town News",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUXpwSTAzSWtTNXpTQkYwY3hIaWZvel9jMm90Z3pTX1FOWmlnYXRsd0xOa2h6SHp5d0ZfelVOamxWWlkxMHhTUVl2S0o3UnhKLTlXNU9EVnpQck5ncmR5anY0aUg2VE9UY29LaWY1RjQ3ZVk1STJ6Zk1CZXY0cHFkYl9RQzRjMkVDbzQ5WlEtUXVKaEpwM2J4X3czVWVRODUyNWYwbklibVIxUWIyUEtURjBIZk9DRE4yVVhFNVNDV19SXzNFS3BidEcxZ1c1ZVdlN3hraERFOA?oc=5",
+"summary": "City Confirms Ransomware Attack, Says Residents' and Employees' Personal Information May Have Been Accessed; Commission Meets Thursday With No Agenda Posted 2nd Life Media Alamogordo Town News",
+"india": null
+},
+{
+"title": "DoorDash Data Breach Settlement: Lawsuits Filed, No Payout",
+"source": "Digital Boom",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWSFdsQlc3YXNfQ1ltU3BCbVFCMENoSDc3OFpDNmtOS0NfeHk1ZnRydXBuMDE2bzZCTVM0WU9idi1GRW40RTJoNjRYMzNUV3FYMDV6UnZkZEtOZmcyTS1LanZvRWMyMHpZTUlzY1N4Zw?oc=5",
+"summary": "DoorDash Data Breach Settlement: Lawsuits Filed, No Payout Digital Boom",
 "india": null
 }
 ],

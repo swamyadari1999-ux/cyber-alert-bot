@@ -314,6 +314,76 @@
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNajRzd1R1eEpvSFM1ZXdNcEdsVWc5dEx0bDZLS1Q1bkFRMXNzOHpHX1ZjSUtrZUFRSWZQYmRtTHMtVk96ZmN4M0gwQzdqX2tHcmswYWFRUkJFeE5RRTdnRlhaanhnZGV4ZmcybTU0WTZUOElJdk5URDdOZzFTMmZwMkpOdG9QYURkU25WVGk2MFI4anBmOHVTcjcwMlpTdGFsN0dpZ3UzMDVGS2c4elhQUGtWMVNlNzY1azNjekRyalY2dWI0Q0RiREJn?oc=5",
 "summary": "In Last Update for 2026 on Cyber Attack Recovery, TruStage Says Investigation is on Track; Shares 2027 Plans Credit Union Daily",
 "india": null
+},
+{
+"title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+"summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
+"india": null
+},
+{
+"title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+"summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
+"india": null
+},
+{
+"title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+"summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+"source": "The Record",
+"link": "https://therecord.media/nemesiis-autohunt",
+"summary": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
+"india": null
+},
+{
+"title": "Rise in number of data breach reports",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0Q5dTBBdzFBS3ZXRmNhcGxuNENTcFNJUnZvMkpHT21ITzVIZEtLN1hrQTY1bkl4a3RJZV9ISDE5QVhINV90QjY5N0NraG15LTY5VUhybUd4dnl3SnNHZkRDS1dEcXhUYlZrT2tRRWJSeWZ5R3pDRG1aM3ZwSk9MTEo4eWQ4WlBlUkhEOTN0UVc5UQ?oc=5",
+"summary": "Rise in number of data breach reports Yahoo",
+"india": null
+},
+{
+"title": "Health board fined more than £100,000 over cyber attack",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTW9IakxSbHFucEJwdlZMeUtheFZIWVJHUHVnX3puSVduSDRFV3lpV1B5RFBpb0doX2dpeC1JSVN2RWZSTGxienczUmxUbGVpSzhMdmVqcWJSVzl3ejBoQmlNRGwtcWpDR2RRRGtfek1oQWVxU3FuVThUc3E1REtoaFVyWWNPNlE0Y1NCTw?oc=5",
+"summary": "Health board fined more than £100,000 over cyber attack Yahoo",
+"india": null
+},
+{
+"title": "Countering Ransomware: Government Interventions, 1989–2026",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rUzU5aGRyQ29oeVVEX0poejZlUzZVdUNfaWtxNnAycTlQQW1SaVpxRFFDMU1DNFJaVGdV?oc=5",
+"summary": "Countering Ransomware: Government Interventions, 1989–2026 Howl.Link",
+"india": null
+},
+{
+"title": "Hackers target The Range, Wilko and Homebase customers in latest cyber attack",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVG1SMFpqdTR1WFNPYmFTdTh3dmZsTHE1cGJOTGZ2ZzNDVGxzOV9qR1JJeDZpUFh0WjhQd195eHhSVEJYRkFGQlRvSC1JOWFzM1ZpSDRFYzNHbl8ycHcyV0VmRVV0MW53Z1dkdXU0cjJVWVV5SndVdlEwVERFS0k3emYxVDhxam5oV21FdWhDZ01CbnhKam1nWmctVjExTWc4WEJzS1hFY3JFdw?oc=5",
+"summary": "Hackers target The Range, Wilko and Homebase customers in latest cyber attack The Independent",
+"india": null
+},
+{
+"title": "Sainsbury's becomes latest top supermarket hit by data breach — but your Christmas food delivery should be safe",
+"source": "TechRadar",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcVdPSEVGanlMeUxxYUU2SThraWkwWFhCUXFpUWtZMWc0eXBsRjJmY3dzclEybWtyMkpmZVFvUDZZZHhoeHBaVTRRR0tEa0pvcXFmUTY2V1QyYnVHVDFHTXQ2ZnVaWndTSTJyOVlDUlRGYUFUcG43SVJBbEE3RjI5eWJfUEdTdmk3bWNpdlJhRTBodVlseEdMSG5PUWlkSnRHamViRmVHMVZMLUdjV0xNYjJsOGRVRUZrMUNoWXA1eVVrUENsTmo1WHo3N3U3RjdJNWtNLUROVDZqblRSUVk0RA?oc=5",
+"summary": "Sainsbury's becomes latest top supermarket hit by data breach — but your Christmas food delivery should be safe TechRadar",
+"india": null
+},
+{
+"title": "Sainsbury’s confirms data breach after cyber-attack",
+"source": "Food Manufacture",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVdZbGFYaFZoVnRqbUpMLTJYQmxjU2VFRDIyMVNBd1lpUDZxNVZVb1hqOVpOV2d4TWdQQnRheUZWRFpKeDZNZHVGXzA3b2NTdzdFMmk3allzQjRrYjdUcGNxS2d2bm1kbDl3RjJRbFRPTXRFZXVYMWwxQTMtTmhNdGFUcEh0a3RIMi1fYXdlVjh4bzZZOHNvM05JRUNUQQ?oc=5",
+"summary": "Sainsbury’s confirms data breach after cyber-attack Food Manufacture",
+"india": null
 }
 ],
 "OT": [
@@ -392,6 +462,13 @@
 "source": "jeevanutsahnews.in",
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYmxSU3Z3UndJOF9MV2pyTERkcHJUMEVseHRUdlZydTl5UTB5ZVFMYUhKZWpncU5iYXR6RHRyOTk0d3hrOGZWb0MxM2JidVFEMy13VTV6UXlCaXItY19pZ3owVVUxZEFwYWFyV2UtNWF6UjVNRjVYUEQteVFmZ09CS0p6SE5vc2ZXYnBBek1nSU5nb1dKTjRYSXVzTzg0Nkk?oc=5",
 "summary": "Canada Cyber Attack Alert: Government Unveils New Action Plan as Digital Security Concerns Grow jeevanutsahnews.in",
+"india": null
+},
+{
+"title": "Digital Disruption Checklist Canada: Must Critical Infrastructure Operators Report Cyber Attacks Yet",
+"source": "Hassan KOHEN",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjNZZS14RXlHZnJRWUhhTGVEMnhHOGIxRFp1UGZRczdUR21ONjB5N1VybXhKSmx5dVlXV0paVWRDOGtuTlhQV2JvSUt0dkRZTEVlT1dDS1FsWl9TbmllWTdsN1JvS25aaWFsV3VLMmkxY1huQ2h1WF8wdkdDeV9JbFpEYTRzSk5Gd21SbW1WUUV2TmFGb3otVWlUS281MzBVaWJaaTRMTWxpVS1hbFRXMWFOSjcwZw?oc=5",
+"summary": "Digital Disruption Checklist Canada: Must Critical Infrastructure Operators Report Cyber Attacks Yet Hassan KOHEN",
 "india": null
 }
 ],

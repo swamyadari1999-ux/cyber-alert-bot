@@ -1259,6 +1259,104 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
 "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
 "india": null
+},
+{
+"title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+"summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+"india": null
+},
+{
+"title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+"summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+"india": null
+},
+{
+"title": "Germany warns Android users of Keenadu malware infections through device pop-ups",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
+"summary": "Germany disrupts Keenadu’s control servers and alerts infected Android tablet owners. Only a clean firmware update can remove the malware. Germany’s BSI cut Keenadu’s control servers and now warns owners of infected Android tablets with a pop-up. The experts warn that only a clean firmware update removes the malware. “The Federal Office for Information Security […]",
+"india": null
+},
+{
+"title": "Empower Data Breach: Discloses No Customer Funds Taken",
+"source": "401k Specialist",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtd0NIXzlKNUpNRUdEczJQNjFtTEhwT0JkaFdNYkRiRUU0S0xrdjNLY0N5SnZWRTdOa254UnU4dlkxVzl5b3RQMHM1QklEcVhETS00UllhN0RKa3ZhbGdz?oc=5",
+"summary": "Empower Data Breach: Discloses No Customer Funds Taken 401k Specialist",
+"india": null
+},
+{
+"title": "Labcorp hit with class action lawsuits after hackers claim responsibility for data breach",
+"source": "Courthouse News",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMTRNVWNfUHQ4dWFqWXlIb01qcGh5V3pRMlhoYjQwTllJcDdLYXRIYlhJcDZnR2hSRXA1WlRhdGRoYUQzeGt2LU9CeHY2LUZMemctZFVEQ0hPNmUycWxqSjUtS2lKT1I3UkszejQ2Q0JXZlJQSXM4ZTNEclRLVE5lQlI2Y3ZVSTFKenp5MDh3U0ZXZFZWVzhjUXNUcVZmd19QNE1YQTVIc1VTOHZmWVFMbmtLN0g1bWpzZFY5bzd3?oc=5",
+"summary": "Labcorp hit with class action lawsuits after hackers claim responsibility for data breach Courthouse News",
+"india": null
+},
+{
+"title": "Wild Health Data Breach Exposes Personal and Medical Info",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0SW9NbEI1SnZZX0hEOG1tMU80bVZRMWFNQldSZU1JbTkzd3k5UWd0NVJiTXprM3A5cUpYTzB1cnRCWTNJekNib3otbUNNaDAyTkN0ZHZ1UmNpemxEdXBSNHpwYy05c1NzVkE?oc=5",
+"summary": "Wild Health Data Breach Exposes Personal and Medical Info Claim Depot",
+"india": null
+},
+{
+"title": "North Dallas Bank & Trust Data Breach: SSNs Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vRXhQOE5BWUltbWhzanJQRGJLNjFqMWFTS1hIdGxyMHp6Y2pCTU1FazFPR203dm5ydHVOMjNUSWQ3c3lSN3FGMHlCUzRJaE5mV212bnpNajExQ04zQkJGNA?oc=5",
+"summary": "North Dallas Bank & Trust Data Breach: SSNs Exposed Claim Depot",
+"india": null
+},
+{
+"title": "NDBT Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFb1V2c29zS2NqejdNVjlOOU96MGpoSEpqWFlBV19QTTBmRmhMVGl4blZOT0g1bjF2OVlQX3FxbW9qWXZmLThONklzR1VPYmVXc3JvMTlJNTNDNnRoSDJXcUVCZ2h0aU9VOWw0bkJJY0k?oc=5",
+"summary": "NDBT Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Combat Ransomware With Behavioral Analysis",
+"source": "CGMagazine",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV0cyYU02LXE3azRmblhzT3lBblRWRFpIYlBYZmdTNTZTS01RNDQ1ZXFWTVZzVktSLWlmSzcxY2dETy1QSFlfR3pDeVJnMElmNWp6RWF4QkpYOW9GczNILXQtcXRNOEdqMmtxR2hxa25rWFRoTVItRnBjVlZsX0JUZQ?oc=5",
+"summary": "Combat Ransomware With Behavioral Analysis CGMagazine",
+"india": null
+},
+{
+"title": "Pediatric Ophthalmology of New York Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTlVVQ0ppSFBwOGdkNkhjVm9MYVBjektYSi1BSDdWRHZDZjluUF9BU3FtTTFIOHVEM3BSU1BLNDJKTzREZHNBT3hGRHUwZzlNU3NaZGRtOXp2S3dfWFhkeFREZVoxOFFlVnMwUElWRldIWTl1b0QzcFdZcVZDeThVV1dCVUNfSG1xRVpudUUtRDUzT2ZGbThGVUdB?oc=5",
+"summary": "Pediatric Ophthalmology of New York Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Surat Diamond Firm’s Website Hacked; Data of 655 Wholesale Clients ‘Stolen’",
+"source": "DeshGujarat",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWE3LUh1REFCYmg2WG85TTRObGJpc0tEWVA4dXhDT283T3BJeXJaSm11Y3pOSS01cWsyNWIzN1ZRVGZuYkVrUTRSU3pCNzBxNHZRQXpBd3IwSnl4TnpWMkFGQWx3RWFHQXJ3MGZYb2stSEgyUmQ0ODIxdTNjbXZXd3kzMFZiaEpyOTd0dWpocFd1ZlhMYXNQbDZMQTZ6R3R1WmhSclUtLXRiVjQ?oc=5",
+"summary": "Surat Diamond Firm’s Website Hacked; Data of 655 Wholesale Clients ‘Stolen’ DeshGujarat",
+"india": true
+},
+{
+"title": "Kotak Mahindra Bank to double cybersecurity budget share as AI-powered attacks intensify",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSFNha0Uwc1FEX0pWa0doVm9IVV9UbEloaEFKQzZObmd1ZHlqQkg3U0R1UE5Fc0U2MTNLczluUHFRVlRqWkFWVlpuZHpYYmFudzNCbjVoalhVOFhZV3lCVUxKc2tueDhCUHBCZ19OTlpiUnZYVmFJLXc4VTlSNUlDQ0FjODRremlKWnpyV3FMbmRmVlNGN1JaQWt6UVVObXRKNzVoREdTZTFuSEhBb3VTenhUQktfWXdzMjJ6LUpzcl92N0FHNzF4S0dLSWcyY2V0bUYzUkIwaFhGRlVCbWh0aEIzRjZmWXdQcEgw0gHwAUFVX3lxTE5JWktqVXVEYmgwTE1NMldXVkNUb21TREFVM0RBekJFUE1VbFhwcml4MHIzN0NYaGJjMWwyQ0UwYzB4NTNjWUpRNXRMZG1fVVQxTmZDNThZTi1ZTlFRZE9va05zbnZWTTBfZEU0WUZMUHNMMk1mOVJTelJ4WENfa0lsUVptcGhWQV8zNjVldW1Cb2VfWVJuUExYZkxSY2ZVVzNra2JmWkR6NzE3bk9tWmU0LWZMQlVjX3BvM1NzdTNpalp3b0U4cHhaOUJLX28xQV91cjB1cGloUUJwa2ZkMThKOUxadGd5ZWtFbEtBMUowMQ?oc=5",
+"summary": "Kotak Mahindra Bank to double cybersecurity budget share as AI-powered attacks intensify ET CISO",
+"india": true
+},
+{
+"title": "Actively exploited: Meta Platforms WhatsApp (CVE-2026-23871) - Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+"summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+"india": null
+},
+{
+"title": "Actively exploited: Linux Kernel (CVE-2026-52910) - Linux Kernel BPF Reuseport Race Condition Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+"summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+"india": null
 }
 ],
 "OT": [
@@ -1414,6 +1512,13 @@
 "source": "RuntimeWire",
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV1VLalNERk1seUtsREl2dXBwUkJ4TWdUT3dia090Wjk5WWxJRVVEWThxSHR5NE1hN3JHQ3FRbW9TZTBxRlQ2RmVQSXVQdVJ5VGkwb1BDNHZUdWVyUmJGekZRcWZEMEFRcVYxbWNUUWVjeHB0d3NSTzYyeTdvM2FNOW4xdUJmYkUzM2RjaFpwd0g0bldBeS1vYnJuY2N0MTcycmFwMU1tVQ?oc=5",
 "summary": "Google says Titanium found five times more verified vulnerabilities than competing models in its class RuntimeWire",
+"india": null
+},
+{
+"title": "Justice Department Hit by AI Cyberattack as Hackers Target 80 Government Servers in Just 13 Hours",
+"source": "OFFGRID Survival",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3FUaWVJZVlKOFBUNVJ0MVEzSEp2OWJ4QUxSSWRfSDhFdlJYLVpNREg2d0hwQVFaeW9ENVMtSENpNGdJV2pXNFU4LUtvZE53Zk5uWldyT2ZSb2JhQ0hqTUVHekdGVVg3Q1U3aVpLYVlvbXlFX0tRWHdKa0RQenR2Q19NbzhIbl85c3hBRExURUxSRkc5RGxYblp1V3U4bFpvMEJYQTlPc3hnU1NqRVY4QkNaYlRpS2p5Rk5fMmprM3VvbmNF?oc=5",
+"summary": "Justice Department Hit by AI Cyberattack as Hackers Target 80 Government Servers in Just 13 Hours OFFGRID Survival",
 "india": null
 }
 ],

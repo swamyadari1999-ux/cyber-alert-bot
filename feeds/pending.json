@@ -118,6 +118,97 @@
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGJld0dXeTVmRzJfcG9YakZUcDhvdWhoT0pfTWwyaE5Ub0NvVllVWkNNN21UUlhoSnlMVWZnZHV6ZlNoTTFiY3FGaUVrX0FNYld1UmdsQVhWU1VPRkliNDFYOXpUVEItWUJhQmlnZGtPX1dGMzktdW5OY0NjalJWMy1HbGd5RXZic0kzdW8yZHZiUEJGeVVCZldZaUc3N0RaRDVB?oc=5",
 "summary": "Eyewitness News Unscripted: Latest on CT unemployment cyber attack WFSB",
 "india": null
+},
+{
+"title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+"summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+"india": null
+},
+{
+"title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+"summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+"summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+"india": null
+},
+{
+"title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+"summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE",
+"india": null
+},
+{
+"title": "Trend Micro confirms data breach following exploitation of Microsoft vulnerability",
+"source": "Intelligent CISO",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajhqTFlFYkVXN0FPUnZsWnpqZ21ka2VwbW9LV0gtVWNhREJlaW9XQlVpOVVZdks4NTJnUGRpWnUzdVQxeXBuNzhPbWJqdy1KY1c5R2dFWkx2VE1yNURsMXNTeXV5S0k2WXNPRy1pR1lUc0Y5bllwenFLWmU1VGZQc18xaUZiWTNXS1U4LVBTVHEtX1EycENmTG1QN3JGRVpzX2lJUVJYc3RFSWlkVDlZZmlBSHFPaTJjcF9OQ2dnUUE4MDgt?oc=5",
+"summary": "Trend Micro confirms data breach following exploitation of Microsoft vulnerability Intelligent CISO",
+"india": null
+},
+{
+"title": "Burnham warns cyber attack could cut access to UK bank accounts amid cash stockpile advice",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ05WanVxR1lXekx5TDhwMEpPZ1dwSmJmdUJJTWNRSEdXWjM0VGRDaC1pWllMR2pyRWJFeHVCZ01PNDNxNTFQSDY5Ujk5UnBnVFAxZWstcl9PWnZOa1NFRXBpSVdXZm1sODV2M3pVNU12RG1qSlRDQVF2WW9MeHp5N0JKSWpFLVZ6WUxIaUVWQXhyRVc3cHhfaUNlNlBSTGll?oc=5",
+"summary": "Burnham warns cyber attack could cut access to UK bank accounts amid cash stockpile advice The Independent",
+"india": null
+},
+{
+"title": "How to protect your money and personal data during a cyber attack",
+"source": "The Australian",
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQREk1U0pjWVRpWUpoZ1BtNkx4cXBQUXJOTWd5YzEtSURGUEotU1V0WENaWlIyMnRoajV2dGszUTNmUGFCVXN2b0V3eDdjNHVXWDF1WWN1N2lkTWNnQ0tCSWktZ0VZaXZIeExKMm1wcEk2cGljTXhrSVpyVHFmVWw4UUxCc09Xb3BkdFVTLThLQlR5alBaTExUMk95VzdxZ3pCTnRIQ2ctTVdGV050UEtOOWRwOVVCa05mSW0xWnNibTFIbFhqRGJsVkNZNFpBcVdqQ1RNWnk3aHJXRnU3eWpUNUxKZkptd1RHSTBjVjJaODM5SDZEMXV1MGZR?oc=5",
+"summary": "How to protect your money and personal data during a cyber attack The Australian",
+"india": null
+},
+{
+"title": "Trend Micro Data Breach Exposes Customer Credentials in Ongoing NemesIIS Attacks",
+"source": "GBHackers News",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01NllZTE1yX3RnZW90LUNRRTZGVFN4MXFaUUVrdVBkNzNDMEFVNm1VSHc3MHpwdUVCZjFOQjJleXp6NGxOa2tROUR6S3NibVY0R29NMHdDODVoZ9IBX0FVX3lxTFAxd1lZN0VScXZPNlZ5STl6ZzRMWWNhSXVqT1JISko4OHBLcFZpRnRzckJwSnI2Qk54RDJFekEzWFNCU2ZkOTEyamdib2RUWlp5NlJJczZJSU45NWVSTlQw?oc=5",
+"summary": "Trend Micro Data Breach Exposes Customer Credentials in Ongoing NemesIIS Attacks GBHackers News",
+"india": null
+},
+{
+"title": "Park24 President Nishikawa to Step Down after Data Breach",
+"source": "Nippon.com",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHRjNrcVpId29LSTVHOTMtS3Z4ZHF2N1YtZEJNT1NRa1ZEcTVQaEJlckdFNmt0RFphNWJRdnZPb25HX29BbGNPc05ueXVGTUJCQ2c3SQ?oc=5",
+"summary": "Park24 President Nishikawa to Step Down after Data Breach Nippon.com",
+"india": null
+},
+{
+"title": "Apollo-owned Athene discloses a data breach; hackers steal clients' info",
+"source": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcHp5TVQwNmtSZHBZQWZUckp5UjdwSW04ZTh5ZVNuX2FHem5hVXBGZS1aeWRHM3F2UWpvanZKR09hbWw4a1Uwdmdtc0dlcnZ3S3pXMWkzN0Z1TWVldmpQbWpuWTRHUHk3UkY3bkNUSUl2SHJ0eDJLbTlfX3BwcGVMdjdRcjJBbmdHUk9ETjZPSEx3SWpiZUhqdFRDcGpkMk1BcGo2MndkbXYwNzRNakRnVm4yUkNxQ2pBMDFpOExqbFB6ajhRMURpSW1sX2xBaTgyTzdhU0FzONIB3AFBVV95cUxQM1NCVW5uUUFiUVNrNmlnWDJZUUxlQnc3TURrdTVCZ0tSV3BDbVZPNFdYM1l0UDJIVDVIdmpVTFRoZU5iakJqVERLYkRmMXFzeTlXQTFkYWliUnlOdG5EbFZEcDktU1Q5SkJCU281Zk1oLWNCVldyWmdZNEs5TGQ5WTQ5LUNlMVR0Y3V4cmV0UUZ4NmxvcVpNMDdGSFdxSGlZRExkMlkydkd6N3JhdkpvME9pVy1aaldGTFBPY0FGZlpsWmFHanJRSHBqWE05ZzhGc1R2dENjbXdBdmM4?oc=5",
+"summary": "Apollo-owned Athene discloses a data breach; hackers steal clients' info The Economic Times",
+"india": true
+},
+{
+"title": "Meta clarifies that Facebook, Instagram outage caused by ‘technical issue’, not cyberattack",
+"source": "varindia",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLWNiRTk1Tzc5U1dkcXMzY1FjdF9nOFN2d0JYYklLZS0wY05QQlZscDUtUEZmNVVLZGpmdzhHZnN3eFY1dERsTEk4LTJtbUpydU9pSFlqR0p3bTNTYjd0dXhoRW1pSW1WZE5IUXRfWFdwRkdQM2tVM2NhRm1BdTh4c0loa3oxREZoeTkzbFdXRTNCOFU1cnF0RlpkcjJZNXhvejBudk9vUEJnSksySjMySl9zVG9DM1RrMjJYenh4SzNmODhoMFVBakNrMWNoVTRHVVpz?oc=5",
+"summary": "Meta clarifies that Facebook, Instagram outage caused by ‘technical issue’, not cyberattack varindia",
+"india": true
+},
+{
+"title": "'Account was hacked': MM Joshi distances himself from post on 'drawbacks' of Modi's Canada visit",
+"source": "Deccan Herald",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMUVma1BLeXV5eVpNVVgyTlgyVjVGeXZJd09JWnBLS29NYVZxQnp6czFSaWRKd3BkMTJiYy11S0VWTzI5bzdLVXNFVGpBSnIxREI0MGlFWG9BNlozTEFiZFloelplS0tnTXFvRUVqcnZ6R1BvLU1MdmlMQ1JBY0hjMkVEQTg3M1VPbmhlc2JmUHhUM0hhSC14c3NsV0dlY1E4ZG13NXY2bXNoNjNIN3dZWG0yR3pPUFV5eU80U05IYmY4Umx2dVNZTHJwWm1nUQ?oc=5",
+"summary": "'Account was hacked': MM Joshi distances himself from post on 'drawbacks' of Modi's Canada visit Deccan Herald",
+"india": true
+},
+{
+"title": "Burnham warns Russia against attacks on UK infrastructure",
+"source": "India's News.Net",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGMtVXhIR0NLZlIzLWJnbDN1dXplbUlhcW1VTnJLdFNJSHdVQlhOcXFHdHRWM2Vvb25BTG1LTlA4Mi1yTDVMV21YM3o5TkZWbVNrRV9IOTdibDhXUXl4cHpEcDMyT1pIck1ZOUZtdWJ4TkFYMzV1MEpQNm5Majh3X1lHNVVBN3h4bmlPSldPbmpvbTZTTU4tYzdCclBmWU9O?oc=5",
+"summary": "Burnham warns Russia against attacks on UK infrastructure India's News.Net",
+"india": true
 }
 ],
 "OT": [
@@ -126,6 +217,27 @@
 "source": "News Today",
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWFc3aVJTLTFZTm8zQ0VSSnFsXy1YdU5MSk9DbzUzRW1vUzhkcldPbm1ISk5mUHU3dWRvUHFWVGtTbWhqOTNJRDlhc2w5UXh5LTkyWVctMzZJWXdva3dlcnZSM1Q4bzlodUpTMzFGbENzbjhyRl9rLVlCSm52VkRoYVYtdzZ1dUpPaFg3ZmR5ZVBYSWpS?oc=5",
 "summary": "EU sanctions Iranian military cyber unit over attacks - News Today | First with the news News Today",
+"india": null
+},
+{
+"title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+"summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+"india": null
+},
+{
+"title": "Trezor Shipping Partner Data Breach Exposes Personal Information of 114,133 Customers",
+"source": "GBHackers News",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13RVRDMmQxVWZwelN0UU1qM3hEMDhQeTZyQ2dVcU5hOC1rX1FmOV9OZ21qYS05eU1iWXZ5bTRBYnVVQzhYbWtvcEFoQXBEU285UjhpMlc0eXBqbHFhMktBUzRWNkNySHN3dXfSAW9BVV95cUxNbEcxSHdlYjAwS1JJS0ZWamdNZkR2VTJKcFg1WXQ3T3NraDRtNVdSakNUTkt1TnplY3JKcG80NHMzTWF3SHVaX1FRNVdBZkpvbFk0U3ZNTUVyRE9rV0tzYUpsQVJyc0p1MTk1UjVXLVk?oc=5",
+"summary": "Trezor Shipping Partner Data Breach Exposes Personal Information of 114,133 Customers GBHackers News",
+"india": null
+},
+{
+"title": "Sainsbury’s Latest To Be Hit By Data Breach",
+"source": "Silicon UK",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xTTZqcFBPeUpaOGNYYlRIbDVJalQ2Vm1MMzRmVlpuMVhfSzdOODMxaEZpWGRLRFl1akkzUWlyc2E0c05BMW1nVzhwOU5CTmJPTnhrTU1IR0VLanlTTTQ1cV9fQVJjOVRkWFpwcEhMTzE5dw?oc=5",
+"summary": "Sainsbury’s Latest To Be Hit By Data Breach Silicon UK",
 "india": null
 }
 ],

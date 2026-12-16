@@ -1,4 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (6 new) - 16 Dec 13:23 IST</title><link>https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html</link><description>• 24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login (The Hacker News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (13 new) - 16 Dec 14:19 IST</title><link>https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</link><description>• CISA: Ransomware gangs now exploiting VMware auth bypass flaw (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/
+
+• Critical VMware vCenter Flaw Exploited in AI-Assisted Attack (SecurityWeek)
+  https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/
+
+• Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day (Krebs on Security)
+  https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+
+• U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog (Security Affairs)
+  https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+
+• Trend Micro confirms data breach following exploitation of Microsoft vulnerability (Intelligent CISO)
+  https://news.google.com/rss/articles/CBMixAFBVV95cUxQajhqTFlFYkVXN0FPUnZsWnpqZ21ka2VwbW9LV0gtVWNhREJlaW9XQlVpOVVZdks4NTJnUGRpWnUzdVQxeXBuNzhPbWJqdy1KY1c5R2dFWkx2VE1yNURsMXNTeXV5S0k2WXNPRy1pR1lUc0Y5bllwenFLWmU1VGZQc18xaUZiWTNXS1U4LVBTVHEtX1EycENmTG1QN3JGRVpzX2lJUVJYc3RFSWlkVDlZZmlBSHFPaTJjcF9OQ2dnUUE4MDgt?oc=5
+
+• Burnham warns cyber attack could cut access to UK bank accounts amid cash stockpile advice (The Independent)
+  https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ05WanVxR1lXekx5TDhwMEpPZ1dwSmJmdUJJTWNRSEdXWjM0VGRDaC1pWllMR2pyRWJFeHVCZ01PNDNxNTFQSDY5Ujk5UnBnVFAxZWstcl9PWnZOa1NFRXBpSVdXZm1sODV2M3pVNU12RG1qSlRDQVF2WW9MeHp5N0JKSWpFLVZ6WUxIaUVWQXhyRVc3cHhfaUNlNlBSTGll?oc=5
+
+• How to protect your money and personal data during a cyber attack (The Australian)
+  https://news.google.com/rss/articles/CBMi-gFBVV95cUxQREk1U0pjWVRpWUpoZ1BtNkx4cXBQUXJOTWd5YzEtSURGUEotU1V0WENaWlIyMnRoajV2dGszUTNmUGFCVXN2b0V3eDdjNHVXWDF1WWN1N2lkTWNnQ0tCSWktZ0VZaXZIeExKMm1wcEk2cGljTXhrSVpyVHFmVWw4UUxCc09Xb3BkdFVTLThLQlR5alBaTExUMk95VzdxZ3pCTnRIQ2ctTVdGV050UEtOOWRwOVVCa05mSW0xWnNibTFIbFhqRGJsVkNZNFpBcVdqQ1RNWnk3aHJXRnU3eWpUNUxKZkptd1RHSTBjVjJaODM5SDZEMXV1MGZR?oc=5
+
+• Trend Micro Data Breach Exposes Customer Credentials in Ongoing NemesIIS Attacks (GBHackers News)
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE01NllZTE1yX3RnZW90LUNRRTZGVFN4MXFaUUVrdVBkNzNDMEFVNm1VSHc3MHpwdUVCZjFOQjJleXp6NGxOa2tROUR6S3NibVY0R29NMHdDODVoZ9IBX0FVX3lxTFAxd1lZN0VScXZPNlZ5STl6ZzRMWWNhSXVqT1JISko4OHBLcFZpRnRzckJwSnI2Qk54RDJFekEzWFNCU2ZkOTEyamdib2RUWlp5NlJJczZJSU45NWVSTlQw?oc=5
+
+• Park24 President Nishikawa to Step Down after Data Breach (Nippon.com)
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHRjNrcVpId29LSTVHOTMtS3Z4ZHF2N1YtZEJNT1NRa1ZEcTVQaEJlckdFNmt0RFphNWJRdnZPb25HX29BbGNPc05ueXVGTUJCQ2c3SQ?oc=5
+
+• Apollo-owned Athene discloses a data breach; hackers steal clients' info (The Economic Times)
+  https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcHp5TVQwNmtSZHBZQWZUckp5UjdwSW04ZTh5ZVNuX2FHem5hVXBGZS1aeWRHM3F2UWpvanZKR09hbWw4a1Uwdmdtc0dlcnZ3S3pXMWkzN0Z1TWVldmpQbWpuWTRHUHk3UkY3bkNUSUl2SHJ0eDJLbTlfX3BwcGVMdjdRcjJBbmdHUk9ETjZPSEx3SWpiZUhqdFRDcGpkMk1BcGo2MndkbXYwNzRNakRnVm4yUkNxQ2pBMDFpOExqbFB6ajhRMURpSW1sX2xBaTgyTzdhU0FzONIB3AFBVV95cUxQM1NCVW5uUUFiUVNrNmlnWDJZUUxlQnc3TURrdTVCZ0tSV3BDbVZPNFdYM1l0UDJIVDVIdmpVTFRoZU5iakJqVERLYkRmMXFzeTlXQTFkYWliUnlOdG5EbFZEcDktU1Q5SkJCU281Zk1oLWNCVldyWmdZNEs5TGQ5WTQ5LUNlMVR0Y3V4cmV0UUZ4NmxvcVpNMDdGSFdxSGlZRExkMlkydkd6N3JhdkpvME9pVy1aaldGTFBPY0FGZlpsWmFHanJRSHBqWE05ZzhGc1R2dENjbXdBdmM4?oc=5
+
+• Meta clarifies that Facebook, Instagram outage caused by ‘technical issue’, not cyberattack (varindia)
+  https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLWNiRTk1Tzc5U1dkcXMzY1FjdF9nOFN2d0JYYklLZS0wY05QQlZscDUtUEZmNVVLZGpmdzhHZnN3eFY1dERsTEk4LTJtbUpydU9pSFlqR0p3bTNTYjd0dXhoRW1pSW1WZE5IUXRfWFdwRkdQM2tVM2NhRm1BdTh4c0loa3oxREZoeTkzbFdXRTNCOFU1cnF0RlpkcjJZNXhvejBudk9vUEJnSksySjMySl9zVG9DM1RrMjJYenh4SzNmODhoMFVBakNrMWNoVTRHVVpz?oc=5
+
+• 'Account was hacked': MM Joshi distances himself from post on 'drawbacks' of Modi's Canada visit (Deccan Herald)
+  https://news.google.com/rss/articles/CBMizgFBVV95cUxQMUVma1BLeXV5eVpNVVgyTlgyVjVGeXZJd09JWnBLS29NYVZxQnp6czFSaWRKd3BkMTJiYy11S0VWTzI5bzdLVXNFVGpBSnIxREI0MGlFWG9BNlozTEFiZFloelplS0tnTXFvRUVqcnZ6R1BvLU1MdmlMQ1JBY0hjMkVEQTg3M1VPbmhlc2JmUHhUM0hhSC14c3NsV0dlY1E4ZG13NXY2bXNoNjNIN3dZWG0yR3pPUFV5eU80U05IYmY4Umx2dVNZTHJwWm1nUQ?oc=5
+
+• Burnham warns Russia against attacks on UK infrastructure (India's News.Net)
+  https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGMtVXhIR0NLZlIzLWJnbDN1dXplbUlhcW1VTnJLdFNJSHdVQlhOcXFHdHRWM2Vvb25BTG1LTlA4Mi1yTDVMV21YM3o5TkZWbVNrRV9IOTdibDhXUXl4cHpEcDMyT1pIck1ZOUZtdWJ4TkFYMzV1MEpQNm5Majh3X1lHNVVBN3h4bmlPSldPbmpvbTZTTU4tYzdCclBmWU9O?oc=5</description><guid isPermaLink="false">IT-1797410995-30</guid><pubDate>Wed, 16 Dec 2026 08:49:55 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (6 new) - 16 Dec 13:23 IST</title><link>https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html</link><description>• 24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login (The Hacker News)
   https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html
 
 • CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks (The Hacker News)
@@ -838,49 +875,4 @@
 • EVE Online confirms data breach – Account info exposed (OC3D)
   https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkVkZWJMV3hkNlBlSXdoS2lFYTh3NFlyaXBDR3NCaTRSNXdadnhvWHpsSzFQSEg5MTRnUXcxZURZTW0tX2lid1E0UzNpX2RLaEI5WUs3aXFrZEZ6NXFuMndoWUd4Z1g0VC1zODN0ZVJubENGVHJPMlFTRGR6elMwbGR3QXNLRkdZemQxQ1A3VkZkcTBTUUE?oc=5
 
-…and 8 more.</description><guid isPermaLink="false">IT-1797255993-30</guid><pubDate>Mon, 14 Dec 2026 13:46:33 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (47 new) - 14 Dec 17:20 IST</title><link>https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</link><description>• Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows (The Hacker News)
-  https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html
-
-• Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers (The Hacker News)
-  https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html
-
-• Deloitte discloses data breach affecting employee payroll info (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/
-
-• International Law Enforcement Dismantles Kazu Ransomware Operation (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/
-
-• EU Adopts Sanctions Against Iran Over French Supermarket Cyber Attack (U.S. News &amp; World Report)
-  https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0NJTERRNEZoRUxwdlY3STFyV2N2LWtkV21xdjdaNnZoTGZVX3FLbWVnd2RvODRJZWc2TU1aUnB6OGRNa215a2lnY0xidEZaMlkzXzZIQ2pySkZ5cGdXX2lpTno4OTRXRHVmMG5qbDRINEFhcTNLOU5TVmJZY2NGUHhlZ2d2V3Z1R2x4M0RXSEM5d0w5dWs2eUhGZTlBRmozTzlJUFBwZGZTcW9ITk9BRzM0dWlhQkkzLTY0cm52VDI?oc=5
-
-• Cybersecurity News: Another Microsoft IIS zero-day, DHS admonishes CISA, UK passport breach (CISO Series)
-  https://news.google.com/rss/articles/CBMisgFBVV95cUxPOTBwckFiUTV3NXpTcTk4a2podENCbjQxWkthb2xHckpydUFSMDcyZmNTSzhjdlBORjF3cDV1NU5qOGNQTVRGZW9ZZlM4WnJEdjNwSndTcGRDSGhzYTBoN1pTN2xQcTd3bWxDOE51LTlZZXh3N1ctY1VSUUhlcmFLWmkxWGQzVlJBbVI3N1MxME8zV091Q2N2YnQ0WGVuWFNKdmYyOTY1SlNUUE9GS2Fyci13?oc=5
-
-• Australia’s Woolworths investigating cyber attack incident (Retail Customer Experience)
-  https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmJKVmVfR2RrQUx4dkdJSE1aY19XZkpwdmF2dDFfT0V1TXd5OWRUdHNrSmFNQml1N2x0OVNWT1lvbVd2b08tVVQwLVE4TDcxdExfMHJieUdXUzFURFRLYjRNU2x4Qmdubnl1N2t1RGRtajJ6ZTBqSjN6T0d3bWRacjN3TEtJZVhwUnA2cnZDQjR2TElyWkZfQmR5QnUwZFJYeVJxdkZvaw?oc=5
-
-• ANA Cargo suspends domestic cargo acceptance after cyber attack (Air Cargo News)
-  https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzAyTXNJYVFBQ2VkeVdVemIwLUYzZ0pPRnNlZXNkZERwRVgycDlZN1hLc3JTQjk0WTBVQTFsZkxac2VZY28zb0dIbzNfOUdSWUhIMFVxWDJSQ1FXblFlLVo3czdFTUllZV94bjQzZWppSWZuQmFMNlZwTDFkSUhGV01OM2FzQUc1MWZ2Um9TTkJXcUN3S2QtaU9GTzFtU2tYLWZNdlNQWG1iWlhBZVQ0?oc=5
-
-• MDOT investigates possible data breach after cybersecurity incident (Darkhorse Press)
-  https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0RtWjBPNkpGay1VYnItZkdKSWpTWThvQXk2UzBQekVhckFRTkNBNmJkQjNzMm5kWjJrRzU1ekxBTkJtc1FzeEl3N0c1cEpSSUhnSFExSFhoWFF0a2FlYXNuU2JjRU9RVDktVERGQnZXWV94M1cyQ2d6UnpMbW1ZQVRaWW4yRkp6b01Sb2FheTA2MDlTaGw4R09weE56RVpQclQ0WmdoQmlmSUo2WjI1OHFJLXE?oc=5
-
-• New Look hit by suspected cyber attack as Christmas orders halted (The Independent)
-  https://news.google.com/rss/articles/CBMiiwFBVV95cUxNemNrTTA5NmQwcVFtTmRoVko4NUQ0a2NROFdNS2ZMbU9LMmdJNlRfUU9pU04ydFAtV0ZESm1YOVFrT3ZUR0Nob2Y0ekkxWllPM1hTLTlWd0tjSlAzY2JWaUVLckd1QnA3S18tQ0FLVDVHTWx5dnBPdlktd1VZaTF4VnZ6blBDd3B4M0xV?oc=5
-
-• Atlas Copco under cyber attack (Cooling Post)
-  https://news.google.com/rss/articles/CBMiekFVX3lxTE4yajFsWWJUajh4WHpMTWkwTHFjTjZocENySWpid1NHZ21CUHZDeDllYk41WDI2d0dPcEFBbG9sem5DLXp2NTNYM3Y4TmxfMEJ1dl9qbWRGNUFETTlLdHFXZGRVZmlGdURGVmdDbzA5RDZyUTl6eEpkOHJR?oc=5
-
-• Cyber attack: Kansas unemployment website down for a 2nd week (JC Post)
-  https://news.google.com/rss/articles/CBMibkFVX3lxTE81ajBhMURoT1ZPRkdfOTFxVmYtemZqZnQ1Yi1GX2llRE5FdDdfZUJPZWNlZFV1TlBmbUtkNmFCVHJMS0FjaS0tWGVacnAyd2tLU0pzeTFNQ2E2a21rNzNGRDdfWXdwcElaMFVYX0p3?oc=5
-
-• EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing (Rock Paper Shotgun)
-  https://news.google.com/rss/articles/CBMihgJBVV95cUxQLUtGYWNwYzJQOWZYXzJySmZCTlJKaW9lb3UtRnNzZHpVeVVvdkE0eUJFR01YVjhONHAzM1l0SGVNa2JhdURjUUR3eExlWktsUUxHWnFDOGQwSlE1UTZUU2lIUWtLNlpiRlBTQ01ibjlnanNEbE9EMzFxVjFIUDM5Vk10TjRNbEpiWjNGdllPc3FQSzA3ZjllN3pKTllfaWZvbjd5TVN4ZUhyMU1rbER6ZjIwdS1MSi1mV2Q2NEEtUDBKOXl2OEFWUzYzanFIMFFOaDlHZTFWNzFVdkpNV0FHUkZac3hvd2xCY2FZYUNZTUZseWNHTkZxZm5rU3VCeU5VOW9aLU1n?oc=5
-
-• Coupang Interim CEO Stresses Cooperation with Korean Government 1 Year after Data Breach (Businesskorea)
-  https://news.google.com/rss/articles/CBMidEFVX3lxTE1VM1kyZGdjXzEzWjZvQUE4VFlCN2ZveHlWbGM5ZTc3WDh6YXJEZWx2bTQza1piMjFTQnNCdUREOWM4MldaOHpyLUVNSTlueGJTRmVNTlVPYTNxYS1PUVVucm50bzRwQ3RoRHVsRklfam5nSDVf?oc=5
-
-• Australian fertility provider says patient data leaked online following cyberattack (Anadolu Ajansı)
-  https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdlhyZzEyX2VOVFNqS1JKeHBjZGpDYWJMaEU1bVZVSG0yQ2ZzU05ZZ1o5TFBBejVTODd2dEpuX0dIUEtkVF9Wa1I3cWY0ZlpVYlZkaC1LNkd3OVJTbm1aZlUwSVRobjVGTWdvX0FqdUVMNEFaLWxPd05CTDhnU3NUZk1zNlFWN1hxVlFaV0JJWllqcDdWLWJqSFZLMVYyeGZRSnR0cVZYdXBkNXJOOFA0b3dRbFROTktoN0NFZndvVFVtZ2p5Q3NsOQ?oc=5
-
-…and 32 more.</description><guid isPermaLink="false">IT-1797249033-30</guid><pubDate>Mon, 14 Dec 2026 11:50:33 +0000</pubDate></item></channel></rss>
+…and 8 more.</description><guid isPermaLink="false">IT-1797255993-30</guid><pubDate>Mon, 14 Dec 2026 13:46:33 +0000</pubDate></item></channel></rss>

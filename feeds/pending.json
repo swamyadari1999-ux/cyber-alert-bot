@@ -825,6 +825,34 @@
 "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaElXM3RIODBwcTV0UFNPWHV3RDcxRE9tSlVuYS1yU1NHT1ZrQ0hSVkJ1WWNZLU1xR2dScHF1QU5uM21GeGJ4eXNwY0l2V196VkV2NXdCMXFFUGtwVFBHajJ4TDZpTVZuT0MwZHY5bnFDZGFKQmF6bWlkYlRIazVuM2pGNWl5TWdMQVE5MWYyRzM0dkE?oc=5",
 "summary": "Prince Harry And Meghan Markle Named In Passport Data Breach Yahoo",
 "india": null
+},
+{
+"title": "Germany sends Android device alerts to Keenadu malware victims",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+"summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+"india": null
+},
+{
+"title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+"source": "The Record",
+"link": "https://therecord.media/canada-alberta-cyberattack-data",
+"summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+"india": null
+},
+{
+"title": "Actively exploited: Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754) - Barracuda Email Security Gateway OS Command Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+"summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+"india": null
+},
+{
+"title": "Actively exploited: Drupal Core (CVE-2026-154269) - Drupal Core Missing Authorization Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+"summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+"india": null
 }
 ],
 "OT": [
@@ -994,6 +1022,13 @@
 "source": "GovInfoSecurity",
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT29PUDlDZmJxQWdaOTJYYXFPNFJMSDB3c2RRSWhmaHhIckR6YWlwQ2k1WG81QnFnVUpiaTNfb2JleXdaeUFwOVFCYWVfektkWXlQMkl4cTFuX1ZIaG1takc0bGJnbE54eFBudDZ4aXJJRElySlFrNG9LSE45eXZXVUtoSDVnblc3YWlvdWlUOWJGWVJ3NW45UGl1Z2w3dHhR?oc=5",
 "summary": "Russia Used Unpatched FortiGate Devices to Hack Polish Grid GovInfoSecurity",
+"india": null
+},
+{
+"title": "One of the largest oil companies in Europe hacked: IT systems, gas trading hit across three countries",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeFVQZk9MaUtHd2FGcG1Wblp1S01GWDF6bVdpLWkzdE4xLWF5X000ZVFHTFByWVVJcUJXelRkRVVhb0xQSEp6NEJuRUUyRDNQZ2M2NHFTWVhfWUQydVZrZGZ0Ulp0T21lYUV0V3FHcFNjbVBLcDZLaGVHNk1JbkxUNEpiU3UtelRBQ0k2M0pEQ3NBTWJxS2xfWHFiazRpYjU2aUpHVWs4VmF0Mm5qY0V2b2ZCcE9tVDRYTHVGdWg0MWNNc2NMMlVGTkg0VTJGemVlVnd5MkFfdFdJSWRQc2FhVzFVM2FiNU12WFllVWpqbGdyeVZsdEJyald3bWN3UzB3c3RsYVA5R0gzb2VReEY40gGUAkFVX3lxTE91MllCb0lSNVZydFBqTFk4cnRIcFlDZXV1RllTREVjR01lWXdOR0NEaWVpM2tRZVI1UTB3ZzA3dnFpOGs3Zzh3VVJiZENkUjROYl92RTZtTjJYaWgtSHVXRV9aeXNTY0k0RjA0SmJ1X2xaNU9HWDIzZ2kzRnVBUnNOZzFPZXM4UDVFYjE4TDQ0bXoxRE0yT3ZZd2R5SEUyT0pvT1FxY0RyMnlKWHpRVFU3dG1zN0J6b3F0UlNwU0g3X2V4ZEVYalpkeVBzbGNwaHZnalhpY2RCQ2VCVnV5LUtDV2ZpdEk0WWJqeFNmcU5mQTFwVFI2Wk9kOUZQdklYX2RKajNFZDhmRHVxZ01Bc3hrbXNyQw?oc=5",
+"summary": "One of the largest oil companies in Europe hacked: IT systems, gas trading hit across three countries The Times of India",
 "india": null
 }
 ],

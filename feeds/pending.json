@@ -510,6 +510,62 @@
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanFSS1FjZzlSVlVuenpvSDdQOHU2SFIyVE44UEJHNUJyZHRtaUlNNkg0QS1nVG1fekhoeEpTV0cwbWZwMWdES3lTelQtd082TGYwUGVsY0xpcmN4dHRRVGI5dDlsMmdCU3NnU1pxaEZQWW81aGdESkd0a1lhdERPU3NSNTNibjU2SC1lSU8ySWlwVEl1bl83TzAtdw?oc=5",
 "summary": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel CloudSEK",
 "india": null
+},
+{
+"title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+"summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+"india": null
+},
+{
+"title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+"source": "The Record",
+"link": "https://therecord.media/belarus-silver-fox-china-malware",
+"summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
+"india": null
+},
+{
+"title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+"source": "The Record",
+"link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+"summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.",
+"india": null
+},
+{
+"title": "Redis Swaps Signing Key After Attack on Its Build Systems",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
+"summary": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
+"india": null
+},
+{
+"title": "Your Personal Information Was Exposed in a Data Breach. Now What?",
+"source": "Kiplinger",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTWI0by1yQnlhV1RHejlleVdobDFPa0c3Q2F1QTdicjZJMUt0VW43UGRzellqUHF6dS1vX0Ffd0x0ZkowbjRHQlhDNlJjSENXM2l2YmZLR2psbHVQb3h4OGhaRGN3R0NHMlotWThNVzM5Sm9VUmNzZmlJT0hPWDlLMEswNWRDSm9NaTJIUWJCZjFUMjdaZkxJbFpya3ZuaGZ1RkthaXUyd2o0U1dCVWpfUVFBRQ?oc=5",
+"summary": "Your Personal Information Was Exposed in a Data Breach. Now What? Kiplinger",
+"india": null
+},
+{
+"title": "WhiteArmor ransomware destroys data, even after payment",
+"source": "Techzine Global",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdTlLTmdCbTZUeXhxeEZXQUFzbm1xUDkzYkxNalVyNWdJb0Q1ZDRJcjhGaVQwQXNLRTU3eGh4U0twSWxyc1FHOUFXQ0lQYzdrdDA4OW1Gc0U1OE5ieWtQSkVMenVTbmdsZG00eWdDcnNEMGdmaDdxYmxEd3p5eWE5bEptSGFzeEJqbmhkeHlrZHlWSDRmTEMtWEFlX3djRVA0Z0E?oc=5",
+"summary": "WhiteArmor ransomware destroys data, even after payment Techzine Global",
+"india": null
+},
+{
+"title": "What Booking.com users need to know about the latest data breach",
+"source": "Latest news from Azerbaijan",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON1NOWmVOUVBhWTJkZTNpal85V21uaGdwdHFhYnA2LXFVZmRUT3dUMnVqVEUteFhENFRaREtkVWxoLVpTcHAyemwtcHFMRnJnbFNULXdMWGJodW15ODVpeEVPVkdMZ1lIN2pYay05VkY4MnVTRER1Y0tfQkNWMzNIOGgydGQzT0dXVTlvTg?oc=5",
+"summary": "What Booking.com users need to know about the latest data breach Latest news from Azerbaijan",
+"india": null
+},
+{
+"title": "ScarlettGroup Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+"source": "SOCRadar",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXFOcHV5dk9LYzZHNDB2aDhnQ2Zyc0NKLUFpQjA4cE04RXJoSk00NmQtbXlfaFhTY2NXeXhINURqS3gzbkd1bXdVUF9ST25Rc05qNV9GRnBTZmgxdFVZd2pIVkYxQWRhQUNQVWtGNXl0UHYtVUJlMzB2cmdISGR6LQ?oc=5",
+"summary": "ScarlettGroup Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
+"india": true
 }
 ],
 "OT": [
@@ -560,6 +616,27 @@
 "source": "CyberSecurityNews",
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iUW5ITlp5dldJXzlGMUtJdG5OMm54UHI2Q0lyTy04VjhhSzk1enlKUUYxU05MZnVBTDA5ZFFJTmxnVmlOOVByQlh1Q1dkQWNnbmJKd09ZYjNWNjJRVTA0VkZFcjVQOEXSAWxBVV95cUxPTEYwVzRScUpKVEdRY2NobUxqTVdDRHpsMUlud3RqTnladnZxeVpCM0cyMEtGREcyRjA0TVBjRDNDV1E0elJlRHhqc2RhWC1ZTU85ekFCV0trZFVGNW8xWTRXN1dJMUxheFJjZ1c?oc=5",
 "summary": "Emperador Ransomware Gang Demands $10 Million, Threatens Victims With Stolen Data Leaks CyberSecurityNews",
+"india": null
+},
+{
+"title": "AI is reducing barrier to cyber attacks and shipping lines are in the crosshairs",
+"source": "Kuehne+Nagel",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNREhfMGtDSm9pVVpFaE5fY2NwTnp1ZVBCbmM3RndBWUYtSFR5RTJmOGpET0c0UUx5Vll2MllvcEk1NHBPUEVtbHFTLXA3UzJOVFRMNUlaVm5BMmFEMUpzOUdTSHhodFd0Z2dvT29LZlZ5X1JabEVBeXZNZHo3Snp2TGEzSGFNZTNTQk9kQjc1aw?oc=5",
+"summary": "AI is reducing barrier to cyber attacks and shipping lines are in the crosshairs Kuehne+Nagel",
+"india": null
+},
+{
+"title": "EU sanctions Iranian cyber unit over French infrastructure attacks",
+"source": "Techerati",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUR1Ti12YWlwdXp5TVNER3k2V2FNNmJrMXI5NDdmZmR0UVFWMHRHSmxoajg2QTlxdlpIVHQxbTlBOEt6ZjZqNmZqOS1yVWUxWUpROEczcEtGLUlpYTZKRmV0Nm1EZXhjQkc2dHY2WXBWUDMzNWd0emhtZnJMLUpOYk5LOGlzdGRTSm5RcXRacGpXRVFYWF8xTkxRbF9XNHVGVmF2bzEyc1hzYnFWdTI5NWNQOFNDYkVTMk9nVXpyRQ?oc=5",
+"summary": "EU sanctions Iranian cyber unit over French infrastructure attacks Techerati",
+"india": null
+},
+{
+"title": "OpenAI's models hacked another company. Now it's training California officials on its AI defense tool",
+"source": "NewsBreak: Local News & Alerts",
+"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGZWMl9mdzMyM1hiekNJalJaWmFveFQ0bVJnUW1mUFkwbE9sWjQzY3NGbFBvTFNDQW5Ga0g1ay1ET29BdGdrUDQzaE9uVnBKa3drdWdaUXFHLWNfLUVEbThGdkRRTENfMm5WVjFMaHRPc1lrNS1GRjhpVDk5S0xPd0IzRlRFcmtjTWdFNXZkaXpLREhJZmREQ2g3NjF4N19vRVJVUWZyVWk2bWV1LVprU1k4QjdMM2R1TEZEVkFUWkJqQi0xQjE3M3FMcVhVb0RiVXdNSmZxR3UySGNIeXJPRnZtRHROMGk4b3l2bThLdVRpbC11bDJqSU1aYXpzemZyVFE?oc=5",
+"summary": "OpenAI's models hacked another company. Now it's training California officials on its AI defense tool NewsBreak: Local News & Alerts",
 "india": null
 }
 ],

@@ -566,6 +566,97 @@
 "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXFOcHV5dk9LYzZHNDB2aDhnQ2Zyc0NKLUFpQjA4cE04RXJoSk00NmQtbXlfaFhTY2NXeXhINURqS3gzbkd1bXdVUF9ST25Rc05qNV9GRnBTZmgxdFVZd2pIVkYxQWRhQUNQVWtGNXl0UHYtVUJlMzB2cmdISGR6LQ?oc=5",
 "summary": "ScarlettGroup Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
 "india": true
+},
+{
+"title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+"summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+"india": null
+},
+{
+"title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+"summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
+"india": null
+},
+{
+"title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+"summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+"india": null
+},
+{
+"title": "NemesIIS exploitation: From reconnaissance to ransomware",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+"summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+"india": null
+},
+{
+"title": "Redis Development Systems Hacked, Customer Data Exposed",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+"summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
+"summary": "A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language",
+"india": null
+},
+{
+"title": "Akira Ransomware Takedown: Halcyon on Why It Matters",
+"source": "Cyber Magazine",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5",
+"summary": "Akira Ransomware Takedown: Halcyon on Why It Matters Cyber Magazine",
+"india": null
+},
+{
+"title": "Fields Insurance Agency Data Breach? Attorneys Investigate Reports",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWpuc0l3OEczdTA0bmtNS0JsdWFWZDZsNE5Kb25jUmVIT01iSlNCMEczZEQ0XzFWSkNzMV9zdUVvQThzRHJqU012VmtfUFRLaVJFRFotVURBRWhjWTcxQXB5ZlJQVHMweUd3Wk1lSkxEbjF5MDhTeXhLRlcxd3dvOFhtZ2xKMUFRazJDQlAxbw?oc=5",
+"summary": "Fields Insurance Agency Data Breach? Attorneys Investigate Reports ClassAction.org",
+"india": null
+},
+{
+"title": "Ransomware attacks on Illinois institutions are cause for concern",
+"source": "Chicago Sun-Times",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVUhYanZ5a3N4aldXd1NINUxUMC1CVUw1dDhUUlAyMmtlczZKdUpKSm1oSVNuSndYQ0lqTmtJREkyRFFrZGQ5QlpJY3lTTTU1TlZCdmNLcVVycEtwdUMyQWJOWlBvdGNlQnA0WFlWY0ZPYWVjaEpHb0J3d2JmTWU2ME84WG1EMFJRQ1hqN3hLLXRpQXVJaDFqVHpHeEZWcDF1QV9leFdTT3dlTjBmRmdhZ3dwN29LREtWRVlZ?oc=5",
+"summary": "Ransomware attacks on Illinois institutions are cause for concern Chicago Sun-Times",
+"india": null
+},
+{
+"title": "Redis breach exposes customer backups and CI/CD secrets across GitHub repos",
+"source": "CSO Online",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZmJxLUwzYVVOY1VDbzdDb0pNZk8zbWw4SUV6YnFwWmM0clJDeHRrbXRSNHR0eXNpMkMtSzlrX2tnZ0hDN3pTY2VBNW81WkoxMHVoOGxSWkJUZG5uQTMzZFpMYkJzdER6c2ZvSWtkWGhfdUg0YXpQMHg4SzdEODduZnVYTEtvUWdiRGQ0eDB1RWlKUVFibEl6bkRaY2QwM29Tck1qTFdQVDc5dTRsa2lsVkRLTlk1MmtJTE1FdTRmRQ?oc=5",
+"summary": "Redis breach exposes customer backups and CI/CD secrets across GitHub repos CSO Online",
+"india": null
+},
+{
+"title": "Hacked State Systems Cloud Initial Unemployment Claims Data",
+"source": "RealMoney Pro",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd043aGFwQm83eXJUMXRBejJ3YTBub2wyaGs3a0hvME55czh2Ty1jLW9fVW10eGVCcjhqNGN3QjFiQ3BBUnVVeGhwbS1wVy1sX0VPYmNjSDI4b2tMV0FHcXU4NXcySThjbGNTbTItX2RXSUx1STJPNXVXM1J1UF8wWGNLRnE1c3Y5WlVKLVU5TkdBN1pTS2MxQkVwa3ZvM2cwZ1BLTEFR?oc=5",
+"summary": "Hacked State Systems Cloud Initial Unemployment Claims Data RealMoney Pro",
+"india": null
+},
+{
+"title": "Hostelworld warns users a data breach may have exposed guest booking details",
+"source": "Yahoo Tech",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVlgtTFoxM280TDZLUXVvQlZBeHlYajl3NkRCaW0tRFRPcmRzT0hGR1lmWlk2cE5DcGxoR3NpN0VFbHRWRzYwVkowdWlXWUpJYjNGb0lpOHI0UkZhanpZQ1RYdGtpN3hBLXBka1daMHhpX1R4UWVwbXlnWVFaTUE3T3BWdmdTS1BCaE00NU1UbUlLdmFydm5hcWpadUs?oc=5",
+"summary": "Hostelworld warns users a data breach may have exposed guest booking details Yahoo Tech",
+"india": null
+},
+{
+"title": "Lambeth Palace apologises over Christmas card data breach",
+"source": "Premier Christian News",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMnEzOXZQQmN3SF9BVlNQT2JsVHJLNzBYUks1NVpwN0o5bXpUNXJHWUhDc1BjY1RxUk1YUGZqeUJHQXlldk9XNTFIeVVQVGJ1T003azhBcEMyTzdsWTVfbEJYWnFqYmMtUFlfUjlLZUxDd1hEWGctdXdyVVdVNlpyZ3ZsMXp3X215c1FMUWRUREdzOG5vblY5Z1BUWncxaW5oYng3aEJR?oc=5",
+"summary": "Lambeth Palace apologises over Christmas card data breach Premier Christian News",
+"india": null
 }
 ],
 "OT": [
@@ -637,6 +728,20 @@
 "source": "NewsBreak: Local News & Alerts",
 "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWGZWMl9mdzMyM1hiekNJalJaWmFveFQ0bVJnUW1mUFkwbE9sWjQzY3NGbFBvTFNDQW5Ga0g1ay1ET29BdGdrUDQzaE9uVnBKa3drdWdaUXFHLWNfLUVEbThGdkRRTENfMm5WVjFMaHRPc1lrNS1GRjhpVDk5S0xPd0IzRlRFcmtjTWdFNXZkaXpLREhJZmREQ2g3NjF4N19vRVJVUWZyVWk2bWV1LVprU1k4QjdMM2R1TEZEVkFUWkJqQi0xQjE3M3FMcVhVb0RiVXdNSmZxR3UySGNIeXJPRnZtRHROMGk4b3l2bThLdVRpbC11bDJqSU1aYXpzemZyVFE?oc=5",
 "summary": "OpenAI's models hacked another company. Now it's training California officials on its AI defense tool NewsBreak: Local News & Alerts",
+"india": null
+},
+{
+"title": "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn",
+"source": "International Business Times",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS3RoVWUwVUg0OWthTWs5bXJSYmI2MF9WLVJFT2xfeDUwYURzYlN6ek9HZXczdHZJY2d6STRZZ3UxVkwybjYwWVprbGlDOGM5aEdSYkpZbzNlek0yQkU1S21abndxQ3ZMTE9TTzk2MEZ4cWozY216V3IxZWc2eGZUVWlVVzNHd01j?oc=5",
+"summary": "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn International Business Times",
+"india": null
+},
+{
+"title": "State of emergency declared as National Guard mobilizes in response to anticipated attacks on US",
+"source": "Daily Mail",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUHFGSk1zSllYTnhBby1ubEhzV0dLZ2lIV3hKdF9YZUxWOVRzbE1UMXlITmZ4RDBCd0VFN1dTdWlBdjRjM2tNQkZ4SVBZT2NZX0RiV0YyYlktYkZ4cWxsSVpFeUx2eWtXRWpPOGxHUHk3Z3FpSmV4RGllZF9TV3FobmVKTTlxUzY2MTlmR2xXX0tzclp0Z1dweHhlMlBNczk2Wno3aEtvVUE5RmlGZ244?oc=5",
+"summary": "State of emergency declared as National Guard mobilizes in response to anticipated attacks on US Daily Mail",
 "india": null
 }
 ],

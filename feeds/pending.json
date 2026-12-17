@@ -853,6 +853,41 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
 "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
 "india": null
+},
+{
+"title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+"summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+"india": null
+},
+{
+"title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+"summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Switzerland Indicts Two Russian Nationals in Global 8Base Ransomware Investigation",
+"source": "The 420.in",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0FKVmFPMGxtVVBMQ2k0RU5Na3pfb3ZlT3dfNUZibmdGRU5KTl9HeFNMWXMwQXJtRmp5ZmtxNGRnaDZSNHgyWVZJY3lDUUhIQWpFdkFlWFA5SlVwS1JFYnZBYXpXbGt6aUV3aU50VnRLOHRVTGJsRFRsczRYLWdOa1k4MDl4YlpXS2tUa3M3V0s1aW9XdDEzZ29MZGxIRkVMVThj?oc=5",
+"summary": "Switzerland Indicts Two Russian Nationals in Global 8Base Ransomware Investigation The 420.in",
+"india": true
+},
+{
+"title": "Abbott Data Breach May Affect 1.45 Crore People, Exposing Sensitive Medical Records",
+"source": "The 420.in",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDZybEQyM1FLQzEwUnRyRVpwOGZyVVJnNi15a0pzck1CSUxidDFVdDBzaUo3bnR1SkRWWVFSNU5pdWluWnpBWnpZekVGVVpFcG0walg1ek11RDNxMXhhT3hDMGRtazBiY0tfa0tWNExIUnduWEFtRkFPOGNGTVNpWlBWamNCN3UtQmU1ejJTSVBhaFV3cFV2cFVaNzg2dzF1N3pF?oc=5",
+"summary": "Abbott Data Breach May Affect 1.45 Crore People, Exposing Sensitive Medical Records The 420.in",
+"india": true
+},
+{
+"title": "DoorDash faces possible class action over data breach",
+"source": "Minnesota Lawyer",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPemc4VlFpUkVPVU43ZnFUOW9Kdmw3NDRaR29ydEpYT25SWUYxSTdBVk42WDN0QnRSanlGUklUUDMzNENkMGpiczFrZ2NiTEV0Nzk4MWFPSms4VUlGNW93ZkR3UWUxOWFXQV9Kazd2M2JNa3pFc2J0M1l0eEtZWWFQUS16VFpZNzFZcnhySEhENmNHQQ?oc=5",
+"summary": "DoorDash faces possible class action over data breach Minnesota Lawyer",
+"india": true
 }
 ],
 "OT": [

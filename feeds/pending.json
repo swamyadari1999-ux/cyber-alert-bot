@@ -111,6 +111,27 @@
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGt0TDFxd2g1VWJnY0sxbElSR2JTem1GNFFkSVU5YWhZZy1nY2tzMEhFQWc1ZlVxclhpSXpqZEZ4enFMbU1jVkxFYjdldDRVdG5ZOUpDdlpmUWpwVS1FanU0WTNVbW8zVFg1R2RrNG1JSmx2NllWZ3Q5NVFGcDZJcnh1MXRUVTdPUVNYMk5fWFcyczkxaHdGUjgxVFJYRV9ZdlBDZW1VNm9JLUJNMTRSdUdB?oc=5",
 "summary": "Swiss watchmaker OMEGA data breach exposes customer information dating back to 2017 Neowin",
 "india": null
+},
+{
+"title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+"summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+"india": null
+},
+{
+"title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
+"summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multipl",
+"india": null
+},
+{
+"title": "Data Leak Exposes Sensitive Employee Information of Over 45 Indian Companies",
+"source": "Udaipur Kiran",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajdWRTFfYWZXS05iSVIxSDMxaEd2MDBfWmlfZ0RJTDltNXFpazhraF9fUzZKSFFTM2psLVdtZ1MtMDR5azV3WHBBbWVzYWtwYngyb3JpZUdkTVZYV1JuTkJZQ0pwMjZXM0l2TnZteXZ5WW5IX0N6bEFCQWhGd3ppd3p0dThSNVRqcWxzV2FEQlRCVWpDRngyTm5BQmh3eGJfeFgyVw?oc=5",
+"summary": "Data Leak Exposes Sensitive Employee Information of Over 45 Indian Companies Udaipur Kiran",
+"india": true
 }
 ],
 "OT": [

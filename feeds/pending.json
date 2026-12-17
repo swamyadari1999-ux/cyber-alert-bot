@@ -195,6 +195,48 @@
 "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xQkZ1WUlBRlRaZnVtcmdyR1hZSFFJOWxpZzA2RmdYbzRrYkRIR1FVY1FuNlo4MEVrVzQ4Z2JPMHotSEFRckI4NDBUbnB4VVBWR3hHMHQ3cElMeTcxQ0Rhb0dpWXRkQkZKU3RZdFNWZ1E2WmxXWU8tUkxn?oc=5",
 "summary": "Justice Department Says ‘Legacy’ System Hacked Silicon UK",
 "india": null
+},
+{
+"title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+"summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
+"india": null
+},
+{
+"title": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
+"summary": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild",
+"india": null
+},
+{
+"title": "Google opens its new zero-day hunting AI to vetted defenders only",
+"source": "Help Net Security",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVgwY2ZBYnZKdGI5bkxWc054TjRycEVPZkgyTmUtbHczQW5vX3ZUeGh0RDlWSXZOV1JsMUp4YmdPSGlyZ0VFd3NORkdmNHE0NzNWUjhhbkg4MjNsSWxLb19reG9xcmluUm9VN3I4b2xRVmEzSUMyejFDVU9kSmRMMTFUaDhvelNuaTZRZk10aw?oc=5",
+"summary": "Google opens its new zero-day hunting AI to vetted defenders only Help Net Security",
+"india": null
+},
+{
+"title": "AI-generated attacks overtake ransomware as top data threat for businesses",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeHhMU3hwaEtOdVlsTDExT0FQcTdyVV9VRUNZYmtqcEpGYWlxRUVSMWZ4ejEtR3NGUGdaSHpnM3FrREIyU2JTUDdhbENqVUhnZFEwM3JOQ2hyeXBXMVNQU2M2OHE4OUtTcGVRWnBqdnRSZDNySGt4cjgxb0ZUenRsQjhKOGxULW1GQnRHN1VUZDlVQzAwMExodmRJVmFRc1RiM0tNMVo4c1JzbWpLRktlSE8zTjlBNXFaOXItUzhfamJQcjlYaU91QVJ1ajM3VlhNRmVranBxLTfSAd4BQVVfeXFMUHFHdURyMXdZcTZ3dXhFSjc2X1Y3bXFTa2k2RWdnZ09NLTRTSzJzUjdnbFJqaEJLcDRWZjM0b0pXWlhsYjVxZ3l3cVRnY2xQTHNLcW45NkNMRXh1a19qY0xiS3NjZnJjRzh0Y2VNc3hnQkVFM0ctaG9mSjY4MFQwa1d6YWFqeG5FVUZZZDhOUHVsXzVBVUEzVjlSZEx1VE9tcHJ2bzZWcnBmMUNxRVBaS0lPanZMUHVpQUpDRVNwcXNLUFdpWlhpbld6SmZBQ3VFb0V1bC1hM3FlMC03NjZn?oc=5",
+"summary": "AI-generated attacks overtake ransomware as top data threat for businesses ET CISO",
+"india": null
+},
+{
+"title": "Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UZ2FuQnZjNWlNRGl1Q1hYa1lpX1V5dlJvNVZ2cXNMbmx6YllzT01TVlNHamRhdUdxbWNJSmVyS2ZRVHNrRXJjZlZrM1VuOGs1VjNNaWc5bXhHRl9zX3VaTG5NNkpaSnVZRW5rV1hmNE5tLWM5eWfSAXtBVV95cUxOSmdDMGtwRHJuLV9wWEMxYm9WQXIzdzhEcXltYWFVQVFKakk0am5kVVJxWGVrM2d4c0tCNGtmbHhKWnNjSWtTWlUtSEc2S1gyUEV1UHFIQlllU21WYnhZWWdxUkY3MXZLYTdnemN4RkFfMjMyQUhPVHRrajQ?oc=5",
+"summary": "Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours CyberSecurityNews",
+"india": null
+},
+{
+"title": "Researcher Reveals iOS Zero-Day After Waiting Nearly Five Months for Apple to Fix It",
+"source": "The Mac Observer",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSG1yRlpGMnRqd2ZCTHNZaGF6WGloT3JzNDlxZFZzZ2Rjc2xRby0yOTgxNE42c3R5ZVJzbWR4MEFRV3FjdUJNNkFLcG9jSlhrTmczRVdOMjZNZUxJYTU1Y0JDTFdGaEFpeUhWREdwTjlHU01Oc2dKWVZWVEE2OFc0YmhpbmxoWmMyRHlBVlZPM0NVYjIxYXlObnNBOGZYN3pqQUQ4d25zcTVJQ2ZiWmJRTkNvdDYyTjFqcVE?oc=5",
+"summary": "Researcher Reveals iOS Zero-Day After Waiting Nearly Five Months for Apple to Fix It The Mac Observer",
+"india": null
 }
 ],
 "OT": [
@@ -204,6 +246,27 @@
 "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
 "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
 "india": null
+},
+{
+"title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+"summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+"india": null
+},
+{
+"title": "RadNet finds three cybersecurity incidents affecting DeepHealth and eRAD systems, cites rise in AI-driven intrusion attempts",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/medical/radnet-finds-three-cybersecurity-incidents-affecting-deephealth-and-erad-systems-cites-rise-in-ai-driven-intrusion-attempts/",
+"summary": "RadNet Inc., a U.S. provider of outpatient diagnostic imaging services, disclosed three cybersecurity incidents affecting its wholly owned... The post RadNet finds three cybersecurity incidents affecting DeepHealth and eRAD systems, cites rise in AI-driven intrusion attempts appeared first on Industrial Cyber .",
+"india": null
+},
+{
+"title": "US Justice Department hit by wave of AI-powered cyberattacks exploiting Microsoft vulnerability | Hindustan Times",
+"source": "Hindustan Times",
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbGhZZFBma3V0cExKWk1jM2p5RndodTZfNC0xRm1ISENFMkYzRHpZVXU1Q3l3QTNVRTlqdVI0bmtFTkNPSjJmanRmanBwbEJ0amFHbmZfTDIya25QazZZRjN5OWJ1cDFELWI4NlZrNV9XLXRSdHVsVmh6NkpNY2Y4WVFveTdpS25idFc5YVg3bTJIUGtST2tQMTJlY29sV3VNNWlTUV9nM05kMi1KX0NPRm1JYy00SU85SWZVaU02XzhsMk5JRWtCYnozVzBIUU1yeEZ3YWpwalJOMGFpVDV2M0ljT21tazZ4MzI3MmIzUjVBLXdyOEJmdTFB0gH_AUFVX3lxTE1EQkl1UXRNSU9DdDlPbmFXOXZ5SzIySlFHWDVSU29TdWstSHdqWHlMVnZSV1RGbzVySnl1ZlB0ZmhEUDNJOUFyWnZDOU9maXdrZWZ0NzBVVEVLV1k3LTU2VXF4UF9SRndEUF9CcHgzc0VZRDczeTVuZHI5WVk0cjh4NVAyYnBuLUVaaTZuMVhBd2E4eEtpTlBVbTlmM2tPNlBrMURFaGVrMVkzSjlXYVRQWk5zVVlnQVRlOTRxeTRDWXJPNGlMWnBMc2Y0dUdlRXlxbzEwUG05VWQzQUdzWU1aLVY1N2xWcGFWazVOc0U0c1lYSVMxSDZoaUIxWHVYNA?oc=5",
+"summary": "US Justice Department hit by wave of AI-powered cyberattacks exploiting Microsoft vulnerability | Hindustan Times Hindustan Times",
+"india": true
 }
 ],
 "last_digest": "2026-12-17"

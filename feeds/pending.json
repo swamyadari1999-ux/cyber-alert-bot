@@ -433,6 +433,83 @@
 "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa3pqcFJoakdOb0ItT3lFbGhuSy1BRjRXZHVBRE5mclB0MjRZYl95T29aN0lIQzNBdHNhMUp4VjZ4Y3ZDV1dDWWZUaGJOLTdvNWJzWFRGUWs1dzhnQUFnMGNxOTJONUVGbGRrZDNzZlpnWjNCWHV6Z2gwMmplX29DR3l2ZFoyZzVacUhsdjY2ckJpNTV0SFZKcVBiT3k0Q0s3QnRZV3o0ZzlHc3hwWTlpZDYtUEFuNnk5blZfUG9DWlZpTUpGQlpYME4zNldySjc4TjdzakkzRUhDWHlTYTdpNTR4ZVpIRmp4d1JzMjB3SQ?oc=5",
 "summary": "From multi-extortion to “encryptionless extortion” – how ransomware will impact APAC enterprises in 2027 varindia",
 "india": true
+},
+{
+"title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+"summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
+"india": null
+},
+{
+"title": "Germany commandeers Android malware to alert victims to device infections",
+"source": "The Record",
+"link": "https://therecord.media/germany-android-malware-infection",
+"summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
+"india": null
+},
+{
+"title": "AG Insurance discloses potential customer data breach",
+"source": "Coverager",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0hiZktGTEFERzFpNVZQN0JINnNJVTN1N0s5TzdBVUxPVVMxWWx6bi01dVBpTV9WMWdOdnA5YlJRa1NITUVJSU15M2FFV2poS2hjQW9QZGI0NTlaUmhPUmYzWE1xYk5mU2p2Z2VmZzhxZi1pVm5WZlRESk10LUpRMjVB?oc=5",
+"summary": "AG Insurance discloses potential customer data breach Coverager",
+"india": null
+},
+{
+"title": "Luxury watch brand OMEGA hit by data breach, says customers information could be affected",
+"source": "TechRadar",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVy1fQ2M4SVpiUURFWmlhekdxNU5saFhlSzEtRTdVZklzM3hsRmdlXzJDc3pYSkxTMXVVS3JYb29OMGJXNTZ1eEJ2SzQ3ZFZzaUgzdnVhWDg4NVlWMW45aUhpNGZWRHZmN293dVFfY1I5YV82Y21ZcG1EWGYtMG9SVU9Jd0RiTHJvWkJGb2RHYVJxSEQzN0s2aXppQUZ2cjZVeWlDbWRDczFjZVN4NElLRm9tc2tFVVFKeDlxQ3FFaVdTT0V4MHc?oc=5",
+"summary": "Luxury watch brand OMEGA hit by data breach, says customers information could be affected TechRadar",
+"india": null
+},
+{
+"title": "Institute Analysis Finds Burnout Alone Can Cost More Than an $11.5 Million Data Breach Within Five Years",
+"source": "The Journal News | lohud.com",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQUM2TWhHQXpnd2t1NWMyUkxGYVU5bU9FYTBZY1RuLTF4b2IxNHBVSUllVDltWV9pNlVIS2plR3plczZIY1Zqd2pQVkZ1VXVZRE9WTDFxQkVnS2hlUWtmMlJsM2N0LXBjb2NIT3FCcGd6U0pNLWMtVXBINzVLampyN2k3RkF0OUhheFd1dXJhSTlCYzlwdkNKdjdxTVVEV0dRbUhoSW1YYlNDNU5EdWlBS3RLci1VZ3lIUTM1UFFrckVrZElDRHIwY0RaMVVzV1J0QnhVRzFUcjFQNE5DM2FvRjhWSjhnQkIz?oc=5",
+"summary": "Institute Analysis Finds Burnout Alone Can Cost More Than an $11.5 Million Data Breach Within Five Years The Journal News | lohud.com",
+"india": null
+},
+{
+"title": "How well prepared are companies in Romania to respond to a cyber attack?",
+"source": "Business Review",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMUVOVUhrX1gxMUJBMXlsOEZsajFOQ2JqQlBaejVGcV8xYnV5MUdic2Y2U0hJSFdOV0pELXFLTlhva1VOMVJMS1RBa1Jhb0JaYU9sRkR2VE5GNE8yRnUtYjlaelV1clpqX0NRcjBGTV9hU1ZhUXpHTjhwNERQVkUyV1RQVUpJQkZrTDRIRmRlMUNPNHpQYXBtYlc2Y1AxQTdZbXhZN1B6cVJnWW03MlNJeHl2bw?oc=5",
+"summary": "How well prepared are companies in Romania to respond to a cyber attack? Business Review",
+"india": null
+},
+{
+"title": "MetLife Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
+"source": "The Journal Gazette",
+"link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQR0syaVVXNzdaUGdlSW5McTZWTjhZWmFVWjViWjcwVnprcXQ3dE13cjl5N0JqQjZVRUNDNmNmTXdpdFEyM3doWmZBQW5hWTBpMHdpVDg1dU9SMmpEZWV4N3h0M2tKSjJXbTdweExKeUZlbkZzelNwbWlkSDEtblMtOHgtbkRlLXYtZXFOaU1wMW9hbGxXRU91SV9faTk1NVBEbHNnV3hTVUVoaWFGSnBKa21uNGc5WXVlbGtSRnhqYzhEMVNkXzhLWjN6cFJVR2dnajFXY1Y5TURRRHNLUWo5WEotQlFZYVMxSS1kVTgtREVfRWFiS290MmowOFdqeVF1SEp1cERuRy1IcGVyOWlxTkl4UTNUaWR1cUZfUnlOazRMM1JNN2phcGFwN095MUctLWJjcVQxQkdZZXha?oc=5",
+"summary": "MetLife Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed The Journal Gazette",
+"india": null
+},
+{
+"title": "PSG data breach: client information accessed",
+"source": "DNE Africa",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGUDlFLTNYTXZTai00UlZLY2kybjk1N1F5MnVrdnhoOWtXd2ZMdFhhNmdpdUVrOUFlVkl2N2tNTy1KQzJmWnExLWI3RzRzTFJIWml4akJ3ZG0wT0k4dW80?oc=5",
+"summary": "PSG data breach: client information accessed DNE Africa",
+"india": null
+},
+{
+"title": "Ann Summers becomes latest retailer to suffer customer data breach - what we know",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdks1NDJUeFpLR0RDVTNwbGhtOUdjYWx3RkhRQXowUjIzX21ic3F1S09wYVVLdE1MZVZrbjBFS0laSG0yOHlhcjNyYjBnZnJ6bkxHWGk0dFdDeVV5YUpBQmR6bG9kbjRRcEpLSmVPNVBKLWNCekRfMDdRMnlaaTdNWW81SkEtZm5BU1YxdGJnMHFldGttR0JObA?oc=5",
+"summary": "Ann Summers becomes latest retailer to suffer customer data breach - what we know The Independent",
+"india": null
+},
+{
+"title": "Data breach at Robinsons loyalty vendor Yotpo hits customer details, no payment data affected",
+"source": "Yahoo News Singapore",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcTFpVC1yXzJNT1EyVXFLMm8wdnltd19XcHdTeTlHTHpYbmxXdDh5LVptMmwzVlFrdHg0SGNfNzQ5cHBfNnBqak5kMEpoNEZVaEpoUXBUMHJOanRaSktveXVDc3dWNWxwcjRkbjBpN2pTR3A0OWJBcG5wUGxfMWVreDFkMA?oc=5",
+"summary": "Data breach at Robinsons loyalty vendor Yotpo hits customer details, no payment data affected Yahoo News Singapore",
+"india": null
+},
+{
+"title": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel",
+"source": "CloudSEK",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanFSS1FjZzlSVlVuenpvSDdQOHU2SFIyVE44UEJHNUJyZHRtaUlNNkg0QS1nVG1fekhoeEpTV0cwbWZwMWdES3lTelQtd082TGYwUGVsY0xpcmN4dHRRVGI5dDlsMmdCU3NnU1pxaEZQWW81aGdESkd0a1lhdERPU3NSNTNibjU2SC1lSU8ySWlwVEl1bl83TzAtdw?oc=5",
+"summary": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel CloudSEK",
+"india": null
 }
 ],
 "OT": [
@@ -476,6 +553,13 @@
 "source": "USA Herald",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuUkpLYlFLT0ZPS0dGZ2gzRTVIUHFSSFJCM21oQU1sbXM5ZDBoaDJPbjVOMDVuVHQ5RFFfbzlnb1BsSFlTTndQZFd3cERrYW9jZDNPcWVDSVlwcHZqbE9uVXNB?oc=5",
 "summary": "Akira ransomware crackdown reveals FBI’s early warnings USA Herald",
+"india": null
+},
+{
+"title": "Emperador Ransomware Gang Demands $10 Million, Threatens Victims With Stolen Data Leaks",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iUW5ITlp5dldJXzlGMUtJdG5OMm54UHI2Q0lyTy04VjhhSzk1enlKUUYxU05MZnVBTDA5ZFFJTmxnVmlOOVByQlh1Q1dkQWNnbmJKd09ZYjNWNjJRVTA0VkZFcjVQOEXSAWxBVV95cUxPTEYwVzRScUpKVEdRY2NobUxqTVdDRHpsMUlud3RqTnladnZxeVpCM0cyMEtGREcyRjA0TVBjRDNDV1E0elJlRHhqc2RhWC1ZTU85ekFCV0trZFVGNW8xWTRXN1dJMUxheFJjZ1c?oc=5",
+"summary": "Emperador Ransomware Gang Demands $10 Million, Threatens Victims With Stolen Data Leaks CyberSecurityNews",
 "india": null
 }
 ],

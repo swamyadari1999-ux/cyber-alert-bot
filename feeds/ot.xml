@@ -1,4 +1,32 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (2 new) - 17 Dec 21:05 IST</title><link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS3RoVWUwVUg0OWthTWs5bXJSYmI2MF9WLVJFT2xfeDUwYURzYlN6ek9HZXczdHZJY2d6STRZZ3UxVkwybjYwWVprbGlDOGM5aEdSYkpZbzNlek0yQkU1S21abndxQ3ZMTE9TTzk2MEZ4cWozY216V3IxZWc2eGZUVWlVVzNHd01j?oc=5</link><description>• A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn (International Business Times)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (10 new) - 17 Dec 22:06 IST</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</link><description>• Tycon Systems TPDIN-SC48-20 (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09
+
+• Tozed Kangwei ZLT X300 5G CPE Router (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08
+
+• Tenda Technology Co. HG15 (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07
+
+• Netis Systems MW5360 (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06
+
+• Lantronix Inc. EDS5000 (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05
+
+• LPD-MAX LPD-503 (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04
+
+• Inductive Automation Ignition (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03
+
+• DPS Telecom NetGuardian832-G5 (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02
+
+• Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01
+
+• Polish utility Tauron says cyber incident may involve client data breach (TradingView)
+  https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZjBWaDNDT0N5SlpuWnFSY1Z0ZkFqQzNpYWE0d3pvTkFXQmdPdEZjeFUxTnY2NGZCSjhVRWJzUUJqNzNsOVBwMlVIZFJIaDdfVzJiMENVTHJSbVJ2aThkdm1Uc0FwVU55N3RKSzN1MERTMjVLcGdzMDNTelFVRkZEZ1VSdTNUYzVBUUhtX1hNWVZFZl9kd2YyN1BxRHBVVHRld2VwcVRPTWJWUDhxdUUwbFM3Y1NmVF9GbU1vSTdYN21QU0VHNFJyemhCdUZ0OVViY1FWclluc25wdw?oc=5</description><guid isPermaLink="false">OT-1797525362-30</guid><pubDate>Thu, 17 Dec 2026 16:36:02 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (2 new) - 17 Dec 21:05 IST</title><link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS3RoVWUwVUg0OWthTWs5bXJSYmI2MF9WLVJFT2xfeDUwYURzYlN6ek9HZXczdHZJY2d6STRZZ3UxVkwybjYwWVprbGlDOGM5aEdSYkpZbzNlek0yQkU1S21abndxQ3ZMTE9TTzk2MEZ4cWozY216V3IxZWc2eGZUVWlVVzNHd01j?oc=5</link><description>• A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn (International Business Times)
   https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS3RoVWUwVUg0OWthTWs5bXJSYmI2MF9WLVJFT2xfeDUwYURzYlN6ek9HZXczdHZJY2d6STRZZ3UxVkwybjYwWVprbGlDOGM5aEdSYkpZbzNlek0yQkU1S21abndxQ3ZMTE9TTzk2MEZ4cWozY216V3IxZWc2eGZUVWlVVzNHd01j?oc=5
 
 • State of emergency declared as National Guard mobilizes in response to anticipated attacks on US (Daily Mail)
@@ -93,11 +121,4 @@
   https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HY3FKU0RWaEtpY3RlZjZZVDc2WnUwSVA4c0lReFFmMDFwYk8zdU1qb2FPQTdZNXNiR2hKbFZQeEYtOGxkd2Vsb21NV1Z4LWtPa1Q0?oc=5</description><guid isPermaLink="false">OT-1797378347-30</guid><pubDate>Tue, 15 Dec 2026 23:45:47 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (1 new) - 16 Dec 03:36 IST</title><link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1hIX0t2SUlORkFpY1BhUHhoMHFISzNrWXhTcU9UM0xrZXF2VG03Q2pmRTYyY0R3SFJZSzJQbmJxd2lNczcwZVVORDRUVURuR3QxbE9wS2Ftc1JWRUpnbHcydERqd1hkMDZBejk5d2dmQURPdEdhNHctMEhPNmdSRGpZMW9NMVNDOWt0QkgtYzlha1hTV0pEcGRTTS0ybDMzNzdHWFZyX3ZJejJrWm0zMFhsbzBmUXpraWUwNGNfalB6VzR1a2haZQ?oc=5</link><description>• Bernalillo residents required to pay estimated water bills until computers restored from cyber attack (nm.news)
   https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1hIX0t2SUlORkFpY1BhUHhoMHFISzNrWXhTcU9UM0xrZXF2VG03Q2pmRTYyY0R3SFJZSzJQbmJxd2lNczcwZVVORDRUVURuR3QxbE9wS2Ftc1JWRUpnbHcydERqd1hkMDZBejk5d2dmQURPdEdhNHctMEhPNmdSRGpZMW9NMVNDOWt0QkgtYzlha1hTV0pEcGRTTS0ybDMzNzdHWFZyX3ZJejJrWm0zMFhsbzBmUXpraWUwNGNfalB6VzR1a2haZQ?oc=5</description><guid isPermaLink="false">OT-1797372381-30</guid><pubDate>Tue, 15 Dec 2026 22:06:21 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (1 new) - 16 Dec 02:14 IST</title><link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjJHOTJOaWdOVEJ4U3pnWkk0YU03V2dWcjRaYVVLbW5jSDA1YUllT29xaFFCNk1JRG01UWhpNHhjcGpZdWVzTjZTalgydzV0NHdVMExEYk1IOGdzdkJ1emwyNnFjNV9vNWZOR0pSY0QyMlRaRVZDTU9rUmRfMWptM3JobGJtOWNkWHFzQ3hNVmxrSjNtUFdEQWlNV09Gc0RIZzdEVWlWV3hIOFk?oc=5</link><description>• FBI Seizes 300+ Servers, $3 Million in Crypto in Global Crackdown on Akira Ransomware Gang (International Business Times, Singapore Edition)
   https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjJHOTJOaWdOVEJ4U3pnWkk0YU03V2dWcjRaYVVLbW5jSDA1YUllT29xaFFCNk1JRG01UWhpNHhjcGpZdWVzTjZTalgydzV0NHdVMExEYk1IOGdzdkJ1emwyNnFjNV9vNWZOR0pSY0QyMlRaRVZDTU9rUmRfMWptM3JobGJtOWNkWHFzQ3hNVmxrSjNtUFdEQWlNV09Gc0RIZzdEVWlWV3hIOFk?oc=5</description><guid isPermaLink="false">OT-1797367467-30</guid><pubDate>Tue, 15 Dec 2026 20:44:27 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (1 new) - 16 Dec 00:44 IST</title><link>https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHZG5oY3BUOTFiNjlNZkZoTHdnX1RnU3JvcWxFS2hRNWZUb2JWMXY1OUxDQnVWdXplWjAw?oc=5</link><description>• Wolves TV streaming platform affected by third-party cyber attack (Howl.Link)
-  https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHZG5oY3BUOTFiNjlNZkZoTHdnX1RnU3JvcWxFS2hRNWZUb2JWMXY1OUxDQnVWdXplWjAw?oc=5</description><guid isPermaLink="false">OT-1797362096-30</guid><pubDate>Tue, 15 Dec 2026 19:14:56 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (3 new) - 15 Dec 23:25 IST</title><link>https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html</link><description>• Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs (The Hacker News)
-  https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
-
-• EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants (Security Affairs)
-  https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html
-
-• UK cyber plan would force medium and large firms to report ransomware (PPC Land)
-  https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWJTVHpsZ1J2YWJYdk9rYU96b3JZSHhRckZ1Qmw2cDBPWUVhSkNtUUpJZTJ4SmZmRmNFeXFDT2dpOWdIUGV2QzRWOHl5OVlUTHh6NV9nMUFOY1Bpbk1sZ25rUEJSSWhqNXVuMmtzeDFxYW5oU1B6Smh6Ty1CUVMwLVMtbVVvQjZkWjJkb2tRczU?oc=5</description><guid isPermaLink="false">OT-1797357326-30</guid><pubDate>Tue, 15 Dec 2026 17:55:26 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHZG5oY3BUOTFiNjlNZkZoTHdnX1RnU3JvcWxFS2hRNWZUb2JWMXY1OUxDQnVWdXplWjAw?oc=5</description><guid isPermaLink="false">OT-1797362096-30</guid><pubDate>Tue, 15 Dec 2026 19:14:56 +0000</pubDate></item></channel></rss>

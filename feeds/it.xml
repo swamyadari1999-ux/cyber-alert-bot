@@ -1,4 +1,35 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (8 new) - 17 Dec 17:00 IST</title><link>https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</link><description>• Microsoft: Windows IIS2Bleed flaw now exploited in attacks (BleepingComputer)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (11 new) - 17 Dec 18:11 IST</title><link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link><description>• US Justice Department Reportedly Hacked via NemesIIS Vulnerability (SecurityWeek)
+  https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
+
+• Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability (SecurityWeek)
+  https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/
+
+• Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears (CNBC)
+  https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGtmSmFiVHNxdXk3Y211ZGlidjFJNHRFVmdpRi1BQmZ4UlAybzkxdWJWelhzWnY4UUFVQnl5OThSTXZINEdrdGpPOVdzN1AzYS1CWVNCYzVzVlBkWDdJdjlZMXhsa193MjJBLTgtaE1mWkVNOUtCaVNzd0dLT2FVR1JZVHdxUdIBiwFBVV95cUxQXzlzbmE0TnpIQ2Njd2F0bEJELTVaVGtyeXpNY3ZOUklBbmZKNzVXcnlTQlJhaF80Q3JLMnVNLWxaMDJoNks4Y2dmbDRsWDJQaTVCSVVKUWJ1SDhTS0o3YTVFQTZHcVdqaS1rMHFWZEctSklHd2tBTzR1bmI3TmYzMlNGcGdKWkVFNW9R?oc=5
+
+• Pilot of missing plane hacked company while working for Massport (WCVB)
+  https://news.google.com/rss/articles/CBMipAFBVV95cUxNSDV4SGxBcWFCMzRWeDRBR2ZVaG52QVJVZFdjWXl5b3llR09LUE9BX1JsenRSM0ZkNG1RQkQxaXB2YVFMaHhHaUo1V2ptRmJibFVMaG9RdWFRQXNSSlN3ZjBEZE1CdzNsSHM4Y0F5U1dkS0psc2hnM0RDWWZGRFRkZlBXODBNWDJOc2dLVi13MVRZWHgzNnZVN1pYS1ByQWlLTC1oUA?oc=5
+
+• Forbes Daily: Hackers Target Justice Department In Cyberattack Wave (Forbes)
+  https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGdhOVpHNGI2WThFSXlocG8xbEMwU1FqdnhUQ0tpWk5RYnp2NVpEWTU3Y3RfSkxWSm85TlFtaUotNHpKTThLbTY2MWJPMG01ZFpWaDlGakNjcXlxOFdFb1oxSGx6SVk5SmYwaGk0ZHctZGt6TzRKdmdwMklFNE9WNDN5bmNZSUd2ODlpOFY2ejk1VmZ6cEJBVjBfbG1qa0tMbnhfTUZVWUhxVThmSXFXSnVDMjhnMlBVOFJUTS1XYVo?oc=5
+
+• Hackers are holding Illinois institutions hostage. Here’s why you should be worried. (WBEZ Chicago)
+  https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdmFSVXRWaWpRc2p3cUwyRWJ5WHhjb0R4RXVrYWhSMXFab0p0aWM2VTMxQzFuX2tkOVFIQndiejkyanFzcjdMTDZkbmpsY2l6d3hmY3BKcUNubE5mY21JcXI3dWJiejdkcmZPQXNkQUExcFNyWmVSTEdxRjBrcnNYeFp3a01QUVVZQmYzOTV4dFRpd09aS3BaZHRFY0lnNllCQmFJWEN2dElSMzdDcFR6U0h1enB3bjBBbE1ub1ZDVlVacFU0SU5CNTBhTDc2SUFiQ252SUVVOGthajVSU1NwYWd2WEY5TUxr?oc=5
+
+• Ann Summers customers’ purchase history may have been leaked in cyber-attack (The Independent)
+  https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmRyOVFYQ2JOR25zdzJLMmRTNjFVSEtzVkQtVjlmZlgyWktqb2MyUTJQZ3RpWHZkR3gxV09FWGVxME8teWxqUFRudHhzWlJUUEdZaXFTYXM3VU1EdWNiV3MtRFppNUgtWFRic2RtdEZ4S0xYQktDTFJDVUpjcDBwZGl6Yl96b2VsT3FCNUx5bHV3UTA?oc=5
+
+• Aena data breach also hits car park customers in the Canary Islands (Teneriffa News)
+  https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUlBa2k2N2lJNW92eC1VT2pIcTV3M0xNSE9kTDg1VjU0aDBjRF91OVJ1WnpLVy0ydjZWbWhSUXFZOEx6RFNSbVZsS29JWkVrT2JzRV9EZGtRV0YwWHVheDdCMkNrTmM4aWN2ZXJ0S0pmOTRHbGVpUkJwcV9WaGl5Unk1c2k2U0xXMVlRRzhhQldaa2psNWhxSE9CbUNEX0NmODJ2LVpPUmxVZXV5YjhEcm9KcFZ1b0hBS21pRFUyVU1OVkJ3X1hac1RELWhrUC1GcERFeUJZWVd5dw?oc=5
+
+• Yotpo data breach exposes shopper details at retailers (Direct Commerce Association)
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE02ZGNIM2g1NFFnclpMOGMzTU1wOUZhSUF0N2lzbTdqOWJTUzdNVnBqTzNSbDllUE1sTUQyRVJPbzBtUjRNUnRkdVJPcENVcDg3MWtwUDI3c3VneWxMZm5RcGpzNEJQbWdENmNNYl9ySUNTbjNy?oc=5
+
+• A Card Processor's Data Breach Puts Crypto Spenders on Alert: What Cardholders Should Do (Kalkine India)
+  https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXl1S2xxSjdGckdLN0pFQ09OUUpaTVpVN3Brc2VNQTBsRjZ4SDlfVndQQVBGYmJZNmo0cS1ZekgySFBjYzBRTFhDMEVDUXdhVGhRbk1odFZZUzB4WjVkS2x1NnQ1dXVnakEtaGxHaEtrd2xMQ1IzZlltY0ZRa3o3d3pPQzZDRXNXaDJEMnhaRnVuYVhMY0E3TXpvQ2pNOVRURUVxMnk4SGEzMmNNZ1JRcVIyekI2b3BiNDNZNzc3OFRPQzgyaHQ5VThR?oc=5
+
+• From multi-extortion to “encryptionless extortion” – how ransomware will impact APAC enterprises in 2027 (varindia)
+  https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa3pqcFJoakdOb0ItT3lFbGhuSy1BRjRXZHVBRE5mclB0MjRZYl95T29aN0lIQzNBdHNhMUp4VjZ4Y3ZDV1dDWWZUaGJOLTdvNWJzWFRGUWs1dzhnQUFnMGNxOTJONUVGbGRrZDNzZlpnWjNCWHV6Z2gwMmplX29DR3l2ZFoyZzVacUhsdjY2ckJpNTV0SFZKcVBiT3k0Q0s3QnRZV3o0ZzlHc3hwWTlpZDYtUEFuNnk5blZfUG9DWlZpTUpGQlpYME4zNldySjc4TjdzakkzRUhDWHlTYTdpNTR4ZVpIRmp4d1JzMjB3SQ?oc=5</description><guid isPermaLink="false">IT-1797511301-30</guid><pubDate>Thu, 17 Dec 2026 12:41:41 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (8 new) - 17 Dec 17:00 IST</title><link>https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</link><description>• Microsoft: Windows IIS2Bleed flaw now exploited in attacks (BleepingComputer)
   https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/
 
 • Abbott Data Breach Reportedly Impacts 14.5 Million People (SecurityWeek)
@@ -716,8 +747,4 @@
   https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVkwVUVTQ2xxSk5tQUFTRDFMby1BMHVIbjQwNnJTUEczS3BkSUZGeFVpV0NhZExVQWhraXlNSHNpTWVOOFU2cFFyZjVpSmV2bnktTzlMeUQyeDNNSHVhdDMtT2J5TWk2b2ZIRU1DOGpNYldIb2txb055STQwcmxtNzZGVDllaExYWGdRTFlrb2NycTlUNXRWbzdYa0pHYXgxV3RaZ0g3SE1WUXcyWGFrZXdTSmltYTlSaFBtUG93?oc=5
 
 • Eyewitness News Unscripted: Latest on CT unemployment cyber attack (WFSB)
-  https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGJld0dXeTVmRzJfcG9YakZUcDhvdWhoT0pfTWwyaE5Ub0NvVllVWkNNN21UUlhoSnlMVWZnZHV6ZlNoTTFiY3FGaUVrX0FNYld1UmdsQVhWU1VPRkliNDFYOXpUVEItWUJhQmlnZGtPX1dGMzktdW5OY0NjalJWMy1HbGd5RXZic0kzdW8yZHZiUEJGeVVCZldZaUc3N0RaRDVB?oc=5</description><guid isPermaLink="false">IT-1797407589-30</guid><pubDate>Wed, 16 Dec 2026 07:53:09 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (2 new) - 16 Dec 12:17 IST</title><link>https://news.google.com/rss/articles/CBMingFBVV95cUxNUXBsbk1XeE1MVFExYmZXQVFNcFdzd2VHaHZCZmk4cnRlcm8yY01MVGJVYmgyd0ZQMFh4Y2pFNXdhUlJBUFBNMUMxQkdXSm4wVGx2ZFp4OC1rOXVuX3NWVVFjRUN5MXk2VGw5cEZhc1BWOGltdndHbWFqdzBRSVBKQ2dNYUhtM2o3ak42RUl4MEFjUWdZOTNOZlRvNVd4Z9IBowFBVV95cUxNdmF6NVdrLUtkbHNJc3p5MkNZTVgwSkdaMXZ1SDJPQzFiV1NxNUxIbEVJZzM0YzdkbXljSkdVazVwOTJ6eHloY1VrblNNSjFzM0p2N0UyRWRhel94WWpKN0hFZjhPSDFPbVp4Q1psc3ZlZ3IxaGhzX2xuNWlSMmFuaWJmUlR4TzFYRndJUEU2QW5FS2h6RzlkQURWMFlIV3p6XzYw?oc=5</link><description>• One of world's largest ransomware groups raided by FBI | Individual aiding Akira was arrested in Romania | Inshorts (Inshorts)
-  https://news.google.com/rss/articles/CBMingFBVV95cUxNUXBsbk1XeE1MVFExYmZXQVFNcFdzd2VHaHZCZmk4cnRlcm8yY01MVGJVYmgyd0ZQMFh4Y2pFNXdhUlJBUFBNMUMxQkdXSm4wVGx2ZFp4OC1rOXVuX3NWVVFjRUN5MXk2VGw5cEZhc1BWOGltdndHbWFqdzBRSVBKQ2dNYUhtM2o3ak42RUl4MEFjUWdZOTNOZlRvNVd4Z9IBowFBVV95cUxNdmF6NVdrLUtkbHNJc3p5MkNZTVgwSkdaMXZ1SDJPQzFiV1NxNUxIbEVJZzM0YzdkbXljSkdVazVwOTJ6eHloY1VrblNNSjFzM0p2N0UyRWRhel94WWpKN0hFZjhPSDFPbVp4Q1psc3ZlZ3IxaGhzX2xuNWlSMmFuaWJmUlR4TzFYRndJUEU2QW5FS2h6RzlkQURWMFlIV3p6XzYw?oc=5
-
-• New Zealand Issues Cyber Attack Alert, Advises Three Days of Supplies (Udaipur Kiran)
-  https://news.google.com/rss/articles/CBMimgFBVV95cUxNVERfZDhnQnROb205YXY1S1ZtZnFzZERIaDhXNmxjRXFSMzNaUUpSdVhWRzdpeExlY2ViQ3QtMVpuQTZ1dlJLc2M2NXdBeTlVX1JhaHJ2amFlN2piejVMSFh6WFRkcTJHQ1VOQVdBay05b1hKbjZvNXNVaV9YTzE0bWYtbkt2NWd0Qmd5NEV2YnJ1RThsSm92SXB3?oc=5</description><guid isPermaLink="false">IT-1797403666-30</guid><pubDate>Wed, 16 Dec 2026 06:47:46 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGJld0dXeTVmRzJfcG9YakZUcDhvdWhoT0pfTWwyaE5Ub0NvVllVWkNNN21UUlhoSnlMVWZnZHV6ZlNoTTFiY3FGaUVrX0FNYld1UmdsQVhWU1VPRkliNDFYOXpUVEItWUJhQmlnZGtPX1dGMzktdW5OY0NjalJWMy1HbGd5RXZic0kzdW8yZHZiUEJGeVVCZldZaUc3N0RaRDVB?oc=5</description><guid isPermaLink="false">IT-1797407589-30</guid><pubDate>Wed, 16 Dec 2026 07:53:09 +0000</pubDate></item></channel></rss>

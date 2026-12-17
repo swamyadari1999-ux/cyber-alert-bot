@@ -741,6 +741,90 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
 "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
 "india": null
+},
+{
+"title": "PHP fixes two critical RCE flaws in Apache mod_php",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+"summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+"india": null
+},
+{
+"title": "Emperador Ransomware Attack Spills From One Company to Another",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+"summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+"india": null
+},
+{
+"title": "Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/",
+"summary": "PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails",
+"india": null
+},
+{
+"title": "Principal Sees Signs of AI in Cyberattack That Spurred Outage",
+"source": "Bloomberg",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1cwVmlBTlV0bkVYazlDMWJHQmM4UERfSkNZb0pIWE40RHpnTDh3cm5ZVjNybm12eWtYc2pmd1RGY0ZxUndwcEZKX1I0S2E0cVZ5clo3VEhaUGxMY1NrdFdTSGtZY0pWay1nXzhjZmtwa0lDQjdsbXlUbnI3TURORXRUMWZvTmREQ09qYkJEcGF5SVdUcnpzTWNzYXdwbXJtejNSX29OYTNNNGl0ZTJMa3pn?oc=5",
+"summary": "Principal Sees Signs of AI in Cyberattack That Spurred Outage Bloomberg",
+"india": null
+},
+{
+"title": "Hostelworld confirms data breach exposing guest booking information",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzYtOXd0bDJSdV9VVS1DYUt5U2czZXN0VXVfV09wSklJTWhzMEI5NXhVX3lqNzh4TnROZ1J3ZlQ2V2NscV9XNVFGbFlqM2tfTWN1Rl9WdVcycmNOMXVYSTBrTGZmdUwwX0VrTlBRNmJWSGdzdmJQWXc4Rlg3WHVMNUxUSXJjTVhoVWRvd3RPMVhIa1BzaG1Ya2I2SG5EQQ?oc=5",
+"summary": "Hostelworld confirms data breach exposing guest booking information SC Media",
+"india": null
+},
+{
+"title": "Omega discloses data breach involving third-party component",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWHIwd3VGdE1obFQxZkJ6a21DYVpSc0o0NUhjY1VyWjUzMmdQZXNCdER5czdIdUxXWGl2NTQzcE5kMm5GSUVOSDNpdFRNTV9NU1QxeUdWR3ExMjlQZi1NWmM5VWpoY09LOGo2Rk1pOTl0LWNLb0ZmMmFNM1QxZFZud0prN1VaNkNzZHlLdmNaOVZiUnM?oc=5",
+"summary": "Omega discloses data breach involving third-party component SC Media",
+"india": null
+},
+{
+"title": "Massachusetts Filing Links Credit Union To Abrigo Data Breach",
+"source": "CU Today",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXY3UFRFZGYwTHV1YXhoSmdsUUIxN3NKby1vYW8zWWcwczFtVUc4NDhIQUlPXzUwOURvSlMzU01LVjJPZFNHWnZsRkVteC12S0hIWmRYZjc4M3FDSzZhYnFpcG9VUkduN1Z6dHg4Y1VKbmx3T043VGswS1BreDZNUXhyOW91Uzl5QVJHNHhkU2lqS1pfU1hPNk5yTjdjNDQ?oc=5",
+"summary": "Massachusetts Filing Links Credit Union To Abrigo Data Breach CU Today",
+"india": null
+},
+{
+"title": "Cyberattacks Lack an Agreed Legal Threshold for Armed Attack",
+"source": "Legis1",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2WkxhbkVIUHJ1cWRRal9FdVVWdk0wZFd5bC0wMEdTQ3NVcHk3Q291QlF0aHRkaTVyS1hzTEJmQ0ZQM2dpc2pMNjdxWENkajJRTV9YQ24zT2R4c0YzZGN0R2pVR2dIbTRDZVJzVmhvQUpvdTZqZmp3UQ?oc=5",
+"summary": "Cyberattacks Lack an Agreed Legal Threshold for Armed Attack Legis1",
+"india": null
+},
+{
+"title": "Must Read: P&G Beauty to Acquire Drmtlgy, Brunello Cucinelli Faces Cyber Attack",
+"source": "Fashionista",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iU3RvWVlETVp1WVI0UWwxTTA3N1lCTUlvNnh2d3lOWlZXVnMzSUFweFR6RVlNX0xRY1Y1Qk1DQmJWc1M1SnA0ZEFVQU9Cbk5UTGJTai02UlFyMmNJMS1KZHlyc2xnc1BNbkgzZ3pwQQ?oc=5",
+"summary": "Must Read: P&G Beauty to Acquire Drmtlgy, Brunello Cucinelli Faces Cyber Attack Fashionista",
+"india": null
+},
+{
+"title": "Voya Financial Advisors Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEdfajg1N3Vod1hTVDg4akk1RmJNWWpBZlgyV0F2ejlPVi1IVU8yV050R1BWS20xWEpHZHZ1ekZRb015ODJlNkhOYWE3eTQwS0EyZTZXWWxMU3ZiUHlFY2p6SnFtamlmTFRFWTBoSFpZWTFNYVI4NGhPZld0Z0REMUpERld3bVFvd1E?oc=5",
+"summary": "Voya Financial Advisors Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Linxo data breach exposes bank account details of up to 400,000 users",
+"source": "Escudo Digital",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGZRZXU1WllYWE5vMmhoS0piM2p4ajJzVlFQRVliWENmYjEyaklWbWdfWVV2X2pMYjZIaHZUdDJzMm00UEpEQW5LSUV4eVB1UjFzTU1FT3JHdmVGZXBxUW9lRGtRZlR3ZWc2cWRVbUMwQzRBWERnTVM0c3JVbWU1ZjBPczQ4a2dCZ1FnbkxPN2NGc2syYmRmdDlTMmk0SU1OMVkxSkZGWVBGSjZSUzA5Rnhtbm9WR2hQQzlucA?oc=5",
+"summary": "Linxo data breach exposes bank account details of up to 400,000 users Escudo Digital",
+"india": null
+},
+{
+"title": "Prince Harry And Meghan Markle Named In Passport Data Breach",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaElXM3RIODBwcTV0UFNPWHV3RDcxRE9tSlVuYS1yU1NHT1ZrQ0hSVkJ1WWNZLU1xR2dScHF1QU5uM21GeGJ4eXNwY0l2V196VkV2NXdCMXFFUGtwVFBHajJ4TDZpTVZuT0MwZHY5bnFDZGFKQmF6bWlkYlRIazVuM2pGNWl5TWdMQVE5MWYyRzM0dkE?oc=5",
+"summary": "Prince Harry And Meghan Markle Named In Passport Data Breach Yahoo",
+"india": null
 }
 ],
 "OT": [
@@ -896,6 +980,20 @@
 "source": "TradingView",
 "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZjBWaDNDT0N5SlpuWnFSY1Z0ZkFqQzNpYWE0d3pvTkFXQmdPdEZjeFUxTnY2NGZCSjhVRWJzUUJqNzNsOVBwMlVIZFJIaDdfVzJiMENVTHJSbVJ2aThkdm1Uc0FwVU55N3RKSzN1MERTMjVLcGdzMDNTelFVRkZEZ1VSdTNUYzVBUUhtX1hNWVZFZl9kd2YyN1BxRHBVVHRld2VwcVRPTWJWUDhxdUUwbFM3Y1NmVF9GbU1vSTdYN21QU0VHNFJyemhCdUZ0OVViY1FWclluc25wdw?oc=5",
 "summary": "Polish utility Tauron says cyber incident may involve client data breach TradingView",
+"india": null
+},
+{
+"title": "Polish energy giant Orlen hit by major cyberattack says attack came ‘from the east’",
+"source": "TVP World",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3Z6eEhGc191bk5HYTVXOUtkTkRZcV9TRi1aSWttQjdQUFhuRnM5SXhfTnV0UEQ2c0xXaGpTV0lMbFZYWk40dnRuYkFLeWtQcU5EMGxiU0loS2Q3VXVFajVXM3V0dUtjcktDSWNaeEo5SW4tMW41RkE3ZWZ1aEx3VzhJU1BFTWlnZHJBNFRWa0NsY0xaaWhwZ0hWdzRHdGhrTmczSWhSdnN3WjRsQ0wzYw?oc=5",
+"summary": "Polish energy giant Orlen hit by major cyberattack says attack came ‘from the east’ TVP World",
+"india": null
+},
+{
+"title": "Russia Used Unpatched FortiGate Devices to Hack Polish Grid",
+"source": "GovInfoSecurity",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT29PUDlDZmJxQWdaOTJYYXFPNFJMSDB3c2RRSWhmaHhIckR6YWlwQ2k1WG81QnFnVUpiaTNfb2JleXdaeUFwOVFCYWVfektkWXlQMkl4cTFuX1ZIaG1takc0bGJnbE54eFBudDZ4aXJJRElySlFrNG9LSE45eXZXVUtoSDVnblc3YWlvdWlUOWJGWVJ3NW45UGl1Z2w3dHhR?oc=5",
+"summary": "Russia Used Unpatched FortiGate Devices to Hack Polish Grid GovInfoSecurity",
 "india": null
 }
 ],

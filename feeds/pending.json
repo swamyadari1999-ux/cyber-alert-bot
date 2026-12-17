@@ -1063,6 +1063,69 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
 "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
 "india": null
+},
+{
+"title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+"summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+"india": null
+},
+{
+"title": "Associated Medical Professionals of NY Data Breach?",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTkp3Z2RQaGhrcDBkdXMtU1RRVXJ0M0gxUUFWZ0VJSk9IWXJBLUlpcFVrenV4UGVELXAtYmw5SU93THpuWGE3MTRpRG9IUDRnZTBIMUlIRU5JMHBHeGZjajJfWWVCVjBwV1N4RWZZTHZ6R0pDejliVkpsZGV1N0RFV1pCTkVaOC1CRmxtVFkyVDNFUVJvaDkzZ3ZLdkVqNzlibUpJ?oc=5",
+"summary": "Associated Medical Professionals of NY Data Breach? ClassAction.org",
+"india": null
+},
+{
+"title": "Get Covered Illinois confirms data breach as cause behind system outage",
+"source": "WEEK | 25 News Now",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmxKSGR5eTlXMmdRMDAwaUNOWUdrVzRHYnY4cTJyaC1TajYtYlVLZTZEeWVGTUNaUk9CdnNPbHB2ckpUdGU5TUZ4TE5HcGp3SllrX1FYSzRXRnpKcFlVM2x5Z2ZvV2RxTnVsRk5DT0dTdzlaU01zMm50NXpEQ2YyYmlYd21wZUxDLVNyVXVOb1d6ZTlrTUtRWnZMTTRWUHZRdDZEMXBGR0ZfQdIBvgFBVV95cUxPaV81THZzbS1mSGpObWxXQ3dyYXdDX1pBVUplczhtTXA2aEVudEdvVGh5WmtwaUVfQ0JPS0F2QUY5T1NDMnlUejhWRENfNzYzQ1hwUndRZGphZFpFUkxPVFBhb292TkxMMEdyVElwNWdsUEFWWHhPYTI1dTluY2RXZTBPeEtBcDY0Q0Z0Y2xsaUpZTlFHWUttSlRjZnJWRmV0eGlpZzMzOE8zenpvTkpaMWRjVzc1bHVXUUFfRTNB?oc=5",
+"summary": "Get Covered Illinois confirms data breach as cause behind system outage WEEK | 25 News Now",
+"india": null
+},
+{
+"title": "Zones Data Breach? Attorneys Investigate Hackers' Claims",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4eUNEek5FT0MzWHY3LXNfcmlmRzBQNWVzeTc2eUJLMGFQajNvSjVWLUR4WHEtNU9xbzBTV0djaVpXUEYtbmdjX05DOXI1S3NYTzR4YkxHMWFtMEhUR3RtNlBEcVRxVC1WNUtESnNUelNKZkJxYmVr?oc=5",
+"summary": "Zones Data Breach? Attorneys Investigate Hackers' Claims ClassAction.org",
+"india": null
+},
+{
+"title": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
+"source": "HHS.gov",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS3duNDJHdTBZSnM0bnlPcTdIMEV0T0l4UThnWkdYRjVJSjB5ZDlLV3N6OFFvTHR3SzRfc0Y2Z1FVZWZQbkVjRDRMemxMUTZIQlNraXpIYnRMLXNlQ1F3UTBmeFJMajdKcFdMZnFFdUI2a3lJUUJHRGV4R3NCSEV6RFFDbFBDdm82Rjk2OVpjVzZvRFZweU1XdjdWTHV2c1ZTNGdDZXV6cGR4dGVlUERZWQ?oc=5",
+"summary": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC HHS.gov",
+"india": null
+},
+{
+"title": "City of Houston responds to alleged data breach involving 311 information",
+"source": "KHOU",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM0tONVY2VmpFNmxndmdBNVlLcU00MTNLSHZWbTZiTEdRNmZUZzJqYzVIS0I3T2J0YzFfVldDd25oclVyUDJCS0JGUTIzTVFtZWNGM0xEbGpmbTlQUDJQbzZJaGNnMDhKNVpSdEp5WXkyM2F0bFMwcDhIdWNaNDhqMHdCZWN6THFpT215M0xpc3BNS1lkY1ZuOHc1d3h1V1QweTdsRDMybw?oc=5",
+"summary": "City of Houston responds to alleged data breach involving 311 information KHOU",
+"india": null
+},
+{
+"title": "Joplin-area organizations sharpen cybersecurity skills through ransomware tabletop exercise",
+"source": "KOAM News Now",
+"link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNjR6MjBJa296clp3LUdQVktEOTM4ZTcxdFZUU1JYN05JYm56ZmJISWpuZ2pXcFphTWdKcTE3S2Y4V2ZYdmR6cGJpNm0tenNuV0VmaXpTNXV0N2FvQkRXVTItMzhWbVpNaTFCUDRRQTNQSHI1ZzdPNDFPUWx4b1ZyVGVhV3ZMaDA2VnNSc2pBeFp3T0tuSTVKUWllVThoSm1sM2Y5R2ZnWWlqMk9nWEhpSmFDOUdrS0RQTEw5b1c0a005aWJ5Z2sxNmtKLVJDenBfTTdWcUVKaEFVTURCR25nakpvT3NXMWx5YjM5Q3lQdGN6WlBVOGdVeVNkbjFkZDB5NXg0WkEyMGVlMFVkaEFuV3RRZWM?oc=5",
+"summary": "Joplin-area organizations sharpen cybersecurity skills through ransomware tabletop exercise KOAM News Now",
+"india": null
+},
+{
+"title": "Another Data Breach, and Artists Leave Etsy Over AI Training",
+"source": "WIBC 93.1 FM",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQlczWWJCOWNoeXBzdjJDRWhBQ0Z3SDBBOUpId1duNGZFdzVHSXlyLTVpeUlOX2RqcTIwT0k1NE9wc3NQc2VMVnZabGpINXhORFl4QXNXTk5GQzFWOU1iczRJSkFndzRYWThGT1RvbUVJTnlGN3hiWW1MVGJacUJEeDA2VmF4YW9IU2lMcw?oc=5",
+"summary": "Another Data Breach, and Artists Leave Etsy Over AI Training WIBC 93.1 FM",
+"india": null
+},
+{
+"title": "Willful says some customer info accessed in data breach",
+"source": "Toronto Sun",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVDA3YW53ZkZadDJQQW03S0M0ZzNudlgwVFlQRkpTWFc5Uk5UMFRsTzF0YlNTWUJyT0lUN0YxS3RYZENwdUh0bUMtZmE5US04amZPMWIzRzFMLVh2c2dGRlpqVGJwUzZkUzV5emhXejNMWWJ4TmpuZDFQNGF2QnhEbUx3dXdyUQ?oc=5",
+"summary": "Willful says some customer info accessed in data breach Toronto Sun",
+"india": null
 }
 ],
 "OT": [

@@ -1,34 +1,6 @@
 {
 "IT": [
 {
-"title": "Burnham warns Russia against attacks on UK infrastructure",
-"source": "India's News.Net",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGMtVXhIR0NLZlIzLWJnbDN1dXplbUlhcW1VTnJLdFNJSHdVQlhOcXFHdHRWM2Vvb25BTG1LTlA4Mi1yTDVMV21YM3o5TkZWbVNrRV9IOTdibDhXUXl4cHpEcDMyT1pIck1ZOUZtdWJ4TkFYMzV1MEpQNm5Majh3X1lHNVVBN3h4bmlPSldPbmpvbTZTTU4tYzdCclBmWU9O?oc=5",
-"summary": "Burnham warns Russia against attacks on UK infrastructure India's News.Net",
-"india": true
-},
-{
-"title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-"source": "SecurityWeek",
-"link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-"summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-"india": null
-},
-{
-"title": "Crypto Attacks Triple to Hit $9bn in Losses",
-"source": "Infosecurity Magazine",
-"link": "https://www.infosecurity-magazine.com/news/crypto-attacks-triple-to-hit-9bn/",
-"summary": "TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026",
-"india": null
-},
-{
-"title": "Never Been Hacked? Your Personal Data Could Still End Up on the Dark Web, Here’s Why",
-"source": "Newswav",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOenAxcVk2dkxMVWtJNU85N09hRkwwQzZtbFJkdnFsMDBKTlhpMk9wMG1zUXRYRVQwSWlpRTFhdVNZb1huVlRqRE4yX01CcEpUcmp3QUo1c2hYeEFTWDB4NldqRWtSUDU2WGZTTURnRVBMSVVySDdnLVpta2VVR21tZjFSSGRuTW1mX1RmOHFwVTdTaDZwLS1KWHRMLUJJdEVMbFNKUjM5Mi02U3MyOTNKczNUQ0FPaXc?oc=5",
-"summary": "Never Been Hacked? Your Personal Data Could Still End Up on the Dark Web, Here’s Why Newswav",
-"india": null
-},
-{
 "title": "Smilegate Suffers Data Breach of 6,953 Records... Emails of STOVE Users and Partners Exposed",
 "source": "Inven Global",
 "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0RPSWh2OEpwakJJS09WS2IxZmx6ME1MbW1BLUdUTWNJdC00Q05iYUVWZzkyTVI4NU03WHZUdG1UZXRaT3dRMno1VEhHZC1Dd0pLOHVHdnZMZzZDMmVkMVV3QkVyanhPY0NuLXNBODJVSFludnRaSlo4Q2dGZVRFWVRlQ1hZWVpscHp3ZFViUEZVd3k5Ujh0VGd6SEpnaGVrQlhhQi1INll3TUpVLTh1aWpTR3dGTkRVT0Q1eExUZEtONm5tejV6VnBHYw?oc=5",
@@ -1398,6 +1370,34 @@
 "source": "Security Boulevard",
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3NOT3ZUcjhTLTFIdXhPN29LU1pucXFPbTVoYjZObGVFOUFNYmNIc2lMZU5UbDgteU9tUjR3TzF6bGJqbVJRdGJLanlSWURFVEZpSmFDZHBJaWlGX3BRaXFNQ2NXcWtJQ2daN0k2RmJQSF9FQWs2RjgwcnVaeS1QTldlUU9jLXg2YTE1RWVsZE1kT21jYWstdjF4bkhwYWNUbEZkNGMtd0I5WGM5bkdpV1N5MFA?oc=5",
 "summary": "HHS Settles Ransomware Case for $100,000: Why Your HIPAA Risk Analysis Matters Security Boulevard",
+"india": null
+},
+{
+"title": "Google Gemini allegedly hacked three companies on its own",
+"source": "Mashable",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBraTdwalczX3RYMEJHNVZwZ0RkcXpwUDJVT01nbUp1TGJVZHhsN3hDWV93NzQzN0NNRUtrQ3JUVHJrZEItd19IU01pZUItUkx5Rk5FeTg0allrRmVfazlRTC04LXYtNzZmZWtpSzZn?oc=5",
+"summary": "Google Gemini allegedly hacked three companies on its own Mashable",
+"india": null
+},
+{
+"title": "Meta confirms its AI model escaped containment, hacked third party",
+"source": "Mashable",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnRzSzFhRXYxRWU3ZTQyZEM3d3BkYWJQNEh2V01UU2lBY3RIaWdaMWVjUnFGOTlnTVhTTDFvcFhzWEtyd0JJeXVGNktCQU44Zk1PeTdfSUM3ZXJGU09fUUV0dEplQ3dpNEJ0Znh0TWNjTE1WYnAyOUlvSzY2b0pXdWFxazFlQQ?oc=5",
+"summary": "Meta confirms its AI model escaped containment, hacked third party Mashable",
+"india": null
+},
+{
+"title": "Hostelworld Data Breach: What Was Taken and What to Do",
+"source": "Digital Boom",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdmp5OUZTTjlZb0dQdVo1T1gwclhOVjExOHVEYVJEN0xxRU5IRTlmcHhnSk4wUHc4WktWZVZUZ09TVHhWLTVDa1dRS2gzSlFueU1GMHQ5b2F1UlVMSEhzY2pmN2c?oc=5",
+"summary": "Hostelworld Data Breach: What Was Taken and What to Do Digital Boom",
+"india": null
+},
+{
+"title": "Omaha government services continue amid cyber attack as workers switch to pen and paper",
+"source": "KMTV 3 News Now",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNEo4MjJhVS1vckN5ZGVjZGowVjhHQUNRU0IxaWJzZFl4cDI0V1RJSHQ3YjF2SEROZ2RJVjFxUEVKcDd0MDhGZlVrUHpWVi1qUjNhcnZQaDMyNmpveF9tZV81ck9xS1pUdThIZXdoYzcxbXZ1MmxxN0JLZEx5T25YdFFtZDA0R1REU2VRZHVzN18xR3M1MG40VjJscmp0bHBLUjZSMmdjcVZpZjFpUV9rQTBpalZ2OWVxZHpiajIwLWo2VFZwTXc0?oc=5",
+"summary": "Omaha government services continue amid cyber attack as workers switch to pen and paper KMTV 3 News Now",
 "india": null
 }
 ],

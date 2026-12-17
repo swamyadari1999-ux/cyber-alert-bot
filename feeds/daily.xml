@@ -1,4 +1,64 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts Daily</title><link>https://github.com</link><description>Daily cyber incident digest</description><item><title>🛡️ Daily Cyber Incident Digest - 16 Dec 2026 (199 IT, 34 OT)</title><link>https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day</link><description>🔥 TOP STORIES (most reported)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts Daily</title><link>https://github.com</link><description>Daily cyber incident digest</description><item><title>🛡️ Daily Cyber Incident Digest - 17 Dec 2026 (200 IT, 27 OT)</title><link>https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1tTU83S2d5M3dReGZsNjBqdVBXc05tRVVoU3pjUUR2YTZoNzg3UnZNaXRrMlZnbHU4ZFhwcVZiTDd6ejl0UUVEQVVXX3NiZmpKMkNYQjZKSnpYZHpiTG4yc1ZIRmJxODZkaS1fdkpHUGNzNnZPY2tEM1Zfc0JxWmI1QlptQXRXMjdYNE45V0ppbTN3dGc?oc=5</link><description>🔥 TOP STORIES (most reported)
+
+• 💻 Microsoft confirms self-spreading worm is exploiting NemesIIS flaw (The Record) - 📰 10 reports
+  https://therecord.media/nemesiis-autohunt
+
+• 💻 Sainsbury's becomes latest top supermarket hit by data breach — but your Christmas food delivery should be safe (TechRadar) - 📰 7 reports
+
+• 💻 Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools (Infosecurity Magazine) - 📰 7 reports
+  https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/
+
+• 💻 Hackers target The Range, Wilko and Homebase customers in latest cyber attack (The Independent) - 📰 6 reports
+
+• 💻 Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts (The Hacker News) - 📰 5 reports
+  https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
+
+━━━━━━━━━━
+
+💻 IT INCIDENTS
+
+• Scottish health board warned twice before hackers stole two decades of patient data (The Record) - 📰 5 reports
+  https://therecord.media/nhs-cyberattack-scotland-ransomware
+
+• City lottery players hit by personal data breach (BBC) - 📰 5 reports
+
+• CISA warns of critical VMware vCenter Server flaw exploited in attacks (BleepingComputer) - 📰 4 reports
+  https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/
+
+• BJP veteran Joshi says his X account hacked after post questions Modi’s Canada visit (Kashmir Media Service) - 📰 4 reports
+
+• Actively exploited: Google Chromium (CVE-2024-3157) - Google Chromium Out-of-Bounds Write Vulnerability (CISA KEV) - 📰 4 reports
+  https://nvd.nist.gov/vuln/detail/CVE-2024-3157
+
+• Trend Micro Hacked via NemesIIS Vulnerability (SecurityWeek) - 📰 3 reports
+  https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/
+
+• MetLife confirms data breach after November cyberattack hit US benefits portals (CEO Economy) - 📰 3 reports
+
+• Actively exploited: Apple Multiple Products (CVE-2022-32793) - Apple Multiple Products Out-of-Bounds Write Vulnerability (CISA KEV) - 📰 3 reports
+  https://nvd.nist.gov/vuln/detail/CVE-2022-32793
+
+…and 76 more stories.
+
+━━━━━━━━━━
+
+🏭 OT / INDUSTRIAL INCIDENTS
+
+• Countering Ransomware: Government Interventions, 1989–2026 (Howl.Link) - 📰 4 reports
+  https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rUzU5aGRyQ29oeVVEX0poejZlUzZVdUNfaWtxNnAycTlQQW1SaVpxRFFDMU1DNFJaVGdV?oc=5
+
+• RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives (BleepingComputer) - 📰 4 reports
+  https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/
+
+• Akira Ransomware Disrupted: How IT Can Act on FBI Warnings (eSecurity Planet) - 📰 2 reports
+
+• Digital school hub eClass taken offline after suspected data breach (Macau Business) - 📰 2 reports
+
+• Spanish payment processor Redsys confirms data breach affecting 500,000 cards (SC Media) - 📰 2 reports
+
+• Trezor Data Breach Exposes Over 1.14 Lakh Customers, Raises Physical Security Concerns (The 420.in) - 📰 2 reports
+
+…and 12 more stories.</description><guid isPermaLink="false">daily-1797475209</guid><pubDate>Thu, 17 Dec 2026 02:40:09 +0000</pubDate></item><item><title>🛡️ Daily Cyber Incident Digest - 16 Dec 2026 (199 IT, 34 OT)</title><link>https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day</link><description>🔥 TOP STORIES (most reported)
 
 • 💻 Sainsbury's hit by data breach as spate of cyber incidents continues (BBC) - 📰 12 reports
 

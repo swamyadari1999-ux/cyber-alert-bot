@@ -300,6 +300,62 @@
 "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSkpVNVdyTGxYaWtldW1DdjE5bGt6T1BIX1poU0xDS3h5S1hidG1yR2lRQ2VvQUZnbmZGcTVqUzAwT3VadThmSHZHZm8zc2ZWTmZyTG04UXpZaEpha2I5aXMwTWs4ei1xRjRvT3B6WHpNOS0yRjBWYmZvZUc1cDBFWEVyeDlmQW9TS2xkcGd2N2otcG1OVmNha21OZjQ0dUtGOXQ3dmNOUHNJNVNXWGttRVFzOURJUnN5NzVtcnZBakpWYTdRUlNhODJJMXZ5dzNmbHdKTjFuOVdZWjBqMlJKLVBBazUyaWVaTWR0VHdKZnhvYzhW?oc=5",
 "summary": "Hackers steal phone numbers, messages from US DOJ system in Microsoft-linked cyberattack wave The Economic Times",
 "india": true
+},
+{
+"title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+"summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+"india": null
+},
+{
+"title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+"summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+"summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+"summary": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
+"india": null
+},
+{
+"title": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
+"summary": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
+"india": null
+},
+{
+"title": "Dedeman data breach exposes emails and password hashes",
+"source": "Bitdefender",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTEVqcUYyeU9vS3ZiTVFabE5MbnhaVW0wd1ZoZVZ6T0loeFR1c3J3bE1heTJWeUk0S2ptUndCNkJGRHB4d2dJVHk2NENxNmRPRHBIWjdZUHU5aDhLaXJUUWxic3dPdVgtRXNPeUhMX2NqTFo2dUtnRlZWT2tyVUx5dVJYVy1hRlhSVWQxZ2VRSnN3ZzA?oc=5",
+"summary": "Dedeman data breach exposes emails and password hashes Bitdefender",
+"india": null
+},
+{
+"title": "The Edge urges password resets after third-party data breach",
+"source": "The Malaysian Reserve",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLTBMYTlQSkdMY2trSGRFNktQNF9leThVdlhYdjNZWmhEam1lRkY0QWt5TkMyYm5US3RtaFNZZmpiUm12a2RMYV96cm1tVDNwS1J0X1llXzhpVFNReEo4QklUUzUxR2xvVlpLMzhFSXZwV0E3WGM1TjRBdXZXenZ3ZkJpYzhJRGlmLVBaZTRvNlUySTJyZ3ZZRkdVODNhdXgtZkUtQ1RJNA?oc=5",
+"summary": "The Edge urges password resets after third-party data breach The Malaysian Reserve",
+"india": null
+},
+{
+"title": "Bybit Card Data Breach: Thredd Leak Exposes Cardholders' Names, Emails and Home Addresses",
+"source": "The Crypto Times",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkY4bWcwWWh2bDU0SFVGWUxFdG1kUmxmVTZnemx2TUxsZkFFeEZpVG9TNjNEdTZhd2d6R2FPTUpiU1lUTy01YjRYbXd3MmpVeVpJY0dxQzRES0IwVEFkWHRIT3kwNmpwY3JhSVR1bXJOcFppX19vVG1IQXVSbHRuSVBpY2RSb1N1c1lQX1VEOVdfRnZtRG85V1JpbnpQYjI0S0lWMXhlWWs3NWptd2lIZ3JweE5NSjd6RGhtRHlqOEw3NzQ?oc=5",
+"summary": "Bybit Card Data Breach: Thredd Leak Exposes Cardholders' Names, Emails and Home Addresses The Crypto Times",
+"india": true
 }
 ],
 "OT": [
@@ -330,6 +386,13 @@
 "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbGhZZFBma3V0cExKWk1jM2p5RndodTZfNC0xRm1ISENFMkYzRHpZVXU1Q3l3QTNVRTlqdVI0bmtFTkNPSjJmanRmanBwbEJ0amFHbmZfTDIya25QazZZRjN5OWJ1cDFELWI4NlZrNV9XLXRSdHVsVmh6NkpNY2Y4WVFveTdpS25idFc5YVg3bTJIUGtST2tQMTJlY29sV3VNNWlTUV9nM05kMi1KX0NPRm1JYy00SU85SWZVaU02XzhsMk5JRWtCYnozVzBIUU1yeEZ3YWpwalJOMGFpVDV2M0ljT21tazZ4MzI3MmIzUjVBLXdyOEJmdTFB0gH_AUFVX3lxTE1EQkl1UXRNSU9DdDlPbmFXOXZ5SzIySlFHWDVSU29TdWstSHdqWHlMVnZSV1RGbzVySnl1ZlB0ZmhEUDNJOUFyWnZDOU9maXdrZWZ0NzBVVEVLV1k3LTU2VXF4UF9SRndEUF9CcHgzc0VZRDczeTVuZHI5WVk0cjh4NVAyYnBuLUVaaTZuMVhBd2E4eEtpTlBVbTlmM2tPNlBrMURFaGVrMVkzSjlXYVRQWk5zVVlnQVRlOTRxeTRDWXJPNGlMWnBMc2Y0dUdlRXlxbzEwUG05VWQzQUdzWU1aLVY1N2xWcGFWazVOc0U0c1lYSVMxSDZoaUIxWHVYNA?oc=5",
 "summary": "US Justice Department hit by wave of AI-powered cyberattacks exploiting Microsoft vulnerability | Hindustan Times Hindustan Times",
 "india": true
+},
+{
+"title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+"source": "SecurityWeek ICS/OT",
+"link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+"summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+"india": null
 }
 ],
 "last_digest": "2026-12-17"

@@ -1042,6 +1042,27 @@
 "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDItdW1FME5ZaVFVWjhBaWp3WG9BbjMxVElsX3VkUF9PdXVhaVpGNGYzZ1l2TjBnUVBYRzBBZTVwcFJva3NYVFM4R21adlhwaDNxMVcwXzlSRm9HNHU3bEtOLUdkZktUNmdZaGt0LWxGWFdBOVhUcTlIb1dJTHB0OFBNbkI?oc=5",
 "summary": "ASKUL returns to interim operating profit, helped by a weak ransomware base Tokyo Brief",
 "india": null
+},
+{
+"title": "Booking.com warns of third-party breach exposing ID verification data",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+"summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+"india": null
+},
+{
+"title": "AT&T settles data breach allegations for $59 million, $3.7 million coming to Illinois",
+"source": "Chicago Sun-Times",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaVZIV2Z3NkhxMTQ0V3JWZWZHc1UzcDhMbkxXV0hrS2lYbWxSejl5RzZXQlh3ekRRdGIxd3VtbE9RdlBOMjByclV4QXNQa2kyT3YyTHFZOWlBVlVvSXc4dVBCNkdGU1VaNmJzM1Y2YkVkSEhVZWtLX3c2cDhaeURMUl9BNVpCTUQ5bEpyX2F4amR2blhjTzJkcERDUFc0OW56WkcxSmFNSlZNMDVWRUNQMEptbVZ0NDlhTVU2WjAwUFJXdmtWaHc?oc=5",
+"summary": "AT&T settles data breach allegations for $59 million, $3.7 million coming to Illinois Chicago Sun-Times",
+"india": null
+},
+{
+"title": "Actively exploited: Ping Identity PingAM (CVE-2026-133146) - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+"summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+"india": null
 }
 ],
 "OT": [

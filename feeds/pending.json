@@ -97,6 +97,62 @@
 "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OYW51S09fQlZfSGdBVWFNd1c4Y2VSVHI4cGktR1U1ZEkwZ0NHTE5KUXFhV0dIUDVESEprZVVjWmQwT0xUY1NBc0MyTFZzMGdIbUtBWlZVcjRyWHphUlZPZVc4bjA2QWNVTzc4SzdjdW9YdE15cGc?oc=5",
 "summary": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
 "india": true
+},
+{
+"title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+"summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+"india": null
+},
+{
+"title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+"summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+"india": null
+},
+{
+"title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+"summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+"india": null
+},
+{
+"title": "Arkansas to receive $1.37M in $59M AT&T data breach settlement",
+"source": "K8 News | Jonesboro, Arkansas",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1kzLU5ncF9rbDFYcDJRU3NzTVZjd25BcUNOQzBlR0lLOXpDaDMxc0tnSlc3bmFyVnN0TkRPM04yQ3habm4xUkkydzJNQmZtQlZfQ3B0RXY0My1Vbk9JZ3RLRmgxWG9KVklTNEdmcWh5cm81NFIxTDJGZXAwYS1vbm1rQXo1VXhTVFAzMm1Wbw?oc=5",
+"summary": "Arkansas to receive $1.37M in $59M AT&T data breach settlement K8 News | Jonesboro, Arkansas",
+"india": null
+},
+{
+"title": "NAB customers face online banking outages one week after cyber attack",
+"source": "Yahoo Finance Australia",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTF83Rm9XclhnejhSRFk5cEhLZTNJMURkS1Y2Ylg0TDdINTkzclh2WUNONFR5ZEl1NTN5QVNWT1JlaTd4cUFucTkwZW5LVUxVc3REc3lOTlBPV1d3WDVHaFYxc2FjT0U2N0RrVk5ZWXY0YlAyWnM5ZU1tY2pVYy0yTXJ3UF9oNHlZaWx0TUNhdWZNcVNwTGk0VG1nT2xFV3pUbnREN0doTV9JWlgwS19nZlZoMFZOQjhVTXc?oc=5",
+"summary": "NAB customers face online banking outages one week after cyber attack Yahoo Finance Australia",
+"india": null
+},
+{
+"title": "Data breach impacts approximately 41,000 Nevada Health Link customers",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUhCWjU3b2RWOGRrUURZWVpySU9hVXVZdndhOWtyMjUwY08tNXlNdmtrSi05LXphOGs1ZHpqWGJpTXo2UEpIbmdCTmJBb1V2d2xHQUktY3ZDb1ZTekRBTFdyQnBvR2dXZUt1akdqQmhsSHBwdGE4YzEzdEt6X2w1TEw2b3p0R0drQ1JUeEcxTHVhWTR0?oc=5",
+"summary": "Data breach impacts approximately 41,000 Nevada Health Link customers Yahoo",
+"india": null
+},
+{
+"title": "Suppliers scramble as Woolworths cyber attack causes chaos",
+"source": "Fruitnet",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1ctX0lfYmlfMzc5Y2xNejhKTUlYeTcyeFIyTnVxYk1Ud0FobXJUdExuVTcxZVVWYVF1b29KZG40dlNrZ1JZS3lQUDdkU0pVSm9KT3JLaXY3b3Y3OEZ5anZTMU5ySG02X2hIY0wxY0VFVllWeXRnVkd3cWt1S2dvck5HQnFBMGd0NXZDRUstemNnZHVRNHZBQzlJN2ZVZUU?oc=5",
+"summary": "Suppliers scramble as Woolworths cyber attack causes chaos Fruitnet",
+"india": null
+},
+{
+"title": "Fake Job Interview Leads to 1Password's Customer Data Breach",
+"source": "Analytics India Magazine",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcHNtTzlVRENfWTNaMUhGcEFMWXpGd1F5a3dKZ0VVUG93WFZrbjNQc0lPbUdncnd5SkhraUpSZUJqVzJkTDlmSG9peW5MTjFFYzlZR3ktbF9PVDNRN05hYnJNa0dfX3duYTJCNTBsUEhvY05iVDg3NE5jSDBKSWIxbmZvRUlJdHp2SFlJdTJ1dXBkRGtBZjlzYmxQaHZnQQ?oc=5",
+"summary": "Fake Job Interview Leads to 1Password's Customer Data Breach Analytics India Magazine",
+"india": true
 }
 ],
 "OT": [],

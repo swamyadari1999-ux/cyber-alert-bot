@@ -251,6 +251,41 @@
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWZqZW1ibTFEVlg4WEdCUHJ4dWhkNTZTSGp1UkpadmlraDM0VUM2MTl4VzNVNnFuLWxtTXpRcEF6N09HWEFFYWd1UlJKM2tWMnhRVnZPR2F2VHZZOGlMMjVzN29EeDk5WHVCdVUwcTNDeVZ6UncydE40eE1vcDc5ZmFIaWI3aEs2M3hac2dzS0k5ZENDYll1aEhwUVl3NFBhSUpfUmFfME9uR0M2NlduMDlqd3p5VDBlSWZPMV96d9IBxAFBVV95cUxPYmVsR1JMX2JGTnlSbGx0cWxWRDlhc19MYlZ4YTl6SzZXR1lXcnE4WDlHNDVxaS0wMUdUcEZ0ODEzM0gtS1dzZ1lXVFFINVRfcHVjM1RuWHRUeVNjaW9TeFlFcGljYmZhU29lRGVQV1FqMVR6eTNjVlU4V0pRRzFIVGdxVnJwS0czRlphaXQ3OXo5VTBHczR1Nlh5djQtc3pCMzhneDNTaElyd1BCLTFCWEVCc3lVUEl2Y2tPNENzSU5yY25W?oc=5",
 "summary": "Nagaland DGP Rupin Sharma’s WhatsApp account hacked, scammer seeks money from contacts India Today NE",
 "india": true
+},
+{
+"title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+"india": null
+},
+{
+"title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+"summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+"india": null
+},
+{
+"title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+"summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "A Different Kind Of Adobe Update: Adobe Announces Data Breach Compromising Information Of 2.9 Million Customers",
+"source": "Legal 500",
+"link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUXhsMldGZzgzY3JLa2YyN3o1S05hbW9IYlY3NUhYT2Q4RVA5SER0OUhMdGg5ZWpxcXN4NTBlN29RenNMMGNpY19kUkdTUTFOX1RJVEw5TTl2QVFXWjREWUxHY3ZpYTFBejAzRUNPVTYybHFRdkZ3UWdsT0lDcHYxWlotRG54QVZLOHIzVTA3MzFWOXd5V1N2ZGJkWm9uMHVFa1pOUWY2QXoyVG9tUVRUM1JrUk5kTUpYV2FrRXI3T0NCSWZvTnptdlhkcXVGU0lxbmJWNXUtRmZYUHp2am94M0RpcFd4MzlQZXJuUGREbjl3dVRUT2JQR0V3eUpVQQ?oc=5",
+"summary": "A Different Kind Of Adobe Update: Adobe Announces Data Breach Compromising Information Of 2.9 Million Customers Legal 500",
+"india": null
+},
+{
+"title": "Booking.com users’ passport and ID details exposed in third-party data breach",
+"source": "Cybernews",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTW5oQnNkbWswdnBTRkI4RDBXSU5wMkhfd3drUDBHTHdJdW1mU0t2Z3VCcm92VDh1V3JPVkF2RGNwY2Q2aDZfdkI5Y1ZOdGtjN2dpS3k0TS1iMU9TOFc1aG5pNlBkNTMwMVRMM0pmaTFzM0dtWENwVU9RNjNQU0ptUUptS0Z4UQ?oc=5",
+"summary": "Booking.com users’ passport and ID details exposed in third-party data breach Cybernews",
+"india": null
 }
 ],
 "OT": [
@@ -259,6 +294,27 @@
 "source": "TVC News",
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFZjNkRra0U0OXZCZlBMUm5lSDFaLVotbTJSU0lzM3FibGlPVEVTazVjRnBjM1BHYkhtN0xUc1AwWnJuam02Y3ZwbzFMOHFlMlNEbEcwUFN6SDNzSzlNdmsxbTE3al9JbWUyNDV4N1ZvR0ZUN1hiUTRqZFFYN2tJVVdITVBTNkpnVlo0SmlfaEhIS04xaXc?oc=5",
 "summary": "Canada Issues Cybersecurity Warning Over Growing AI-Powered Attacks TVC News",
+"india": null
+},
+{
+"title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+"summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+"source": "The Record",
+"link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+"summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+"india": null
+},
+{
+"title": "Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/reports/canada-identifies-ai-enabled-cyber-operations-foreign-technology-dependence-state-backed-attacks-as-national-security-risks/",
+"summary": "New data from the Canadian Centre for Cyber Security disclosed that the country faces a growing cyber threat... The post Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks appeared first on Industrial Cyber .",
 "india": null
 }
 ],

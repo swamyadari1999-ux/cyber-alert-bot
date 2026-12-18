@@ -181,8 +181,58 @@
 "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQR0VSTlNLdGNjSzBCVHdCVEtLOUNVaFdIM2t3QzNIUEtnRjlFU19OVk5VaUgtN1hWY1Zpelh6RWlTYW1HcHlDQWR1cnNsbXBUQ2d5OVZtR0tYOE01alN6dkp2bk1uZHpBT3VWS044ZUplSE00NWxKcGJCUDM1RGVyNnpTS2NBX1N4TEVTT3NvSmVQRVUtQ0l2OHV5OU55M21QazVXTGNqeXFpYnRlYk1MY3NIcG96TlhzSWJoRTkxSWQwaWNTVURJRm93R2RMOGNVZzI0NkhfQ3NmczNEMmdIQmNXLUc3Zy0tR1R4Zlhab1I1ZGk1TFJJRzdwLW0tclRsQWk1RFRvakJuZllp0gGSAkFVX3lxTE91M3JzeXlZRERaY2VaZWphQms2ak9yMUVQQnhQNnFVTDg1RVVTeU5MX29FUFZmS1NBU0kyejRuc1RhcnhSeE01RS1pVTlKM3RfLUtGR2hQX0pSSVJvYzd5ZDFHODQ3OURnQk52MDRVU3VUQmhweng4LUI2dUpmTE14UllCdUZ2Wnp3cHJkT1NZcEptN1ZtR0ozaVpGYzRoLUNldEVjb0p5Mk9NeEktTlhaenZNaThtOVg3aGxVMHU4anNKbE4tN1lVcTk3S2dfdVhhT013SFJsWnhiUTZzY2pyS2dETnpocHpHZi1rOTQybnRIbW1GYUVQSjY4RGs5Z21QZTMwMVhFMk9fRDdzenNPc3c?oc=5",
 "summary": "Nearly 40 US unemployment systems under cyberattack: How hackers could steal data and divert benefit payments Livemint",
 "india": null
+},
+{
+"title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+"summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
+"india": null
+},
+{
+"title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+"summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+"india": null
+},
+{
+"title": "U.S. Justice Department investigates data breach following NemesIIS cyberattack",
+"source": "TechGig",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM2pvNmlXQlFybDZkQTVBeE1UMjN4M3dNeURvblpERGx0ZEh2NFdKSkc2OTlnV1RiV3R6dEt4ZzFKX2dzR096dWtfcDJqTlFXWE9PelpJRllCNlc3NVRORko4MUJidDRVNW1QMlVaRERIRTEwdzFydlo3UWlUSzJ0TXB3RlU4Y3ZLZjhOM1pFb3hCemdtckdUSWVmNS1YVmFmeklpWV9GRkxVaTdsNDEtUW80ZVdXZWh6SDJYb2ppUVkzeGZtZGfSAcsBQVVfeXFMT09OdV9VZTgzQ19wekFMck9mbkdMM1NrWWxKNG9IX0hHSHJTM2g2T2hGSWo3a2plUzZaUGM1aDF3ZDItYUM4ekFDeDUwcldjVTJxczJfV0lpR0ctMWZxV1BxSEtnazBBOW1uZTRJODFvXzg0R3ZZYnd0QUZMYTFtRWhkUW9rNzliVTVrczFlYzEzYjNGaUFka2c2dDNqbDNJb3A2VnlKUUdNUFlCako1WnBuOUtYbVN0ZUM0NUt2SW91SUtoTlZXUVNaXzA?oc=5",
+"summary": "U.S. Justice Department investigates data breach following NemesIIS cyberattack TechGig",
+"india": null
+},
+{
+"title": "SIG data breach reported",
+"source": "www.worldradio.ch",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zOUZYbHZISGFYZFBfMkhEa3pMZ1ZXM21wdUZqVE52VG9fT2hvb1d6LWh6eDhSMzQ4TnNoMDVoY2pVR3ZTMlYtbGhXREd5VHhNY29HYUNrcHlLcFFpSkxMMFRpWlFmUS05QmRyYmxKSzNlNUlXVzVzQkpB?oc=5",
+"summary": "SIG data breach reported www.worldradio.ch",
+"india": null
+},
+{
+"title": "Australia's first known AI-assisted hack hit Coles harder than reported",
+"source": "ABC News & Headlines – Australian Broadcasting Corporation",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLV91SEs1emk2eDZaWmxZX3dGclhmSnIxUFhTODBmdkd4T0d4RUdGenBvcnloV1pIY0ZjSkRyMnphUk9OMjJISUdfY1hQRlo5N3lzdURrNk0wWnJHSTRKM1NIYlhuVUFUMFRtWVFOaXRPMzJlTnpiOWRKdGVwVnlWcXhzeXBmLWtXQ3g0M3NGMG1ReW5wY2prR2pMS1FSTjN3dlk4aHJn?oc=5",
+"summary": "Australia's first known AI-assisted hack hit Coles harder than reported ABC News & Headlines – Australian Broadcasting Corporation",
+"india": null
+},
+{
+"title": "SBI website hacked? Bank terms claims fake, archive shows page was indeed defaced",
+"source": "Alt News",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMi1zTU5HSHRGWER1ZGRaNDJndElQQkZRVkZyYXpLVk4xQUhVYVlNMnN6WWhlZ1NSa0w2UTBrckp2OXBYS3lpcldJSHlDVzgxLWFwTzd6OFNDRmYtNjUyYWpFMmk2SGVpOS1aaDUzWkdDVWFoMlVRUEV0eEE0aUxGeU1hS2d3TGJtdUVNWWlVYmltem51OEFIN0lBVFBVRVpQWWhBVzBaeHZyeFZCMThfWA?oc=5",
+"summary": "SBI website hacked? Bank terms claims fake, archive shows page was indeed defaced Alt News",
+"india": true
 }
 ],
-"OT": [],
+"OT": [
+{
+"title": "Canada Issues Cybersecurity Warning Over Growing AI-Powered Attacks",
+"source": "TVC News",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFZjNkRra0U0OXZCZlBMUm5lSDFaLVotbTJSU0lzM3FibGlPVEVTazVjRnBjM1BHYkhtN0xUc1AwWnJuam02Y3ZwbzFMOHFlMlNEbEcwUFN6SDNzSzlNdmsxbTE3al9JbWUyNDV4N1ZvR0ZUN1hiUTRqZFFYN2tJVVdITVBTNkpnVlo0SmlfaEhIS04xaXc?oc=5",
+"summary": "Canada Issues Cybersecurity Warning Over Growing AI-Powered Attacks TVC News",
+"india": null
+}
+],
 "last_digest": "2026-12-18"
 }

@@ -405,6 +405,62 @@
 "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUFqTld6WmFzVHdvMFZDaFpiaGwwTUQ3RUd6aE83Z2VWd29ua0VUOTBwTE9CNmRrRng3dF9maDRienFKUG9DandIQVllSUVCQ3lqRzdhM3psWi1MZkFkQk1XNFZLby0zYmp5ZTlYLUx6M2FYSU04QjBEcEZlRWs0bFdFT3ZmUVIyeGxycEQtdWg2a3ZjU1ZJdF9qRC11RWg2MW4ySjFxVUFhQmhKdmE0aHFDY0JuRHQyVEk0VHFfV2pNdHBBU1VHWWNYRGZoUQ?oc=5",
 "summary": "Osaki Electric Co., Ltd. Resumes Production Operations After Ransomware Cyberattack www.marketscreener.com",
 "india": null
+},
+{
+"title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+"summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+"india": null
+},
+{
+"title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+"summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+"india": null
+},
+{
+"title": "How to Prove Your AI Guardrails Stop Real Attacks",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+"summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+"india": null
+},
+{
+"title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+"summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+"india": null
+},
+{
+"title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+"summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "PHP Fixes 15 Security Flaws, Including Bugs Dating Back More Than 20 Years",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205863/security/php-fixes-15-security-flaws-including-bugs-dating-back-more-than-20-years.html",
+"summary": "PHP fixes 15 security flaws, including five critical bugs, two of which have remained undetected for over 20 years. The latest PHP security release highlights how old code can remain a security liability for years. The development team has fixed 15 vulnerabilities across all supported PHP versions, including five rated critical. Some of the flaws […]",
+"india": null
+},
+{
+"title": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/",
+"summary": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
+"india": null
+},
+{
+"title": "Updates on the data breach",
+"source": "Norges forskningsråd",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZRlY5WlpJZVJ3UHNOa1Z6OGEzUnM5V255U05NRHNid0FkcXh4UDRTU3NQNlRtZXUyMEVYTXkyeHB3REYtS3hLaVRQTEF1c3NTcG1qNmN4cjRoUS1WT0U5LWdyaTNRczREd3V6YjdGRG8?oc=5",
+"summary": "Updates on the data breach Norges forskningsråd",
+"india": null
 }
 ],
 "OT": [
@@ -448,6 +504,13 @@
 "source": "International Business Times, Singapore Edition",
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0FUbEpzeVhqN2pNT3dLOWo2VjFMTEl1TFFfZTJtX01oRDd3c3pBMjNQVWlkcXFJV242Q3JqTGdTV3UtSzRFa3BCbnZVcld0MVFBV3pmOGNJcVpYLS1NSEhidkVHQ29IRTNySjg3bmpPb19KZ2lONkVIZmJTeDA4TVlMMlpjbzZrLWxhQ0dMQTY5bi1EbVdDcw?oc=5",
 "summary": "South Korea Plans 20-Year Jail Terms for Hackers as Data Breaches Surge International Business Times, Singapore Edition",
+"india": null
+},
+{
+"title": "Major energy company data breach exposes personal information",
+"source": "Kurt the CyberGuy",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnVnYUd1MVFORE5iVnJSbnFPOUlHLUI0U3RhSG5kMnQwY0pTZUozbzAzOTVzeXhpcXNXQm95S2k4N2Z2aFVIbE41b0JhUnh5eVllb1c5bzMxRlVFRFhUVVZYckx4c01ObUVDVDJiZ00tVkdvZHhzb3R0Y2owQUV5dW1jaXpSQnNocnNHWmVn?oc=5",
+"summary": "Major energy company data breach exposes personal information Kurt the CyberGuy",
 "india": null
 }
 ],

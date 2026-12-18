@@ -517,6 +517,62 @@
 "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWkR6MlRwaFVMZTdWbVcxOVdpbUdSMXNwOU9qTnRxUGFGWERsUGd3M0NUZkRBS1dGUzR1X3J1ZHJ6RXI2cC1hNlpYT1h2LW1pVlAyS1hSSW4wdXlYNFlvMTNLeEVwbXhMeXBTNjdpdnV5LTVJdURiT3BpZzZBOGZVc05TM2YxTUMyRXAwTTFJNjBGTWkwRzdQQW5yczVjOXZIaHduR0Z1UzIwb292NnpYSmZ5ZFRNSVNSWVJBdUV3bHF5eU5GeE5HRQ?oc=5",
 "summary": "Bangladesh horror: Two Hindu women from same family killed in home attack Mid-Day",
 "india": true
+},
+{
+"title": "Fake Job Interview Led to 1Password Data Breach",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+"summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+"summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+"india": null
+},
+{
+"title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+"source": "The Record",
+"link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+"summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
+"india": null
+},
+{
+"title": "Crédit Agricole's Linxo app hit by data breach affecting up to 400,000",
+"source": "The Connexion",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc0gxdG9pUENDejQtTGdXOVJ1N1lUV0RKQlVSYkpDS3ZockpSczhlMFVJbDdQMmNOTlpUc3BOdWZDdTQ3dGdvbTBQRkNxZG1xYXQwakJPUGJJNWFUWFcxRFJKdVNuNlZXTWgyaWozeVZxM0lzWGZVWHNyWTFnaWItTU9wVmZVSVZTcDlua0k0RENGakdWTC14dG5SYkViNEdVcnYyREk2a3JiLVYzTEg2V3hn?oc=5",
+"summary": "Crédit Agricole's Linxo app hit by data breach affecting up to 400,000 The Connexion",
+"india": null
+},
+{
+"title": "Financial services CFOs address cyber attack spree",
+"source": "CFO Brew",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd015V1h4NEU2OEMtSUhwRDlZa09PUWoxSUFUSkNZUjQ1WkhVUmdOZVBEd2gtbWJhLTN1Wi1xbnBPZFAwcGdLOHlnRnpQTHc3R0NTUVVnRFFmdnJKSHZwYjYyUV85ajFJMkYyTXFSMGQ1WXdrVWZlWlNDTnMzX25kOGwyS1ZWX1dIMHc?oc=5",
+"summary": "Financial services CFOs address cyber attack spree CFO Brew",
+"india": null
+},
+{
+"title": "Fake job interview caused 1Password data breach, exposing customer details",
+"source": "Neowin",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd3pMZHpwb2M3YWhSRWlMNGF5WGhTU1NmNFk3czIycFJzSUdRM21tRUlrOXl4MU1zcV9yLVN2VFZydWtUSkVOUy14ZE5WYkY3QzM5akF3RVlGaVZGSWRxQ3dSZGwwTDhhSUFSMVIzNzJGQkhHWFVleDVWOU1kQ3UwNkh6UEd1Q3l0NXRNRWlSTEtfc0l5TXNXamJkQVJUeWdxY3djcQ?oc=5",
+"summary": "Fake job interview caused 1Password data breach, exposing customer details Neowin",
+"india": null
+},
+{
+"title": "Alberta data breach, “we need to be very careful in this day and age”",
+"source": "CityNews Calgary",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVRrMGVha2ktWVdqUnc5aWtVNHdzZ29Jc0dWWklabl9BMFp4ZkxvRFBwdG9VMXhWbGdZNVhhUzFEZDJSUE45Z1pIdFhvcTJTYzlGUlpudndtQVFvcmd5d3IzZGJHeEFyWmtlcGx1V0hkNGw3a09wUU5MYnFFOGVrY1BLbXU1UmpiakRqVzRfY3J2ZUJNNzFqX251SFNtdm9NVlJCdVJXRmFnQQ?oc=5",
+"summary": "Alberta data breach, “we need to be very careful in this day and age” CityNews Calgary",
+"india": null
+},
+{
+"title": "Central Savings Bank Association's Advertising Review System Hacked, Employee Personal Data Leaked",
+"source": "Aju Press",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NNnlmbk9CT0p6Y1l4T3pXQkx2V2s1SzZhd1R5M1FsaFJCVzZBaHRXVW9lMlpJc2tPVTJNSG9QSTNoVkZzU3JTT21sNnpZekoxMmxsbTdETGFPcmc?oc=5",
+"summary": "Central Savings Bank Association's Advertising Review System Hacked, Employee Personal Data Leaked Aju Press",
+"india": null
 }
 ],
 "OT": [
@@ -574,6 +630,13 @@
 "source": "Cyber Press",
 "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzRklWZ1BOaTRJTkhvbUZYZGVGS2FKQ0syLXFrMkZ6anF4MVQxdml0X3NzWTdaT3J4NmZBNkZWbEE2czl0MnFVUXFoTFlyQXpCN21FZUZnRDhPcHE2MGdqctIBYEFVX3lxTFBzRklWZ1BOaTRJTkhvbUZYZGVGS2FKQ0syLXFrMkZ6anF4MVQxdml0X3NzWTdaT3J4NmZBNkZWbEE2czl0MnFVUXFoTFlyQXpCN21FZUZnRDhPcHE2MGdqcg?oc=5",
 "summary": "Self-Spreading XRed Backdoor Drives Surge in Cyber Threats Against Industrial Control Systems Cyber Press",
+"india": null
+},
+{
+"title": "Cyber Attack Hits Orlen's Operations in Three European Countries",
+"source": "Crude Oil Prices Today | OilPrice.com",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXdwdVFKM3pBM1Z2eGd0WU81ZlJTSXF2cGN4bFVwV180UW44VjE5V0xpaGxBcWd2OHBNN1kwald1TTdBSGV2dzJFWkFkZW5zQzJtQXU1MkdEX2N4THcxUk5UVGV2VXdPcmtXbE96RWlwZW93UVNmMzFQSnp6NEJGYkJsanRGanVmaXlNX2lnbHE0TG8zc3pVaURoVFFHWXFuNXhuVkVxOV9OX2lkUGFyNkE3dWhIa2NqelFV0gHAAUFVX3lxTE1OVUdWcE8wQUtBSS0yeUxFc0FVN2E1UUs0LWNHZktqdmhqRHFSTWkyenZ0M0VrT2dWakhXRkRxcGVsYmg3R2ZSZG5kMDFaNDlwM3JoMnAxc1dWRUlGNXhvclJqSDE0dGZMUi04aGx6ci1kdDRJdktveU9HZUw1WEowRmtFdjRpSzYyZVlGT0dyNGRlQm0yeDVkN2tLNGdwZVVseFZlSDQyNHRtNjhZdlh2QkcxZERkOS1xMG9PejRFaw?oc=5",
+"summary": "Cyber Attack Hits Orlen's Operations in Three European Countries Crude Oil Prices Today | OilPrice.com",
 "india": null
 }
 ],

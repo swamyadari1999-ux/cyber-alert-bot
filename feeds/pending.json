@@ -762,6 +762,76 @@
 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVFnSFo3MTZtUmpwUERabi1qZ3otQUtNdDdYQVFiRmVkTjVHc0VUTkVlY0ZMdDZBUWl5SWRpVmp0bzJkUmlCcmFORkxIUDJRczN4SUpxNkJCZ250YmpWbGlaSmpwUVJBdHpMak5wdzA0ajJOYUxYS3RNR2RSalUzSGt2YlZWV2sxci1VU0tYOFRjdUp5cnFPblViNlE2b2RQU3hFYzljbGxGMkk?oc=5",
 "summary": "AT&T to Pay $15 Million to Settle FCC Data Breach Probe marketscreener.com",
 "india": null
+},
+{
+"title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+"summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+"india": null
+},
+{
+"title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+"summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+"india": null
+},
+{
+"title": "Deloitte faces class-action lawsuit over US payroll data breach",
+"source": "https://www.big4news.com/",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5",
+"summary": "Deloitte faces class-action lawsuit over US payroll data breach https://www.big4news.com/",
+"india": null
+},
+{
+"title": "41,000 Nevadans affected by Nevada Health Link data breach",
+"source": "The Nevada Independent",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1JxX3ZJVGZNUGwtN3pFZzR5MVNEcHpEci1Ma05uREZqSnpLSklzcDBlbnJuTExmS3haeFdodFZ5YUV6ajJubkN4VE1zVGw2a0Y2enZiZnJiQ0hsNlNZbTNzVy04Vml3U3EwbEVCM1Vvejh6akVvZzJMdWJwODQyVDBhemJBa1ZzbGVNTXlqYVE1WFJ4OW5XRko3bGdyaHc?oc=5",
+"summary": "41,000 Nevadans affected by Nevada Health Link data breach The Nevada Independent",
+"india": null
+},
+{
+"title": "Ransomware group claims files from North Carolina bank",
+"source": "American Banker",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTi16VEIxT3hoZTJkLWswVWRwSjBpNXVSMWpNTmZxaGUzUEZuWDhIcWp0RTNPUkw3bFEzb29YWHRZRGhzbEtINEhaakNPRGhWcDhXN0JMU0F3T2ZMTVAzWURjUWljLXNlb0RwWEd2YWdIZGZVckUwSFRkTklOb29FZUxCS2dXdnpiUnpGWlNHVUdXU3dO?oc=5",
+"summary": "Ransomware group claims files from North Carolina bank American Banker",
+"india": null
+},
+{
+"title": "Hostelworld data breach exposes guest bookings and fuels WhatsApp scams",
+"source": "Beinsure",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWJGN1hWRVBsOGlkRkFieUFPaFhBanpabWpxUTMxOWxieGxPdlAyTGJrV2lsVjRpem9yY0kwWVctMFFmZDNZc2lpNFdFaEFUVW1JeG9xY0RfNWFFYkdOSVBVb3YyUHkwS0YwY2NfaWp2UnQyangtMUt2Q044RlNEdTdjYWZsVm9SWHliQ0xUbkdlVTRKVDhwVkdJSml3X1U?oc=5",
+"summary": "Hostelworld data breach exposes guest bookings and fuels WhatsApp scams Beinsure",
+"india": null
+},
+{
+"title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+"source": "Decrypt",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1FMUnQ0QkRLeExSMTB2aVZrUlc4ZVVabUN6UkJuYU14c2txclFzdXp6ajNreVIyM0RsNWo2LVR4VmMxdGlxaG1RMnJUVWFhenBMNVhkalRXT1pFWWJqajNXVjhoeGM3WTZPM1ZWcU95RzNKaE9veEtkZmZ0TXR5UzMxS2ZydUNqOVM1UnlmZU80M0dMb1ZN?oc=5",
+"summary": "Coinbase Drops Identity Verification Provider After Customer Data Breach Decrypt",
+"india": null
+},
+{
+"title": "NASA And The Justice Department Have Already Been Hacked. Now The U.S. State Department Took Systems Offline.",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnQzd0ZuVmEtMnFQMmNnRXZaX1hjZHJrVG5GMVZIa1JTWW1fTFVsNlBTbW03d25URkRPSVdYeHV2YXpidkdHLTRNNFlHQmhQTGJqQU5CZzVObXZCMW9wQUZRTkk4TUZrYjJjQ2FHaHVGbGFFT3ZTWnNUSWJKX2dlMWx6WnhxLThWYlpXbHBIYkRDdlFuX01R?oc=5",
+"summary": "NASA And The Justice Department Have Already Been Hacked. Now The U.S. State Department Took Systems Offline. Yahoo",
+"india": null
+},
+{
+"title": "RBI asks banks to strengthen cyber defences, hire specialists amid rising attacks",
+"source": "Moneycontrol.com",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYkIybTF1RlAzcUpfeHIwYWtZV0NEVmNuMW41bmQ4VDJva1JZWDVzcmNUZ0xXdWZjTzFDdktuLWVnU3NxYTlURmc2czFreGFOVFJRamlsYVkwXzRzQzV0VDBWeUJQYVlyOWd1ZU1mTFBTMzhVeWJVeDhlaDlkakJjWlAwYlg1dlpzakJrWFlzMkl5STNQbjBDQmI1MzZDVDFGQmNiemNhOWs2SkYtc3RuRXkwUDVVOEhlbUtyTVAzTzBiczdwTTVIbGxWREhTelRENlZBUVNGTUJGMU3SAeABQVVfeXFMTWpval9pc09YclAzajNwa0FwX3IzT19Fek53NVo3SEhNV0syX0dFMFNIWUZoR1R0bWJZWklsZ3JKLXA4MHhaRHRpcDZOY000Mk5kOVloOTF0Qi1uZjNPeS1kdGdUM2dfb2V6aTRnRmU4aVRYNzM2Nm5fUFdEc3hfa3FJb3F4UFRGN1pqR00yN0N2ME93SVRzR1ExVUZObzB2emtRelFYY2ZnMl84NndvU2FkZTI4OFlmOXFPclhZWjFNUmRrakZpSjVlQk5NVVZUb2hxSU9uNUV4VEVTY2U2bWU?oc=5",
+"summary": "RBI asks banks to strengthen cyber defences, hire specialists amid rising attacks Moneycontrol.com",
+"india": true
+},
+{
+"title": "Government Warns Android 17 Users Of Critical Flaws: How To Check If Your Phone Is Safe",
+"source": "Gizbot",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGpvVHlMZ0FjXzJsYmRIbzI3c2YzUy1DNkRzd0RFeHlZbEs3VEN5TzZjR1ZYcmVaVVRRSjUwTnJDc3VGYkd5YXBkUmVxdTc1OHN2LW1teW9PQVo4V2ltclVuckxrS25vUUxMNExoUmpSMkQ3cXF4YThva0wwaW5jZ01CLW8zX1k5eWdfMmlXdmVXZC1kOXVZSE5jWFJ5OEV3MzQzbWw2YUJfWk00X0NRWXdXdDIzODlLU2dvWGRxQVhvZw?oc=5",
+"summary": "Government Warns Android 17 Users Of Critical Flaws: How To Check If Your Phone Is Safe Gizbot",
+"india": true
 }
 ],
 "OT": [

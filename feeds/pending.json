@@ -461,6 +461,62 @@
 "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZRlY5WlpJZVJ3UHNOa1Z6OGEzUnM5V255U05NRHNid0FkcXh4UDRTU3NQNlRtZXUyMEVYTXkyeHB3REYtS3hLaVRQTEF1c3NTcG1qNmN4cjRoUS1WT0U5LWdyaTNRczREd3V6YjdGRG8?oc=5",
 "summary": "Updates on the data breach Norges forskningsråd",
 "india": null
+},
+{
+"title": "Microsoft Security Scan Triggered Major Azure Outage",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+"summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html",
+"summary": "Citizen Lab uncovers Candiru’s zero-click WeChat exploit and warns that AI could reshape the mercenary spyware industry. The commercial spyware vendor Candiru developed BADFRIEND, a zero-click exploit targeting the Android version of WeChat, according to a report by Citizen Lab researchers Bill Marczak, John Scott-Railton and Samantha Caplan. The exploit uses WeChat’s friend-request feature to […]",
+"india": null
+},
+{
+"title": "Critical Cisco Vulnerability Under Active Exploitation",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
+"summary": "A maximum-severity bug in Cisco products has been exploited for days before patches were made available",
+"india": null
+},
+{
+"title": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/",
+"summary": "Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle",
+"india": null
+},
+{
+"title": "Booking.com Data Breach: ID Verification Data Exposed",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlNwc2tYYlo1b19qS2JUWTFPMFd3N1lLTHlQZHJ2cnJxN0g5dkQ1Zy03LWFBcFlvVlN0MWljSXN6UXhsV2RLV0VqSzNrNnBCQWxiOXdnQzRfd1Fzb1VrZFZBN3ZTMzJZQWlNZVlVY2tnNjZWTHF1eHB1bDZSV2tRQTlCbXlRSzBILVFFTGdnZi0?oc=5",
+"summary": "Booking.com Data Breach: ID Verification Data Exposed shattered.io",
+"india": null
+},
+{
+"title": "Abbott Data Breach Reportedly Impacts Nearly 14.5 Million Individuals",
+"source": "GBHackers News",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVRXAtSVNCUnY4eGZMUVZoeEtWQnhhQWQzNEZ3VjNKa2V5YXVhSWJwcTl5VFpWSG9CNEJtTU5jU0RhNGV5c3FsNmc5TTNrSGRhNERB0gFYQVVfeXFMTVJCbXNoYjdSV3ZUS2NOaWJSV2RmU0pCRFZ1Mm5QVWpMS2t4VGtuSGpWdDg0YXFWbXJacVI0Q28zajVqZ1Z4MHBvSUgxZlQ2TTNXOG5mVGJUOQ?oc=5",
+"summary": "Abbott Data Breach Reportedly Impacts Nearly 14.5 Million Individuals GBHackers News",
+"india": null
+},
+{
+"title": "Attackers will know more about your software’s flaws than you do in 2027",
+"source": "CSO Online",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeEhjaGpkcG5VclpLRW16a2E4VVR3X2ZNcUJZOHVyUkQySU1SbUZBMjFTUjNYYVF6bjhYZ1BfNjZnbmMyZmNWcVctMWRtSHpYN0d5MDFYTU96bjFLai00dFRiVTB1YUhDYWZJWmVRZkhYTkxXUmVkdks0ODJwbUdja1hlNUFKMW1YZk9KRGxJRGFSRjRNbjJaM1haNENJWVE3XzBOOEVKcVoxOXBMRkNpNFplMHRreHdfYlE?oc=5",
+"summary": "Attackers will know more about your software’s flaws than you do in 2027 CSO Online",
+"india": null
+},
+{
+"title": "Bangladesh horror: Two Hindu women from same family killed in home attack",
+"source": "Mid-Day",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWkR6MlRwaFVMZTdWbVcxOVdpbUdSMXNwOU9qTnRxUGFGWERsUGd3M0NUZkRBS1dGUzR1X3J1ZHJ6RXI2cC1hNlpYT1h2LW1pVlAyS1hSSW4wdXlYNFlvMTNLeEVwbXhMeXBTNjdpdnV5LTVJdURiT3BpZzZBOGZVc05TM2YxTUMyRXAwTTFJNjBGTWkwRzdQQW5yczVjOXZIaHduR0Z1UzIwb292NnpYSmZ5ZFRNSVNSWVJBdUV3bHF5eU5GeE5HRQ?oc=5",
+"summary": "Bangladesh horror: Two Hindu women from same family killed in home attack Mid-Day",
+"india": true
 }
 ],
 "OT": [
@@ -511,6 +567,13 @@
 "source": "Kurt the CyberGuy",
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnVnYUd1MVFORE5iVnJSbnFPOUlHLUI0U3RhSG5kMnQwY0pTZUozbzAzOTVzeXhpcXNXQm95S2k4N2Z2aFVIbE41b0JhUnh5eVllb1c5bzMxRlVFRFhUVVZYckx4c01ObUVDVDJiZ00tVkdvZHhzb3R0Y2owQUV5dW1jaXpSQnNocnNHWmVn?oc=5",
 "summary": "Major energy company data breach exposes personal information Kurt the CyberGuy",
+"india": null
+},
+{
+"title": "Self-Spreading XRed Backdoor Drives Surge in Cyber Threats Against Industrial Control Systems",
+"source": "Cyber Press",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzRklWZ1BOaTRJTkhvbUZYZGVGS2FKQ0syLXFrMkZ6anF4MVQxdml0X3NzWTdaT3J4NmZBNkZWbEE2czl0MnFVUXFoTFlyQXpCN21FZUZnRDhPcHE2MGdqctIBYEFVX3lxTFBzRklWZ1BOaTRJTkhvbUZYZGVGS2FKQ0syLXFrMkZ6anF4MVQxdml0X3NzWTdaT3J4NmZBNkZWbEE2czl0MnFVUXFoTFlyQXpCN21FZUZnRDhPcHE2MGdqcg?oc=5",
+"summary": "Self-Spreading XRed Backdoor Drives Surge in Cyber Threats Against Industrial Control Systems Cyber Press",
 "india": null
 }
 ],

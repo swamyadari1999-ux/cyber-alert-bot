@@ -349,6 +349,34 @@
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaDRyTDBZWmQzTjlIYTZ0Tl9rV0xxNXQ1WWFEWnNzZnNIcm9WZkFudmo2NzhIRWJvN2ZWVHdBUHRwd2lUMUhTRDkxWmotNk9KUTVIck1oMzJFQW1WZlRUMFhKdFZjc2pfOHNtZHNVRmZUV1g4YVZZdk50aDBCd1hBeGFDdGdicTVFZEdhVVMzcDJvb3ZZXzdWdmZiNGJJNzZBMlFZTTFUZkFNMHJsVTUwb0JB?oc=5",
 "summary": "Why everyone’s getting hacked (and a second bank account won’t solve it) The Times",
 "india": null
+},
+{
+"title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+"summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+"india": null
+},
+{
+"title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+"summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+"india": null
+},
+{
+"title": "Aldi Australia reports cyber attack affecting supplier systems",
+"source": "Beinsure",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlVsTkpBQlZGaXZQNU9yTjBEWDhiQlhDQ2lNb0UxaW1nelhJRHJxQlpTSHplOXlVSnctaVZIQ3lUR3ZxUDdXSUdMajYtUW9kOU1FR2FQUS1qVzhrZksyRG1KYm5Ba3dlY2w3d28wdjZuc2dpTS1aQzEzUDR3a044M1pqeTBuMXgxNFA0YlZTd1R4TGxCd2RfQ0NMWTdMYUg0?oc=5",
+"summary": "Aldi Australia reports cyber attack affecting supplier systems Beinsure",
+"india": null
+},
+{
+"title": "Over 500 CUK students hit by unsolicited edtech messages, sparking data leak fears; official denies breach",
+"source": "Onmanorama",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ21hWkNsazBHWlh1UE5wZzJtZ2k2ajZMMGxxQmx1QzYteVVpLTNGUFhPRG1mY3ozQjZwdEd2NEp0V2ZSQm5uMk1kVXAyUDFNQTBKTHVlRjNxelNyTTEwSFRERkVGU3hzcG5UVzB4Nm5KTXFjSlRXdzIzWW43em9BYm94MWxDcVhlVWFnd0c3OF9EbzJYMXo4aGNreVdVTVFiS0tj?oc=5",
+"summary": "Over 500 CUK students hit by unsolicited edtech messages, sparking data leak fears; official denies breach Onmanorama",
+"india": true
 }
 ],
 "OT": [

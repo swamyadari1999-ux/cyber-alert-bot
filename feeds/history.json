@@ -1,6 +1,13 @@
 {
 "IT": [
 {
+"guid": "IT-1797687313-30",
+"title": "💻 IT Cyber Incident Alert (6 new) - 19 Dec 19:05 IST",
+"text": "• Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks (SecurityWeek)\n  https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/\n\n• Deloitte Got Hacked (Going Concern)\n  https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2NFNDN1JmODl0c3pXYmVKdlJvLS1VUlFwZUl4OWVxNU1FMGx2NXlxZ2dJNzZzYVdyMzdqdFZaOVRacGU3Y2IyUWlYcGdnb094bnk0aGI1MVo2RXhPaHc?oc=5\n\n• Is There a Cyber Attack Today? US Check, Dec. 2026 | GOS (globaloilshock.com)\n  https://news.google.com/rss/articles/CBMijAFBVV95cUxNakR4bWZtS0xlYWpHclRRQmJDWTZTZUxvYVI5aUtlV3AwWE1PWmpWZmJpYnpaN0xYTE5pcFJ0R3hOWmFtSzlCSXI3RDJlOXF1MUVXUHlhcmpsamFOODZiTG5WY2wtZkhJUnU0Rk1rb0dFUGNwMjRGVlpKRkYtSEVXTFRRMUNUOUM2SzVMYQ?oc=5\n\n• How to Prepare for a Cyber Attack at Home: Checklist | GOS (globaloilshock.com)\n  https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWtwNkNpMnowYlR2SnNPMmxzVC0tOVVsb1VCNzI1NFhmdHluQUlmMENtOTdobHpGcXJhRWhZVTNkbkJ6aHU4RVBJc0kzMmdFNXRlNTY2NXB2dTd6Wko2TjB4VWJXRGtVTWFtamE1VTFQOXhiOE5SaHNLRUlTRmRnLTFBY1ZRc2ZFaFBqcHl3bjVSQQ?oc=5\n\n• Hacked before Christmas: Australian supermarkets struggle to restock after crippling cyber attack (PressTV)\n  https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbENRTHNuaDBGTGpEVnpSU0FpTWpralJ4RDRQUzJYd19iTm16VlNad2I5QndsR2k4X1NGUDNqUnJtUG9vZ0NMQVdDcTBVR2hwQ2YzekNpUzB0SFJaaGxLLUNlSTlqQ0NfQmdRRXFUSjZRUE5IR29HRlg3ejNrZzFZX2c2VUxfdllCVGh2ZWxldFhCOW5SUEswYmVFeWh0dXhIUnI2UHBQWkVHTEtfR194aW81Nklfd01fZGRxUzFHS1RRWlVzbDM5b09aZFotdG9PaDJtdzNpSW5lRWF4bkJZRmVqQjcwZw?oc=5\n\n• Sportsmans Warehouse data breach: customer names, contacts and orders exposed via Yotpo (businessnewssouthafrica.co.za)\n  https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmZtRkZycDdxa1VMd0liSDNRQkRnQmMzdnNfcm1QUi1QWFI5ejdVbllmYmJDa2RBUFNiLWt5eWstSk5lakdjQnFOLVAyRmVYSkVaU1JENTRrb1BSZ3NRcl9tOElqa2phZXNvZnZ6MWd0N3JnSFY5WkJEWHMtMlJqdUZoSkxJbjJmTkNHZm4zVV9tXzF4RFFDVmdoWXpyRjluN2drUzRoeURsSERTaWs0MU0xdGtvMmhF?oc=5",
+"link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+"date": "Sat, 19 Dec 2026 13:35:13 +0000"
+},
+{
 "guid": "IT-1797683775-30",
 "title": "💻 IT Cyber Incident Alert (2 new) - 19 Dec 18:06 IST",
 "text": "• 🇮🇳 Rs. 26 Crore Fintech Attack Tests India's Cyber Defences (varindia)\n  https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUpYX3NXLWJhbTZ1Q1l5X3FDXzdWSUtGN0hMYjc1elRVdFY1X1VQVzdjVVNOQkdpTHM3NE9FWS1OWVUza3pZNEdfRlNuWmJQa0x0YVJOQ2ZJc1Z3MDkyeFg1T3daMGhnTk82NC1mczBQNHQ5cFpYTDJmTURUb2N5VWRrNFlmWXhJWWp3cWh3?oc=5\n\n• U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog (Security Affairs)\n  https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
@@ -202,16 +209,16 @@
 "text": "• 1Password links November security breach to fake job interview (BleepingComputer)\n  https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/\n\n• Breaking: Nearly 5,000 people affected by AMP Bank cyber attack (ABC News & Headlines – Australian Broadcasting Corporation)\n  https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEI4cU9LWG1QcXRYZk1jWkNUZVoybnVocTRWbl9kV3FjTzh5clViSFZXSldYZVpCXzloY0JSNXZtNWdod1FBMWxMbURUN19CeGNjUGluY1k2TjY5SW5jTG1CRWRVRHY2SGxrNzRKZ1M1TDYweHBRMlhET2JhS1dIY2NQZl9nSHhJdkhZRGlqMFQzYW5LbTlyVTlVYUdqaTY4TWNXaDJB?oc=5\n\n• Was Bonds hacked? Customer names, emails and phone numbers exposed through Yotpo, not Bonds' own systems (Nacionale)\n  https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGlzTGY0bkt0dUxvd093Wk5rYUlxOVA4RDNGbUVGeFc1NzVoa2tRWndOSjVyS2x0R3ZFMmdwNUsxUWFOQ1Y5aFkwZGw5eVY3a0pXOGhqRDZka3Nwd2tIYnZPZy1nWDMta0FfUk8wcTdQZDFJM2ZjOWViMkZvVVREaWF0UWg4aDlQLU1HVDU2LVNCY3FrRm0zRlUtb1U3Tk5OT3hvb3RqcTlJNTFJaW8wSXUxU280UWU4Nnl3M0h3cw?oc=5\n\n• Nagaland DGP Rupin Sharma’s WhatsApp account hacked, scammer seeks money from contacts (India Today NE)\n  https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWZqZW1ibTFEVlg4WEdCUHJ4dWhkNTZTSGp1UkpadmlraDM0VUM2MTl4VzNVNnFuLWxtTXpRcEF6N09HWEFFYWd1UlJKM2tWMnhRVnZPR2F2VHZZOGlMMjVzN29EeDk5WHVCdVUwcTNDeVZ6UncydE40eE1vcDc5ZmFIaWI3aEs2M3hac2dzS0k5ZENDYll1aEhwUVl3NFBhSUpfUmFfME9uR0M2NlduMDlqd3p5VDBlSWZPMV96d9IBxAFBVV95cUxPYmVsR1JMX2JGTnlSbGx0cWxWRDlhc19MYlZ4YTl6SzZXR1lXcnE4WDlHNDVxaS0wMUdUcEZ0ODEzM0gtS1dzZ1lXVFFINVRfcHVjM1RuWHRUeVNjaW9TeFlFcGljYmZhU29lRGVQV1FqMVR6eTNjVlU4V0pRRzFIVGdxVnJwS0czRlphaXQ3OXo5VTBHczR1Nlh5djQtc3pCMzhneDNTaElyd1BCLTFCWEVCc3lVUEl2Y2tPNENzSU5yY25W?oc=5",
 "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
 "date": "Fri, 18 Dec 2026 08:44:22 +0000"
-},
-{
-"guid": "IT-1797580522-30",
-"title": "💻 IT Cyber Incident Alert (6 new) - 18 Dec 13:25 IST",
-"text": "• 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft (The Hacker News)\n  https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html\n\n• Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks (The Hacker News)\n  https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html\n\n• U.S. Justice Department investigates data breach following NemesIIS cyberattack (TechGig)\n  https://news.google.com/rss/articles/CBMixgFBVV95cUxOM2pvNmlXQlFybDZkQTVBeE1UMjN4M3dNeURvblpERGx0ZEh2NFdKSkc2OTlnV1RiV3R6dEt4ZzFKX2dzR096dWtfcDJqTlFXWE9PelpJRllCNlc3NVRORko4MUJidDRVNW1QMlVaRERIRTEwdzFydlo3UWlUSzJ0TXB3RlU4Y3ZLZjhOM1pFb3hCemdtckdUSWVmNS1YVmFmeklpWV9GRkxVaTdsNDEtUW80ZVdXZWh6SDJYb2ppUVkzeGZtZGfSAcsBQVVfeXFMT09OdV9VZTgzQ19wekFMck9mbkdMM1NrWWxKNG9IX0hHSHJTM2g2T2hGSWo3a2plUzZaUGM1aDF3ZDItYUM4ekFDeDUwcldjVTJxczJfV0lpR0ctMWZxV1BxSEtnazBBOW1uZTRJODFvXzg0R3ZZYnd0QUZMYTFtRWhkUW9rNzliVTVrczFlYzEzYjNGaUFka2c2dDNqbDNJb3A2VnlKUUdNUFlCako1WnBuOUtYbVN0ZUM0NUt2SW91SUtoTlZXUVNaXzA?oc=5\n\n• SIG data breach reported (www.worldradio.ch)\n  https://news.google.com/rss/articles/CBMiekFVX3lxTE0zOUZYbHZISGFYZFBfMkhEa3pMZ1ZXM21wdUZqVE52VG9fT2hvb1d6LWh6eDhSMzQ4TnNoMDVoY2pVR3ZTMlYtbGhXREd5VHhNY29HYUNrcHlLcFFpSkxMMFRpWlFmUS05QmRyYmxKSzNlNUlXVzVzQkpB?oc=5\n\n• Australia's first known AI-assisted hack hit Coles harder than reported (ABC News & Headlines – Australian Broadcasting Corporation)\n  https://news.google.com/rss/articles/CBMipgFBVV95cUxOLV91SEs1emk2eDZaWmxZX3dGclhmSnIxUFhTODBmdkd4T0d4RUdGenBvcnloV1pIY0ZjSkRyMnphUk9OMjJISUdfY1hQRlo5N3lzdURrNk0wWnJHSTRKM1NIYlhuVUFUMFRtWVFOaXRPMzJlTnpiOWRKdGVwVnlWcXhzeXBmLWtXQ3g0M3NGMG1ReW5wY2prR2pMS1FSTjN3dlk4aHJn?oc=5\n\n• SBI website hacked? Bank terms claims fake, archive shows page was indeed defaced (Alt News)\n  https://news.google.com/rss/articles/CBMisAFBVV95cUxQMi1zTU5HSHRGWER1ZGRaNDJndElQQkZRVkZyYXpLVk4xQUhVYVlNMnN6WWhlZ1NSa0w2UTBrckp2OXBYS3lpcldJSHlDVzgxLWFwTzd6OFNDRmYtNjUyYWpFMmk2SGVpOS1aaDUzWkdDVWFoMlVRUEV0eEE0aUxGeU1hS2d3TGJtdUVNWWlVYmltem51OEFIN0lBVFBVRVpQWWhBVzBaeHZyeFZCMThfWA?oc=5",
-"link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-"date": "Fri, 18 Dec 2026 07:55:22 +0000"
 }
 ],
 "OT": [
+{
+"guid": "OT-1797687313-30",
+"title": "🏭 OT / Industrial Cyber Alert (1 new) - 19 Dec 19:05 IST",
+"text": "• Substation Attacks in the US: Moore County, Metcalf | GOS (globaloilshock.com)\n  https://news.google.com/rss/articles/CBMifkFVX3lxTE45Mzk1Uk5CYkZGNVBqX1UtR0RrRkZFXzY2ZlhlalFKM2dFNkNyNHhkN1JrRjVtbHN5VkJFM1pya0VlNl9GUTk2NkhOemZqZUh2WW82ZHRkU29LMnZLazJQeDRmVkhhcUU4b2s3eUVqMFNwWEd6NDNvTFk5NEJTZw?oc=5",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45Mzk1Uk5CYkZGNVBqX1UtR0RrRkZFXzY2ZlhlalFKM2dFNkNyNHhkN1JrRjVtbHN5VkJFM1pya0VlNl9GUTk2NkhOemZqZUh2WW82ZHRkU29LMnZLazJQeDRmVkhhcUU4b2s3eUVqMFNwWEd6NDNvTFk5NEJTZw?oc=5",
+"date": "Sat, 19 Dec 2026 13:35:13 +0000"
+},
 {
 "guid": "OT-1797683775-30",
 "title": "🏭 OT / Industrial Cyber Alert (1 new) - 19 Dec 18:06 IST",
@@ -414,13 +421,6 @@
 "text": "• Dragos identifies simple, likely AI-assisted malware used in US water utility attacks (Digg)\n  https://news.google.com/rss/articles/CBMiQkFVX3lxTFBCekctZGw3b25ZQWt3OVBINTJjSTItdzFnbm1IMlNoMzRmVkNkYkF4Y0VFOG93X1E5eVAycm44VzZ4dw?oc=5",
 "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBCekctZGw3b25ZQWt3OVBINTJjSTItdzFnbm1IMlNoMzRmVkNkYkF4Y0VFOG93X1E5eVAycm44VzZ4dw?oc=5",
 "date": "Thu, 17 Dec 2026 01:48:12 +0000"
-},
-{
-"guid": "OT-1797465547-30",
-"title": "🏭 OT / Industrial Cyber Alert (1 new) - 17 Dec 05:29 IST",
-"text": "• Op-Ed: The biggest ransomware threat to Australian industry often isn’t on the factory floor (Cyber Daily)\n  https://news.google.com/rss/articles/CBMizAFBVV95cUxPWENudTVDQWxtbHpRQkJLQndUbXNCbDQ1dFBKMFJpRDRkVXRNenB3eWxjVFRxUjZ4MFVIR2tnZUNGM2JpdmxSZHBrYVpOeG1uLWRRUFVvVEdETzItTTF1RGVIZlpGMHhrS0lkWEhvb21yc2xaYkp2MWlkVHBjQnNaVXNLSFRJN084RXczVC1pb2Vidllya1MtOXNfMlo1SDF4YVRVb2tzcm1BQmlNd0ZfczN5YzFrN0ZSY29QeVhqS1Fqc3dPWkowbFF6aVc?oc=5",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWENudTVDQWxtbHpRQkJLQndUbXNCbDQ1dFBKMFJpRDRkVXRNenB3eWxjVFRxUjZ4MFVIR2tnZUNGM2JpdmxSZHBrYVpOeG1uLWRRUFVvVEdETzItTTF1RGVIZlpGMHhrS0lkWEhvb21yc2xaYkp2MWlkVHBjQnNaVXNLSFRJN084RXczVC1pb2Vidllya1MtOXNfMlo1SDF4YVRVb2tzcm1BQmlNd0ZfczN5YzFrN0ZSY29QeVhqS1Fqc3dPWkowbFF6aVc?oc=5",
-"date": "Wed, 16 Dec 2026 23:59:07 +0000"
 }
 ]
 }

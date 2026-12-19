@@ -384,6 +384,27 @@
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTENGdk4xMUR5bkw5OXdMMmxoZG9JTkd0Ym54OXA5NUJpSmdIbTZVRnMxNnZ0NjFDek9QZkJuV2wwOUtuVTRfZGZaNExxTkk4cWhHYTRZcERtMmpab0JpT1ZBMWNmVXlySUJ0MjJsSnRDMlgtSmFMWDk5NW1hMThkRzNyd0Z2SVBfdWR3eTlZcw?oc=5",
 "summary": "Seedly Data Breach: Linked Bank Balances and Transactions Exposed for Some Users. What to Do https://www.misslobang.com/",
 "india": null
+},
+{
+"title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+"summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+"india": null
+},
+{
+"title": "Quest Diagnostics confirms data breach, 2.45 million people exposed",
+"source": "Pasquale Pillitteri",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFBWWlVKNGRMa2JGTjExUGFPR0RpM2ZwSGl2OV9jejlxTm9xMEdGdm5LTU1YaXZBSTVFU1ZWX0s3M1lkZUNRUXduU0hYSmpvTEVjeDNUbS1uUVBtWGxPNkVHaTRKcXJvVjZReUVZbVNLZ05rYkpQY0NTTDRhbTN1VndIUTRpQzA5X19udHJjWQ?oc=5",
+"summary": "Quest Diagnostics confirms data breach, 2.45 million people exposed Pasquale Pillitteri",
+"india": null
+},
+{
+"title": "Bank of Maharashtra Cyber Attack: Were customer details or banking transactions affected? Check what we know so far",
+"source": "News24Online",
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNlVmQjNOVldFZFJyX251eFppRkVMaHZrTzBTSlB6MXpVUDZZMENhVzBWZkZkcU1COVJBczZfNFRfR1NWYlRScURmM0ZqMmxnLTBQYTBELWRfYklhLXlyU0JwZUdjVDljTnlqdjExS1c4TVVoR1Fya21ybndUdDNONVRvUnc5UDRGR0Rsc0RVRHBmMlp5VDFsNjh2am1ES24ybjcwbFBkZW01bElldDdfSTBzMHh1OE5QYzRWMFk0cjBHQ2p5VTYxU0stNC1fay0zaUMtRTNISC1ZdXQ2UXpEUHNvM0R5RTV5cThR0gHvAUFVX3lxTE1JR2d5NnFGb3FlaGpiTGRmUzlzVWJ5Zkt6dWc1ZHhqRC0wMGd4eUVySl80X0dYOXoybWdKZHZwYVkzNElSQUdudW1yT2kwNXI1TGtUSk91UHBRQkNyNV9CYmtCdHl5WE9PcDZ5RjdpbzdxUDZsNWttMUpCVUNxdk93Y2RBUlFrYnpQNldKSEJDdUJsVlFWVjlXaGFWUldfbTFvNUJudVNqSUFLMjBGdmJ1WDY4dGxVVm45eF9oRE94Tm9zZVVmRnpPZkxTY1ZmTEZBV2VHWUxkdk9GbGlHNHNuLU9VYlJmNE1RallVeGdF?oc=5",
+"summary": "Bank of Maharashtra Cyber Attack: Were customer details or banking transactions affected? Check what we know so far News24Online",
+"india": true
 }
 ],
 "OT": [

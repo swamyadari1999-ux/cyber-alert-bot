@@ -1161,6 +1161,76 @@
 "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZDJseGgxRWN1V1ZXdWxFUHJaYkdmWnNVamZ6TVg3SDFMa2pUSGV0dXBteHRPSjhtOWdvV0E3RThPLTc3WjFfQjZKN184RUpxZTl3WGpNaFNYaUtCMXUybV8xRGdiWUFXa05VbHRTaWdyTGtQYVhSNjE0VTFveDEwQWdVYVNXUWx5Y0NhNUE4eUltMXctNGZsMmdIMm0wUkZEOXlJOUdoZFFrWl85S2lZNjBOd0JJQU02Znc2REI4SEJ4QU43bE8zckNHNElwRlRYa2JyR2o0MjdNa3RSWnhGYVNJMF9YU0FiQl94TFYwejQ0blNFLU1wZWNMNVlmRGU5OF9zQlN1eU_SAY8CQVVfeXFMUHVhQ09UbkpKa29yT2N5VVVmUTNMWXNNRzkxaE1YVDRiaVd4ZExqLUp2OTM2OGI5aUZUOE5wZ2JRQkJUXzBoRWdNRFVCNFJyY3hjT0ZETDFoRjRWbWNIQTNxd3d5MGRPQm1BeGFHcnhudnpkMnhVckRRcUEwZlZhMTM2UmUwOVVoZHF5d3lXUkhrSEx1RjNyZ1dVZXhzWDNGOXh5YS14Z2h5dXRZaHFnS0tObXVqX1hXWno3RWFVeTVqaVRDSU1QRlpoNDZvWTdiYkdMT1RmQkZZNnBhdnhVcjlKSzR4Yi1ZeER1cHBPU0N2LTl3SWxxUkJmWld1anZPSDVSYnpQeGdTRVczVC1vQQ?oc=5",
 "summary": "School Assembly News Headlines for December 21, 2026: Barcelona, Bank of Maharashtra Cyber Attack, Motorola Razr Flex and Other News Jagran Josh",
 "india": true
+},
+{
+"title": "DevGating PyPI Malware Hides Until it Reaches Developers",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/",
+"summary": "PyPI malware campaign hides its payload until a developer's own dependencies unlock it",
+"india": null
+},
+{
+"title": "Canada Says Export Permit Breach Affected 125,000 Documents",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
+"summary": "Canada says about 4,600 individuals or organizations were affected by its export system breach",
+"india": null
+},
+{
+"title": "New TZRat Android Malware Abuses Debugging to Stream Screens",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/",
+"summary": "New TZRat Android RAT abuses wireless debugging to stream victims' screens without consent",
+"india": null
+},
+{
+"title": "Pick n Pay Data Breach: 34 Customers, 6-Day Outage",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnNfVVRvRVVSLVFHRFpNeVVuM1pOanRncXBXZkZIVGNDM0E2YlRidUtaM1Y4MFhSY2IxY3VTQ0FDZ3RPRDE5RDVzUjkyZm1vdm4zV1hwZ0tVMTJhT3N6SEphZTNiNVhmZlVOOEpHZFAxUnJCSmVNc2pfbWp6RzBRWUJIQXhTVGRPb1dyeA?oc=5",
+"summary": "Pick n Pay Data Breach: 34 Customers, 6-Day Outage shattered.io",
+"india": null
+},
+{
+"title": "Data on thousands of Valais public employees stolen in cyberattack",
+"source": "Le Temps",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTdTUHNlZVlVR2VpT2dCLTZnT2FvdUc5cEZNT0hrS2djWHZ2UFI0YjlRNnF2bVZVeTFuYmYxem9JRV85aE1xY25lUkJWUVNtTzB0LWJzOW1qbHB3VVJuWE9nTDhhVkJkaTlQcldoVGhuYTB3VW13X29rQWNwdF9RMjk5aUVmYlpneGtRQmJzTzJUM0gyckVFT1Y0Nm4zelBrbEdMSmJLd0RyRmJudUxtMQ?oc=5",
+"summary": "Data on thousands of Valais public employees stolen in cyberattack Le Temps",
+"india": null
+},
+{
+"title": "Australia's Home Affairs Cyber Attack: What It Means for People Using Its Services",
+"source": "Around Prague",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQk96M2x1UF9OLTZ6TmZSWVJBb21pXzd6SC1rZU9aZnpmOFNhRHd1NnBQdC1fd2gtLVNRdTJ3NDJVT2M2YUJrX2NjS1k5X0dnWERSV2lQUC1RX3VTM29WRnpKRzNUYVVxNkVzSGpsa3FTZ2RZZTJiWVJHaEVBTEFJeUJ2TFVLUkQ4V3NUcmc5alVVMVpwOHZ6dU5sLVgtVGszSVBRTjdWa3FhVTFfQXM3QlA4Rkt2QQ?oc=5",
+"summary": "Australia's Home Affairs Cyber Attack: What It Means for People Using Its Services Around Prague",
+"india": null
+},
+{
+"title": "Addresses of police officers, judges stolen in Swiss cyberattack",
+"source": "News24",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUJxTVlCZjBJN05jVkJIbmtJRnJNNDVLVVRPT3ZOb1VwM01WcGdzN29UQVZCTHJpUWVWcTZ5c2NNcks5MzhEYUwyUllzOXFDR0xLTmc5Wm10ZjRpLWJvbzZab0Y0VGJTemRYZjBaTUVXaHJUTFJMZnFudTNKd3JKTjRBWlJFZnY4RHZUOWRHeGJheldRdEN1ejBkbE5zb0wxT1R3cGFuZ0RPamRBTDNV?oc=5",
+"summary": "Addresses of police officers, judges stolen in Swiss cyberattack News24",
+"india": null
+},
+{
+"title": "UI investigates alleged data breach, says no evidence student records compromised",
+"source": "The Guardian Nigeria News",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRTFEWm1XZy1DQXpQNGJZVGl4aUw3QXpwWlZ3QjV5b3lWRi0yRVVkVDEzMkN3anY3MnJ6Ri1XZjE3UHNMZGRGSmZURUU2TzVlRXQzZS1QY2hVclFVbzZleE53S2ZKM2N3VjJkQVFwa2J6V3o3dlNid2phRkZuR3l0WUU1VDFPRWlpdlVOcC1scFR2NzBNZjVOZ3lHTzBhb253Z0NhSnhHWW9tZw?oc=5",
+"summary": "UI investigates alleged data breach, says no evidence student records compromised The Guardian Nigeria News",
+"india": null
+},
+{
+"title": "UPSC Key: Cyber attack, Himalayan ibex, and Rare earth magnets",
+"source": "The Indian Express",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYnJZdGNjZFk4eDhlQjMyM1JFSzRRanhOSTNtdWRYTGNoRVowQ2x0d0pnd3ZvMmFNYjVoUWNyTnpLQW1iR2ZkUFZSSldZa2tTRHhGQkt6NkdicF9kWVdQTWlXUW1COG5La1RqWENNeVBzNHdMdEtiRUtrekJodUFPTy1nOGxZM1BRRktzV3FlZEZlZzJmUXNtcndkWUx1WU9zZk43eWRWUkVHS2Juck1GcUxfVV8zS2NkZFk2RdIBwwFBVV95cUxPaUFmQ0FKSjZWUmhTNE01ci16b1RfNXhrZE9UeUsyOGgxYzI2SmFrRmo3ZHFzYllEc3BYVkkzRy1wQUU2aHRKWXJ1ckoyMUUwbzBSUnJZMnJFUXdjT0NLRERDR3RMZXZmbGlKajVURGhicmFHU2Nqd2ZWeEl2QmZZWDUxbVRUclVSbjViSzhIdENhYXlOc01LdVZwTXY4ejBzbXgyOV9oT3BNWGhVOHlsX01HNURMWW15STlvc1V0c1JveEU?oc=5",
+"summary": "UPSC Key: Cyber attack, Himalayan ibex, and Rare earth magnets The Indian Express",
+"india": true
+},
+{
+"title": "BCCI recovers stolen funds after Rs920m cyberattack",
+"source": "Minute Mirror",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BWeHdDRGxYdTRrVUQxMktXWGpnV1A5TmV5UDlUVE1sRVBQNllqaUZrTFg1QW9rWXlYR192ZzVDMHlIXzJiZlFoZGZDZERCclJVVmhoNk9qeHY3Q1BRSHNSUnc2bHEwbFpsMGVOLXN3S21HVGVyZzg5MEZKWlNhUU9pRzFOM1BNRWd5bkt3bU8?oc=5",
+"summary": "BCCI recovers stolen funds after Rs920m cyberattack Minute Mirror",
+"india": true
 }
 ],
 "OT": [
@@ -1295,6 +1365,20 @@
 "source": "International Business Times Australia",
 "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RbW9WRjdqVU1LNHNBQS1NRU14eHQ3ODlGb1ljLTl4X2MzcTZLZktTTmg2YVZyOU5lRE1yanY2aGliYWRNLWJXOWl4emtOLVI1QVNMYzYyNHA4U0cxVXVJc0VkSjlYUXlWYXp0NU9xR2VXUnp5OXJMaGR4SDVMOVU?oc=5",
 "summary": "GTA 6 PC Port Crackdown Escalates As Take-Two Sends Cease-And-Desist Letters And Experts Warn Of Malware International Business Times Australia",
+"india": true
+},
+{
+"title": "Japanese Power Generation Giant JERA Reveals Breach",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
+"summary": "Japanese energy company JERA has reported a breach of internal data",
+"india": null
+},
+{
+"title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions",
+"source": "www.indiagazette.com",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLU1FTzlrdS03d1NMbGlEVm1lakI0V2t5S0ZmNGJfbkQ0Q053TlhlTW5Pd2M1Z2FvNlVLMlFJVkJVLUVFX1FTd1BOQkpIbGlOd1UtdXBITkVkVjRVd2JNS2x1am01cmk0TWphd3dfUWVVNXJKTVN3RTBiM3JQQUV4VV9BYUFrOXRnS2F2Wms0d2tVc1VEeUF1cUYxVEEzMlhZV3dIb0Y0RXFvYUZKLVhlRTVFc2g0VmJ4Y1RUT21qSUVDWGxjRk5RdXZyaENnaURUSm1pMQ?oc=5",
+"summary": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions www.indiagazette.com",
 "india": true
 }
 ],

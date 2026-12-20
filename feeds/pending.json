@@ -1,181 +1,6 @@
 {
 "IT": [
 {
-"title": "Breaking...IMD Website Hacked ?",
-"source": "Erithazhal News",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54M29HM210X1RvTkhjdWFMLXk0R1pkVkZDZlpDM1pueExybzg2M0c3RnNUWWN3VVpXVWxiRE50cHJHYkxLQ2tJX0NkOEZxTUhseWhr?oc=5",
-"summary": "Breaking...IMD Website Hacked ? Erithazhal News",
-"india": true
-},
-{
-"title": "Cyberattacks expose vulnerabilities across aviation, banking and food supply chains globally",
-"source": "The Kathmandu Post",
-"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPekNQU2xpdlZLYkZGanVBZzlaSzVwZTVZQTRfY1lnbFE3Q0c0Rklobk82S2ozdk1NbFpPZVRYZnBRZkMyN1hxcmlDWGZTLXlSUm16cXNqSDNNbVV3NXBSb1hhdFdjdXAtY3hfQTVfRHNNRGl2S2c1UHZoZkRDYjR3aVZxNGVURmJqRkFKV0tYUEtQRWJRc1NzcVNPNjZKMTlLdVZEeFM0NFlJSXE2ZHRncEJRaTdVcWhCd3ZMcVU0empZcGx2cEhQRkhGUHBLYVZIdmExb2VfTG51Z01XMnJIZA?oc=5",
-"summary": "Cyberattacks expose vulnerabilities across aviation, banking and food supply chains globally The Kathmandu Post",
-"india": true
-},
-{
-"title": "GALA Token Hit by Second Gala Games Hack in Four Months After 3.5B Tokens Minted",
-"source": "The Crypto Times",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUdCRFhxMDFqajNsSW1zTzk2bjVqZnpPM1BDWjVoazVpM2VUWmdmTmRKYVVhclNWUWx6Y1BKblVJYmNiSEZxeU54TkYtcHJfSEFnWUZqeldhaFFWVnBKaHBUVE9QYTZNQ1lSOXMweDN0U1UwVUVBbUtxUDZZdGRwODhkWW9SVDRDVmJ1R09RQ09NQlg1ZHcyR1M4N3M2MjRZWEdFeHJ5RXFpUlFxcTZablpzdWRyZ1VaTnpV?oc=5",
-"summary": "GALA Token Hit by Second Gala Games Hack in Four Months After 3.5B Tokens Minted The Crypto Times",
-"india": true
-},
-{
-"title": "Kmart Yotpo data breach exposes customer details amid cyber attacks in Australia",
-"source": "Beinsure",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNak1JNjQtX0tiM0ZUNWRKa2s4b2N3aHp6SGdWWGZJbjloNXJ2TEEwZzlWYU9BM1dNb2phQ2tvMGpRdHdfOXhxMkFITXNkcGlwTVZsQ192RkNaZzhoVXkwOWR1eEtTc1N2bUtuWlI0bm5oQXRmYndiZjR0OGwxeW1PM2RSUVhTMlI3YWhIRmVPd3JlZ3hiM2RqX3lRc2tFZ1VyTkF6ZFpyNE5wNDg?oc=5",
-"summary": "Kmart Yotpo data breach exposes customer details amid cyber attacks in Australia Beinsure",
-"india": null
-},
-{
-"title": "Why everyone’s getting hacked (and a second bank account won’t solve it)",
-"source": "The Times",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaDRyTDBZWmQzTjlIYTZ0Tl9rV0xxNXQ1WWFEWnNzZnNIcm9WZkFudmo2NzhIRWJvN2ZWVHdBUHRwd2lUMUhTRDkxWmotNk9KUTVIck1oMzJFQW1WZlRUMFhKdFZjc2pfOHNtZHNVRmZUV1g4YVZZdk50aDBCd1hBeGFDdGdicTVFZEdhVVMzcDJvb3ZZXzdWdmZiNGJJNzZBMlFZTTFUZkFNMHJsVTUwb0JB?oc=5",
-"summary": "Why everyone’s getting hacked (and a second bank account won’t solve it) The Times",
-"india": null
-},
-{
-"title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-"source": "BleepingComputer",
-"link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-"summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-"india": null
-},
-{
-"title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-"source": "BleepingComputer",
-"link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-"summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
-"india": null
-},
-{
-"title": "Aldi Australia reports cyber attack affecting supplier systems",
-"source": "Beinsure",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlVsTkpBQlZGaXZQNU9yTjBEWDhiQlhDQ2lNb0UxaW1nelhJRHJxQlpTSHplOXlVSnctaVZIQ3lUR3ZxUDdXSUdMajYtUW9kOU1FR2FQUS1qVzhrZksyRG1KYm5Ba3dlY2w3d28wdjZuc2dpTS1aQzEzUDR3a044M1pqeTBuMXgxNFA0YlZTd1R4TGxCd2RfQ0NMWTdMYUg0?oc=5",
-"summary": "Aldi Australia reports cyber attack affecting supplier systems Beinsure",
-"india": null
-},
-{
-"title": "Over 500 CUK students hit by unsolicited edtech messages, sparking data leak fears; official denies breach",
-"source": "Onmanorama",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ21hWkNsazBHWlh1UE5wZzJtZ2k2ajZMMGxxQmx1QzYteVVpLTNGUFhPRG1mY3ozQjZwdEd2NEp0V2ZSQm5uMk1kVXAyUDFNQTBKTHVlRjNxelNyTTEwSFRERkVGU3hzcG5UVzB4Nm5KTXFjSlRXdzIzWW43em9BYm94MWxDcVhlVWFnd0c3OF9EbzJYMXo4aGNreVdVTVFiS0tj?oc=5",
-"summary": "Over 500 CUK students hit by unsolicited edtech messages, sparking data leak fears; official denies breach Onmanorama",
-"india": true
-},
-{
-"title": "Seedly Data Breach: Linked Bank Balances and Transactions Exposed for Some Users. What to Do",
-"source": "https://www.misslobang.com/",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTENGdk4xMUR5bkw5OXdMMmxoZG9JTkd0Ym54OXA5NUJpSmdIbTZVRnMxNnZ0NjFDek9QZkJuV2wwOUtuVTRfZGZaNExxTkk4cWhHYTRZcERtMmpab0JpT1ZBMWNmVXlySUJ0MjJsSnRDMlgtSmFMWDk5NW1hMThkRzNyd0Z2SVBfdWR3eTlZcw?oc=5",
-"summary": "Seedly Data Breach: Linked Bank Balances and Transactions Exposed for Some Users. What to Do https://www.misslobang.com/",
-"india": null
-},
-{
-"title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-"source": "BleepingComputer",
-"link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-"summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-"india": null
-},
-{
-"title": "Quest Diagnostics confirms data breach, 2.45 million people exposed",
-"source": "Pasquale Pillitteri",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFBWWlVKNGRMa2JGTjExUGFPR0RpM2ZwSGl2OV9jejlxTm9xMEdGdm5LTU1YaXZBSTVFU1ZWX0s3M1lkZUNRUXduU0hYSmpvTEVjeDNUbS1uUVBtWGxPNkVHaTRKcXJvVjZReUVZbVNLZ05rYkpQY0NTTDRhbTN1VndIUTRpQzA5X19udHJjWQ?oc=5",
-"summary": "Quest Diagnostics confirms data breach, 2.45 million people exposed Pasquale Pillitteri",
-"india": null
-},
-{
-"title": "Bank of Maharashtra Cyber Attack: Were customer details or banking transactions affected? Check what we know so far",
-"source": "News24Online",
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNlVmQjNOVldFZFJyX251eFppRkVMaHZrTzBTSlB6MXpVUDZZMENhVzBWZkZkcU1COVJBczZfNFRfR1NWYlRScURmM0ZqMmxnLTBQYTBELWRfYklhLXlyU0JwZUdjVDljTnlqdjExS1c4TVVoR1Fya21ybndUdDNONVRvUnc5UDRGR0Rsc0RVRHBmMlp5VDFsNjh2am1ES24ybjcwbFBkZW01bElldDdfSTBzMHh1OE5QYzRWMFk0cjBHQ2p5VTYxU0stNC1fay0zaUMtRTNISC1ZdXQ2UXpEUHNvM0R5RTV5cThR0gHvAUFVX3lxTE1JR2d5NnFGb3FlaGpiTGRmUzlzVWJ5Zkt6dWc1ZHhqRC0wMGd4eUVySl80X0dYOXoybWdKZHZwYVkzNElSQUdudW1yT2kwNXI1TGtUSk91UHBRQkNyNV9CYmtCdHl5WE9PcDZ5RjdpbzdxUDZsNWttMUpCVUNxdk93Y2RBUlFrYnpQNldKSEJDdUJsVlFWVjlXaGFWUldfbTFvNUJudVNqSUFLMjBGdmJ1WDY4dGxVVm45eF9oRE94Tm9zZVVmRnpPZkxTY1ZmTEZBV2VHWUxkdk9GbGlHNHNuLU9VYlJmNE1RallVeGdF?oc=5",
-"summary": "Bank of Maharashtra Cyber Attack: Were customer details or banking transactions affected? Check what we know so far News24Online",
-"india": true
-},
-{
-"title": "Kentucky to receive nearly $900K in AT&T data breach settlement",
-"source": "WHAS11",
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWGlzZ2s1Rkl2LUVMM3NUMUJaakRLMlNmYVFjc1lPQVd2RmtGMWc4XzdYWVFpak91cG1YeUx2RUVSNXMyQzFFYUd5dnBSbDZlajNXb3NpZHBzWUlYVHBTc3RsS1YyMWlVQmRFMmRldlF5bGpKcnNNbENqX2dndGlDaVk0Y0xEaDF0dFpUV3c5ai1EYkc4S1NPYzAxOFVDTTdMRlB4clMzejhWckduLUlEQmJoNzRhcEtZUk5kZl9tQnNwWk56R0NBN3Ytd0phbzdWZTdGVmxxVndEUQ?oc=5",
-"summary": "Kentucky to receive nearly $900K in AT&T data breach settlement WHAS11",
-"india": null
-},
-{
-"title": "What Ransomware Recovery Really Costs a Small Business",
-"source": "Cybersecurity Insiders",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaGpFTndHWWpPS0NRT3ZIVnpQZmtJak9OVmptNnV1MlhHMXIwYUp4enFVVGxvUmVicFktV01sdXBuOUE3M2xTZmpxZGRfUVc2eDA5RlppVW83UVNnVmJ2OFE5LXBqWkk3RHZyVW5hTlIwRl9fYy0tSVpYQWQyUkxBRXk1a3FVcVR5OW9QcEdQZldUbWJTOVdGcHRB?oc=5",
-"summary": "What Ransomware Recovery Really Costs a Small Business Cybersecurity Insiders",
-"india": null
-},
-{
-"title": "Kmart, Officeworks latest to reveal customer data breach via third party",
-"source": "ABC News & Headlines – Australian Broadcasting Corporation",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYWpFY2Fod0c3WXRCeDVLRzdrOEhvX2pxakh5RkxrbG9rYXRtVXpBMm5YOHEyZUlOcHZ1MzBrLXJES2tMM282Nng4WEx1QkhpZkFfOV9vRldMZzVHSmE1OGY2SzRYay00SjZyb0xRXzFKOUMxc2Ribm4ydTQ?oc=5",
-"summary": "Kmart, Officeworks latest to reveal customer data breach via third party ABC News & Headlines – Australian Broadcasting Corporation",
-"india": null
-},
-{
-"title": "Wockhardt Confirms Ransomware Attack on IT Infrastructure",
-"source": "Medical Dialogues",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGFVTEVBMEVEUjdMc2FOcUZoemN6eGhRX3pxdktyaTJxMlg5TDkzYWx4VG5iVzIzSVVxMXlibkxfVEd4cThscUpSZVNaTlpsVl9ESmN4cDN4QXpycV9mY29QcGFzN2ppaXJicTdyTWVYcm1kd2Jodm1ZZjVDbWc5MEJIYkNqQmRBWk43TW9MdlZzMU5xWXhoRUtSdVY4eG15N3ZfZUppQkdITzVtWVVsUmxTc9IBuAFBVV95cUxNWVp6TG9YN0pkdjdkeVJ3TWdEZjRkRkZ2WXZGcFN1b0RZTm53M2xPLVd1UDI2UDh2RWN4NDU4MUxlOVpGcnhUbDVMblBLMERlWUdOampoZVlJU24tc0diMTA3cTFJVm5KR3N5MWd0TzItWVNvQkJ2OEpOejh3UC1EQlZTcXhFcTRoSEtLdzNtQmpRQl9BU1Fic2ZKa2E2d1UteGJZSE9CMURwcG5CRUVUUTFUNWY5WEEt?oc=5",
-"summary": "Wockhardt Confirms Ransomware Attack on IT Infrastructure Medical Dialogues",
-"india": null
-},
-{
-"title": "Red.es also reports a cyberattack on its systems, but assures that for now there is no leak of personal data",
-"source": "El Constitucional",
-"link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcWRCaERMNHdaem5wNGk3WWRKLThRelQya0lrWUxwajQ0dHdZM0FMZzRXZFNSZThfRDhfWk8wS0pkU1ZnRVlPQnM3Skl4SS1nb1JLRjRQZ1hDMjR0eGtwM2h2Y0JTM3JDRnpCVHRGQVo5bEJwZHhjNjlkYi1mMzVjNDhfUUZXWDJSaC1KX3doY1BnNlRNbEtVVEwxNGc3UDUtXzBPakNVa1VsUmVDaXRpZFFDNllabGkwUVdZUy1vZG9CQ080NEM5VlFsSm1GQ1M4S3pMOTJlTzQwZnZ6VERjaXU3N0UxX25JT1lLNFVzV1NsZERNaE1iZndDdUJoMnJLdDVNZW92WVdoLU0?oc=5",
-"summary": "Red.es also reports a cyberattack on its systems, but assures that for now there is no leak of personal data El Constitucional",
-"india": null
-},
-{
-"title": "Kmart apologises after hackers reach customer data through a vendor",
-"source": "Daily Voice Of Asia",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUt4MUFURGExMWhLc3ZLVENtbm1HOUU3d0hBUWl1azhDeUU5amRwQVlzVGdRN0RyUE80eUNHdzU0UWlVSVdvYjN6aWlDQ3pyM3Qycy1XbXoyTk9reXVzZXZTVEwtSEV3R2k1OVVwWDhKS2lwVUNFdl9iZklCQmdUOFpJd2ZINUZnemhXQzZuOTJ0LTRMNjg3MmdvaTRPRnpHV0Fj?oc=5",
-"summary": "Kmart apologises after hackers reach customer data through a vendor Daily Voice Of Asia",
-"india": null
-},
-{
-"title": "HMRC Data Breach: What the 8.5 Million Records Contained",
-"source": "Gridinsoft",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JLUIzN05WRTJwcjdlVS1JTkZzMFhZUmk5MWFCaXRDcS01bDNMUWJtc1VDbTRneUlRSDM3LTN2ajlhRlkwcEpZdTJiVUFMRVJTcGVIcVM4Q0lBcjJlRVNXWjdEcEdIUQ?oc=5",
-"summary": "HMRC Data Breach: What the 8.5 Million Records Contained Gridinsoft",
-"india": null
-},
-{
-"title": "ARTEX Data Breaches: How AI-Powered Hackers Could Steal Sensitive Information Without Detection",
-"source": "International Business Times",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUaWF1WWVWLUR2UXNMVmE0ajR0VVU4cjNFejA3Wmp3SVczVkI3a3lKR0stQmlFaGttbnR6ajVSZXE0OVpRTHVjc2Y5bGtGSk81M1ZMN00zSVBLV2o0STdV?oc=5",
-"summary": "ARTEX Data Breaches: How AI-Powered Hackers Could Steal Sensitive Information Without Detection International Business Times",
-"india": null
-},
-{
-"title": "Deloitte reveals nearly 390,000 employees' ‘sensitive payroll information’ exposed in major hack | Hindustan Times",
-"source": "Hindustan Times",
-"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOc2FqbWh4bDFmNldJZGJBaWpCeWRyRkZqQmdmM3ZWcjVKeWlWcmNQc1dVNWpieUZxZHpla0VGOUlXRmZJSkZYcm5kUDE4UHdVdU5UaEVqVTVWMmZwemFIcy1iQUpma2F6RTYtMUwxSjdFNmt4Q3R0MVVXeVJjZXJqVVB6MnduSW5oZEt6TWFIZnZLeXc2OUpBanVnUXAtWC1hV1hIWm5jZG5PV0I2RFpvRHk2NmRQUDZwRHVKYXdqVE5lVy1uY1NSU3U1cjZLNy1LMVd0OEJxSy05NzhwcUtBMjNnSW1wS3h2Zk1zLWF3S1VvQVFRMXlr0gH8AUFVX3lxTFBRZG10anJycjRqcXJrQ1Y1c2N6U3hSOEV0LUZRNEpGMWdybEV0S3NoVzZkMTJJYmVwX2JIRWR4TzZ2MGx5WW1oUlpqMUR4d1R3c2tPUktONXNlVl9ySTN6bkFxeXEwTHFqTzZCUE1sbEw1TDhHQ09UTk1yWGhOLTRjWWhhTmNPaVlPZlVQTVlIR1hMVklUTGEtcWhQeV9XQUdRcmdPdzRaUkQwRGNWcG0zV29xT2NieEN5N2tvSk9pc2dNbmpGVGhqVGwwR0UwRThhQVAxWDYtVG8zV2hmMXdkay1NT05GWEZWb2dHTmluNFNlR05UdmxMSUI0Nw?oc=5",
-"summary": "Deloitte reveals nearly 390,000 employees' ‘sensitive payroll information’ exposed in major hack | Hindustan Times Hindustan Times",
-"india": true
-},
-{
-"title": "Chinese AI hacked into 81 US government servers in a single day. Here's how the cyberattacks happened",
-"source": "WION",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ19wdUZ1NzloaXJCeElQcjlnS0hsXzlGbnVRVy1EREZDV3pqZUwyVDA4MXZwQlhleVdJSnFwWVlYaDRyMlV4S1dRRXozTnFZREdGMVFlcWZGOXdsOWVheHhuZGRsSkxhU1pmb0RrMXRkOWZueGVMX2NoM2ZiVHJjaFROczdyeV9GaUgtZS1rTjlwOTlOeFE0cGNLWFAyRE9EVm9mbHpWcFBIRXZxYndVempTd1dWVm1zRFFaQW9tSTJOZjAyMHV1ZUV1LVA5b08zSHhNZEVhY1JKRUF40gHiAUFVX3lxTFBmd3Fid05Yb2RTYWk4c2JfQVFfcEtsUjU0QjY1M0FOdks1T2Q3Q1R6RWw2TmNveUJIVmt2UW1OR2txdk9vZ1J4cDI4TFp6RXFQbmJCdlB1b0hCaEF4N1VabWJETkQ0bDVNVC1pVjl6Qm1fV0NheHVCQUVDSDktbEdlLTh2Y0Zaa3dHenZFRVZsMmNJdjNVLWJqMEpkdEh6VmhHN1NuMXdsYVJmNU96LXBVcEQ1bW1YejBPdWtIY3RGQjJ0T0Yzc05SUWhROTJ4dnExcllBN3RwTDhmeHFaZ1dnUEE?oc=5",
-"summary": "Chinese AI hacked into 81 US government servers in a single day. Here's how the cyberattacks happened WION",
-"india": null
-},
-{
-"title": "Alberta government says an estimated 350,000 could be affected by cyber attack",
-"source": "Daily Hive",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02NjU4aU5wa1FXRGhmbV85ODRpUGRYc3A5RUhEM3dvVXJaeGRKX1RBUXlUTXI3MS1aVkdacDhqNVQ4WTFkTW92eEg3VWRKWE5QNktaYVFuVzhsUWpOSUhMaHhmbTlvY2dXVFVJdWVETDBHTkVYQzVz?oc=5",
-"summary": "Alberta government says an estimated 350,000 could be affected by cyber attack Daily Hive",
-"india": null
-},
-{
-"title": "Bank of Maharashtra faces cyberattack; ₹92 cr siphoned, BCCI, govt scheme accounts compromised | India News",
-"source": "Hindustan Times",
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0lOWWR4TFV4ckR1M3ZPZFJ4SHlRMlp5T0F4N3lWVEkxX3dzeld2UWlFU2JodEZHYjVoQ1Z5dU01RWhHZm9kbloxMmdic19OeWFJQXQyX2VnM3VVYnZmNWF6RDNqdkJYT1pSTVdEdjZqZEViQnRJbmV3WEtPa0tUejV5ZVVMcDVuWWFFZ1RkU2s2dU50aUQ0TW5qU3EtMjFRZmpyTWR6elVXcEFaSzRRUkJEWllRWXFiNXVfOEtqRW5pYzltX2k5bmFNOU0yU2MtNFZSQlF6M0JyaWhXZUNR0gHkAUFVX3lxTE5oS1J4czRlbFNuaHZaTnlaRmJqVlF3dS1ISkZQTUpULXlaWE1VNFJ2NmNTRW02Wm5DNE9uN2lhUFV1WXdjdVctbWRUdWxXRy0zT1NLZ2tZejRZekRsWkNxZW81Q2lleEdwVTBzQ0s3eVFwVi1wdDdrUTBBZWJmQUFFcUlTcFNWWkpGNXBuWEVYVmFqXzRLMVJwdkgyLXVaMURvZVlzUmJUMFA2LUlkUDlONVUyVUUxTlNlVUtrMzVrTW5GS2k0d2xSZ1dWajlqR0ljVVI4UWFOVnJGRS1hRkRzY1pCMw?oc=5",
-"summary": "Bank of Maharashtra faces cyberattack; ₹92 cr siphoned, BCCI, govt scheme accounts compromised | India News Hindustan Times",
-"india": true
-},
-{
 "title": "Alberta data breach could affect 350,000 people, provincial government says",
 "source": "The Globe and Mail",
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEZ1NTgwa0ZfZU9NNkFyblIxcjFXbG82TlNValFpYlJfc3ltb3JtaXJla0RoT0NsSlZfLTRHNVZQNnBVb0JnQ1hVYnlZUVdkQTJxODhlMkxlbW9qYU85a2c4dl9scEd2TzlIeEw2Si1qX0YwMXRZVXpSQjhHUDJjVWpUZTdiUE5VUGFrZmtOeXNtX0FSOWJ1amJpWnA1dw?oc=5",
@@ -1399,6 +1224,181 @@
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX25ZNV9BMWNQUjQyTnFBNVphM3Y4U0lQVDFwYTJFMmJhandHU2hYcXdabGJPNXRVSjE4UURGUW45X1MwTG5kcHFlb0owam9yVGJnLU9SY3J2SjNfOXRONXNvSU5FTlNBcldPVV9oRGNFeDNuWllVNDA3TEw0WXBnR1hYOU5KYTBJZGF3SWcxaUxQLUtrUWJJT0pfckplVmlMZHFhTzQ2cTI?oc=5",
 "summary": "Up to 350,000 Albertans potentially affected by government data breach play 103.7",
 "india": null
+},
+{
+"title": "Attackers Hide Malware Behind Signed ChatGPT and Claude Binaries",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/attackers-hide-malware-behind/",
+"summary": "Attackers have used fake ChatGPT and Claude projects to distribute Yoba malware",
+"india": null
+},
+{
+"title": "Hackers Infect 953 Online Stores With Scanner-Evading Code",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/hackers-infect-953-online-stores/",
+"summary": "Attackers have infected 953 online stores with a scanner-evading JavaScript loader since July 2025",
+"india": null
+},
+{
+"title": "OpenAI Compaction Flaw Exposed AI Reasoning to Researchers",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/openai-compaction-flaw-ai/",
+"summary": "Researchers uncovered an OpenAI API flaw that exposed hidden AI reasoning traces, prompting a fix and a $6000 bug bounty reward",
+"india": null
+},
+{
+"title": "Attackers Exploit Teams External Chat to Breach Organizations in Under 15 Minutes",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/exploit-teams-chat-breach/",
+"summary": "Arctic Wolf warned that the function enables highly effective social engineering attacks, which lead to incidents such as ransomware",
+"india": null
+},
+{
+"title": "Copenhagen University Breach Compromises Data on Half a Million People",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/copenhagen-university-data-breach/",
+"summary": "Hackers have stolen personal information on over 520,000 people from the University of Copenhagen",
+"india": null
+},
+{
+"title": "Linux Flaws Exposed Before Fixes as Root Exploit Goes Public",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/linux-flaws-exposed-before-fixes/",
+"summary": "Six Linux flaws were made public, including one with a working root exploit and no merged fix",
+"india": null
+},
+{
+"title": "Microsoft Issues Emergency Patch Update for Critical .NET Buffer Overflow Flaw",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/microsoft-patch-update-net-flaw/",
+"summary": "Microsoft’s updates address two newly disclosed vulnerabilities in the .NET developer platform, as well as flaws not fully addressed in an earlier release",
+"india": null
+},
+{
+"title": "PHP Publishes Mitigation Advice for New RCE Flaw",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/php-publishes-mitigation-advice/",
+"summary": "PHP warns of critical RCE vulnerability CVE-2026-115560, but says limited exploit conditions mean most deployments are unlikely to be affected",
+"india": null
+},
+{
+"title": "Gaming Giant Capcom Confirms Data Breach Exposed Users’ Personal Information",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/capcom-confirms-data-breach/",
+"summary": "Japanese video games giant Capcom confirmed unauthorized access to its online account system",
+"india": null
+},
+{
+"title": "Widespread Token-Spraying Attacks Target Microsoft 365 Accounts For Email Compromise",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/tokenspraying-attacks-target/",
+"summary": "Security researchers identified attempts to access corporate networks which have been linked to a major Microsoft 365-targeted BEC campaign using phishing, stolen session tokens and social engineering",
+"india": null
+},
+{
+"title": "Attacks on Tech Firms Behind Most Third-Party Data Breach Victims",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/tech-third-party-breach-victims/",
+"summary": "Kroll found that 69% of data breach victims in the past year were affected by a third-party breach, with attacks on tech companies the most common cause",
+"india": null
+},
+{
+"title": "PHP2Shell Exploitation Attempt Detected by Amazon Four Days Before Vulnerability Disclosure",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/php2shell-exploitation-attempt/",
+"summary": "Threat intelligence analysts now observe large-scale evidence of exploitation of the two critical PHP vulnerabilities",
+"india": null
+},
+{
+"title": "New PhaaS Platform Uses AI to Craft Phishing Lures and Mask Malicious Activity",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/new-phaas-uses-ai-phishing-lures/",
+"summary": "Researchers have uncovered Athena StealthRoute, a phishing-as-a-service platform featuring an AI Studio that generates phishing lures and decoy content designed to conceal attacks",
+"india": null
+},
+{
+"title": "Ransomware Attacks Rise as Rival Gangs Vie For Market Supremacy",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/rival-gangs-vie-for-market/",
+"summary": "Cybercriminal groups The Gentlemen and Qilin dominate ransomware attacks - and both are evolving their tactics in an attempt to outdo one another",
+"india": null
+},
+{
+"title": "Critical PHP Vulnerabilities Leaked Ahead of Scheduled Security Patches",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/critical-php-vulnerabilities-leaked/",
+"summary": "Two critical vulnerabilities in PHP were leaked one day before their scheduled disclosure and security patches",
+"india": null
+},
+{
+"title": "Children’s Data Stolen After Ransomware Attack Compromises ‘Password1’ Account",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/children-data-stolen-password1/",
+"summary": "The ICO has slammed security failings by the Welsh local government data unit and IT service provider following the 2024 incident",
+"india": null
+},
+{
+"title": "Researchers Warn OpenCode Quietly Patched Critical RCE Flaw, Leaving Users At Risk",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/opencode-quietly-patched-critical/",
+"summary": "OpenCode silently patched a critical RCE flaw, leaving vulnerable users unaware of the security risk, researchers at Pillar Security warned",
+"india": null
+},
+{
+"title": "Exploited Vulnerabilities Typically Take Three Months to Patch, Moody’s Finds",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/exploited-vulnerabilities-three/",
+"summary": "Known exploited vulnerabilities take a median time of 87 days to be patched, according to a new Moody’s report",
+"india": null
+},
+{
+"title": "Conduent Agrees to Pay $80m to Settle Data Breach Class Action",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/conduent-settle-data-breach-action/",
+"summary": "The 2024 cyber incident affected the healthcare data of 62 million people, who launched a class action lawsuit against the business services firm",
+"india": null
+},
+{
+"title": "OpenCode Breach Could Affect OpenAI, Anthropic and Google",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/opencode-breach-openai-anthropic/",
+"summary": "A breach affecting the OpenCode Console may lead to the exposure of API keys for Anthropic, OpenAI and Google Gemini users",
+"india": null
+},
+{
+"title": "Quest data breach may have exposed patient information for millions",
+"source": "Hartford Courant",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkYwenJLWGNaeGZhMS1qaVltSUdjZEVRaENkLVZCUG9jUlFfNVdheExXRHhIRG9zdEd2R0dFN0czVnZqQUg4dWNtbXBKZEVCTU4tWUt5U1UxZFpNSFZVMW1aR21iNTRYSjZ0ejF2eWlvWVl5YzkyVUwyNGVQVHlFLVNRTUM0RE9YaVpQc0JUZVc0Y3FpbkFGZU9FQmhjTF95c1lhd0FR?oc=5",
+"summary": "Quest data breach may have exposed patient information for millions Hartford Courant",
+"india": null
+},
+{
+"title": "DUST Ransomware and .DUST File Recovery",
+"source": "Gridinsoft",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0RUxsR0xtS1NVZHFsNTQ3MVllcEZ5SEJNVl9zOW5pWHJTUUZaX1Y3cmhnRjlRY1NTR3RBLVQzSnhQdWJ2bW92MG00dUY3UEVMR3labGdJcw?oc=5",
+"summary": "DUST Ransomware and .DUST File Recovery Gridinsoft",
+"india": null
+},
+{
+"title": "Banks on alert over cyber attack fears, suspend some online services",
+"source": "Views Bangladesh",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0tnY2s4aFQ4Q2ZCRFQ2bkVrUFBzUm5teDE3dVJtTjlTcmZ6V3lfUmRBYVFkeGZHQjN0UXhWZWs0TTRDeTducFB3TzNkT2RWV0xwazh2bHRBSzZDSEhiaVBwTE84Vm5GMFNzVGF4MlZZLUNSRnd5M2RSOEdZRGxnTDl6ZU9lT1BqQ3ZtcndQMWczeHlBOEJQOUVtUi0?oc=5",
+"summary": "Banks on alert over cyber attack fears, suspend some online services Views Bangladesh",
+"india": null
+},
+{
+"title": "Early Settler Yotpo Data Breach: Which Orders Were Affected?",
+"source": "Gridinsoft",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52eEpPSjh6c2daNGtzZUd1SWhtVFM5M3Z3SG91U0NjZmV6YUFYZDZoYUpTd0lSano3RWNLQ0IzRnVieDI0eEI3VWpEak9TOW5uRjZVZzNTejh3Y0RqbkRRbV9YVGNCR0VMVVh6OA?oc=5",
+"summary": "Early Settler Yotpo Data Breach: Which Orders Were Affected? Gridinsoft",
+"india": null
+},
+{
+"title": "Bihar MLA Anant Singh Claims Daughter Shivangi’s Instagram Account Was Hacked, Warns of Legal Action",
+"source": "Pragativadi",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmNPcmQ3UjFwZ1FCZHlyRHV0UF83RlAxdmN3dGJtU01JQUhwMl8ydmNhb0JPbXVGbjN2b3FpbkJ3bk5DNnRPbU15TU8zQ0RnNGpEYll2T3g2bS05eG1qaTJvQXI4eUlENGhwZ2FXTnBKbnFKbk9IU0FkYUtQSkF0dzliZmVvUVJUUFByWUdxVFR3b1JYbXRocHZNZ2hHWW8xR0pIWVNENUdOc1BpaGQ5R1VLY2dONXRRd245dFFOSXM?oc=5",
+"summary": "Bihar MLA Anant Singh Claims Daughter Shivangi’s Instagram Account Was Hacked, Warns of Legal Action Pragativadi",
+"india": true
 }
 ],
 "OT": [
@@ -1603,6 +1603,34 @@
 "source": "Infosecurity Magazine",
 "link": "https://www.infosecurity-magazine.com/news/ncsc-ai-ransomware-threat-uk-cni/",
 "summary": "The UK’s cyber chief has warned that AI-powered malware is highly likely to feature in ransomware attacks targeting British critical infrastructure by 2028",
+"india": null
+},
+{
+"title": "Energy Giant Engie Notifies Customers of Supply Chain Breach",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/energy-giant-engie-supply-chain/",
+"summary": "An undisclosed number of Engie customers have had their data compromised after a supply chain incident",
+"india": null
+},
+{
+"title": "Blue Initiative Offers Maritime Sector Dedicated Vulnerability Database",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/blue-initiative-maritime/",
+"summary": "Blue Initiative launches a new vulnerability database for IT and OT CVEs relevant to the maritime industry",
+"india": null
+},
+{
+"title": "SafePay Has Compromised 600 Critical Infrastructure Victims Worldwide, CISA Warns",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/safepay-compromised-critical/",
+"summary": "A new CISA advisory warns of the threat posed by SafePay to businesses and critical infrastructure, and urges defenders to take action to mitigate the group’s tactics",
+"india": null
+},
+{
+"title": "Siemens Customers Targeted by ClickFix Attackers Exploiting DLL Side-Loading Flaw",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/siemens-clickfix-exploiting-side/",
+"summary": "Siemens identified the activity to be from the Romulus multi-platform ClickFix campaign, with Siemens Software Center users urged to apply an update",
 "india": null
 }
 ],

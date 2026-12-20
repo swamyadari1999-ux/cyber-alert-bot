@@ -1,4 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (1 new) - 20 Dec 23:16 IST</title><link>https://www.infosecurity-magazine.com/news/ncsc-ai-ransomware-threat-uk-cni/</link><description>• NCSC Chief Warns of Imminent AI Ransomware Threat to UK Critical Infrastructure (Infosecurity Magazine)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts OT</title><link>https://github.com</link><description>OT cyber incident alerts</description><item><title>🏭 OT / Industrial Cyber Alert (4 new) - 21 Dec 00:11 IST</title><link>https://www.infosecurity-magazine.com/news/energy-giant-engie-supply-chain/</link><description>• Energy Giant Engie Notifies Customers of Supply Chain Breach (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/energy-giant-engie-supply-chain/
+
+• Blue Initiative Offers Maritime Sector Dedicated Vulnerability Database (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/blue-initiative-maritime/
+
+• SafePay Has Compromised 600 Critical Infrastructure Victims Worldwide, CISA Warns (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/safepay-compromised-critical/
+
+• Siemens Customers Targeted by ClickFix Attackers Exploiting DLL Side-Loading Flaw (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/siemens-clickfix-exploiting-side/</description><guid isPermaLink="false">OT-1797792089-30</guid><pubDate>Sun, 20 Dec 2026 18:41:29 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (1 new) - 20 Dec 23:16 IST</title><link>https://www.infosecurity-magazine.com/news/ncsc-ai-ransomware-threat-uk-cni/</link><description>• NCSC Chief Warns of Imminent AI Ransomware Threat to UK Critical Infrastructure (Infosecurity Magazine)
   https://www.infosecurity-magazine.com/news/ncsc-ai-ransomware-threat-uk-cni/</description><guid isPermaLink="false">OT-1797788769-30</guid><pubDate>Sun, 20 Dec 2026 17:46:09 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (3 new) - 20 Dec 22:18 IST</title><link>https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</link><description>• Hacker sentenced for Russian-backed attacks on U.S. energy sector (BleepingComputer)
   https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/
 
@@ -66,11 +76,4 @@
   https://news.google.com/rss/articles/CBMid0FVX3lxTE5rTFhaT29vMUJORGk5ZnFUVzRxUDVSLXRxRzVYTER1SmpsVm0zdkNhQ1l3NnpxazRHdkFkQnZYMUhOZV91RS1kb0xxTklfRU5nZE5PdVBFWWJ3Nlh6dHliYTBqaTFBR0JadjNla2IwOWpHbnk2ZndJ?oc=5
 
 • South Korea Plans 20-Year Jail Terms for Hackers as Data Breaches Surge (International Business Times, Singapore Edition)
-  https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0FUbEpzeVhqN2pNT3dLOWo2VjFMTEl1TFFfZTJtX01oRDd3c3pBMjNQVWlkcXFJV242Q3JqTGdTV3UtSzRFa3BCbnZVcld0MVFBV3pmOGNJcVpYLS1NSEhidkVHQ29IRTNySjg3bmpPb19KZ2lONkVIZmJTeDA4TVlMMlpjbzZrLWxhQ0dMQTY5bi1EbVdDcw?oc=5</description><guid isPermaLink="false">OT-1797590285-30</guid><pubDate>Fri, 18 Dec 2026 10:38:05 +0000</pubDate></item><item><title>🏭 OT / Industrial Cyber Alert (3 new) - 18 Dec 15:11 IST</title><link>https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/</link><description>• Barracuda Warns of Third Exploited ESG Vulnerability Since November (SecurityWeek)
-  https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/
-
-• Russian hacker jailed for attacks on U.S. and European energy facilities (The Record)
-  https://therecord.media/russian-hacker-artem-revenskii-sentenced
-
-• Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks (Industrial Cyber)
-  https://industrialcyber.co/reports/canada-identifies-ai-enabled-cyber-operations-foreign-technology-dependence-state-backed-attacks-as-national-security-risks/</description><guid isPermaLink="false">OT-1797586878-30</guid><pubDate>Fri, 18 Dec 2026 09:41:18 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0FUbEpzeVhqN2pNT3dLOWo2VjFMTEl1TFFfZTJtX01oRDd3c3pBMjNQVWlkcXFJV242Q3JqTGdTV3UtSzRFa3BCbnZVcld0MVFBV3pmOGNJcVpYLS1NSEhidkVHQ29IRTNySjg3bmpPb19KZ2lONkVIZmJTeDA4TVlMMlpjbzZrLWxhQ0dMQTY5bi1EbVdDcw?oc=5</description><guid isPermaLink="false">OT-1797590285-30</guid><pubDate>Fri, 18 Dec 2026 10:38:05 +0000</pubDate></item></channel></rss>

@@ -972,6 +972,27 @@
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZGZOS2dNblphdHp5Y0x5ZU1kR0kyMENjMDJmS2ZGdGsyWDk5b25rblo0Vm1zWXo1MlFRWnJxVWRUMzVCVlpYQU80c1FTRGQ1cngzcWZwZDJKME9fODZFOThlTmdkeDc1dHBIaXh1dzh3OS1NNXp1R2Zwel9YOE5ZQ2Joa1VKLVBQcWdIb0FvRFE2NGp0U2xrT09hOW1wT0dscFF4QmZ2dzlrZ3ZfMEpDRTRoMlZsd0VscFHSAb8BQVVfeXFMTU44UURiang1TmpSS0xLUWltWEFRQ0p5UGhiaVZza21fQjlWY1dYaTNhMzhrbjNBbURUdEUyYUpnT0hkUDV4dFFYNGJTV2dzNHo2eVFYbkc1SThHb3FhTldhNGIwUjlCZlBobVRtQlYwa3BOdUZLWmIzbzIxbmw2RjhKdjhIWUpoMXZhN3o0bWJ1dnNjeHEyRWVOS2FxQy1CTmlvRTFhVWFQblBKX0tlZ01FN1ZUdkFVcnhFeUtrMU0?oc=5",
 "summary": "Bank Of Maharashtra Returns BCCI's Rs 3.92 Crore Lost In Cyber Attack News18",
 "india": true
+},
+{
+"title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber a",
+"india": null
+},
+{
+"title": "IKEA Yotpo Data Breach: 7 Data Types, Count Unknown",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd21SSDAxMTZleHRBMUM3dV9udjVPNEFLMDU0b3pDbVEyNjh3RmpvWVlUOXFvYjRVaUh6Ri0yVUYtSXZpZ3dkalN2UllXemY1MWVqbHhRQXZ2VWx5UVpLa2VqZERsMHkzblVCWnYtRGJDR1RiZGpqb00yNkktMEtHaDM4N25VUWs2WHZIRzNycFdfaTRm?oc=5",
+"summary": "IKEA Yotpo Data Breach: 7 Data Types, Count Unknown shattered.io",
+"india": null
+},
+{
+"title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+"source": "Help Net Security",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5",
+"summary": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware Help Net Security",
+"india": null
 }
 ],
 "OT": [
@@ -1085,6 +1106,13 @@
 "source": "Nacionale",
 "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmFfSG9reGNHR0xJNHd2TkwxVkh4VUpGeTVaVlVGTDNQTVVYWTdSNzN4c0R6YkJrc0tLRmxhbVVOOTl2VnEzcGwzU083V2EtcjEtMjN5VWd0endnZVBzVUtwUDZoYnAyZGg5WFAwbE50ZVhUUC1jVVF0ZFhTaGFuc05fSHZ4WXBVTkxhRUp0MVFURXQwWFhKREJUeFc2WDNEUk40c1h4Qy15QzFJTXpLVg?oc=5",
 "summary": "Why are US water systems so easy to hack? Exposed controllers, small utilities and weak rules Nacionale",
+"india": null
+},
+{
+"title": "Home Affairs Takes Online Forms Offline After Cyber Attack",
+"source": "Greek City Times",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmhRMy1NUkZBLU8yd3VnMHVUdXJyM09qY01BS3FkbnNsNUc0QWpQTk9VNC1mbkE3d25KRlhzWTRvWHNfWWpXZHA3NjdaeU83WnM3X3hHVlRFb090SDFwdlpYRVMwd0lUeW5MMFAtMXMwX1FxZzhLczF0YmZZVXpQZzRvSDdoUDV0R3lSNzJ3?oc=5",
+"summary": "Home Affairs Takes Online Forms Offline After Cyber Attack Greek City Times",
 "india": null
 }
 ],

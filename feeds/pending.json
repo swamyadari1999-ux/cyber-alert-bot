@@ -881,6 +881,55 @@
 "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZHllMWdWYlRlRnVYamE0U2trWDBrN3NQS1ItOTlfb2oyU3Y2VHVnNVJoanFxdnhYc0FfN2JzaHJEa2xkdTBkMzB1X2xPR3l0TXdrbGtxOTJXQkdVSTd5Yi1NeFpFRmNFODRCenNVWldKSGo0em1oQWpxb0poMkVDc1hlYzNpcXVmb1BTd0lkM2h2aWNmeGp2YkI0bHBnR09GUV9YOTVTcmlGWVpzdnZDcGd2SG9xMU96d29ERjdfblZOLWt6dkU4T3dPRTl5T0RS0gHWAUFVX3lxTFBJck5UaHJubWRUNGRZeHZELUtyWHBBQ3BvRGtpREwtMTRGSE82Ti1KanFRVGdMMXhyRzBpQko0S0FXaWRTWGJUaXVvWFVZdFNsVko4R1lXSk93cERGSGozQkt6bjhPZWlINE94RnN2dTdWQmFaRFh6NGd4UTVUcDN5S0FEbHZ3LTZXVEswN3J3TEhxeWxRNUV5ZFJ0ZVU4S0JGc1JyenhQMEgyTGVLQkVxOFc1UVFXVW1Ga1UtZ2o1TWh4VDZVbE1PRlNub2hqdDF0SWVrT1E?oc=5",
 "summary": "Bank of Maharashtra loses Rs 92.5 crore in cybersecurity attack The Times of India",
 "india": true
+},
+{
+"title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+"summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and",
+"india": null
+},
+{
+"title": "Who Runs the Ransomware Group Qilin?",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+"summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
+"india": null
+},
+{
+"title": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
+"source": "Yahoo News Singapore",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kSkpqckJuVzRIWlQ1TlhSLXl5N0thNHhXTzdHd0twb00zcF8zcU1FMDB3WGtraWZqVTV1U3ZOTUNieFJiOTV2YWRpV0RDQU43NVh1TEFid2l3V1RwOHktS3lBdF9UQTFsTmVIMTVDZkVTdExodnBVNHlwMm52WEE?oc=5",
+"summary": "IKEA customer info exposed after data breach at third-party vendor Yotpo Yahoo News Singapore",
+"india": null
+},
+{
+"title": "Australia: Home Affairs department hacked in wave of cyberattacks",
+"source": "BBC",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rYjF5V1FpOVlmZ1NqM2FXaVBrWklzVFVQaHFSejh6R25RSDY5TmZMZkl1UTliY1E5UWc5VG96N1RJOUZRWmRqQnZBWUZmTW5KcTQybWNQcVpwN3c?oc=5",
+"summary": "Australia: Home Affairs department hacked in wave of cyberattacks BBC",
+"india": null
+},
+{
+"title": "Cyber attack hits Australia's Home Affairs department",
+"source": "ABS-CBN",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVZOT3ZtaDdFekpEZlljbml0Z3BFb1pFajlTVmtVZGYzaWpfeGo0c05LTlRESUhEUVNjQUN0TVZnejA4eXQzUFp0MWNBQkhFNU5aTDVhOUxwazdYcGE4SjY3ZHRZZ1BSY1V2bDJMTUwyUGF6Yk1BY0kxZVpJR0ZITzlRR2VobUNrSHFubTJNOWpmLThlSmV0d1kwcnBpX2hOYUFuWWV4Q0xlN29YVkNv?oc=5",
+"summary": "Cyber attack hits Australia's Home Affairs department ABS-CBN",
+"india": null
+},
+{
+"title": "Coles issued cyber attack warning to Woolworths weeks before doom",
+"source": "The Australian",
+"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelNoTmZPc1pKdURja2FRZXBtU0tManpUV2FsSFRkX3ZDdGw3V2lROFJRRk5YQm1OcHZMelBXazlxaGVyVTdsdlhDcXoyOUJwYXdseFhPdEZOLUtGSklOZ01LMnp2Z3pOSnE2TnREbkJEMG80OVRoUDlYUzd2RWpwM05MZm5xSVMtbnAtSWFkVnlLUk53TFBPc2VMdUxuTnNuWEpPUURPOEpqOW9pNUxEQjNCZ3Q2ODhObkF2QjFhbWFIQkVpUUYtVmo0MEF4V2JGbHdfOHp4eHhEdE5qUVIyYnZkMU5WeUl2V3RueHhTSUsxRjFzaXBzRVhIYVJlTVIzZ0E?oc=5",
+"summary": "Coles issued cyber attack warning to Woolworths weeks before doom The Australian",
+"india": null
+},
+{
+"title": "BCCI bank account hacked as Rs 3.5 crore stolen in cyber fraud",
+"source": "Cricket Winner",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3hfTDV2Z1RmZWpBckF4MzVjaFhGRHEzMk9EeXlUUVZycjJ5THluNjVwdHBKdzBLUWlwRVdLUXBXWExYZHRvXzNKM293bGd5a1BKVnJIZjJPM04yVE9sUkVyWE1XNEJoU2hoOVlOb0cxVGpjOXZTNUEwUlFVUGstU3dWMXBabDkxeGE3OU53RUlIai00Z2FydXRmNUhYeDAxc1RaOEh3aFpNTklDUGQ1M19xdw?oc=5",
+"summary": "BCCI bank account hacked as Rs 3.5 crore stolen in cyber fraud Cricket Winner",
+"india": true
 }
 ],
 "OT": [

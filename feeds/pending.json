@@ -930,6 +930,48 @@
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3hfTDV2Z1RmZWpBckF4MzVjaFhGRHEzMk9EeXlUUVZycjJ5THluNjVwdHBKdzBLUWlwRVdLUXBXWExYZHRvXzNKM293bGd5a1BKVnJIZjJPM04yVE9sUkVyWE1XNEJoU2hoOVlOb0cxVGpjOXZTNUEwUlFVUGstU3dWMXBabDkxeGE3OU53RUlIai00Z2FydXRmNUhYeDAxc1RaOEh3aFpNTklDUGQ1M19xdw?oc=5",
 "summary": "BCCI bank account hacked as Rs 3.5 crore stolen in cyber fraud Cricket Winner",
 "india": true
+},
+{
+"title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+"summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
+"india": null
+},
+{
+"title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabili",
+"india": null
+},
+{
+"title": "Solar power scheme used by 850,000 taken offline by cyber attack",
+"source": "The Telegraph",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUEyVVdHYXZDMFA5YW80a1RzOXV3ZnB0Y2ZQZ1docFNRbDFTd1AzQ2Utc2Rtei1ibzRyUEpPSy1PZlN2MjRNazhwNlFBWVNjT0J2NmFsbFBvSkpSMzZfcVNhOFRjSFlMQjU4aHA3OTBSNmFhOTN2ODNWVlJld0tVRFVfTUVwa19XeWhTa1lvdld4V3pTZDViTzktUjZYWkFzY1hTc3lRbUNrUQ?oc=5",
+"summary": "Solar power scheme used by 850,000 taken offline by cyber attack The Telegraph",
+"india": null
+},
+{
+"title": "Was Home Affairs hacked? A cyber incident has taken some of its online forms and portals offline",
+"source": "Nacionale",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3dQLU5fd1k5U1ZSMVcyZUhEajFkQWpJVFB6NnR0N2xzMWNrWl9VaWVyNTVYWnZPT3BHYm80ZU9oaFFoTHk3QVhmN2hnblhoVXJxVW5YX1ZyaHZBQ3VqVVluWXFhV3ZJSWJrUFRzWi1ERTVEczBqTzhPNlBmcGU2Um1ueUNtNjNuWjlmZERDWUNoLXJkTkw2SnFWZVNEUEZpT18zOWgzUklFQTduMFB4emdDbDJ4X1k2b0E?oc=5",
+"summary": "Was Home Affairs hacked? A cyber incident has taken some of its online forms and portals offline Nacionale",
+"india": null
+},
+{
+"title": "Bank of Maharashtra reverses ₹3.92 account debited during cyber attack: BCCI says its funds fully secure | Cricket",
+"source": "Hindustan Times",
+"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSlMtdm5fM0c5LXhyQ0tMeXFpVXNDVS1xTERZS1AyclI5LXY4TG1rdTZuS1Vpb04wLURLMHhEOHZ4VDkzeG9uR0lIWnAxVHN0N205RU9yTXdHWi0wUzNETzlFZzBMMnVQR0dRQ3RDT3hHVUlQcFpEN2lXbi11MU85OWhyMUZ6bDNQVUR5R25ZSXBfaXo5SXJ5RU1kQ2l1Qk1kaVFIUno3QlY2U3BGUFdnQkdQYk54X3NkeEhFc2hyRTVLQ2dMcy03T3d4LVpodGp1dG83bWlhQWtOcnBFSWVvdGpxZW5vTTh4aUg0NzI3a0ZITXFVSE5PZdIB_gFBVV95cUxNWnp1a1lkamNXcUVlYzBjV0lxcGFFMWFJUWR0cWZsMG5BcTEtUDFFR3ctQXpsYTZaeGJIODN2VnFWTGx6eHhDeFNVNXBUMHBla2s4UEJoMi1DajZzR3NjM3cyc3Y5QVMxR3hSaUlaQVBQZ0oxcVdRaWRoSFJESV9wTFI0elN3TzVhS2t5SUJtQV80TzBjOVU5ODVEZVlEWjZPRHlzMkZ3UVhheWFDMzI0cTFVVGlmdjJYd21LdEZ0ZEp5QkRTS1pTcVJQaGJ5NjNKZjljNC1XcjJkSkFFT2dpRzhnZnBrTW5HSUpxczJGaDBLdjBhZDE3SElDQng2UQ?oc=5",
+"summary": "Bank of Maharashtra reverses ₹3.92 account debited during cyber attack: BCCI says its funds fully secure | Cricket Hindustan Times",
+"india": true
+},
+{
+"title": "Bank Of Maharashtra Returns BCCI's Rs 3.92 Crore Lost In Cyber Attack",
+"source": "News18",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZGZOS2dNblphdHp5Y0x5ZU1kR0kyMENjMDJmS2ZGdGsyWDk5b25rblo0Vm1zWXo1MlFRWnJxVWRUMzVCVlpYQU80c1FTRGQ1cngzcWZwZDJKME9fODZFOThlTmdkeDc1dHBIaXh1dzh3OS1NNXp1R2Zwel9YOE5ZQ2Joa1VKLVBQcWdIb0FvRFE2NGp0U2xrT09hOW1wT0dscFF4QmZ2dzlrZ3ZfMEpDRTRoMlZsd0VscFHSAb8BQVVfeXFMTU44UURiang1TmpSS0xLUWltWEFRQ0p5UGhiaVZza21fQjlWY1dYaTNhMzhrbjNBbURUdEUyYUpnT0hkUDV4dFFYNGJTV2dzNHo2eVFYbkc1SThHb3FhTldhNGIwUjlCZlBobVRtQlYwa3BOdUZLWmIzbzIxbmw2RjhKdjhIWUpoMXZhN3o0bWJ1dnNjeHEyRWVOS2FxQy1CTmlvRTFhVWFQblBKX0tlZ01FN1ZUdkFVcnhFeUtrMU0?oc=5",
+"summary": "Bank Of Maharashtra Returns BCCI's Rs 3.92 Crore Lost In Cyber Attack News18",
+"india": true
 }
 ],
 "OT": [

@@ -1,6 +1,13 @@
 {
 "IT": [
 {
+"guid": "IT-1797788769-30",
+"title": "💻 IT Cyber Incident Alert (20 new) - 20 Dec 23:16 IST",
+"text": "• Cloud Vulnerabilities Surge Fourfold in Less Than a Year (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/cloud-vulnerabilities-surge/\n\n• France Blames Iran for Supermarket Fridge Hack, Requests International Arrest Warrants (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/france-blames-iran-supermarket/\n\n• Binance Investigates ShinyHunters Breach Claims (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/binance-investigates-shinyhunters/\n\n• Jailbroken AI Agent Ran Two-Week Attack on European Telecom (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/operation-snowball-ai-telecom/\n\n• New Supply Chain Attack Compromises Tens of Thousands of GitHub Repositories (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/supply-chain-attack-thousands/\n\n• Email Addresses of 2.2 Million Sega Customers Leaked in Vendor Breach (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/email-sega-customers-vendor-breach/\n\n• Zyxel Switch Patch Missed Flaw Behind Wave of Attacks (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/zyxel-gs1900-patch-missed-flaw/\n\n• China-Aligned Group Abuses Sogou Input Method to Deliver Malware (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/slippynunchucks-sogou-dns-hijacking/\n\n• 3AM Ransomware Used Human-AI Hybrid Tactics in UK School Estate Compromise (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/3am-ransomware-hybrid-ai-uk-school/\n\n• Hackers Exploit BTCPay Server Flaw to Steal Cryptocurrency (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/btcpay-server-flaw-cryptocurrency/\n\n• Armadin Tests Find 88% of Severe Flaws Outside Vendor Advisories (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/armadin-severe-exposures-missed/\n\n• New Framework Puts Ransomware Resilience for AI Systems in Focus (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/framework-ransomware-resilience-ai/\n\n• Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/chinese-us-government-chained-php2/\n\n• Binance Hit by Record-Breaking $6.3bn Hack in Largest Cryptocurrency Heist in History (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/binance-record-hack-crypto-heist/\n\n• NIK C2 Malware Can Use Victims’ OpenAI Keys for AI Queries (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/nik-c2-malware-victims-openai-keys/\n\n…and 5 more.",
+"link": "https://www.infosecurity-magazine.com/news/cloud-vulnerabilities-surge/",
+"date": "Sun, 20 Dec 2026 17:46:09 +0000"
+},
+{
 "guid": "IT-1797785329-30",
 "title": "💻 IT Cyber Incident Alert (22 new) - 20 Dec 22:18 IST",
 "text": "• SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127 (Security Affairs)\n  https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html\n\n• Suspected Chinese APT Rebuilds EggStreme Malware After Exposure (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/eggstreme-malware-rebuilt-after/\n\n• Java4Shell Vulnerability Allows Remote Attacks on Major Java Apps (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/java4shell-vulnerability-remote/\n\n• Russian Espionage Actor Star Blizzard Focuses on Cloud Identities for Mass Data Theft (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/russian-star-blizzard-cloud-data/\n\n• Three AI Models Agree on Just One of 121 Potential Code Flaws (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/ai-models-vulnerability-findings/\n\n• Microsoft Warns of Coordinated Phishing Campaign Leveraging M365 Service Outage (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/microsoft-phishing-service-outage/\n\n• Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/fully-autonomous-agentic-attacks/\n\n• La Poste Subsidiary Maileva Breach Exposes 22 Million People (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/maileva-docaposte-22-million-breach/\n\n• AI Cuts Vulnerability Discovery from Nine Months to 90 Hours (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/ai-cut-vulnerability-discover-nine/\n\n• Hackers' Overreliance on AI Can Result in Weaker Cyber-Attacks, Proofpoint Researcher Says (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/hackers-ai-weaker-cyber-attacks/\n\n• Microsoft 365 Outage Set to Ramp up Security Risks to Organizations (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/microsoft-365-outage-security/\n\n• Phishing Rises Three Times Faster in Europe Than Globally, Proofpoint Finds (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/phishing-rises-faster-europe/\n\n• AI Set to Revolutionize Ransomware Following “Stagnant” Few Years (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/ai-revolutionize-ransomware/\n\n• Hacked Asian Telcos Used to Intercept Taiwanese Calls and Texts (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/silentair-liminal-panda-telco/\n\n• Maersk Reveals Data Breach as Extortion Group Demands $5m (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/maersk-data-breach-extortion-group/\n\n…and 7 more.",
@@ -202,16 +209,16 @@
 "text": "• 🇮🇳 Bank of Maharashtra Cyber Attack: Were customer details or banking transactions affected? Check what we know so far (News24Online)\n  https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNlVmQjNOVldFZFJyX251eFppRkVMaHZrTzBTSlB6MXpVUDZZMENhVzBWZkZkcU1COVJBczZfNFRfR1NWYlRScURmM0ZqMmxnLTBQYTBELWRfYklhLXlyU0JwZUdjVDljTnlqdjExS1c4TVVoR1Fya21ybndUdDNONVRvUnc5UDRGR0Rsc0RVRHBmMlp5VDFsNjh2am1ES24ybjcwbFBkZW01bElldDdfSTBzMHh1OE5QYzRWMFk0cjBHQ2p5VTYxU0stNC1fay0zaUMtRTNISC1ZdXQ2UXpEUHNvM0R5RTV5cThR0gHvAUFVX3lxTE1JR2d5NnFGb3FlaGpiTGRmUzlzVWJ5Zkt6dWc1ZHhqRC0wMGd4eUVySl80X0dYOXoybWdKZHZwYVkzNElSQUdudW1yT2kwNXI1TGtUSk91UHBRQkNyNV9CYmtCdHl5WE9PcDZ5RjdpbzdxUDZsNWttMUpCVUNxdk93Y2RBUlFrYnpQNldKSEJDdUJsVlFWVjlXaGFWUldfbTFvNUJudVNqSUFLMjBGdmJ1WDY4dGxVVm45eF9oRE94Tm9zZVVmRnpPZkxTY1ZmTEZBV2VHWUxkdk9GbGlHNHNuLU9VYlJmNE1RallVeGdF?oc=5\n\n• Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware (BleepingComputer)\n  https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/\n\n• Quest Diagnostics confirms data breach, 2.45 million people exposed (Pasquale Pillitteri)\n  https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFBWWlVKNGRMa2JGTjExUGFPR0RpM2ZwSGl2OV9jejlxTm9xMEdGdm5LTU1YaXZBSTVFU1ZWX0s3M1lkZUNRUXduU0hYSmpvTEVjeDNUbS1uUVBtWGxPNkVHaTRKcXJvVjZReUVZbVNLZ05rYkpQY0NTTDRhbTN1VndIUTRpQzA5X19udHJjWQ?oc=5",
 "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
 "date": "Sat, 19 Dec 2026 17:05:19 +0000"
-},
-{
-"guid": "IT-1797697747-30",
-"title": "💻 IT Cyber Incident Alert (1 new) - 19 Dec 21:59 IST",
-"text": "• Seedly Data Breach: Linked Bank Balances and Transactions Exposed for Some Users. What to Do (https://www.misslobang.com/)\n  https://news.google.com/rss/articles/CBMijwFBVV95cUxPTENGdk4xMUR5bkw5OXdMMmxoZG9JTkd0Ym54OXA5NUJpSmdIbTZVRnMxNnZ0NjFDek9QZkJuV2wwOUtuVTRfZGZaNExxTkk4cWhHYTRZcERtMmpab0JpT1ZBMWNmVXlySUJ0MjJsSnRDMlgtSmFMWDk5NW1hMThkRzNyd0Z2SVBfdWR3eTlZcw?oc=5",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTENGdk4xMUR5bkw5OXdMMmxoZG9JTkd0Ym54OXA5NUJpSmdIbTZVRnMxNnZ0NjFDek9QZkJuV2wwOUtuVTRfZGZaNExxTkk4cWhHYTRZcERtMmpab0JpT1ZBMWNmVXlySUJ0MjJsSnRDMlgtSmFMWDk5NW1hMThkRzNyd0Z2SVBfdWR3eTlZcw?oc=5",
-"date": "Sat, 19 Dec 2026 16:29:07 +0000"
 }
 ],
 "OT": [
+{
+"guid": "OT-1797788769-30",
+"title": "🏭 OT / Industrial Cyber Alert (1 new) - 20 Dec 23:16 IST",
+"text": "• NCSC Chief Warns of Imminent AI Ransomware Threat to UK Critical Infrastructure (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/ncsc-ai-ransomware-threat-uk-cni/",
+"link": "https://www.infosecurity-magazine.com/news/ncsc-ai-ransomware-threat-uk-cni/",
+"date": "Sun, 20 Dec 2026 17:46:09 +0000"
+},
 {
 "guid": "OT-1797785329-30",
 "title": "🏭 OT / Industrial Cyber Alert (3 new) - 20 Dec 22:18 IST",
@@ -414,13 +421,6 @@
 "text": "• Barracuda Warns of Third Exploited ESG Vulnerability Since November (SecurityWeek)\n  https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/\n\n• Russian hacker jailed for attacks on U.S. and European energy facilities (The Record)\n  https://therecord.media/russian-hacker-artem-revenskii-sentenced\n\n• Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks (Industrial Cyber)\n  https://industrialcyber.co/reports/canada-identifies-ai-enabled-cyber-operations-foreign-technology-dependence-state-backed-attacks-as-national-security-risks/",
 "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
 "date": "Fri, 18 Dec 2026 09:41:18 +0000"
-},
-{
-"guid": "OT-1797580522-30",
-"title": "🏭 OT / Industrial Cyber Alert (1 new) - 18 Dec 13:25 IST",
-"text": "• Canada Issues Cybersecurity Warning Over Growing AI-Powered Attacks (TVC News)\n  https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFZjNkRra0U0OXZCZlBMUm5lSDFaLVotbTJSU0lzM3FibGlPVEVTazVjRnBjM1BHYkhtN0xUc1AwWnJuam02Y3ZwbzFMOHFlMlNEbEcwUFN6SDNzSzlNdmsxbTE3al9JbWUyNDV4N1ZvR0ZUN1hiUTRqZFFYN2tJVVdITVBTNkpnVlo0SmlfaEhIS04xaXc?oc=5",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFZjNkRra0U0OXZCZlBMUm5lSDFaLVotbTJSU0lzM3FibGlPVEVTazVjRnBjM1BHYkhtN0xUc1AwWnJuam02Y3ZwbzFMOHFlMlNEbEcwUFN6SDNzSzlNdmsxbTE3al9JbWUyNDV4N1ZvR0ZUN1hiUTRqZFFYN2tJVVdITVBTNkpnVlo0SmlfaEhIS04xaXc?oc=5",
-"date": "Fri, 18 Dec 2026 07:55:22 +0000"
 }
 ]
 }

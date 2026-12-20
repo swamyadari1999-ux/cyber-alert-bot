@@ -1231,6 +1231,83 @@
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BWeHdDRGxYdTRrVUQxMktXWGpnV1A5TmV5UDlUVE1sRVBQNllqaUZrTFg1QW9rWXlYR192ZzVDMHlIXzJiZlFoZGZDZERCclJVVmhoNk9qeHY3Q1BRSHNSUnc2bHEwbFpsMGVOLXN3S21HVGVyZzg5MEZKWlNhUU9pRzFOM1BNRWd5bkt3bU8?oc=5",
 "summary": "BCCI recovers stolen funds after Rs920m cyberattack Minute Mirror",
 "india": true
+},
+{
+"title": "RuneScape Developer Jagex Urges Password Changes After Breach",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
+"summary": "Jagex said emails, hashed passwords and authenticator token data may have been accessed",
+"india": null
+},
+{
+"title": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/",
+"summary": "College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid",
+"india": null
+},
+{
+"title": "Boston Scientific Notifies Customers About Personal Data Breach",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+"summary": "Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack",
+"india": null
+},
+{
+"title": "FIFA Confirms Cyber-Attack, Personal and Business Information Compromised",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/",
+"summary": "A cyber-attack targeting FIFA has exposed a “limited set of personal and business information”",
+"india": null
+},
+{
+"title": "CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/",
+"summary": "Food retailers are in the firing line again after manufacturer Danfoss issued an alert about a critical new flaw",
+"india": null
+},
+{
+"title": "Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/",
+"summary": "Microsoft has confirmed nation-state actors’ deployment of the ARTEX in their tooling, while the CSA described the emergence of the tool as part of a “third wave” of AI-driven threats",
+"india": null
+},
+{
+"title": "1Password Hit by Backend Breach via Hijacked Employee GitHub Account",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/1password-github-account-backend/",
+"summary": "An attacker used a 1Password employee's GitHub account to take customer data, but not vaults",
+"india": null
+},
+{
+"title": "Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/",
+"summary": "Palo Alto fixed Fragnesia after attackers chained it with PHP2Shell to root firewalls",
+"india": null
+},
+{
+"title": "Yazio data breach impacts 26.5 million users, exposes health data",
+"source": "CyberInsider",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oUGpjLWQ4d1ZKa2x1QjY1cENKY0VQMUlLdUh3S3RPV29QSVJHeEJ3NGFGU09lUkhHRGhIbE5PV09TVFc3MV8wU1d5bVdEYlljcGFweXRXVlhvd1lTZldfUnlsdXJzU2JOUUJPLQ?oc=5",
+"summary": "Yazio data breach impacts 26.5 million users, exposes health data CyberInsider",
+"india": null
+},
+{
+"title": "Australia's Department of Home Affairs hit by cyber attack, mysterious death of 'revision expert' Lee Jin-woo",
+"source": "Tech Digest",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYkZoN0J6NElrNGItbEpBOWhmRUdNN2NNaF9uWmxENThESU9pcTV4aG1NZy1aLTc4TEotdG5zOVFGYzJuZlhmT3JBT1FVcVZPd1JvQ1phQ1kyR25JVU1MSWNFUk5Ccm9mNmRXQ0pzVWZkRmxJTUQ2b1htOWhYZEZJQk05ekQ4eVFIYVhWaWxZUUVjRzBhRm1yNDUxOVNBdUhrcHhPNFFFLVN0TUlfdllPOVZRT2RwWW40TlY2bFJJU2tqNTRvU0RvVjNSZnl1OVl6bWRDZk1nMUFQbkJX?oc=5",
+"summary": "Australia's Department of Home Affairs hit by cyber attack, mysterious death of 'revision expert' Lee Jin-woo Tech Digest",
+"india": null
+},
+{
+"title": "Indian Cricket Board Recovers $436,000 Stolen In Cyberattack",
+"source": "WE News English",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOallPWWUtOVFoVVItNGQ4TTAybG96Ykw5cDNFazZMV2UxeG00U2VsbllBanNYSVVWYjVkdUN5dUpaQTFzNEVoNmRCNzN0UUpxaWlsaHc2MWY4YVZDb3FXdUhBZ3FUNnEzSWxPRklxSUh3LV9ZQjNIeG9UWm1VQW9WcnE5UUhoX20tRGViZVR3?oc=5",
+"summary": "Indian Cricket Board Recovers $436,000 Stolen In Cyberattack WE News English",
+"india": true
 }
 ],
 "OT": [
@@ -1380,6 +1457,27 @@
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLU1FTzlrdS03d1NMbGlEVm1lakI0V2t5S0ZmNGJfbkQ0Q053TlhlTW5Pd2M1Z2FvNlVLMlFJVkJVLUVFX1FTd1BOQkpIbGlOd1UtdXBITkVkVjRVd2JNS2x1am01cmk0TWphd3dfUWVVNXJKTVN3RTBiM3JQQUV4VV9BYUFrOXRnS2F2Wms0d2tVc1VEeUF1cUYxVEEzMlhZV3dIb0Y0RXFvYUZKLVhlRTVFc2g0VmJ4Y1RUT21qSUVDWGxjRk5RdXZyaENnaURUSm1pMQ?oc=5",
 "summary": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions www.indiagazette.com",
 "india": true
+},
+{
+"title": "South Korea's Korea Hydro & Nuclear Power Suffers Cyberattack, Personal Data of 17,000 Employees Leaked; Nuclear Control Network Physically Isolated",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUTVxTkdJaGNpdjd6eFFKM3BKb25MaTVnV01RRFdtb21DWlpSdlFmYUtha3NtbGhRa3pkdGhBV3BmTXp6T21VM1FZckpjZEZRQmMtbENaV01VTWdPMU1HS1QzRHlQRi1yd3lGS0dNSmZQdGFsWUE?oc=5",
+"summary": "South Korea's Korea Hydro & Nuclear Power Suffers Cyberattack, Personal Data of 17,000 Employees Leaked; Nuclear Control Network Physically Isolated BigGo Finance",
+"india": null
+},
+{
+"title": "Turntag: New 400-Line Malware Tampered With US Water Utility Controllers",
+"source": "Arageek",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEd4VlZrRmZEWHUydXFlRmlJbk1KSW94d0s0RG9BVllKTzdQTEFvNkV1QV9kbkJFR0J2eUN6a1o4aG5xbFJDTWZsb0Zxd21abG5aeGh0TVlnSEZ4VU1BUXRkbzlxQjZDLUlJVjR0WW0xZ0gzMHQ3ZHBOQmNyZWVzOUlnWWdyc21DU3VrNjR5a05zSHV5UXNwN0FrQ05mdUk?oc=5",
+"summary": "Turntag: New 400-Line Malware Tampered With US Water Utility Controllers Arageek",
+"india": null
+},
+{
+"title": "AI-powered cyberattacks surge worldwide, CEOs prepare for disruptions as hackers target firms | Hindustan Times",
+"source": "Hindustan Times",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaDNzRngwQ2ZCSkdDbWQ2QmVOU0tCVTZNQnFUQzNxMjZpY1JjdFFNZGI3Qk10OXJhRmZmSHNBcnF0QjE4NjB3WHo2NXNPSWsxZDQ0TFZzQ2pPTTdteXlOZGVVMlZVT1ZEakl4UUlqUEdEZWZZMkFSUGtmMDU5Y2phUWE1NWlLcFhPNzNfMXJ3Vm1mSWE3a0o3VFQ4S2tOV21pWlppMjFTZ281anJCR3BFdTJXWEU1ejhyWndEdl9LMk5qVVZheENjdlZlRlRPaFY2ckZrSjNONDlITHhJMlBSNW1OeUN4MlFaNjRWdEdhd3duMVNX0gH6AUFVX3lxTE1Tb0NRZTEyV2lKNjEzU0ZLenRmckU4LUtDMU5uQ0U0b2F4RXZEOEhiMkpiSkFzUk4yUDVUSk1nM09EcVhweXlZYWpNLXBFMXpxY212cXQxa2ZYWjQyZEM5OE1pQzEwQkkwUXlJWjRFcTBxS29QYUI0VVRxSlZiNG4yOGRYbzlBOG1GdXNwYnVVX2I4TmpCaXZvQmdnNHh4czREUUpabDlDVElqOTI5Z2hkcVg3ZHpJZlM2bXN3dWpQVXpuSkljbUh2a0JxZXQwVDVsOW05SEdkS1NsZjRwRzRLUUZpWTlrZEVMMFBWaThWdFVjNER2bWhEN0E?oc=5",
+"summary": "AI-powered cyberattacks surge worldwide, CEOs prepare for disruptions as hackers target firms | Hindustan Times Hindustan Times",
+"india": null
 }
 ],
 "last_digest": "2026-12-19"

@@ -1,6 +1,13 @@
 {
 "IT": [
 {
+"guid": "IT-1797809629-30",
+"title": "💻 IT Cyber Incident Alert (2 new) - 21 Dec 05:03 IST",
+"text": "• Woolworths cyber attack leaves shelves empty before Christmas (Ticker News)\n  https://news.google.com/rss/articles/CBMikwFBVV95cUxPMV9ySHh2Q0hOX2ptMFp2aU1kRTVicmwyaDZ6dVowTXdTSG9jQ2MyZkVGd2NQeGpJRnRqYVZwNjRVMFdGcy1xVDJic3dkbkdHdjR6UUtlYUh2WGx0WnNCUmtHNV84Q19ZTzNLelZwMjhIVUhhY3VGX0ctSUhmNWUyNGhPRDhEOVVFYWZtSmx4aEVjMDA?oc=5\n\n• Eurostar is second train company in a week to be hacked (The Times)\n  https://news.google.com/rss/articles/CBMijgFBVV95cUxQTGRsczhIMkUtU084YV9fSERYQ1dub05mTVVXSFhKWnF1Z3k0T0VnQlBSU0xIN0w1REk2Y0c3NWZGMnhySE1uQVNEdjh1Q3RpcnVPT2lPNzdJbHgzbF9fRjlLbHpzZzlZdFFCeHY2Y2x5eVNXck1jSnNvYmhDZVY2Q2xPTDU5N0Z6RHdRSTln?oc=5",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMV9ySHh2Q0hOX2ptMFp2aU1kRTVicmwyaDZ6dVowTXdTSG9jQ2MyZkVGd2NQeGpJRnRqYVZwNjRVMFdGcy1xVDJic3dkbkdHdjR6UUtlYUh2WGx0WnNCUmtHNV84Q19ZTzNLelZwMjhIVUhhY3VGX0ctSUhmNWUyNGhPRDhEOVVFYWZtSmx4aEVjMDA?oc=5",
+"date": "Sun, 20 Dec 2026 23:33:49 +0000"
+},
+{
 "guid": "IT-1797806368-30",
 "title": "💻 IT Cyber Incident Alert (1 new) - 21 Dec 04:09 IST",
 "text": "• Coles warned Woolworths weeks before cyber attack crippled supermarket giant (Ticker News)\n  https://news.google.com/rss/articles/CBMimwFBVV95cUxNakJwNElLaTRNLVotaFZuYlU5VHU3TUhtX3VRZTdyVGFkR0hEY3dxNmQ3UlNnX29LbUFIQzlNSzZjUVZTRkVhaVo3U0ZYdFA0LTl2cWl6MHNlend0dXN1bWdJUnk1WDhBQ09lNEZRc3kyTkpYY3NaeXk5M0ttMTgzMWdoYlBGVXh2MF9wbE9jVVAxNUQ3eVdPelBYbw?oc=5",
@@ -202,13 +209,6 @@
 "text": "• Preparing for emergencies when a cyber attack can clear a supermarket shelf (ABC News & Headlines – Australian Broadcasting Corporation)\n  https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFhoSjNVem90eUpXWDRVV1A5RmxUV2I2eXplWHpnNEkxbHVNOG1LRUNqTE1zZGhYQTJoVDkwN3pSbkxxZzcydVVRTFJZMmx5MDI3SE9WakVJanVXRmlndUN2Z0plWTFXYUtFcXRRUE5qN18tMEEzMzNZLTJsVVFrNnhmUW9RdzZULTBoa0hBb3JaYlJhb2xHYW41OXc2YkZPMFVMdGo5em1YQQ?oc=5",
 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFhoSjNVem90eUpXWDRVV1A5RmxUV2I2eXplWHpnNEkxbHVNOG1LRUNqTE1zZGhYQTJoVDkwN3pSbkxxZzcydVVRTFJZMmx5MDI3SE9WakVJanVXRmlndUN2Z0plWTFXYUtFcXRRUE5qN18tMEEzMzNZLTJsVVFrNnhmUW9RdzZULTBoa0hBb3JaYlJhb2xHYW41OXc2YkZPMFVMdGo5em1YQQ?oc=5",
 "date": "Sat, 19 Dec 2026 21:57:02 +0000"
-},
-{
-"guid": "IT-1797715486-30",
-"title": "💻 IT Cyber Incident Alert (4 new) - 20 Dec 02:54 IST",
-"text": "• Alberta data breach could affect 350,000 people, provincial government says (The Globe and Mail)\n  https://news.google.com/rss/articles/CBMingFBVV95cUxQZEZ1NTgwa0ZfZU9NNkFyblIxcjFXbG82TlNValFpYlJfc3ltb3JtaXJla0RoT0NsSlZfLTRHNVZQNnBVb0JnQ1hVYnlZUVdkQTJxODhlMkxlbW9qYU85a2c4dl9scEd2TzlIeEw2Si1qX0YwMXRZVXpSQjhHUDJjVWpUZTdiUE5VUGFrZmtOeXNtX0FSOWJ1amJpWnA1dw?oc=5\n\n• AI hacked my toaster! How to guard against the latest wave of security breaches (Sudbury News)\n  https://news.google.com/rss/articles/CBMivwFBVV95cUxOeThSdGphSWhKNnU1THlqZGhrMjVTd04yNW83bXlUc2FUUnBIajlLQlNCV0R4d0YxaDQtQXMzYXRrbGVfcDFkY2taejFVcmZKdUpUZ3JHdnRyekQzTlZvaG5rRVh4eG0tTF9VbFhkRElHZmRmOUVZams3bnJTVjM1R2VkWGdMc0hiUnZram1xWHNzOGtPMEJLdHl5ZFd2M2RiUHhKNW9lVUJ1TFlwSWJWdTNMQzIxeWRzNkx4ZWxJUQ?oc=5\n\n• Beyond Local: CP NewsAlert: Alberta data breach may affect personal info for 350,000 people (Cochrane Eagle)\n  https://news.google.com/rss/articles/CBMixAFBVV95cUxPODVkX19HaXBFbnoyZG1mUDl0U0lYZHJXV1R1Mjd4N3I2b0FVbUx2bzRTTTdiMmkycVhtek1uYXB2LXVlbDBTZF9sV3U1NGs2SWpBTmhscXJDTW5zcE5jTEV3UDExT3VrWXpkUnJId0tJS3lxUUZmNHBidUNpdUxTYzhpUDFQamJKOFZ4WHdjTmZRRkJvQ2NJVzk3bUpfYWctY25uTENZMWdhR0l1Q3pJQXZfVDVvWlZ3MUVaNjRxRXRhRzRs?oc=5\n\n• Alberta data breach may affect personal info for 350,000 people (Castanet)\n  https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEVfTkdtYTdKM2xuMGtmQnd1cjRrXzFlcDNkR0toX2czQ1ROOVpVOE9VU3RLU2VWOUZ1NVgzb3lmWFZqRVk2UTFuM2ZWdTdBTG9VWE80VDd4VjIwNWxlZGNBaEJGMEF1dlpIVkExeVJaTzhfSTBYOVFYNTRhMGpHcWtyOGE0enN1TzB5R28yaEZJYmRTQkdZM1Z1RmMwVUxfejBDUEt0OFQ5VHgy?oc=5",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEZ1NTgwa0ZfZU9NNkFyblIxcjFXbG82TlNValFpYlJfc3ltb3JtaXJla0RoT0NsSlZfLTRHNVZQNnBVb0JnQ1hVYnlZUVdkQTJxODhlMkxlbW9qYU85a2c4dl9scEd2TzlIeEw2Si1qX0YwMXRZVXpSQjhHUDJjVWpUZTdiUE5VUGFrZmtOeXNtX0FSOWJ1amJpWnA1dw?oc=5",
-"date": "Sat, 19 Dec 2026 21:24:46 +0000"
 }
 ],
 "OT": [

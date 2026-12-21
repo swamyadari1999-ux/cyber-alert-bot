@@ -1,5 +1,63 @@
 {
-"IT": [],
-"OT": [],
+"IT": [
+{
+"title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+"summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+"india": null
+},
+{
+"title": "Eurostar reports data breach, says no payment data exposed",
+"source": "Investing.com",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQWx0eFIxdkxqdWdkZ25ubDBIdUxXQnFKUWpBbE5rbHhJSWFmQVdfcnBIMFE2Zk5NTTlnd01GQ0ZyS2hpR2IxU2NOOThhQ21KTnVzYjUyR2ItaFE1TThpVUs1OTZvbHBTeXd6V1dVS281VHlPanlXaWlpTlBKQVJlTWU3a2hURThHNTR0M1dMZnZfNUktdkxsWDJ2OFlJRlNzLVh6WERKemxlX1RDUXpfZ3hSSDk5ZlZLQVZz?oc=5",
+"summary": "Eurostar reports data breach, says no payment data exposed Investing.com",
+"india": null
+},
+{
+"title": "International Paper Data Breach Investigation: Edelson",
+"source": "GlobeNewswire",
+"link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNbjh6eFhNSHk1RzVZem1sUEhXVkhudjhBdVlWYnVvWWdxckN0U2UwQUYtQzlNb0docU4wTWtmUlRoV3ctMWFmOEItNHFpbnRWN3JLa1lqSXF1SnhNUDNyenRlNGVYOHFrNThTdTg2VVdfLU5KSmxNN2lhYTdTVVc4d2FLMXo5Umx0N1FFYTNQOW4xUVV3TnFYYmxuNE1BVmVnaFB5ZlRNOTJuNklVaUJHWWpYWFhnTm1PSVhKdHVaajdIM3A4ajViX2ZnVlVNT1d0TWstM0toNDMyMkZWVk9yZnZXaWZZZk1IVkc5eTZ1U0Vxam9GWXFNdUtSd3Bodm9vZnBtWFE5N2EwaXF3M2FuTElwWWhfZmxtc3g1cGR2dFNIalMxeU1PLWgzT3E3QTVuRldHXzVPNG4xdG8yM2RlRTBfaXhFYTdZa1R1YWJTNk84bDBHWUx2UkhsRDR6Rjl4Z0NlaXRYNHVHNWZ3?oc=5",
+"summary": "International Paper Data Breach Investigation: Edelson GlobeNewswire",
+"india": null
+},
+{
+"title": "Vornado Realty Trust Data Breach Investigation: Edelson",
+"source": "GlobeNewswire",
+"link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPbng3SlV6QkdKYWd2aGY1ZnZoVnAzZzNMdVR3ajFMYnZrS2V2SEdSSjVLclJZSENFdWhtSDdodm50OHpvamVvSkZ1dkJmOGk2VHZYN19VMDBXRlJrb3MyMzlRbWNBQkQ2Qmo2SVpiMHdoaWRXT2VxeEZ1TWpXbWE0OEdPNlJvRU1KV0tzOEVvY0xRWG5RSDFFb0tmU01hTHktQ3B3Q3BlR2RMbGE3Z3dGMXdnRjlVV2Frdm1wOU5mRjkxaWJKMFF0NnNCSVNSVW5pWUN0REVlRUNMRWFoWUQ1OVFqWEsteG4tcUM5ZmRtTG1wXzRLSUFYeFZZa3NBT0ZjZ2RMUTl3dnJ5dTFfSjNMZFloSDM3dFoxaUliQXJGLTBUUWl5N0h2QUF3cVR1T1RGSTEyblRhOUw0VGh4V2kwQ0VtbXBYLTFsT2hjakNZeDlnOU9MTk9jZjNMSzV3LTA?oc=5",
+"summary": "Vornado Realty Trust Data Breach Investigation: Edelson GlobeNewswire",
+"india": null
+},
+{
+"title": "Eurostar Discloses Supplier App Data Breach; Payment Data Unaffected",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3MFlkS0ZzTjB3Skt0VEZxY1RTWS0zVm01dEJDSjAtb01JaHBCTE5HcmFSalctSEtlYVZSbGRLdGpER1NCYm5sTzRyU093VkJlbjZ5NzdhRFA3RG4ydXFhcTRjVXp6bFFua1VWbDdaY0ZKVi16U3c?oc=5",
+"summary": "Eurostar Discloses Supplier App Data Breach; Payment Data Unaffected BigGo Finance",
+"india": null
+},
+{
+"title": "Questions raised about Alberta cyber attack and why real data was in a testing system",
+"source": "Yahoo News Canada",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkdNdl83MG05dGhfX1BPME5FVzQtQy1aRVFwanpON3VLeG9RdHBCcWMyOTN3Y2dqVmphY1FIRU9JaVhUNmtEdm43Q3dVM3NXYldob0RYRXdsMVNFbTM0N0JNQ3BHc1dOMWxnRXpaLTl5RjloWHk2bXBzSV9LTW9wMV8xQUs?oc=5",
+"summary": "Questions raised about Alberta cyber attack and why real data was in a testing system Yahoo News Canada",
+"india": null
+},
+{
+"title": "IMD Hyderabad website hacked? Page redirects to online slots site",
+"source": "The Siasat Daily",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTDNwNWZTUGhfOGdZcXRudWZSbkplRk93UUFGcjFVRlI0TTVGOGo5RjFqVGpHbk92Z0RDY19acFU2b3FRX3IyQ0RCZk14WGVzNm5wT21UOGNncHE5RVl6cTNnRjZwSzA5YVRzWmV1WXhJc0gyVy1iaURBMFBXUDlUTzBhbmt6NTZxYWpZU3ZzX3ZPOGNkRDRHc2JNbVXSAaIBQVVfeXFMT01QLXZIaWtZLW5tc1BpMEVrV09takVacGZaYTYxLVFsRWdVYkl6dTRQa0l5ZEtQVGpiMTU2bWRINHlkdjlIRkVrZmVWUEdwY2tnd2pDUEhFV3JmQWpnbjRxYVJnbkpNS2xHYktaeXYxdE9MYTBlX1piNlloRkdyWXd6SGVzSEN6NlppRTBfRHgyaHhOUzlxa1M5blk2M3VKd3J3?oc=5",
+"summary": "IMD Hyderabad website hacked? Page redirects to online slots site The Siasat Daily",
+"india": true
+}
+],
+"OT": [
+{
+"title": "Bank of Maharashtra cyber attack: Emergency meeting of six banks, peeling back layers – Police race against fraudsters",
+"source": "The Indian Express",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnI3WU9NS2VGODRXRUJfU2FfQl95MmUwT3hNRDN2VXk5N0xKVUMyRm5oTkFOR1luOHRGR1ZrcnJGRlRMV0c5MlVCTEh2aXBROGNfY013QUQ4T2J4dmk4eXBwaTZnTXNRbExRWHA4UHZnRFNrdDNZRjNCdldPdkdSS1d5UWtFc25BYW5pcml0SjRZVTVFRGJTbUd1QTJxQzhMNlV6LVl1MnlpQUEtZ3JFNjRESl8zR2l60gG_AUFVX3lxTFBqVEI5bl81bE9vOXRoVDUxbDdwdzFZOWxrMFF3LUxuTms1cXZ2WDZ3UllqcHVMa2E2RmJFeHo5b1ctVGV0TDUwbDBxYm1jWW9kM2ZBZUxBdWZfQnFtYVZOLThmamM5S1ZyTUZiVU5Nd3RyU0tWc3J4QUp3Zm15NEF1UVp3UG4wb3V1VVJOWnZua1U1bV9BMGlVRnh4Z1hBOG1QVmtzQmJFcWVUVFpYeDdhWHoyb2RLcS1FMjE1bkdn?oc=5",
+"summary": "Bank of Maharashtra cyber attack: Emergency meeting of six banks, peeling back layers – Police race against fraudsters The Indian Express",
+"india": true
+}
+],
 "last_digest": "2026-12-21"
 }

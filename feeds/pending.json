@@ -1028,6 +1028,132 @@
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFMzdlliNjJ3UGlDbV93VTdCRS1tbWZwM1Mta014VlpwZVdCT2tVTm9tbGswWVpOTGV5VzBHSy1jb3FmRkxDYWl2ckI4Z2Z5UEJBakVfQnI5a1VaTlNVV1VXaV9xV3Vwa0llUGpIWmYwb0NqZUJtQnMtWTZwRDR1a0ZRRVF6QVBkWndKUUZHMW5YenRTTVBMVDAyTkZseFBGTUxPb3h0RDk?oc=5",
 "summary": "BCCI Suffers No Loss in Bank of Maharashtra Cyber Attack; Entire 3.92 Crore Recovered NKTV",
 "india": true
+},
+{
+"title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+"summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+"india": null
+},
+{
+"title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+"summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
+"india": null
+},
+{
+"title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+"summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
+"india": null
+},
+{
+"title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+"summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+"india": null
+},
+{
+"title": "Coinbase discloses vendor data breach exposing KYC verification info",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+"summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+"india": null
+},
+{
+"title": "Vite Flaw Exploited to Steal AI Coding Tool Logins",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/",
+"summary": "A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins",
+"india": null
+},
+{
+"title": "Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/microsoft-exchange-server/",
+"summary": "A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release",
+"india": null
+},
+{
+"title": "Georgia unemployment system still offline after data breach",
+"source": "FOX 5 Atlanta",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkpicms3NWg3U3p1cGNzbzViTDA5SUlnVGJqWjNYTzZybF8yNnl5OVlucWUwcmM2ODN0QlN3UjZrQ203ZVh1cjNGMkFyR1RsV2tyUy1Nb19VQWRIMTRnekx3UEVXeDlsZ0JWdzg1Z0F5T2thNDVsYWFwWHhfdGR3a1BCU0M3bWJDaFdrV0JvZm1rWVRVM1A40gGcAUFVX3lxTE9xM2ZrNE9yYS1Cd1RQY1VHdFdWLTNReGZnRVktU3JKRGNLeHp1d00wY2w1YlA4TFp1SGs1V2QtcEl2VDNvVlNBajlVUElSLVhMSFZsbGhMdi03cU16ODRldlF1azN2VVlOOWlkOFNlLWpxTWpyb1NhTWtJYjhXT0g4UE50NmlZRW9fZVBCSlJlZjhBeXpzTHRWdUR3Zw?oc=5",
+"summary": "Georgia unemployment system still offline after data breach FOX 5 Atlanta",
+"india": null
+},
+{
+"title": "Vornado Data Breach Exposes Customer Information",
+"source": "Bisnow",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVF4VDVEcld5bjI3bWxubk1lODdOSXh4eXhHbGlRcEl6cGNqNlM2VEg5ejRlazNsVDk3ZmdOVTN1SjVXcjJaSkEzcWRLWlNTb2hoekk5QTJfNU5QaXB3OHlLQllmQzQwVHBKajNnNW0zOWo2YWRLdk9XU1ZacnlUNU0wS3RVTTFLVXltRlFiME5NM1psQmowNXFCaUhMZEpHN1REcEROd0xpd1NhSDdjX3h2TW1xZ0YtQ1FyNlpTd1M?oc=5",
+"summary": "Vornado Data Breach Exposes Customer Information Bisnow",
+"india": null
+},
+{
+"title": "CPA Firm Must Pay NY Attorney General $550,000 Over Data Breach",
+"source": "ACA International",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0dLRUZYcUR6M2pHcnNYd2hqTlZmeWpzMmRvZ2did3lDeUxUeHB1TWRlLUNmS0hMX1dFQk9SMHpMd3JyaWJ6RTdNUTlSMnlVLU50Ukk4ZS1sUENfRkRjSkpJdUUyU2V4WEpFdjEtVGFhbXZaODVqYXk1QUtyZ2FCcGpIaHJaSF8zWVlUN2JFV2RJeGRCQkJNbjlwR1FYRGw3RkE?oc=5",
+"summary": "CPA Firm Must Pay NY Attorney General $550,000 Over Data Breach ACA International",
+"india": null
+},
+{
+"title": "ISO Claims Services, Inc. Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
+"source": "Morningstar",
+"link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVDh0R3RpeFZGOVF5cjdfd1ZqbkNmVGFGTHpSRXVMcVlYZGx4bmc3WXVUWWw5YlJHaTZTUklZQUNaOTBIQ254QUUzMFV3bXRIWk5jbmx5RWh6MjlWcUlpVThoM2ZoUjcyaEZYa0VhX0hTTmhDR0xkOHlBdENkZkkxUlh4NkRXMEhyLTRkNU5JR3lpdnNfUTltUXlXVG5yME9uU09MVFlpeGh6R3VnU01rRDlrSTZpcjdRT3NEQml1WTFnbE5fWWpydllGMWt2TDVldTNUSFBiT1E1TVVmYUx1bHpSU1dDcnkxMDRzaG9vSnBXekdiaE1hUFpIQ203V3dKNlBXeU9MbnFRNmpIODV4OHBGbzNKQVIz?oc=5",
+"summary": "ISO Claims Services, Inc. Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed Morningstar",
+"india": null
+},
+{
+"title": "Logan University Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
+"source": "Morningstar",
+"link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaHJRd292ZmNKdjNmd0VJbk0yQzFDa1JJWnNCZklVdk1GVkJJcVVPdU9MQUJnSS1scC1UdzZ6RlkzOFJsMXhnNEItWlF2dlZxdUlLcGNnS2g0R0t1dHZmaGloa0NSNVFIVC1xNi1ocC1CcExWTnJYU1FXdGFPVWpCVWRCWHV6QWhNZXVtRldVRTlUNkZhb0RtSllhTEZHVDh4RGpyVlVJdW5laFRmVDBBcWV4YlUzNGZiSGMtSFlVazBNbzRiU0FyMjRlUXBDU2doMVdTVWtSRmpLOWFBX3ZyRWQxT2dSVlVGNmRfR0FQUUdWb1poTnZwUDQ3c1plbU1lLTdrcUlfaEdBWXBwYUJJ?oc=5",
+"summary": "Logan University Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed Morningstar",
+"india": null
+},
+{
+"title": "AT&T to invest $75 million in security after massive data breach",
+"source": "The San Joaquin Valley Sun",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3BfanJ0RUFodFZucGk5S2lSbWh1dlJtOE5pSjhhMmhRYTZial91QXYyRmg0MFNyTFU4OVdFQjlYRTA4clY4UDRublY0VXFqTlpDamluX0lIS2tvTjk1SlFONFR2M1JhMUN1Y2UxRVhwMy1TQjNuVjA2TTVEN1BfRjlFdmJoZUlqbzJDRmd3RQ?oc=5",
+"summary": "AT&T to invest $75 million in security after massive data breach The San Joaquin Valley Sun",
+"india": null
+},
+{
+"title": "Has Orlando Health been hacked before? Its past breaches, from staff snooping to a 2023 ransomware attack",
+"source": "Nacionale",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWmJpcVpXVXF3WUNUSnZqYVVCMlVWbVhQSnI1elVlSVlicjZ0aGRkSWxqY1JLUWszVnpNSjMxeVlhdG16cG1zUXV6S1BUYm1saG5VUVRVdmplTWxlTjhmYktHQ0RYQVNseEtlMUl2MFhVdlIwOGRuNmRnelVoQ0R1aVlyTzFzakRBbUc5OHVTcFp2a3VlWDRDSnRQc0xlTExNZFY4VHZDVlE?oc=5",
+"summary": "Has Orlando Health been hacked before? Its past breaches, from staff snooping to a 2023 ransomware attack Nacionale",
+"india": null
+},
+{
+"title": "Papa Data Breach Affects 42,734 People Across the United States",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05ZEZFMUxQMVdqYmlsMnFsNWU2bVZoUHhSbDdtekIzWE45dGFzdjFrak1aX0lpR253OWVUcnhxWnVpNGNTTkRiVU9NMXk1ZFNkMTdQNUJ5aW1sWHlnZmpOdg?oc=5",
+"summary": "Papa Data Breach Affects 42,734 People Across the United States Claim Depot",
+"india": null
+},
+{
+"title": "Booking.com faces proposed class action over alleged data breach",
+"source": "The San Joaquin Valley Sun",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSEdfa0wwWnRqd3NZWm5aVnNGSTRQbUNlSmpOY2pyaGZ3ZjU3OXpocFRNOEtpNUlmNzljQ1ZLMUVLM05fbU9uZnNTV05nTlVRZVB6bFo0aHE3a090MW1IZ2xfUFVyZmllSWxhZGpyNUR1aU5OcFpXM1U3ZUh2LWJVMmhYZ19iNGJLUXlTcmxfTnBZdw?oc=5",
+"summary": "Booking.com faces proposed class action over alleged data breach The San Joaquin Valley Sun",
+"india": null
+},
+{
+"title": "Hackers Hit French Bank in Massive Cyberattack, Causing €220 Million in Losses",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1FaZEkzTnc1RjBXS0h5REFVTXczUnR2RUIzdWdVNHlOaTllbE5WY1lIOWh0NURWX1lhUk9IYVhfMThUcUhkMUJ0VkRGMUlEWENIOEJpWlRTVTFWUmVTdDhsR21Cb2pBdzVyOG5EMFFza29JUmtORXRHdW1xZURFZVZNZElVci14RDdSSTBvQmxYZw?oc=5",
+"summary": "Hackers Hit French Bank in Massive Cyberattack, Causing €220 Million in Losses Yahoo",
+"india": null
+},
+{
+"title": "Nestle confirms data breach impacting over one million accounts,",
+"source": "Erithazhal News",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uVlRFZkF0X2M1ZUR6dlNETTI2b3piUm1iV2tSUWZPWlNKeEYwSW5Ka3RfakVSRjN3VXlLUXotc0h5UG9rSGNjVkFvbER5TzBucFJN?oc=5",
+"summary": "Nestle confirms data breach impacting over one million accounts, Erithazhal News",
+"india": true
 }
 ],
 "OT": [

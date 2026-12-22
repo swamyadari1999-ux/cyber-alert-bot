@@ -1,4 +1,35 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (6 new) - 22 Dec 20:14 IST</title><link>https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/</link><description>• 🇮🇳 AI-Driven Extortion Spikes as India Leads Regional Ransomware Hits (The Avenue Mail)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (11 new) - 22 Dec 21:12 IST</title><link>https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/</link><description>• 🇮🇳 CERT-In issues high-severity warning over vulnerabilities in Apple devices (Business Standard)
+  https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREhmaGxIaGVSRWhpS3k0bUIxQUZ4NDNyY0RPbXlNRS00UTFMREtCOW1zMXhYbC1XZ3ZKLTd2S2ZKdzl2dUstNzlFMEt1d3hrOTJLU2ZrZzJFQ1lRWExOWmZLUjJKZ0xvTmhDNi1iYnNnQVZfQWJtc2NKNXRPdFZmZ24xMTBEenM1TlpCOTQxNFpBNlp2VThuQzEyUnY2X3llT2h6cEM0bl9Ud1hhMURfLW9aRjgxeVIzNHhNSldoUGo2VzFPSTEzbGJBVnlPdjFCMVlzbjAxcFhQZXdJNUtlSVJSUdIB6AFBVV95cUxQdWFfOUFSQl9udjN6QXRsdXQ1V2ttT0ltN25GamRkUnZINWw3b09oNkNCOS0yeUd3WEctczFfQjh4a2FhVkpNOFI2LUJBQ3dSLVowSTR3bUVIaGJOZDI4Q2hGQnJVdm9iMVV1MU5jR0ZkU1BvRnRsSEQtTlZVZUxRRDkyYjdab0htcUVZZGw3MVhTYzZyQUd5XzVBQzRrQWNqQ1puSVdKNzJYWkZCbVN1U0ZaZm5uaVM1V3B2WnQ4TFJzNDlReXFlTmtnSXZKbGpqNDVpRTA0TUlXTUpQSzFkQlBFVnZsYWZw?oc=5
+
+• Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/
+
+• Apple just patched a zero-day flaw tied to targeted attacks – update ASAP (ZDNET)
+  https://news.google.com/rss/articles/CBMia0FVX3lxTFBTOG83UDBQYlhvVy1hMEhSUXhxYUhrQnBtOWpLTmZDZlBJcGU3STVDNjdFNmtQNG5WamlPN2RuZWgtcUYzbXdxdGtwSjBuUkp1X2l0TGlhM3ptQUN0V2xIUDVYemVWWFR1clhB?oc=5
+
+• North Carolina to receive $2M in AT&amp;T data breach settlement: attorney general (WLOS)
+  https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdEJETU1iZUNPV2FkTEJCRkF5NEpUa2gyWTVvNXhqLWFJUVhsUHpvNTVTaGZQWkJoQ0hNNXJmR2dBSVVPUjNkOGxubWprUEVPYlpIRlFiWDVybE92amI2S1hINURTb2JuQkk3dlphNVV4V3ZRaklialJia1YzazN6WXZJcG9PTHZzajRiNXh5WE9jNzE3Z1hQR3Z6aWdiR0Z4TGEtcDlwX052TGJhVV9CelRFOGNEUFU1Yll2TWtsTi1NNFJKVGZVT1hMWXVIbHppSU50bkprOVBOcjNQY3d1Vk5rcw?oc=5
+
+• Computer Systems Integrated Data Breach: Social Security Numbers Exposed (Claim Depot)
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BTHdWRENzY2xSY0xMUzlSQlZJb21taUhQYmJjeFR4bGdVQU9OY0F1Vm1CaGtranJzYjAtM1lHWVVSSVZwdzZMZUxyaWc5dktXbmtiSXljOXlqYWRLOU1zYjVB?oc=5
+
+• Cegid hacked: Qonto suspends certain bank payments (French Breaches)
+  https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHdWS2tCdk9NRVRsM3YzeXNyak54UDZ6UHl6RFhWNkQ0SzIyWUJvREUwcFdqMGRDc2xYd1pfMG9fYUdsMTZGSnF4TmlUSlFXVmFVN2EzWUhiQVJ5djVTdmwzLXJvVTlYNm5uY0d0eDFpOFlQSDBtOFRsbE15dWhIb1hEc1gwM3h2WGZacXU4ZWVYZXY1WlBPSUJ6cVJwNkdQNzAxSFdoVQ?oc=5
+
+• North Pole hacked (LancasterOnline)
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxNdTNBU09qT1k2SXU4TWJFUnRFQmRxUmpZT3RVRF9yMzBZemlGby1WN21QSDBqVVMxWVctRVB1Um15MnpoeUZ5dUxkaGtXcW85TzI1SWliZDVYZWw3TTdwWnBXOHlUQXdOUW1XZ3lSOVZDVlBzOUU0aXhFaktSSC1iVnBSNVd6R2xXeUNiLTc1NmlzbmJ6em1qdQ?oc=5
+
+• Cyberattack on Yotpo: Data Breach Affects More Than 90 Retail Brands Worldwide (BigGo Finance)
+  https://news.google.com/rss/articles/CBMidkFVX3lxTFBKZ3JxcnVBVmZvRFJPNGxyY2lHb3o2VGJrQm5ubk91Z1FyNEpRcVlfWVdHWW80S29nY0VDMnJJTUowc3NCY1BDQ0toMWFXUlZGX2VROW9xWFlrTVFVa19sUjdjWE9GU3FMXzFQQ3FuTGRDOGlnU2c?oc=5
+
+• Cyberattack exploits BARC server flaw, unauthorised login attempts detected at NDC (New Age BD)
+  https://news.google.com/rss/articles/CBMixAFBVV95cUxNZVl4amdreEJzemQ0RUpqcDVSODZuNzVFZWNXUjhuRXpFbEE1NnFBSlJ1U255Qm40eHFEckdmaGZxYUloVkN3V3N5Z2x4YkdqTFZ6UHNRM0x6XzRkc1ZwaWNNQnVDMllwZmFZQ1hsTFR2RkZ3a3dMRVhUT3lIa0c5U2NKVTVVbEhDelNFc2JvV1UwUTVnVEQ0VkppOEZMTm1iazFzMGwxY2VWOVA2MzE2MmVDNkJGX2hfWXphdmdHZEFOOU5Q?oc=5
+
+• ‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning (Modern Ghana)
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5cTFNUmZCNXpfZGdoeHdidm5MTmMzVjNkUktySEtOaDNKUVhFNEpsTExDWEtFRmRIVE5BNjNlZlJucDd2cjFLNjBRS1A1ZHhuYk84RnBVdG4wUXRhVHJV0gFcQVVfeXFMTmkyZjllYUg4NERiS09lLWRBODItNWQ4eUtLdHU3andWUXI4SGFfamZBQVBYUGZMQmhnQ0QyT0lsTEJsZmdiMVJqdVVjOFJmS09tSTRtQ0hWekp1bG8?oc=5
+
+• Bitcoin Wallet Casa Discloses Customer Data Breach and Warns of Phishing Attacks (FinanceFeeds)
+  https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbG0zQmZHZzFDbUVpWUZkelBNSjhPamZBT0hrMVNiakFXVGMtVkFJX2ExTW1CamdiM01NbHVMdlVacy1QVUNHSXNwVlh6ZUExM19xTmZjdGNCRmlkRlZYc21FYndDM2JiNW5KVF9weHo2UGZ5dE9naGRkcS0tczZZOGR2RHNqSjluR3lfVnlLeFhuRy1ZMFJwQldCQ0VhSWVCZ3lPUFBqbE04Zw?oc=5</description><guid isPermaLink="false">IT-1797954123-30</guid><pubDate>Tue, 22 Dec 2026 15:42:03 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (6 new) - 22 Dec 20:14 IST</title><link>https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/</link><description>• 🇮🇳 AI-Driven Extortion Spikes as India Leads Regional Ransomware Hits (The Avenue Mail)
   https://news.google.com/rss/articles/CBMikwFBVV95cUxNZW5iZ1BUR21sQ3B4UkNMUlREeC04N3ZBV19qSWxEaDM5SUhHcldudWRNOC1SOWpKb3FSMmVldTlvQTlscWQ3V1NPVFd4N284OVhoQUk0SldyNVVid09ETVhzOFk0SG5pQWRlbllMRGFXelpJSXR4cmNsYVJ1ekNKT0hHZWw5Wnhnay1teXExVWNscWs?oc=5
 
 • 🇮🇳 Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure (CyberSecurityNews)
@@ -725,35 +756,4 @@
   https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzh4cVB5V3ZieWRuSEVOU2lhTExiVkl0bEo1eFhnRGd6aWJuY2k3dWRrV1VsN3VaVnZoMmo5TWlQVnRndXFVUGtYRzJ4QUNmZGtqSHVLVkFIYUdhQklQV0JGbmU5bFp1WFpxRG1KZnZkWW1teUNhRURoV3VCZU9rOFBHeFB3cGEx?oc=5
 
 • Woolies hack probe closing in on attacker: Court documents (The Nightly)
-  https://news.google.com/rss/articles/CBMiygFBVV95cUxPd21NUkpyT1U3MjZNUm5jaUdyWjY1MWhWTlpTbWdtc3RSc3JuU2hoUGU1SHZGakZwZTZGa0VDOUhHU1dnTEtTRHVNVjdJSVEtYVBNT3BxUXFMeW9XR2RwOWdvejQ1ZDBiRzlhLTZHbmY3MlRGeENUMlZFcTFSdGpvYy1QR29wWWhJeHhHamdkS0EtUlo0b1hyeDJ2QjZTVXFkYTU1S3FXVHBGS2lqZ2cyUUs5WGVUcHZqbTMtRzZvXzJpVzZER3EwV2RB?oc=5</description><guid isPermaLink="false">IT-1797850027-30</guid><pubDate>Mon, 21 Dec 2026 10:47:07 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (11 new) - 21 Dec 15:21 IST</title><link>https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html</link><description>• 🇮🇳 AI-Powered Cyberattacks Surge in India as Phishing Attacks Rise 198% - The Sentinel (of this Land, for its People)
-  https://news.google.com/rss/articles/CBMivAFBVV95cUxOaGk3NGpuUFp3REpYTWFIZHRTaWNDcjBCellhc3g0TU5hLVBfbG92STJtWEFTcnk5eXBZZlZtX0NHUHYwUVdVVzFxaGUzUUlQSFhFSDdFWHNEQW1FV1J3OWVlZVM0emVibjlIZkNFcUxkTWxjdlpwY0lkMUZCaDY4dnRYcjF2aGpNRV9HMVAyZXAzbWNZVWFpLVhTdjQyNXJ1TlBWRVFIR2ZzWXgwNDRJRlVubjFiZXhpY3p0VdIBvAFBVV95cUxOaGk3NGpuUFp3REpYTWFIZHRTaWNDcjBCellhc3g0TU5hLVBfbG92STJtWEFTcnk5eXBZZlZtX0NHUHYwUVdVVzFxaGUzUUlQSFhFSDdFWHNEQW1FV1J3OWVlZVM0emVibjlIZkNFcUxkTWxjdlpwY0lkMUZCaDY4dnRYcjF2aGpNRV9HMVAyZXAzbWNZVWFpLVhTdjQyNXJ1TlBWRVFIR2ZzWXgwNDRJRlVubjFiZXhpY3p0VQ?oc=5
-
-• DarkSword iPhone Exploit Kit Hid on Lavazza’s Websites. Volvo May Be Next (Security Affairs)
-  https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html
-
-• VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/
-
-• Booking.com Vendor Breach: 3 ID Data Types, 0 Counts (shattered.io)
-  https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzZWbzZlUEdMUnd1XzJ3OGwwbVgwRm5UbkdPTDNQSXQxWjhja1ZGN0VMUmYwT3FnRjA5MXBXX2NqOThFeEtCN2pLb0V4SlZuQllFVUw5NExIZ1VYR2F4V1A2ZzF0Tll6RG1GTXNudHh5LTVDSGcxMnYtSmtDODctYmRvS19oaExpMFc1MWkwMU16ZlBwczltYnQ5NDIwTlduRmNPUHFCMkZNZw?oc=5
-
-• Rolex Australia Data Breach May Expose Names and Addresses (SQ Magazine)
-  https://news.google.com/rss/articles/CBMiY0FVX3lxTE83a2pmRzlwcjc1TDU0a2Vfd1dGTFNBRy1RV2Z5UEJIamtVUzh1dUhGZERPTjB5SFJCejQ5VWNySktLWE1HNmdhZk9Od0NVUkQxSngwa0p3YVplU2xRaU9wUkhPcw?oc=5
-
-• Eurostar issues warning to travellers following cyber attack incident (The Independent)
-  https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ09kMDg0b0hfc3pNVXpBbVl1QXloQ1FNeFFGSEczcUl6b2lvTlRyMjFJbUdaUEtqckoxcmJESzZ0MUdfVjBmTjRBV2x1YVJNOTF1SDQ0QlRIekQ1bzdMSmNxWWQ1V09STDBWeTdrUmZ6ZDRSaUZiRUdmUlltRTFNN0E0SThxUE5Xa090QzZOYkgxc0plRFVOWDdOYThyYjlOMHBFNGdzMGg?oc=5
-
-• News - Eurostar data breach exposes passengers’ personal data (teiss)
-  https://news.google.com/rss/articles/CBMikgFBVV95cUxQblFVMUVNamNORGtmdVgzVjEzaGh4dml4YVg1bHJ1eHRnT2NNYWl3NU9GTndYRHVWTHFka2k0UHZSRHlmYnFrZS1oYmhyU2xUWldHMUQwN1o5TmJUZVB1VzhZN3dzVFZBak1QclpQVzlQRDVpM0NuTUVLV09nOHQzTVc4SVhsWXVCLWhUeFNLc0ljUQ?oc=5
-
-• FBI says North Korean front CITA Lab hacked crypto DevOps staff through fake job tests (Yahoo)
-  https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3ZYWk1ncGpfTTNpSGpCbjh5Z1RQYWczcWtFbE5qcVgtYk50MW45UjZTZVZId3c1cC1SblpfTWwwMjdfUFFTWVNTY2l5ZDlfQ1d4U3VGejNHSkk4TVk2SXV4aVkxQmYtT1RaVzhybXZxWkJWWG8zMXczRTFvZkJCdUp3Q0g4cmtJ?oc=5
-
-• News - MetLife reports major data breach exposing customer data (teiss)
-  https://news.google.com/rss/articles/CBMilgFBVV95cUxQUC1FZXhidWlCdkM3ODBKbjRjUHNlODdXSmVFZnF3eU9fZjROdU9fc0ZHNUhrTUY3YnA2Uk4wT0JlZ0NVMEgzU2ZERHU2RFBmTmJiSkRZd2dLVHdienE4dk82WGVGLTV1MnlvZ3BKS2FZWkhEWC03YzNCS0lzTEJSMDJHUDBkX09yYUM1QXphZzFiYWlDOUE?oc=5
-
-• Eurostar data breach: what it means for travellers and their bookings (Around Prague)
-  https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWJuQVVONV9FTnFuM0VER2oyNWx2OVhXcy1VQXVyX05xaUZORDJmRExCbHctZ04yUmp3dDM1SC1YRkxxSkMzSjZjZS1ySUZrYWQ2WGxSUUNQVEdoRVhfRmJkUEoxT2IxX0xCQ24ybEhCdWx6RGdwQjZYODFGaHFNODBoWTc3WTd6cVVqMHZkSFJMQjd4WFE4T2FrSzRBUFVQcVBDamhn?oc=5
-
-• Brits issued urgent warning as Eurostar hit by cyber attack (Daily Express)
-  https://news.google.com/rss/articles/CBMihAFBVV95cUxNNl92SG1STnRST1JyRFFKQkRQXzBJaDI0cWs0ZmhlVkdOLVVqOHAtWG1Tck45YkZSMjlJeTNvLWk4R1B1NXZzN0hQLWwzdU04eHplSGFUaU9PeDUyZkxMaG5NUXp4MkxTcGhTcmg3d1ItT2lQOHFHTHhHRTJwQ2hlNFhqVWXSAYoBQVVfeXFMTlY0VmthUkNJSVRSR0hMV2dETmpYalNBYlM1TnhSVU1YZXROVVJLV3dQNi1lbkNnRnFjQWpleXhmeUJHU29FQi00R2tWLWU5T25UZzY5WWd4TS1nemR5Q01EVDhyNXNZWmJmNUVaUWNxVktoSDhVdy0wNGYtd1l0Vkd6UkJ4QVNXMV9n?oc=5</description><guid isPermaLink="false">IT-1797846695-30</guid><pubDate>Mon, 21 Dec 2026 09:51:35 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMiygFBVV95cUxPd21NUkpyT1U3MjZNUm5jaUdyWjY1MWhWTlpTbWdtc3RSc3JuU2hoUGU1SHZGakZwZTZGa0VDOUhHU1dnTEtTRHVNVjdJSVEtYVBNT3BxUXFMeW9XR2RwOWdvejQ1ZDBiRzlhLTZHbmY3MlRGeENUMlZFcTFSdGpvYy1QR29wWWhJeHhHamdkS0EtUlo0b1hyeDJ2QjZTVXFkYTU1S3FXVHBGS2lqZ2cyUUs5WGVUcHZqbTMtRzZvXzJpVzZER3EwV2RB?oc=5</description><guid isPermaLink="false">IT-1797850027-30</guid><pubDate>Mon, 21 Dec 2026 10:47:07 +0000</pubDate></item></channel></rss>

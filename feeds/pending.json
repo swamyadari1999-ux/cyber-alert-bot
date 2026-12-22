@@ -1049,6 +1049,55 @@
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQlR2RUVNQTJJa244LUpYdVJaSGF1c3R0ZFJFcXMwRmtoaUVtN3JkT1k0Tzg4bl9NaW9OZldWRlVoTXkxQjU5ekd4YzEzV0VMUEh3aWU0ODJoeTltNml2MTg2bjlOSlUwTnNxTUNHWTJZbUFlZmJNd2VQVy14dHYxYjZDS29DeHRNaU5IeTF5U05saUhKVGZZTHF1RTdoTEFNN2JYRjNwZDd5RUJaQkkwa0c2LUVaMGloLXdwTGZNWdIBzAFBVV95cUxPX3FJQnV5cHVvWTNYdHB0QUlCMEI4V0ZwSGZZT05qMUl4VUl6MVUxMEl6ZUtON3R3S2d0dzExemVvY2UwdENOeWdyZjZZYlUtSHdOeE5uMHRUWFJCS0NDTEhGaDAydWxhdzVaWWlnRldjc1pCMzRnVzJsZkV2Qk40ZEMzSWcyMERhOFZpOHRKRFM3Q05CV2hIOFRCV3VZdnk2aFJIN1h0ajhwOFBnemt6RUhZWUhFaFZ6UGJKTEVLRk4yVGNHWFpDanl4WDI?oc=5",
 "summary": "Is Your Apple Device at Risk? CERT-In Warns of Serious Apple Security Vulnerabilities Analytics Insight",
 "india": true
+},
+{
+"title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+"summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+"india": null
+},
+{
+"title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+"summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+"india": null
+},
+{
+"title": "South African Port Giant Transnet Reboots After Malware Incident",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/",
+"summary": "Transnet declared a major incident impacting its NAVIS terminal operating system",
+"india": null
+},
+{
+"title": "SBI Data Leak: 3,897 Customer Records Found on Dark Web; Should Customers Be Worried?",
+"source": "LiveChennai",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVNWFja3dWVXV6cllkWWZ4ekcxOS1ramJzenVCcWVHN3hDNDNDNTkxdWhFMDhvUnpjMm5xQVZZOW5rUUM0UWpOa2Q0WEx0allaQlBOdDg0cGhja1drMFpoLS16UUFjcG16eGlXaWU3Z2tBSGNlTnoyUU1R?oc=5",
+"summary": "SBI Data Leak: 3,897 Customer Records Found on Dark Web; Should Customers Be Worried? LiveChennai",
+"india": true
+},
+{
+"title": "CERT-In Flags Severe Vulnerabilities in Apple Devices",
+"source": "SQ Magazine",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CMUotb1drZGVlbzZNMnRvek16ejFkQkt6T2pmZ04tM1FSeVczbUVkWEl3NG1uRVUwQU1DZmVVMlNEckUyX1NUUFNURHE5eFpYeXVKdUZBdlVTcWwwY3JETThBMDVqVmpQczhGRnZ1ZzU1QQ?oc=5",
+"summary": "CERT-In Flags Severe Vulnerabilities in Apple Devices SQ Magazine",
+"india": true
+},
+{
+"title": "Actively exploited: ServiceNow ServiceNow AI Platform (CVE-2026-138442) - ServiceNow AI Platform Unsafe Reflection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+"summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+"india": null
+},
+{
+"title": "Actively exploited: Apple iOS and iPadOS (CVE-2026-145459) - Apple iOS and iPadOS SQL Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+"summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+"india": null
 }
 ],
 "OT": [
@@ -1162,6 +1211,20 @@
 "source": "CISA ICS Advisories",
 "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
 "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs informat",
+"india": null
+},
+{
+"title": "AI Attack Planning Against Critical Infrastructure Is Uneven, and Defenders Have About Two Years",
+"source": "Cybersecurity Insiders",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMkYzSXRabFdOdGJXNG9rSnF2SXV5VG5OQzMtVUlOcVR6cEFFOVhZd2RUWDFaSHFjeG9CZVR3OWREQkRYd29BLXRUZmdPVHNCVm9lTmhkMmlwY0FxaWhJZ01sUHRoTE5pTzlidmlzZEk0NW1qWDhGaDJIcllJRnVmQ0JOQ0c3aXFRYnQ1MFRvOXBVX0FVd2hHSnFPWm1TVWJ0enlRNGc4NHdFVVh6UzlMRGRiR2dSTHFIY1R2YmFPcDRmS2xTQm5vTHAzbmFkeWpz?oc=5",
+"summary": "AI Attack Planning Against Critical Infrastructure Is Uneven, and Defenders Have About Two Years Cybersecurity Insiders",
+"india": null
+},
+{
+"title": "Is a Black Swan Cyberattack Really Days Away? What the French Fridge Hack Shows",
+"source": "inkl",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2pDcnFBaG5YOWNtSHh6bV9DZDcxTUxJQkVCSWpDRFk0NUxYcDVpWUR3VDZGb2VTdHFDRG5ieUtaRWhiNmhPZnpFTlJlcGl6YW1SLXFXUE5Udm9xaThid0YtSHhtZ1Rkb1N4alNrdkFfb2xWTUFCVHlEcWUxMnJZbXlfcXJ5NHZzSTY1bGRyMGVpZ0JCZzFiUW1SNEhZU0FERnN6cVhKRQ?oc=5",
+"summary": "Is a Black Swan Cyberattack Really Days Away? What the French Fridge Hack Shows inkl",
 "india": null
 }
 ],

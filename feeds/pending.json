@@ -545,6 +545,118 @@
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVjRhc1JxOFZMQi1zQlBYSkF3aFkxdDJUREZMb01jSFFsQ0J2d3BaaWZOaEkxSm11eXFIS0t1cjNkQ0xfVjA0TzlXNjFvQTBzUXptVnB5Q2RLb1FBUW96VlJhbktSdDFNNDBJSE5neFNpaFI3WlA5UkJBVTAxemFSYTkwdld2NTctVUlDcEpUWHRtUWdpRVQ4elJlLTJ3OEt3OVhaU0ZJS2YyX0RTMXZtQWQ1bl9wS3Q5MDJyMXpKRQ?oc=5",
 "summary": "Manipur DGP warns militant groups, miscreants against violence, extortion The Hawk",
 "india": true
+},
+{
+"title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+"summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+"summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+"source": "The Record",
+"link": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+"summary": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach.",
+"india": null
+},
+{
+"title": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206148/hacking/apple-fixes-exploited-iphone-zero-day-and-serious-tls-security-flaw.html",
+"summary": "Apple fixes an exploited iPhone zero-day, a serious TLS certificate validation flaw and a recurring Private Relay IP leak. Apple released new versions of iOS and iPadOS to address a security flaw it says attackers may have already used in sophisticated attacks. The bug, CVE-2026-145459, carries a CVSS score of 7.0 and lives in MobileBackup. […]",
+"india": null
+},
+{
+"title": "Yazio Data Breach Exposes Personal and Fitness Information of 26.5 Million Users",
+"source": "Bitdefender",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMbUF0SmxBWjJBNndaV09WRXNuMVFXckNjdmNfYjVJZDNvZ3NvdkI5MW5TSzJxOGh5YmVmQ2NuLUxWTmFjZjNMcHh0N0lxTFhuZXduUWhaclVLR2drT243SG9rZzI1alF0dEpISi1kQWxJLUpnVXpkc1B5MA?oc=5",
+"summary": "Yazio Data Breach Exposes Personal and Fitness Information of 26.5 Million Users Bitdefender",
+"india": null
+},
+{
+"title": "Queensland Health confirms data breach affecting nearly 29,000 individuals",
+"source": "Intelligent CISO",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjRaQlhjZHdYZ1R3Nm5ONkhEbTVPUFpfb3Nqd1BRaEFwMExEUllzdmlNQkJBR0ZZMk9IMlhIelNRcHFoRzV2bnZ3OGFLaDAwclZtSFphemtISWFfQ0VKZG1UeXZZeFJTSVYwcmRadlJYQjQ1aTdESExfMjBDRE4xWGhLSkFfUWhicGg0RjdJZnhfNzZtbDNFOHctM3JUVXFtTVNvUlo0VjRiVVprd3RnUGZVY1hRNy1H?oc=5",
+"summary": "Queensland Health confirms data breach affecting nearly 29,000 individuals Intelligent CISO",
+"india": null
+},
+{
+"title": "Apple has plugged an iPhone zero-day that may have been used in 'highly targeted' attacks.",
+"source": "The Register",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGNqZGsxakpRbGl3YVZrVVhIZ1hNWDhHYjRDY3NWQUtRNWJrVHhIU2lsRUV1c2tvU05PeElGaUMybUdzYjdHR09WNVdYczZFRWR0OS1tN1NCb3RjYjlLY0laZ0NJVHp4am8wZHd4UDlnQmtNLWl0TGczUVlBRWlpbXA4Zkh5ZTZnb0praTEyNDBBSGdlMTZlYzNGLWtuODFYWkNpcWpjaHZSeFlmOEl1bWI2Zy1POXJqenFaZEFn?oc=5",
+"summary": "Apple has plugged an iPhone zero-day that may have been used in 'highly targeted' attacks. The Register",
+"india": null
+},
+{
+"title": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
+"source": "9to5Mac",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3h4Wk5VTnhhRmJ2amF3dkVMX2ZvTFFfcEZWNTRzVURvMkRXZDVaMDRBMzlSX1R1X3g0TlB0aU8yS1lSaWcxaFk5VEU1ZFoxb0NwcjJNd2c3em5BSjZMRzE2bUVJSno1aTJyY0NPU2NKYnVjN0lWN3U5NElkX3pCWnhlX3UwYmhLUnBEb2tkc2dIWnZ6UUtOWGt4UGdQMXhoVHFZ?oc=5",
+"summary": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it 9to5Mac",
+"india": null
+},
+{
+"title": "Popular ROM-Sharing Website Vimm's Lair Has Been Hacked",
+"source": "Time Extension",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORVdqaC1ZbWlGTE1USnZrWldsY2NnZUg0Q2ZWUEd2RmZhYmk4THJJSW1GWEFmdTZGejBXY2ZwdEJhLUVKMGNTS2p3aTBWX2tnOV9WYkNZYmo0ZXE0SkI1ZFc4YnVDdFhVSmQ1Y1l4YXpjWHk1UHV2RWlEaThwNGxTUDB2bjQ4T0ppWjBIMVhmNHlrN05pcEM1WlJDZWJaUQ?oc=5",
+"summary": "Popular ROM-Sharing Website Vimm's Lair Has Been Hacked Time Extension",
+"india": null
+},
+{
+"title": "Delaware County website potentially hacked, appears to show Iranian military",
+"source": "CBS News",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3pubGlpdnd2QlNoT3c5blJfNkJtd1VidUlYUjVqQzZuVW1fcGVmS1VXT3lMS1dLT2YwNjVyRFo2RXh3UkFXa1ViZmZIS3JFWDZ1RTduN2lhMExaeEdQYTlLazRwUFRaaFM0Z2s3d2RlZ1hkdVlyd2pMVU1uRlJNX1BFNXBTTFVFdTAydHA1a1M2SUVFTTFCZU5DQUlMQm4wOTJtMlZkMFNqX2k0MkVIcW85RXRReUdxSmxR?oc=5",
+"summary": "Delaware County website potentially hacked, appears to show Iranian military CBS News",
+"india": null
+},
+{
+"title": "Starbucks Japan hacked, about 930,000 data reads on its member site",
+"source": "Pasquale Pillitteri",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU3lhRU9weUk0VmkzcFZpb1RlNU9hQ0xMS0h4R3locEhodkNZZkJqeUktWmhtQ2otQjBfczJfWHJZMHRMM3YzNXVjaFZDQjAxbGJ2QlpNU2RONUZLbERUYkZIX1Y2QlFuV1R0ZTJJSi01WS1VMVpVVkdEOHZNNE1kRWRMZWpmVXN6RGdlQks4MVZPM1k?oc=5",
+"summary": "Starbucks Japan hacked, about 930,000 data reads on its member site Pasquale Pillitteri",
+"india": null
+},
+{
+"title": "Sorry Ransomware Exploits NemesIIS Vulnerability to Encrypt Windows Server Files",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaUZPem1UN2VHdVI0MkV0bnpzRkNaUW5CRS05MUVnZkRIdlFvSnNHT1A1UVJ4a3dFbnRsSW5NQmJtTU8wMlB6dDdWYmxmMVJOZDBKcEJueXZoaWPSAWBBVV95cUxQU1FqU2FOMEd0TFdKYXdkaXZJTXlSUFpmeGF1SUg2dTBuWUJVSXhCZ21DVnp5SlYzUU9KTXpUeE1vSFZHaDAtLS1SWUQ4Tzd2Q0poMXV4bWJNUC1fYWI3MXM?oc=5",
+"summary": "Sorry Ransomware Exploits NemesIIS Vulnerability to Encrypt Windows Server Files CyberSecurityNews",
+"india": null
+},
+{
+"title": "CERT-In warns multiple vulnerabilities in Apple software, Google Chrome",
+"source": "BusinessLine",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRkU0YmMxYnJmbjRRRURxV3g0NkI4aXBJcGIwT3JFbGN5YzZvWDVJYnRINzF1UUE5MEczalllbVVMcUtCVDJDRGNwc3p1S0J4ZE1JT041X0IxMnpMR2lMUzJWQlZlUm9sNnZLWnFXZVpndlhFSkU0WjlKeE9iZFRoeGNTaWtIbWV0Z2FidnVjcmw5NmtheE5ET1BpVmNHdEdPNU1sWjJuc2JjaHNXdkpFZzBPMUVUODAxcHpKU1pCa0FiUUNIVy1RamNaRzVVd3J2Vkc40gHaAUFVX3lxTE1sSVlyYV9heHRVam5sSWY1VDVaYUxpS2JIQ09KNG9jNnctZkxmYXRuWkR1bHhMM2lvUEt4VVhHLXFmdGE5bDJsLThQZllVaGY2ZENGOHpLWDhrVkk4WXBuLWdCU0ZKNDl3WFBqdUQxblhNZTNrUUhMREpCZ2d5Wl9TVXJFQ3U1VXE1VVl5U0JjdS1JZHlTTUhreTc2VjFSNzJacmRBM0xSeURsaXE4NndSZE5VMmdxbnhFa1FPOTlyd09VRHJPWDNBWUJnRVFtUWplSGVfY2paSF9B?oc=5",
+"summary": "CERT-In warns multiple vulnerabilities in Apple software, Google Chrome BusinessLine",
+"india": true
+},
+{
+"title": "Cybersecurity agency CERT-In warns of multiple high-risk vulnerabilities in Apple products",
+"source": "The Tribune",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMjJxc0pVd2NMX2R1T0liRGxKc1pFT2VjTUNXSlFUSGhMdVNzc3JTZGlBNU5wSnpUdFhnWjlrZFJBNDlWb2lxWkZpZk0wOXFvQk1IdmZtWkVtZXpCbGlIbTl5QUF4TzhuMDhNN29hbDd0d2tKZ3F1aEJrU2NocUp0YThhdmFFT3ZrRXlhTExiQVROeGFqWGhpYVc5dlI5SExFb2JuX2FLdHhtajkzRlZvYmN0RTBsSVZqUXloZm0yV1FjdlVoa3pWM0xaMHdsQnVnZTNQODdYdzZEMDFS0gHgAUFVX3lxTE9oVEdSYzUyU21mdFZRTUx1Ukl5ZDI3cF9DRi1QeTU4aWktTmFrYWRzSWJVYklIUkU0d0NZbjRyNU5yRUZVZUZBMnlSd2k0aUtjRmZ0aVFYVG93SF9tV01QdllnekNiYVR1a1RRUkticEhvMnJBYnJ1RW5LcVJLanpuamg2amNCVENtNjA3REtseEpmZW5VMi1XUFhoUnowS1E4aE94elZVMTFpQlNnR3h5RWFPVmNaM1NSUVcydkdadmx6a3Izbi1GYzRmdXJNTXdpd3d6cnlkR3gwZzRhLThk?oc=5",
+"summary": "Cybersecurity agency CERT-In warns of multiple high-risk vulnerabilities in Apple products The Tribune",
+"india": true
+},
+{
+"title": "Apple users warned of vulnerabilities that could expose data to cyberattacks",
+"source": "Telangana Today",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzRVFPMTFwQjN0WHN2TF83OE5VU0ZFc2dlcjNoSVRaWE5xUWtiOUVGSDE1WlBxeWg2TGdqSVhWV1p1cUJObXByY0huWTBlaFVMY2cyS1IxUW5FWGI4RHE4SVpZWWFfSWVvSGZsZ1BB?oc=5",
+"summary": "Apple users warned of vulnerabilities that could expose data to cyberattacks Telangana Today",
+"india": true
+},
+{
+"title": "AT&T to invest $75 million in cybersecurity after 2024 breach exposed data of 109 million customers",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYnZVNjYxM0EtVzlIWGU2cjZSTURlakRhNWxIZzRXR09WbUhZalNvZWJISGZvNm0zS29JVDhsQ0RSenhLMkQzdVhybUk0UlpFemZqbUVSWUtyODdRb01mUGtEOTFuMTRYdVo1V2RrcnVLa21vM0cyb1J5Q1NwV1ZBSFdHS2Z1NzVaNy1QbUtBRTZvTUdKSE1Xak9EZUJDQnM3STZvT3NfbnpBSDlwQTJ5TkRZa1pSMjZkdEVXSnBacWdaS0FDY0pOckV3bnZLZzEzZTlzaElqRzdiYWRRaU5pYUlzTFRSa3JsS0J5NjZYUlJmcE9LSlBaVDZNRljSAYICQVVfeXFMTllPa3dKNmNSTUF4dUZkVlhwTW1TeXFCaEpmQmtNNXBEZU56LThXU01TWDFFbF93N1VlanVfclE3aTJ3a3B3XzAzNzQ4NmdaWTdvUGpPc3pIOFhDZnRvRWhFT1RTVFdvWHBOUnZSa2dzRkRLU1VHRF9BSGw3WFhxMGRtaF90OGdvR1NnR0dWZnQxOTJGcGdNcFpBMXBnY0Q5MExkeEt3RlRtREpzOHBZSWdoWDhVSV80ZUEtN2I0Mm0zOWdJX0FQUWg0QWRrbXVPU3E4SzlOQzZMeTlMWHVrMjlPdllBc1lfYW14X0luMkppR1NtMzBGS1VMTFZjMXRuLUJn?oc=5",
+"summary": "AT&T to invest $75 million in cybersecurity after 2024 breach exposed data of 109 million customers ET CISO",
+"india": true
 }
 ],
 "OT": [
@@ -596,6 +708,20 @@
 "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiX0xZc29tUUhSdWZFUlBQMk1LaVhsY2QzeFZJcGlYVkVEN0xoM1hjVXdIWnhveFVzNnptZTE3anZKb0lWeG5PYnJqNm1aUkFFLUlqMkNkcEhWRUlPR09OeHpnY0k5eHBRVUlxVU9tNHdXUWFUTmc?oc=5",
 "summary": "Japan's METI and IPA Launch Elite Cyber Defense Team \"WISH\" — 140-Strong Unit to Probe AI-Enabled Attacks BigGo Finance",
 "india": null
+},
+{
+"title": "Eurostar data breach: Everything we know so far as rail operator confirms customer data exposed in cyber attack",
+"source": "IT Pro",
+"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONDFubmQtcl9faUtUS2h2MVY0SnRRTmQ4VHpiRzJYU2tZb3FBSUd1ZURPcGQ4OHdhSFVDR3lrd040S1dvTUE0U2ZvM1Z5VnlzUWZoUmxsRHk2UFNRQTZNUlF4TWtfWUdBYy03Y1dubFducnRMZzFTckNkcFZqRnd0OVkwWG9jRjA5WlJxcUQtaVFQNFQ1T0kxRTFBUHhfWUpRNURNeGV1ZjB1a213aUVpTEFncUgzRS16bWN0WFZVUW1tNEJJNmVUN3VZRjhpMW03RFREZXRaajBTdC1Ca0R6Vm8ydmlNeDJwcTF1bHpGZWtzOWc5Umc?oc=5",
+"summary": "Eurostar data breach: Everything we know so far as rail operator confirms customer data exposed in cyber attack IT Pro",
+"india": null
+},
+{
+"title": "Mangaluru police warn WhatsApp users of malware, fraud risks",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUXEwaENiOWdxY293QWVPTzhJZGxGb0FDbzBVNmU2SEtCT2Y0NG1SZGh1MkRCdVRPY3Rqd2xIN2FUeVFsZTFQdm51eEc5VkxMbWdwdWtmZmhYanM1bUZ5Z3ExdTZGbjZCZlZqMy1CNGFxci1IN3RfcHpWSmZoSVBMc2RfUlJiNE51ZkIzdWw4aXBoSExENkRaUTd3bkJOQ0VVeGtCWDNRdXhubHdHRGdLV1NNbjkwTVpnS3NVbVd3R093eHUtS1F2Q2JaWmVwekF2ZEHSAdcBQVVfeXFMTl8yNnFSTDRidXRWWWVpakEyb1haUkxhZzkzQTJ2T2VBa0NBX2xRb21ueXR2NHpCYjJiQ3Z5RnVQMDc3UE9vcU4waFdkTUw0VWVINlpvY2Eyc1pXWFpXQjlqRVE5Zm5rV0VaVjNHbE03Y2d1RGJ5eGNVdGxCVGpyaWtnd1c5UWlLRUtJaE0wclJTZVpjY3lEOFc2WnV1enpqNkwwN1J5MlFmd1h1czRFQmlBUXBYM2RnNnI1NUkwVkR4Zm1qS2liU1JRZFFGNkxRTG1ObTktY2c?oc=5",
+"summary": "Mangaluru police warn WhatsApp users of malware, fraud risks The Times of India",
+"india": true
 }
 ],
 "last_digest": "2026-12-22"

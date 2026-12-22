@@ -1,62 +1,6 @@
 {
 "IT": [
 {
-"title": "Bank of Maharashtra shares fall 6% after cyber attack, ₹92.54 crore fraud; should you buy, sell or hold?",
-"source": "Livemint",
-"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNHVsTkhURTZCQUxlak1teW5NeDdkZ1AyUnlhWkViZnFScmdDQ0dlS0RxZkljOEZ2bi1sLWtkcnM4TnBWYTN4OC1FT2stMU53eEpGdVBCZTFSTlRtQ3oyNDdBN2xmSGFmLVNMMGl5SXhDNWs2Qzh1a0pOV2dQRk5QdDJGWDJKNHRSSDRkSjgydTRaLWlpdVY3SVctdGRURTRGS011c2xlWVM1ZDRIUFQ2T3ljbHpaLXNGVDg5N015SUNwenItYm91SnllN2JfdVF0T1JRUzV0X1A2S1AxZ3paSW5mLU9xMUZ0WldlUWliVlkySDh4S09LbmJtTC3SAYICQVVfeXFMUHZUMnBvcmJGTzlfVWJzUzVPeFBHZndHT3VfNW9sZ3hwSjZIZ2JlY1NtZ1UtUVRTRnBkMkNrRlJGNmZnUTRNUGVibXppQjZlUUEzZW4tSWtwZHFwcmhndlRZNnpReExURFBNVzVEZzdfa2J3dVBsRHBPLUJEMHFkaC1nVm1YdHkwdEd6a2N3MG9KNnI0c1ZHMzFBWDh3MUhwV0JOZHhLWldvQ3hOd0NOanRoUmw3dWJnRTllOTdCSVV4NDIxUjhFLU1TZklNa2xTSWRUNC1UU19lbE1qbE5zTWZ3UXFieTBHTHpKa1U1d3hjMHFMbHlCZnJqSE9qWlk5S0Nn?oc=5",
-"summary": "Bank of Maharashtra shares fall 6% after cyber attack, ₹92.54 crore fraud; should you buy, sell or hold? Livemint",
-"india": true
-},
-{
-"title": "AT&T, Arkansas settle data breach case",
-"source": "THV11",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR25taGg4R0ZWQlBUVTBjcUR6V01jcEJ5NlRINVBUa0ducVlsdmo0Mm93amNiRi1vX2pTbHE2R1NOaTJEMkdZNnBKS0g2akxfeS1falg2bTBKaWJiN0FOMDRMSzJLZ3VzT29oaFpHS0NMNExWX1plbl8wRjR2Q0Y4YUtuSy12M2RPTEpmVFRSaU9MRlU5TUFwWDluRHlEeWdhQ1JWYk5vaElaNGFwRWVtVXR2eVExQQ?oc=5",
-"summary": "AT&T, Arkansas settle data breach case THV11",
-"india": null
-},
-{
-"title": "Georgia Unemployment Data Breach Hits 20,000+ Workers",
-"source": "shattered.io",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcEExZnpySWNsX2cxOWxIYWc3cTVCZi1VeFFqSnJNX3BwWHBCaE5rb3V5a1lyT3hQMnJGcHJYT0l1WlM2aHZDeEJmckZVcUxfVWx2TDlRaHc2M0otM2NSWjJRY2J1T3psSWZqMkRxYXpDUGthazFDQVpOaDdXTm1oQ2c2SWM4QnFCZVNnUGNSN09seUt3?oc=5",
-"summary": "Georgia Unemployment Data Breach Hits 20,000+ Workers shattered.io",
-"india": null
-},
-{
-"title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
-"source": "Infosecurity Magazine",
-"link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
-"summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
-"india": null
-},
-{
-"title": "Apple iOS and iPadOS 27.3.1 Fix MobileBackup SQLite Zero-Day Reported in Targeted Attacks: Update Now",
-"source": "Rescana",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVBfcFhRUHpuR0tjZDJPR1F1YU85a2NJWjJfWVBUTmxQNm1VdDdmMHBlX3NCTDNieG5yRVZhMzZWS20tUlUtVmJfbTF4MkZONE1ILW1UaEs3WUpuU1FKV3QxSGprMDE5OVVSS2llMmZWcU5OaEg3RmJEOHNDRDQxYzNrdGo2eFJ1dWhNVHRkcHlJQ0JEWVdFS2xsZVY4YzE1SHNR?oc=5",
-"summary": "Apple iOS and iPadOS 27.3.1 Fix MobileBackup SQLite Zero-Day Reported in Targeted Attacks: Update Now Rescana",
-"india": null
-},
-{
-"title": "Konami Warns of Data Breach Affecting Up to 2.24 Million Customers",
-"source": "Security Affairs",
-"link": "https://securityaffairs.com/206134/data-breach/konami-warns-of-data-breach-affecting-up-to-2-24-million-customers.html",
-"summary": "Konami says a breach of its online store may have exposed 2.24 million customer records, delivery details and digital game codes. Konami Digital Entertainment has told customers that attackers broke into its online store, and the numbers are big. The company says up to about 2.24 million registrations may be exposed. The notice is dated […]",
-"india": null
-},
-{
-"title": "Data breach fines to depend on scale and precautions taken: privacy chief",
-"source": "South China Morning Post",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR2lkTVZEdmt5N2kwNjdDX2I1ZVBiMGY3N3U2NkNVWk1kanJTRjNVNmZ2R01jOFFEMmFpRzU2Q0ZZWDIyTE9hWkhmajFURExGQVplZHFaQjIxYzl5bTdyVThfc3NjZG5Rai12TElyRWthS0lkQ1cwRmQ3ZmJpMDE5dGdZdWt5cUZuMWVBenVpTFVyTEx1RzJ4TGNkWTEwSk5NcVVfRGZJdFlQVVZxZ0Z3VWh1OHF6NFFCamVOeXBScDc0Vmt6Nm13bTQ2eTjSAcwBQVVfeXFMTU1iSFlBUi1lVjIxM1p6ZVZwRDgxRld3djhnTzFRZEdBWjBmNDBJbTdTR2N5a1BnZWVtYmJQcDdoNmdKV1JyZk42MzlOa0lfYjU4RGN4bVNVZnNzUHp5MHVBMXJMdXVweTRVeW1Rb0dWX3E1Wk83TzFZYnNnQ3dDWWZWWEszam5wQ2dHSTNQNVZwbkxkNUlDam1qTFhfUlo4RTlaU2NHcV8zMEtQa2FzM3RPdW9hU3JPU2JneGtBdjIxdUR0dGpBeFc0MFVa?oc=5",
-"summary": "Data breach fines to depend on scale and precautions taken: privacy chief South China Morning Post",
-"india": null
-},
-{
-"title": "Hong Kong: Gleneagles Hospital suspends app after data breach",
-"source": "Healthcare Today",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMDhzQXllcWN1LW4wMUlkRW8wZjVhdzhLXzROdmwzV2hIbGZSNDI4dVAxSlMzWDRmRHVOaFlOdTJ5eGo1M2dVYkFkZ3Y4U0VDMEVEMEl2Y2tTT0IyQ3JCaThscEFGUmdDeGp2QXNoeUNzdk9sT1dhRFZzSzVHVEFWNGU0YnVGREFzV3c1cUw1QjBKeGxyZGpuX3ZESGU?oc=5",
-"summary": "Hong Kong: Gleneagles Hospital suspends app after data breach Healthcare Today",
-"india": null
-},
-{
 "title": "Maharashtra accounts for highest cash withdrawals in Bank of Maharashtra cyber attack, Gujarat follows | India News",
 "source": "Hindustan Times",
 "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNajZMem04Y0VyUTNhckdDc3JvZVF2c1YyNl9EY281Q080NURyb0Fkd0VidXVCenlidEI1S2NUVVRpUWJ4Mi1RaWFKY1dvZlNQT0J0d1Z5YmcwVWx5VW4yTXQxSnNCaG0tcnhEb2JaR0lNWUFQV1RPWGgtMUdjTDdwc1g4clk2X1Jid3A0YmpFYWVnSWJGbnhiaTdRWFVwdmhfT3JrLXJoekpmMnM3Z3Jrcm5JbGhHdTNxUGxNRjJQX0Q1bFJueHF4MGNaVi1mT0ItNmt5a2tkcnRWYURyTG5weXlHOTkxRGhMQTBIN3JWMk84Ni1PWnQ40gH8AUFVX3lxTFA1UDJ3X0JjbGpiSFpVWjZOX1JpMFpxa0ZGVFhSVkZuT2JOZ3ZhbGlPcjlabWRUT1dJejhFSENlRW9JS1oxMlBzcjdJODUxV19LYlpaSWtnRWt4NWdLUTZNeWQ0SmtWeHROelFjSkduSmt5b2oybGJuSWpyRkhTNmdsV1dYVm9EdjVuOVlZUzZmWFkyLWhHb29aRndjZzRhMGNZWlVDUWk3QmlBbk1MbDAzODMycU0zOUxQOWNDSHktZWZ4dEl0aEctci1GNy1XV0pNT0daS0hlTzZrR1JzeEFDQnhvcHhUS2xOVE5wcjJrdWhnaDN3NjVaLW40eA?oc=5",
@@ -1398,6 +1342,62 @@
 "source": "NewsBytes",
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNXRjWFdnSDh3aDVyZkp2OGpLUzhudzdHSENZMnk1Y2tIQmNYb2RlM3NIVVpfSWRpYTVTdFlwdUpTSXRQTTZWZ2dWYUtqSXh4Q0FaaEV5UEIxRXJxTjhsOGdDNUZuaGFkN3hUUWlJV0w0dTlLc1BLcUxBUEFRVVczeTV6ZnJNOHBqWklrTENSUVpiQXY1a3lScURUQlJqMV81Z2hOc1hUTGVnWHhz?oc=5",
 "summary": "India's CERT-In flags critical security flaws in Apple devices NewsBytes",
+"india": true
+},
+{
+"title": "LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/",
+"summary": "Jamf found Mac malware posing as TradingView that can secretly drive a victim's logged-in browser",
+"india": null
+},
+{
+"title": "Australia Post Breach Hits Five Million Customers and Staff",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+"summary": "Australia Post said details on about five million customers and 335,000 staff were accessed",
+"india": null
+},
+{
+"title": "Lawsuits filed after CNY Fertility says data breach may put patients' information at risk",
+"source": "WSTM",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmRmWnNMdFJCUVMxNmt1LUNhVmQ2clB4LU9fZmxhTWI5OUZZZlRuVU5qYVFLNEdzdzhnaThPNnhKUnRmYllIUWR0WkMzdjdXZ2ZXWkttdTZQdGFyejZqLUZIOXJnUThtNmc3SHBZMmRTRUJpU2lxLTdseVd6VDZidjJ2bWZ3TWU5al83T0ZQMlNkZWxra1ZBaU5OazhsT2d3WGFFbW42WkcxZDhQR2Q2eTNIRGkzb3VaQWNzQWwxcw?oc=5",
+"summary": "Lawsuits filed after CNY Fertility says data breach may put patients' information at risk WSTM",
+"india": null
+},
+{
+"title": "USPS confirms cyberattack as extortion group claims theft of customer, employee data",
+"source": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGwzcVJDWGFjNDI4M2h4TjI4V1ctN3RjWkJDQ3hBanMxU3hKTTBwNnA4cWlIc05uSkpZdm9QVnlBSDI0SzNxTFpGYkx5VU1ZTkE4RlFSdWpIWXpLbUVfYUNTSmI3TDY4eWtDZVhxdnRnZXFCcVVvMGNUTkdwLTBELVI5RjdkZncwalNzeW8zYm5sQ3BXTlA0RGNaTnlYRFNfZFE?oc=5",
+"summary": "USPS confirms cyberattack as extortion group claims theft of customer, employee data CEO Economy",
+"india": null
+},
+{
+"title": "Floyd Mayweather Says X Account Was Hacked, Matty Floyd Fight Is Still On",
+"source": "Complex",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLVBKNlZzVUYzNlBLZmMwTzZuaE9BejVCdWlXT2hndjJJcnFBR1VvbTZ1aW9iZTg0Qm12LWFVcUVwRHF6LTQ0X1g2QU1yTVR4WjlNN0s2c1BCSGhVR3l4cmcxQXVfVUpMNHpydk41dFdSb21LTVlsSzVheTd0a0FuRmtUWktUZEk?oc=5",
+"summary": "Floyd Mayweather Says X Account Was Hacked, Matty Floyd Fight Is Still On Complex",
+"india": null
+},
+{
+"title": "Quest Diagnostics Data Breach Affects 246,000+ Individuals",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90NmpuREtWQklndEJJSEx5ZVJLbTZidlhlQkd3N2s1YmdaM3p6SDlhbTZfRm9XcWJIc0dCQ251dlFuZmhwWHpHeTFCSjZQZUdCTU1ieGpUNUdwcGJrVEhreGZTS1laYTVXd0lBQVQ2ZHR3dw?oc=5",
+"summary": "Quest Diagnostics Data Breach Affects 246,000+ Individuals Claim Depot",
+"india": null
+},
+{
+"title": "Archaeological Institute of America Data Breach: Personal and Financial Data Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR29Vd0VnTllzYXgyWDlsR0lBeVdGQjZRajRhZHdFVXZrY05idm1hWGMwYlVXbVByRU9jVW0tSUdaS1E4d2dxMVRHb0xyWE0xM3oxQS1ZU1lSNUM2eno4Rm9NVnFWS2FMQ3NGXzJzSi1pZzNHZ2ZYdGtvLUM5ZGI1SVZaU3lNRThOVEE?oc=5",
+"summary": "Archaeological Institute of America Data Breach: Personal and Financial Data Exposed Claim Depot",
+"india": null
+},
+{
+"title": "IMD confirms its websites were malfunctioning over a week due to 'cyber attack'",
+"source": "The Hindu",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnNrd1pIeF84S0szZ2U5S01XOFE2cjMwVWNjYjdCNVkzWlRlTTBpYTQ5V1dDOTVRQnA1R0tNRGNKYnRMS1BlNFNLdTBFVVFwV1VQS2wwYnZqdHRGVE8yT1YwTm5feU5od0dUdmpoZjlhYUlwSnczeDFoZGN0a0xzM3lrV3UyM1dBR2phTUg2VFFoM2pHUVHSAZwBQVVfeXFMUExvbFd6Q1NVdWlZV2k5SS1Ua0s3QllKRnJLVUc2STNJOWZzaGRxbDYwcUpPb25LTG91QmExYlFnMEFSN3hORW8xM0d6TWxHOWFWM1QtanlDSFllVl9oQmYwZnVvYWdHWDlDb0hVVm9sQU9NYW9jc3pZQWZiSWg2ZWFjdVZzM044REJodk4weVpfMlE1UlRFVlJMc010?oc=5",
+"summary": "IMD confirms its websites were malfunctioning over a week due to 'cyber attack' The Hindu",
 "india": true
 }
 ],

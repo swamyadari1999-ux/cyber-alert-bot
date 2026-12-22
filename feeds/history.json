@@ -1,6 +1,13 @@
 {
 "IT": [
 {
+"guid": "IT-1797918241-30",
+"title": "💻 IT Cyber Incident Alert (2 new) - 22 Dec 11:14 IST",
+"text": "• HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault (Infosecurity Magazine)\n  https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/\n\n• Apple iOS and iPadOS 27.3.1 Fix MobileBackup SQLite Zero-Day Reported in Targeted Attacks: Update Now (Rescana)\n  https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVBfcFhRUHpuR0tjZDJPR1F1YU85a2NJWjJfWVBUTmxQNm1VdDdmMHBlX3NCTDNieG5yRVZhMzZWS20tUlUtVmJfbTF4MkZONE1ILW1UaEs3WUpuU1FKV3QxSGprMDE5OVVSS2llMmZWcU5OaEg3RmJEOHNDRDQxYzNrdGo2eFJ1dWhNVHRkcHlJQ0JEWVdFS2xsZVY4YzE1SHNR?oc=5",
+"link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+"date": "Tue, 22 Dec 2026 05:44:01 +0000"
+},
+{
 "guid": "IT-1797914688-30",
 "title": "💻 IT Cyber Incident Alert (2 new) - 22 Dec 10:14 IST",
 "text": "• AT&T, Arkansas settle data breach case (THV11)\n  https://news.google.com/rss/articles/CBMitgFBVV95cUxQR25taGg4R0ZWQlBUVTBjcUR6V01jcEJ5NlRINVBUa0ducVlsdmo0Mm93amNiRi1vX2pTbHE2R1NOaTJEMkdZNnBKS0g2akxfeS1falg2bTBKaWJiN0FOMDRMSzJLZ3VzT29oaFpHS0NMNExWX1plbl8wRjR2Q0Y4YUtuSy12M2RPTEpmVFRSaU9MRlU5TUFwWDluRHlEeWdhQ1JWYk5vaElaNGFwRWVtVXR2eVExQQ?oc=5\n\n• Georgia Unemployment Data Breach Hits 20,000+ Workers (shattered.io)\n  https://news.google.com/rss/articles/CBMilAFBVV95cUxOcEExZnpySWNsX2cxOWxIYWc3cTVCZi1VeFFqSnJNX3BwWHBCaE5rb3V5a1lyT3hQMnJGcHJYT0l1WlM2aHZDeEJmckZVcUxfVWx2TDlRaHc2M0otM2NSWjJRY2J1T3psSWZqMkRxYXpDUGthazFDQVpOaDdXTm1oQ2c2SWM4QnFCZVNnUGNSN09seUt3?oc=5",
@@ -202,13 +209,6 @@
 "text": "• Coles warned Woolworths weeks before cyber attack crippled supermarket giant (Ticker News)\n  https://news.google.com/rss/articles/CBMimwFBVV95cUxNakJwNElLaTRNLVotaFZuYlU5VHU3TUhtX3VRZTdyVGFkR0hEY3dxNmQ3UlNnX29LbUFIQzlNSzZjUVZTRkVhaVo3U0ZYdFA0LTl2cWl6MHNlend0dXN1bWdJUnk1WDhBQ09lNEZRc3kyTkpYY3NaeXk5M0ttMTgzMWdoYlBGVXh2MF9wbE9jVVAxNUQ3eVdPelBYbw?oc=5",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNakJwNElLaTRNLVotaFZuYlU5VHU3TUhtX3VRZTdyVGFkR0hEY3dxNmQ3UlNnX29LbUFIQzlNSzZjUVZTRkVhaVo3U0ZYdFA0LTl2cWl6MHNlend0dXN1bWdJUnk1WDhBQ09lNEZRc3kyTkpYY3NaeXk5M0ttMTgzMWdoYlBGVXh2MF9wbE9jVVAxNUQ3eVdPelBYbw?oc=5",
 "date": "Sun, 20 Dec 2026 22:39:28 +0000"
-},
-{
-"guid": "IT-1797802837-30",
-"title": "💻 IT Cyber Incident Alert (3 new) - 21 Dec 03:10 IST",
-"text": "• 🇮🇳 BCCI, Govt Accounts Hacked as Rs. 92.54 Crore Vanishes From Indian Bank (Bloom Pakistan)\n  https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUg4UnMxdzV1UllnOUxkNWRUUTVyajhyYzdLM3BYcjR0eHZxb21HZ1g5UUVyV1N6dUEtQzNjbDZ6MVRYQUJKbmg2X1FlNWNHTlZSemxlYjJsbi0wQjBtcENoT1cxbEZvTzhuQ3FvZno4WkpRcy15eG5iOV9lbWRlXw?oc=5\n\n• Help the NCSC understand how organisations approach external attack surface risk (UK NCSC)\n  https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk\n\n• \"All Pictures, Videos Were in Danger\": Thunder Rosa Reveals Scary Hack (Yahoo Sports)\n  https://news.google.com/rss/articles/CBMimgFBVV95cUxNbER1Ym9XSHBUNXdxLXRNWkdfNWNhYlN1RHVXT1VnT0J5bGVGQ1RhNUs4aGxtZk1udEtYLUFzREtUekgzSzZHdU9iQjdOclhUX0lNcFRIeU1JQTVFRmNLVndDZmtZU2lDUS1Ra2YzTW5SRWN6R1ktaVVhLXpRTlRkOS04Vjlnd1dSM0hlNjdfRDJvTUlNd3VzOF9n?oc=5",
-"link": "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
-"date": "Sun, 20 Dec 2026 21:40:37 +0000"
 }
 ],
 "OT": [

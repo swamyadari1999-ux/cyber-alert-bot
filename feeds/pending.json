@@ -55,6 +55,20 @@
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcEExZnpySWNsX2cxOWxIYWc3cTVCZi1VeFFqSnJNX3BwWHBCaE5rb3V5a1lyT3hQMnJGcHJYT0l1WlM2aHZDeEJmckZVcUxfVWx2TDlRaHc2M0otM2NSWjJRY2J1T3psSWZqMkRxYXpDUGthazFDQVpOaDdXTm1oQ2c2SWM4QnFCZVNnUGNSN09seUt3?oc=5",
 "summary": "Georgia Unemployment Data Breach Hits 20,000+ Workers shattered.io",
 "india": null
+},
+{
+"title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+"summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
+"india": null
+},
+{
+"title": "Apple iOS and iPadOS 27.3.1 Fix MobileBackup SQLite Zero-Day Reported in Targeted Attacks: Update Now",
+"source": "Rescana",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVBfcFhRUHpuR0tjZDJPR1F1YU85a2NJWjJfWVBUTmxQNm1VdDdmMHBlX3NCTDNieG5yRVZhMzZWS20tUlUtVmJfbTF4MkZONE1ILW1UaEs3WUpuU1FKV3QxSGprMDE5OVVSS2llMmZWcU5OaEg3RmJEOHNDRDQxYzNrdGo2eFJ1dWhNVHRkcHlJQ0JEWVdFS2xsZVY4YzE1SHNR?oc=5",
+"summary": "Apple iOS and iPadOS 27.3.1 Fix MobileBackup SQLite Zero-Day Reported in Targeted Attacks: Update Now Rescana",
+"india": null
 }
 ],
 "OT": [],

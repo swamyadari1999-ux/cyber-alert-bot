@@ -125,6 +125,41 @@
 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbHlSNFVsNVRqN3RuVnVmMVZjcjFDS0lyY3l5bjNGYmpraFFqUV9aVzJPR1dielNJSFg0OEpxVlJpMFBzZlZLVVdTdU1hY2Q2cVJqNGsyX29jLVY4RW5Gd0o3NUNLX2tSMkdMYnMwVzdhcGhuYkwtblRSWXNRaERTRmx6Vjd4V1lGTHVUOGhrdzZrOWhQX0FYLWdXcGp0Z3BXSGVSdG5USjVTOUhJZHBXYUpBM3pZcFB4VW91ZjFqY1h2TlcwZk5USzB4QjDSAdIBQVVfeXFMT0NfaWQweFJIc3ZYUE9KdHlNWHBXMTFCMG9PcndEQm9fWXhLTmd4RmF4WXFHNXgwNlhXcDlJWldDX0tRSTBkVElQb1hXWDFma05qb0E2dkhBTUFscUZzVklQX0FkNDF3Z1UzUjJwWHlsbUlZU25QMHp5SE1ORU5GYnJCbF9tVWpIczF6alpDbFNUQ3NfVmI1eXpvQUJIUHcybzhYQkR5UkgtN0JaLXRObjRDWFRRdm1KNlhEU0RNU3BJWmU3UFlveFFfZ2YzWkZXeTN3?oc=5",
 "summary": "India Tops Asia’s Ransomware Hit List With 245 Victims, How Vulnerable Are IT & Banking Sectors? Free Press Journal",
 "india": true
+},
+{
+"title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+"summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "HMRC Hacked: 8.5 Million Names and Addresses Stolen",
+"source": "Digital Boom",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xWkxyeE5YNUdyRS10UXRvaFBaSm5yRWxfNWNHcGhTdndwZnlPc2Zib2djXzRfS0hVemctVloxTWpJRV9iWGd2SW9JaFhRcFhiZ1lJZA?oc=5",
+"summary": "HMRC Hacked: 8.5 Million Names and Addresses Stolen Digital Boom",
+"india": null
+},
+{
+"title": "India records 245 ransomware attack victims in 2026",
+"source": "The Assam Tribune",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN0hudEc3Y3ZoM2xYOHEzbTJjUVJtRVhBUEs3T3k2Zi1BaXJLajY2QVkwN0g1ZGdHMWY5NjZRZFJfQXRITGJPVzRvWnRCTW1raFJ5MWV2WGdPVDEzOVhGS0FZdlc4OUNNNTE5WDk3Q09PZmw1QWJiWUdOcm8xaVJMMENac1Y0R0t6WU5LcWVxTUpDSzIzNE1ZaVJYdVdVd9IBowFBVV95cUxNTWFtWF9fRWVzc2ZkZnp2TGtPdFNCNUFoM1p2MjBGWnh6VjB6aDVuZ1lKaEhOZGdrRW1Ga1hTd3hEOUZ1amNoeFFJdE9qY2xGOG5MY2NyYXc2ZFRXaHJ6NG84VGtwWGhWcTItV29tcEVOU051NTQ4MjFvWW8zbFczaVFhcmU4X1J0QUNjZlQyMHRHeVRFZ1hxc2hmM2F1X05PUTVZ?oc=5",
+"summary": "India records 245 ransomware attack victims in 2026 The Assam Tribune",
+"india": true
+},
+{
+"title": "India Meteorological Department websites disrupted for over a week by cyber attack",
+"source": "NewsViewsPost",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekJvSGZrdW1YVWp5ZjVVa3laVkpjcXFRNExKVVlOTm96eUV3cU1aSU5CLUdmMVRjNDZpS1o1UjNxSVh5Zmk2Z3ctN21aemx5TGJvTHVaQ0t3ZjhNVnlhQjVEaEpVdjkxZ1c4bVlIZ2pzdWUydU5fRE1sVWFYRnhicF9oZE01Z1BsR0VxR2hzeDVWNlZFZ05ha0JqRFlzWVFMc1gzMk1TNXJYOFpZRmc?oc=5",
+"summary": "India Meteorological Department websites disrupted for over a week by cyber attack NewsViewsPost",
+"india": true
+},
+{
+"title": "The Register: Critical DIGIT flaw could expose government records without a login",
+"source": "Digg",
+"link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA5VlZfbE1qTHdyR3pwUExBdGJRUW9lQ21HZlBua0o1TXFWUEt1OEVadDk3dlc2cTdjclE2am1PZTg2SnNH?oc=5",
+"summary": "The Register: Critical DIGIT flaw could expose government records without a login Digg",
+"india": true
 }
 ],
 "OT": [
@@ -147,6 +182,20 @@
 "source": "BeritaJejaring.co.id",
 "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nMUtnMGNUWGptNlpBT1gxdGhvQmgtVkFQYVB6bG14VUJRX09QR1VpdmxpMVlIcUk3NERiWVhfeXoyNVZDSVZkbXljM1lDOWNXREJ3V0tRR3ByRkRBSXVNSGRldmtDMVhZU1cxVzRR?oc=5",
 "summary": "Casa Warns Users After Subscription Data Breach BeritaJejaring.co.id",
+"india": null
+},
+{
+"title": "TURNTAG, new industrial malware used in US water system attacks",
+"source": "Pasquale Pillitteri",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQzg4emM3SmZwQkpIS1A4X1phcGNZcFV6d2dhdTdoQk9NX01wY2xjZG0xNURrbDBwdlBKamtBWE1PSC05RXRfai1GdWFUdWE1UkkwUmp1MkxSRml5MXBkNHR1VUhFRHJ0VDN3ME1VVGJWQ0MwRE41RXZOVUJsN0UwV196ZXEzSEE?oc=5",
+"summary": "TURNTAG, new industrial malware used in US water system attacks Pasquale Pillitteri",
+"india": null
+},
+{
+"title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
+"source": "Bitdefender",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYlBJcmxFZzRoRGhWWDFKSm1EVXdOSGpBXzg4b0NGWjdSSW1uRXVyZnV1NFdEOE5Yd2lpU3ZQY0RvcUF3UndEajZqN2VmWnptMExIYXVtWkFicUExaVE0SVY5WFRDT0Z3N0p3V2NpcGVTZkxCS3R6Nm5JNmVuWEtzSXRsZ18tY2JyRXhkMU9VY05QWjY4?oc=5",
+"summary": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities Bitdefender",
 "india": null
 }
 ],

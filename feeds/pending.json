@@ -734,6 +734,48 @@
 "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUS1JeTVDYV9DSXlHRUFSRkRGaU5qNEZBWHl4YVI1cjFxeGhBTmlYSEROaGRnZnRxU3Z2SHlmckRIVEduMGMyTUJjQzdFTU5MMElnSi1mbENYMXRlQndSdVc4eVNmT0p4M3V0Zm5LSl9DRXdIZ3ZHVTFac0gwOWF5X3lTdy12cXdna0tZeXNuOGVFNTFpcFlLRTFCM21TQUJmSlZLdTVKcTJRc1pqeVBtQUdGNU11TUFVc01MbjJRc0k3Vm9rczRUblZCcEpWX0pZdkdtTW9RNFpIelJPb1d4VUxEZ2FfSTE4WGwyZF9nWVgxeERfM3hz0gH8AUFVX3lxTE0yTmM3Tjk1OEZYcXBMeXVxZGhpbWlUWFhsWVNDc0Fyd0NJaHBEYlFTS0loZm15c1lOUEFlRVRSMFVUUXllQ25nMHNZRENnM1g3NTdUeG1HaTlVSlVxODhMbnQtcGgzQWlEOWhadWRJZUF4ZU1BdTd0SG5pWUw2aTB6RzEwaGVTYjN2dDNQbGtyUWZCRlNKdzZjSGFSdjhuaGJsN1NnWXdzZGFjSEZJbldTOUVCNDVscEJvNkVTODczOEkwLUdOU2Fhcnc3WTQtZ20tNUNIWXhHTzI4N3Y2NHlkc0FoWlpJaFJ1anVoNVFDc1dldEFlb0puLWRxLQ?oc=5",
 "summary": "Cert-In flags high-risk vulnerabilities in Apple devices and Google Chrome, warns of data theft The Economic Times",
 "india": true
+},
+{
+"title": "Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/",
+"summary": "Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis",
+"india": null
+},
+{
+"title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
+"summary": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
+"india": null
+},
+{
+"title": "Rhysida's agentic offensive framework: From OpenCode to ransomware operations",
+"source": "Atos",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeFF4LUhzOWR4M21vOWtlczNhQVNPQUpEdGYyTzRad1VjOEM5SzlxSnZWNkhrVG5VSUFoRnVwLUNfSXFsZHV5ckgwTEJWZy1pdm05d0pXTUlVZnVQeDNBTmdzYmQyQWFudUgySjlqQW96c0ZLM3ZZdllLUHk0MWJ4MG9zcDZpcnlKX0VxeGpvbXhtUW1ueWExRFpncDI5Q19tS0R5b3dXTGVfLTFaYUE?oc=5",
+"summary": "Rhysida's agentic offensive framework: From OpenCode to ransomware operations Atos",
+"india": null
+},
+{
+"title": "Major data breach at SugarBabies dating website exposes 2.2 million records — leak mainly reveals photos and video files",
+"source": "TechRadar",
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNlNMdFlfNm1SSGpfM3lxMTYwcHhPMl93bEpwTTQ1ZGxya1E3eXUzTzFoQlBJUk16UWVwODdzZUhfRWdaM1JHbUZOQ2tpbmN0VTRKc0VQbVJfRW50d1RQOGE5UzljQkpTV29RQXBuLWdKbUI0dFFBVUtxM1ZjRjZwRjhRUmxpbXN5aGlfNXZvdUdXNS1LRF9ZSXZBXy1iellqT0RKZHlMei1ZaXl5YWRwelRXZWhoakxUQXFEZGVrZVNtOUhwQmZGakRNeENjVTZzSG02c3V0d2ZXZGU0MDdKbEhKQmN0UV9nYy1KcW1n?oc=5",
+"summary": "Major data breach at SugarBabies dating website exposes 2.2 million records — leak mainly reveals photos and video files TechRadar",
+"india": null
+},
+{
+"title": "AI-Driven Extortion Spikes as India Leads Regional Ransomware Hits",
+"source": "The Avenue Mail",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZW5iZ1BUR21sQ3B4UkNMUlREeC04N3ZBV19qSWxEaDM5SUhHcldudWRNOC1SOWpKb3FSMmVldTlvQTlscWQ3V1NPVFd4N284OVhoQUk0SldyNVVid09ETVhzOFk0SG5pQWRlbllMRGFXelpJSXR4cmNsYVJ1ekNKT0hHZWw5Wnhnay1teXExVWNscWs?oc=5",
+"summary": "AI-Driven Extortion Spikes as India Leads Regional Ransomware Hits The Avenue Mail",
+"india": true
+},
+{
+"title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02OTRSeVVfbEFMdGVkMGFnSWlJYjk4QVowQWVveGdzR1ZsV3RwWW9lQVgzSkdHbFF2Rmxtd0FES001TktnYURMOXl6MTVmdzZPVmV6YWZIWFlMaWlsU0VBQ2ZFTE01dHh0eFB5aUtzQkJ2T0lZS3VkeU0yY9IBgAFBVV95cUxPRkdqZTdWblNiTFhMejN0UjJnUGU0enVoLU9lUGo5dk9mcG5Nc196Z3lybGNoM3Jlekl2eVpfc1NDZ01TTGVpMjRLQlVwNUFvMU5tVFJGWC15QjVNb3c1aGVCQkZiWXNlUjVoUEdzZUtXWENtdTRBREI5SUYxOFBDWQ?oc=5",
+"summary": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure CyberSecurityNews",
+"india": true
 }
 ],
 "OT": [

@@ -307,6 +307,111 @@
 "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXBrekZqRXJTR3Yxc2k3ZEQ5T3VoRXk1bUZpSm1lOXNXOUhBSDlhQnBKTGlnZnRHMGpza0JxS3pSYk9kVVNpSG1yQzNJeW1kU21qQUlabUNJSS1YQXdJQy1qS2EwYmhFNkFCU3J3MENRRi1fMVpzMWp2WmVKVGNVVHJmNndDN2pMV0twekpRSVBSZWJCU1R3MUpyOVY0RmFrc0VzUjAtQVF3WGRXQ1ZPeHdILUNQOW1hVXlhOTJseHdyT2dOQmtN?oc=5",
 "summary": "CERT-In flags high-risk vulnerabilities across Apple devices and software ET Edge Insights",
 "india": true
+},
+{
+"title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+"summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
+"india": null
+},
+{
+"title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+"summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+"india": null
+},
+{
+"title": "DGAC confirms cyber attack on drone registration portal",
+"source": "Unmanned airspace",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYWNGSnpEQVp0UmU4XzJ2WXZzRlo5S0VCSk83NWVIV3duc1FTNEMtaV83cThWRTBkNFROUjFvLVRrODNrSi1XbUxrYi1weGY5VURBMmtYZUpBUDFsdDNrOHc4azE2aUpKb2g2YXRELWRXSENrMmVNZXQzRXU5THl6YlJHS0tudzktckRjQjAxRG9FVFI5Y21EaDlYekMxTF9pMk84bGJnSQ?oc=5",
+"summary": "DGAC confirms cyber attack on drone registration portal Unmanned airspace",
+"india": null
+},
+{
+"title": "Cyber Attack Disaster Declaration",
+"source": "KSAL News",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yS29ob21mbGxiWl9oYmJibnJUTGdVYXhIY3FQd21kbDg3bXM3dDlneEUyME4taFhSRERpTXhkZU9KUW1lTl9McjRnRHZkYlVEYkdWdjlwYUNfMlRJZjRwYm9NWTRTUQ?oc=5",
+"summary": "Cyber Attack Disaster Declaration KSAL News",
+"india": null
+},
+{
+"title": "Casio becomes latest watch business hit by cyber attack",
+"source": "WatchPro USA",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wd2xuNlAyN3E1TnMteU00RV9DWnA2WXVlMkl2MEphdHpiUEljNDNUejFjY0txVm5yZXROelhuZ2FHQnoyNzNGTUh6d2pRaF9XbUhVOVhjV2xGTzZBbS1LdE93QW9wczNzQTFsVVE0djI?oc=5",
+"summary": "Casio becomes latest watch business hit by cyber attack WatchPro USA",
+"india": null
+},
+{
+"title": "Muziker data breach exposes customer and order information",
+"source": "Bitdefender",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iVkNoM1JPRDFuWnJfWjlEUGNLLTIzZm1VM3pLQlptd1hTN3pJLXVOLU5jTFhweWNzaFRUcTJqRFdLM0lYazRqaUFJM0dBNFpicWpOSWZuRjdCYW1RYTF5cmtJWVo1d24weDZfd1Iwa3lPTmdBMi1EWHZBc05BQQ?oc=5",
+"summary": "Muziker data breach exposes customer and order information Bitdefender",
+"india": null
+},
+{
+"title": "USPS cyber attack: Postal service launches probe following hacker breach claims",
+"source": "IT Pro",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVJfTWtCSGlCTXlXUG9FMkpVVVlDZ2lHdDhTZko3WnI5NWRGRnRaSkNTeHBtUmR4WUJ5UGVHbUpDRVYwaFdOeEZZZHhHR1FPWW1nZjBXMnlfS1dxdWR4NEhfMHpmd0xBbXBnMUt3UWw5WW9UQ3ZnZ1dYWDVuWXhTWXRpY1R3TUpFSzFUNkc2SkNOUG9yRDIwaWNJbE52bHJOeGZRb1RhRDVkUWJmUzdhelNZZGE?oc=5",
+"summary": "USPS cyber attack: Postal service launches probe following hacker breach claims IT Pro",
+"india": null
+},
+{
+"title": "AT&T reaches settlement with FCC over 2024 data breach",
+"source": "Telecompaper",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb29OTl9PRDBYQzZrRG80cjJrODY1VXBsck1KSHlkWTFHVGJoLTE0STFBVjZmOG5Oa2ZyMndXVjN5Yl9aVHNyWXVxUExsSEl6YlRQZG1rRVhMUHFzMFZ3bnY3N0ZzVU5tbzZJNkVKaTh6b3dOQjJVUXhKUWhkcXlOTTJTcEU0X0Z2ODJ2TGUzVlJoRU9XV2RRVVRqS2U?oc=5",
+"summary": "AT&T reaches settlement with FCC over 2024 data breach Telecompaper",
+"india": null
+},
+{
+"title": "Cyberattack on France's Press Card Commission: Personal data of thousands of journalists leaked",
+"source": "Le Monde.fr",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSzVmVWZUVzRXTFo0czZNUzNkNUtwRXowZ3VyaWR0ZGtBeEhsN0FPRUxHMndEQy01V0N4N2tBUFZJSW5ZNmsySEc1NUd6OWxDOGJKZVdWM096SWcxOTJzX1p6QzRUUTZMZnk3XzlhUG9xOVhvTkVaaDBWTy1TSG5TdTg1UVFVcURmNnUzZTQzXzRTTkRVdWRJZ2RmWG85V211bUNPaTEzbFV3TGlLZ0o5LVc1TUlNU010M29KRHFmR21zUmdIdzRubEk4RTBiQ0FvZjNFM1pWOXV0cXN4SFFsRG1IdmhPbloxU2U2ci1KcWxUbnZf?oc=5",
+"summary": "Cyberattack on France's Press Card Commission: Personal data of thousands of journalists leaked Le Monde.fr",
+"india": null
+},
+{
+"title": "Casa Warns of Phishing After Data Breach",
+"source": "ForkLog",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvbWwtRjcyeEZ2VWRoZHV1aFQtNE9PTmRlM2lxcG4wYS1teVdGRzhhejItVVhZSXVYQkdVZmRkNXhuUVVUR2NqckZJeEdQQkFXa2xGYXhwYkEzOTZkMjRSVktma1VpeUYxWmhnbHBYMzBMUQ?oc=5",
+"summary": "Casa Warns of Phishing After Data Breach ForkLog",
+"india": null
+},
+{
+"title": "Eurostar warns customers after supplier data breach",
+"source": "Computing UK",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdGJXNENqMFJXWEpacUVuUXk5RU9oM1FxTTNoRF9rRmx1Uzlqc3NwbTRfX0NTZXpLN2EwRXhEWG9DZ3hxMURBWkM4RGk5X3ZNTFJOam5qTWs1REQ4a1hpSXBsb3V5SlplVFFvMmhfY0oxVE1WaU9KaHZWM3FlX3NSVGxObFctWXNacHg2YkFHWlNNM0R2Q2NKRVItV2VCRjQ?oc=5",
+"summary": "Eurostar warns customers after supplier data breach Computing UK",
+"india": null
+},
+{
+"title": "Agency credits timely backup after swerving £5,000 ransomware attack bill: 'We were fairly lucky'",
+"source": "TTG Media",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXV4Y1Z4Qm52YktSQjFzZXc3MlU2dkdLNS1YdWV4RUFoT0tBTk8tRE04RVc5bzVxdHlVbDlIbWVjMXhfcXZET1FJUXhYSVF1VFZteGhjOEVFWW5BVTdGa1lscTJFQ0VZNkc5R1JPQnFkMDBWMGkwMkxBcmpjU3VzX1lvS0tybG1Jc3Nrd1hpa0E2WEZ4d1FYZFRzOVdkZEhnaTAxbk9TTXJGaG1tYTgyNklSbnE5MG1WRTJWU1R3aw?oc=5",
+"summary": "Agency credits timely backup after swerving £5,000 ransomware attack bill: 'We were fairly lucky' TTG Media",
+"india": null
+},
+{
+"title": "CERT-In Warns iPhone, iPad and Mac Users of Multiple Security Flaws; iOS 27.3.1 Released With Security Fi...",
+"source": "Gadgets 360",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGg5RmcwTlBmelZwaEMtUG83bnJNaEtlcTdJbzhWQnRqMWd1Y2hCOWZRbzZqRlFCWHhMVmFhRklPcEFjT3dTdTB3ZTVZYmlDWG1kY0pyYlRzaVBLMm5LWEpZWVo1Qkt4U2UwNGRWaEl4dGhORExJVHNiRjk4ZlU4X1RSelh1UDNwSWJSMGZRY2lJUHVEMU04VUhiay1JV0I1Y2lQdXpOdjJnUHpDaWhLcHEyM3ZZNE04UzlfWtIBwgFBVV95cUxOSTBxWktzbjI2c0tSMnk1cTF3X0hrRzhXcTUwM2pSbFNnclFqZmYxQU1rblhpczJweElqNElSeWoyWjcyUzNsRmtPTzYzUWs0Y2VxSTRvckhGTE8xbHZjUmhsLUVzOFVINVRoQ2dZcnJuZUZGbFVxWk8zQzk3TG13YlJQOHk5cUVrUGhjcnVwR3R1T1djX0Y2UmZvdVJaR3k5LWU0em8tUWhVLWNwUm5MaFdOQnlwbXJXZ29pQmsteGEtQQ?oc=5",
+"summary": "CERT-In Warns iPhone, iPad and Mac Users of Multiple Security Flaws; iOS 27.3.1 Released With Security Fi... Gadgets 360",
+"india": true
+},
+{
+"title": "Beware iPhone Users: CERT-In Flags Security Flaws in Apple; How to Protect Your Device",
+"source": "The Hans India",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaHNyOTVMcHpMSkJIelRtRFpVc1FOSFZDdjJoOTRDdlptMVlLcjk4QW0tbmFTamREX3V4aXFqWXR0VFFiQ2laZ2dqMmdJWHBKUjBZcjZ0TGQyLU10UDNYYTFQZ3BtTERQOGlxczhkLWJwS3VvSmpaTHZURnFfWjhJTmhsYkJObkl6WktMRTNuVTRsZjZrQlNoelhITDN6WkViVERkaVZId0lFd25YaTFWSkhKYXR4dFNYRjhvQXp5N2ZJQUtL0gHKAUFVX3lxTFBkSDFuVEw5ZE1xUFAzenVBeDgzclBhYnY2S3oyTS0zME0yZ3ZJOExrSm5MaWpkREdkZlI0bFpQQ2xVNHVPVGFNallRNjA0QnlPUUtEX3FpTWFtd0J5OXdFaXBsNUVGZk1NY29oQTRuMjdUbGMtMmdRcWw4ZHpIbFNnOExPUWJWeno4eVJQQ2oyYVBZOHFxOFRJeHlEaDFWaE1qTHdjTTYwSXBxT0lUZWRBUUtyYnJWTE9wSGE4WlRCUzZxX0JRLWVaS2c?oc=5",
+"summary": "Beware iPhone Users: CERT-In Flags Security Flaws in Apple; How to Protect Your Device The Hans India",
+"india": true
+},
+{
+"title": "Using An iPhone, iPad Or Mac? Govt Warns Of Apple Security Flaws That May Put Your Data At Risk",
+"source": "Times Now",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZXJfS2hKU21jSWk4U1R3TFBhN3FTekZuRjlTOXFJM3BLYVBrQWJDRzFHYkJtX0YyajE1aEZoclFVVEVrZkNnNF9VU2xYSXJWSHIyQVhCTzhNOW9GbHdyWTM2WEJwRnl6dmZOYjJvZnFrdUJ1VVB3bU1tNDJfN1J4emFQWktzd1AxSGJYUTJvS1FMa0pwbWZvNHF3aUloTGpjUm5iZFVRdlJfUks3dmM1TnVUbWNuWFBGLTFNVXRScmp0anBFOTFxOTZmd2RaVEtmS0djQ205Si1XMndQcEJEVnhJQUtjVzhid1ZkZkcwckjSAfYBQVVfeXFMTzR0N1BfdkpVam1IelRCREQwQXNTMXFUX3dLOW1HcmhoM1k4UUl0VXQ4TktGMzB1V2JYVU1vc1h4UUp3OVdpcGVINkRyYnBnaEpmM2VjSmxRbzdMVXJKcHR0ZW40b2FMUTVlLWcyUUJZUlJiRHlwdDNSMEVNaDAyeEc0bUQxXzdFdVVDSzZYaGpEVWdzcmhPWFcxWnRuN0k4eFBaMDNFZmlUc0prQkFabVJua2hhU3dFSFFHeFpYOWF2NXhpM2FWQmFEaXFwRlZoVHJzZ2E5T2VfdGlWaWtBYmhiaHpNZjgtR2kwQ055bnRoSWM2eGR3?oc=5",
+"summary": "Using An iPhone, iPad Or Mac? Govt Warns Of Apple Security Flaws That May Put Your Data At Risk Times Now",
+"india": true
 }
 ],
 "OT": [

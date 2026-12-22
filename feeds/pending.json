@@ -1098,6 +1098,125 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
 "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
 "india": null
+},
+{
+"title": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities",
+"source": "StateScoop",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXlucGtUY3U5SUVFaHh5UFIxd2VFQm9LVHZIZzE4Zi11VUZhbTBZMmZLTzZFM2tuaDJNS0MxOWlOVzMwUnF2S2twNUVWcERqYTJsZDZwOTJsMzctUG1nZ1dvcEJxYWlaLXVzX0JpYlRiT0s3ajJudXZDR25hNEJiU2phMVM3Yl9vOU1yeDYtWGFJV0tjT0x1NU91SFJtNWtPNXBCMXhWakFHTG1LNGRqYQ?oc=5",
+"summary": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities StateScoop",
+"india": null
+},
+{
+"title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
+"source": "JD Supra",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2t6STdINWhOaTNlVW5nMTUwV1pGWjNnRUExcC1senU0ZE1zbzl5QTVLRkR1Z3J1UUxud0Fjc1pLSGRoR0pSa19PT2hWNGxqSU83eXJnUk9uRjVmMzJaMDJ1aVRSeXpzbE1sejVBdXRFZjNld0gwWmhFdzI5a2RJME1nTGU?oc=5",
+"summary": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve JD Supra",
+"india": null
+},
+{
+"title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+"source": "CyberScoop",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUdSUEZvZUUzaDQ4LUtXTlNvRkM3Vll4NEJFRHJucHR6RkVJdU5lY2dHRkZBdUJsU0REbm9WbDFyTUtzX1M3MFlIbHVIZjBabFJsNDJMVVdnSzQxS19rM2dHRzBXRTk2R2RzSzl2OEt3QnhTcU9hLUh4a3lBS2E5YVZnVkhEeE1KZ2l3NksxZw?oc=5",
+"summary": "USPS confirms cyberattack after extortion group claims theft of customer, employee data CyberScoop",
+"india": null
+},
+{
+"title": "Beinsure: Global ransomware victims projected to exceed 7,000 in 2026",
+"source": "Detroit Free Press",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzB3VERPVTJHSG1HdmRMMWJlb25Ka2djbDNJMDluOFpDenBha1B3Tm9EQ3p5bXpMVnYtaDdIQXJwN3FkM2xZY2l4Rm85V2FlNnlzVlNVVldBTnFZNUxiVFJKd05XOTdxak4wejNwa1F3R1NCS0huTUNuTWlmeVN3Z1hQXy1zSU5DT05tN0Y0MnZjV2lORm1KTWEyMmVsTTFORG5NVEZDV09ub1ZVT29SanpLenBSRVIw?oc=5",
+"summary": "Beinsure: Global ransomware victims projected to exceed 7,000 in 2026 Detroit Free Press",
+"india": null
+},
+{
+"title": "AT&T to invest $75 mn in cybersecurity to settle FCC data breach investigation",
+"source": "Beinsure",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOazgtaGZNcm16UHBPdlM4ZE8xMjJoN3dMRHFoS3ZxU2xYT1JZbGVTZDJSbkZKZjMwY1hXSFJEUXQtWm1HT2tEMHBSdzV6NjhKZjRvT21xOE9kSUtNeXRkNzM1TmdHQzBfSkZrTjB6V1QzZzhyRnVXcDZNRUZfMmVvUGU1QnhwUktHajFZSGdPT0gtTE9yUUJtMGpvU3BSdk9NTnpqTlhB?oc=5",
+"summary": "AT&T to invest $75 mn in cybersecurity to settle FCC data breach investigation Beinsure",
+"india": null
+},
+{
+"title": "Olympus Insurance restores systems after suspected ransomware attack",
+"source": "Beinsure",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUNDbTUzTnc4bkx2am05M3dfTEtrZ09rMVl4U0hCc0Q5dFFKVlVDTDZZaXpyRXFDZU95X3hVaXd6S0l5bk1CcmJ6MmpVWWZMUVhRd3d1MFhfQW54UkI3RkhSdktUbjRsNzlyc3NKM2Q1ZHN3V0FURnk4cERwaTNrRGVjRWhpVXNlREQ0NWlhTnZMZC1TQkQxOFh1aw?oc=5",
+"summary": "Olympus Insurance restores systems after suspected ransomware attack Beinsure",
+"india": null
+},
+{
+"title": "Cyberattack: the organization behind Web standards hit by major hack",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbnFwNFFTdVhBY3JGTU5xNWpDR1V1YlZYMVpLS0dkQ0VWSUJzcGNFQ2d4SDJHblJ6b1dpRmN6RnlOX0ZBY1l2UmxhY0ExSWJZdWxwZWVSOFF2YzFIMzJ4NEN1bi1TcmhGMkFnb29NWVNENHY3bGdTYmE3UzNHZkhJSg?oc=5",
+"summary": "Cyberattack: the organization behind Web standards hit by major hack French Breaches",
+"india": null
+},
+{
+"title": "Erie Insurance data breach disrupts online accounts and mobile app services",
+"source": "Beinsure",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFJsd1V6cFBkbnpDM3d0WEFVMlpxbXRrUEZVLUcyeWVOSGR1OUJnWV96YnFibHVKNWRwSmJ0ZTRCTjUzeUU2UndyR2ZFblhVM3dGOW9jYktTMXM1V0t5M1poc2FpN1ZWQzdzUnhELVhqZkFLdWVvbDJNRk1mVHdadmh1NTB2RW0xWlFJZ01mRkJJY1JUTzd3QXFTNkZOS1E?oc=5",
+"summary": "Erie Insurance data breach disrupts online accounts and mobile app services Beinsure",
+"india": null
+},
+{
+"title": "Delco Government's Website Hacked With Messages Praising Iranian Military",
+"source": "Patch",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTVd5R3E1dVNCbFl3SlhZWmliT1VTSDlncXRUU1FqcGZDRkF3Q3FkQnllQ3Robjh0aVFQOVZqNm5ReTBQblRQVUx3NzFubVlUWXdvWHlndVgxbEl1SnFUODV1UXFXUGVJbXJEQVZLTG9pV19zUTJLWll6LWtyODBBZ21hTFFLQUQwU2U5a0ZWR0hnWUo0RGJWV1hGcUtQQlZLX3FvcjFYb9IBvwFBVV95cUxNblFIdTVoSW51WGFvNTZFOFRYX3ZOLXo0SVpKTXF0aFkyOWVRRk5uRXU3WVlia1gyeUItLTRtSm1NVUtxOHVPVFo2ZC1aUTFoY1IxOXREY0dtUFVyQzI0UmxGRUpST1NaRzhaZGRiRHlCQnNnVURJYXM5UXk4aGZwU1hTU3FIMXZvVDBiZUJvRVZQbC04QnJncFJvWUt6SU56a1NHTVM3cVEyVHM3U1hhcnc4YmYzWDFKNEF4OUg1RQ?oc=5",
+"summary": "Delco Government's Website Hacked With Messages Praising Iranian Military Patch",
+"india": null
+},
+{
+"title": "Do you own Govee gear? Check your app for hacked access",
+"source": "PCWorld",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTgyb3RMUWtPeV85Z183OG1wb3lzb3l0WVFXVDhVcjNfakpYTFlLVXZ2ZFJ5YktxTWxEZGIwS2ZiU0p1SDJfZ2thTDBsQktvbFh2dElZblh4Ui16bGJFcENZeUJpb3QxOFVkdUJDOVdDcjRvUUtzZ3BsUC1MWEViXzVMUmlWWmxzMlAzemx1Y3V2eEpGcmw0bnNXY2t1TWxR?oc=5",
+"summary": "Do you own Govee gear? Check your app for hacked access PCWorld",
+"india": null
+},
+{
+"title": "What you need to know about the Food for the Poor data breach settlement: Claim your cash payment",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrYTAtQVlyZkRuaF9lOHAyY014RjFSVkd6ZjVhUXNUWFFPTk9ZU0tPd2dRemFFU0Y4TXZoc0xjcHlLTnJQWDBPVjc5enFpdTBkelNRSnNfSVBsM0gwRXdJaGNMSGxEVy0yUkVB?oc=5",
+"summary": "What you need to know about the Food for the Poor data breach settlement: Claim your cash payment Claim Depot",
+"india": null
+},
+{
+"title": "Signpost hacked: the provider for 3,500 schools affected",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGJsY2MxdHRDeE1KNV80QTRFYWtVbTRBS2xPX1gtanh1YWwycklqVmxYY3pKeHRTRmdWUzc5RmlWRURScEFoak5JLXZiUndZRnE1VUl5UTQ4bXBjelNCVFd2S3pMR090MmhyTWx2TFlyMzVTNHdYcEd5aDVzWUZSN202R0JLWWlkZWNRMnpfSmZfMElRdDZHa2RLUWpxemtVc3pvaS1BYlFhSnFRU1dZ?oc=5",
+"summary": "Signpost hacked: the provider for 3,500 schools affected French Breaches",
+"india": null
+},
+{
+"title": "SafePay ransomware gang claims theft of Apple designs and 5,000 internal records",
+"source": "Beinsure",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVFhObWpWci1CVjNLdnpWUmczazU3YllfMWIxMFVDamVMdjNKTEI3OFh4SDg0bmp0R3hUN29McnBPWTRWYlYwMkM3X1dadHlrU2kzRzljX0ZXMXlEeUczanVnV0pjVHd2cE0taTcteFhtVmYwLWtzX01kZ3FzMTdJRHJnc0hFRHc?oc=5",
+"summary": "SafePay ransomware gang claims theft of Apple designs and 5,000 internal records Beinsure",
+"india": null
+},
+{
+"title": "OhioHealth Data Breach Affects 3 Million Patients and Providers",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DS3N4YlJwV3pOdklVUF9KRzMwWUJFQUhqTjh4UEs3R2lqM0RhZjMzZEZBNXZpdVkxYUduRXlNclZPdXgxb0lHREhKOEdiU09GWmVQZ1hVczlxSFlDSllVSGlGZEk1VG8z?oc=5",
+"summary": "OhioHealth Data Breach Affects 3 Million Patients and Providers Claim Depot",
+"india": null
+},
+{
+"title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+"source": "CyberScoop",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUVFDUzVaZmZlT3lHZWtEczdhdlNNckxpU2pKTXJyNXUyN3RWNjJ6RFhvczdUblB4SnJ4RUZKTERiUjRielgtQUQyVHVqSVRzd0h0ZXljRUNvbEFHY255TXVCbHBCRUkwUTlHb0xDbFZ4Z3pzenVSUzM3RWJPZDVON3VodVRuTDc1SFRLRmp0dw?oc=5",
+"summary": "Apple patches iPhone flaws, including one suspected in targeted attacks CyberScoop",
+"india": null
+},
+{
+"title": "Convatec Data Breach Exposes Health and Financial Information",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RS2hRVV9lSzhaeU13dm55Q3RoYW4xSjNnTjJFTXFWaUZJTHJQclZjNVpiZm9zWEJfX0VlQm9FNXVHT1FIMS15cWZxYUQyRVNFcGk2OFJWX3dBRmg0WWQxRU5QeFEydw?oc=5",
+"summary": "Convatec Data Breach Exposes Health and Financial Information Claim Depot",
+"india": null
+},
+{
+"title": "Weather cold, Mausam hacked: IMD website restored after week of cyberattack",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVzFxM2tGMWpJNThyaW45aHBtSnVUbTVZcTNCanM1U2Q3YThaSEMySGplR2daTVJTTVdVM3gyYUtyVFFod0hhYmpHYl9UZm1UYlZ1OVh0Z2ZDMGZKcWJFVDNTQTRHOUIyalk2YVFBQnFnOHFiVjZPelpiREp3LUVxM25lbFpVTWhManQtZFhBTlNtbnQ3Nkl4alJncFhQd2V5a2tWSUFNS0NIQmhESVFoZ1ZkOWNVNkZPRWwyTnFialNXMHVIUjZBZjFrbXMzM05iZGZWc1ZEMEw4aHMyRVhV0gHkAUFVX3lxTFBOSVRGTWxvUXA4ZHdldmljRHpWOU1VUkVEOUNMelBvYVIwLTRMNzV3OUFxajBSUXk5Ni14SDV4R2dINWlEaS1hSWtwN1l4LTE1NHZ4YzlwR1EtR3lCWGdQdnNtblp4TUlIbkF2SjhkX3BGeElPWC1CLUxyVnlkQ3MxVVRDZFZfY1VYbE1nLTJSbTNqYmZSUXpTcDZUOEIzRjJBYmRNZnVfVGEwbHlBMnJRYjVGdExnS0JCSDNkSVlvX0R2Qi1nTnNwN0toVk5xUzFRbmpaNHR1WjJLNDJ3ZVhOOG1PZQ?oc=5",
+"summary": "Weather cold, Mausam hacked: IMD website restored after week of cyberattack The Times of India",
+"india": true
 }
 ],
 "OT": [

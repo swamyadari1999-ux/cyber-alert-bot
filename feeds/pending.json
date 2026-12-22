@@ -1,41 +1,6 @@
 {
 "IT": [
 {
-"title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-"summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
-"india": null
-},
-{
-"title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-"summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
-"india": null
-},
-{
-"title": "What now? Trends and tips in data breach class actions",
-"source": "Nixon Peabody",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3ZJVUxyb0VibDJ0ZmhiZEk4NFRSYjJOUTc4QzAxQ2dQMnlwVnZOZ21wcm4yamJSUW5HQmJVSVdjOG5DdkJIRlZITmd6UW1neXFpS3Z0MXVfUWpzUFJTeWZIQjBlV2FPb0dKQlkxTXFKdkdQSjZPMFh6OVNySzF2RjVTTjhrUmt5TlM3b05MRUkyQXVVakt4RXpSSDN5R3A3bGc?oc=5",
-"summary": "What now? Trends and tips in data breach class actions Nixon Peabody",
-"india": null
-},
-{
-"title": "Alamogordo ransomware attack prompts advice on protecting personal information",
-"source": "KOAT",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSlN6YkUyVjFHcHVpelhGbU1tZEV1WEtia0szYWpfMkFGXzNtbjZYdTBseXkxcXJmUVI0eXlNYklVb0lod1Nod0JONk9leFZsNTFIOWxrbmJmZlc0d0FOSDRaY0wzM09nQkZvNS05Z05TZTZqbTBXZWRueU5DX1RYTlJfY3hjNlF1NDRDdmEyd1RjZFJCalNaU1U2OUFJOVU?oc=5",
-"summary": "Alamogordo ransomware attack prompts advice on protecting personal information KOAT",
-"india": null
-},
-{
-"title": "Erie County Cyberattack Follows Global Rash Of Attacks On Governments",
-"source": "Country 106.5 WYRK",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nSHhuVVRGRlBleEtNNDFVX3AwWnM3RVduT1RFeV9GWXJkQm54LTlqb29JU3FqWFNNc25NLWZFR3ptX0NkVlJBVVlvSXQ3Y2dSUFd6VGVTT25SY3NPaHhrQw?oc=5",
-"summary": "Erie County Cyberattack Follows Global Rash Of Attacks On Governments Country 106.5 WYRK",
-"india": null
-},
-{
 "title": "Bank of Maharashtra shares fall 6% after cyber attack, ₹92.54 crore fraud; should you buy, sell or hold?",
 "source": "Livemint",
 "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNHVsTkhURTZCQUxlak1teW5NeDdkZ1AyUnlhWkViZnFScmdDQ0dlS0RxZkljOEZ2bi1sLWtkcnM4TnBWYTN4OC1FT2stMU53eEpGdVBCZTFSTlRtQ3oyNDdBN2xmSGFmLVNMMGl5SXhDNWs2Qzh1a0pOV2dQRk5QdDJGWDJKNHRSSDRkSjgydTRaLWlpdVY3SVctdGRURTRGS011c2xlWVM1ZDRIUFQ2T3ljbHpaLXNGVDg5N015SUNwenItYm91SnllN2JfdVF0T1JRUzV0X1A2S1AxZ3paSW5mLU9xMUZ0WldlUWliVlkySDh4S09LbmJtTC3SAYICQVVfeXFMUHZUMnBvcmJGTzlfVWJzUzVPeFBHZndHT3VfNW9sZ3hwSjZIZ2JlY1NtZ1UtUVRTRnBkMkNrRlJGNmZnUTRNUGVibXppQjZlUUEzZW4tSWtwZHFwcmhndlRZNnpReExURFBNVzVEZzdfa2J3dVBsRHBPLUJEMHFkaC1nVm1YdHkwdEd6a2N3MG9KNnI0c1ZHMzFBWDh3MUhwV0JOZHhLWldvQ3hOd0NOanRoUmw3dWJnRTllOTdCSVV4NDIxUjhFLU1TZklNa2xTSWRUNC1UU19lbE1qbE5zTWZ3UXFieTBHTHpKa1U1d3hjMHFMbHlCZnJqSE9qWlk5S0Nn?oc=5",
@@ -1315,6 +1280,125 @@
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aUJlb1NwV1RGV0hLMDdGRG9uWkFuZ252REduNUpQS3lsMEduN3o3MFM5VEozRzRYYlJwZTRoUDh4emxzMDEzT2FpOGJJZHZ5ZmNQSElsVHFmeXBvNTEtVU5kYlU4OWVo?oc=5",
 "summary": "What's Yotpo, the company at the centre of a wide-reaching global data breach? CBC",
 "india": null
+},
+{
+"title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+"summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+"india": null
+},
+{
+"title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+"summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+"india": null
+},
+{
+"title": "Premier Medical Laboratory Data Breach? Attorneys Investigate Reports",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUpTOVI3dGlRSW1jWUFjUVN5OVMxVEdfRVNEeEJQQXVSbTc4ai16YVl6V0FDdUVodnBzdVc1UEg0eXhJVk1fbTBOZ241STJrX2s1YUN5NnhWMVFoVm5relJMVXI0SUNrelRXbGF3S0VGUlBnZHJCRVBtWGlXbU5WSWlKc1VxajM1bUVNY0NfNEZIaTg?oc=5",
+"summary": "Premier Medical Laboratory Data Breach? Attorneys Investigate Reports ClassAction.org",
+"india": null
+},
+{
+"title": "PPC Flexible Packaging Data Breach Potentially Exposes SSNs",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEpaWEZsam5aSm4yOUZFV1R6V3AzRXV1MWV0Qzl4WGZ5WEVHZGxJbkFmUUxEM19pWS1SeGFNSEpZUTJDZzNTUDljdWg5U1luOTY1MFByS2xaZWFtQVhwWi1jNlUtaWd4NVdXa0FnU1hnYS0yUnYzS3VFbEhaSkpYWk4wWnRKSGd3dm5RcElR?oc=5",
+"summary": "PPC Flexible Packaging Data Breach Potentially Exposes SSNs ClassAction.org",
+"india": null
+},
+{
+"title": "SteelSeries hit by data breach: customers' personal information and orders compromised",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVpZUmowVS1SeVJXVkdXakwzZi1xM0xySWJ0MjVfZEt4VHFYNFBqYmNRak9jZTBTNDFvSVp3dkk2Z1dZSVhMbnJuVHVGVVRKaGw4ak9RTzVrUmxKRE1rcWhfQkxQbldrNTVObzRaeFZrSW9vb1M3T050Y1ZNSGU1WjQxRkxnMURjMjUyMy1R?oc=5",
+"summary": "SteelSeries hit by data breach: customers' personal information and orders compromised French Breaches",
+"india": null
+},
+{
+"title": "National Cyber Attack Affects Missouri County Payments",
+"source": "My Mo Info",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeUFMSmdWLUNHVjZ2RE5FM2xQTTdXLVR0ZGNiclV0c2xxNnhqZWt1WVc2d2FPQkpXV3VValdqT01teG01eDNLSmlka2FZSk1LNXdhejFkTkNxdnBJckZnWVNHV1ZyZGVZQl9DSl83dEVtRGFtUllNczJ5UGNSblhoc1dUOWpYb0U?oc=5",
+"summary": "National Cyber Attack Affects Missouri County Payments My Mo Info",
+"india": null
+},
+{
+"title": "Cyber attack hinders Franklin County tax payments",
+"source": "Missourian | Washington, MO",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQTNwaWpmS1lQdldYX0hrbXlCUnNweHZDbkRDU1FlR1dRSkZvcTNxNmVJX21UbDZJM2FKUHFhQnlweEsyMnRkNnk5d0JEUF9fb1VwTlJXNUZPV28yRWpfYzF5OVFxT1lDc0xlOHdUY0dSa3Z1eHpxbkx3aTNKV2xnWTZEQUh5R0I4SnVXU2VQRnp4LXF0RHRSMDB3bXhkZEpNQW1IdXJjakZnNURfenR1aDhvcjQ0U0w4Q1JyUXY2RE45TmJVTGNGZ1ZDUQ?oc=5",
+"summary": "Cyber attack hinders Franklin County tax payments Missourian | Washington, MO",
+"india": null
+},
+{
+"title": "AlphaSense Discloses Data Breach Impacts Employees",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BUGZ4Tm1kd3pUVnFDWW0wR2l3Zy1EN1NsSXdGSUFORktjMHVPVzd1X1hjRkR2Wkg0bVlzTl9ENGdpNEk3Z3d3am92RVJadGE4RFFIUWdqbzgtTVJCNlNaY0ZhZlhPZnVN?oc=5",
+"summary": "AlphaSense Discloses Data Breach Impacts Employees Claim Depot",
+"india": null
+},
+{
+"title": "Convatec Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtWEtJQXZLSV9aQnZHeGUyb2dHTHVNMGVTQTh0SnBra2JRbTdSd2Rrd3FXeWUyS2FqWTdFZDFqVXJwQkJhY2pTeG1weU1hNjIwYkJEY0RxZU44QTl1R1dIZnZTWjdVMWZfd0pQaGRyX2xHbFRZbFE?oc=5",
+"summary": "Convatec Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Parchment Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CZGNEVHNsMmJWUjV2REd4UTZENUhUaE9oQXNSTmROMHJ4SlNnQWlrMVhLampUQVdBMlhtR1l2ZHpqSU54TTZNSWtXVkRKcGduS2VnQm5vUUtjdEY5Z00zZW5ITGhkUUpvVjkwWnRIVDFvNGFiUFVN?oc=5",
+"summary": "Parchment Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Parchment Data Breach Compromises Social Security Numbers",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZVNDQUFsZmdNWFNMUzAyX3dSNUtENzdqNGZvdy1qVVFWVE9oVTVGeTVac1BPTXFkVWQzMWp2clduSXo5WlhsdmlhQmpGUFdQX1hsRDFST08zV1o1dUljQms5Z2ZuNDA?oc=5",
+"summary": "Parchment Data Breach Compromises Social Security Numbers Claim Depot",
+"india": null
+},
+{
+"title": "Benefitfocus Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDM2JJSXJhNDZ6MDlNbndsRjBva2tCaEhQWEg1V3dJYTBKT3V0Z0hXcXUyVzdoRlVaQVAtaE94U25RR0JYNTlBLXI0blJOTjFDT1VvR3ZXUklfQWoyTXE1WlFKSmxGdTcweTNuSWF5eVdjaGhXMkJiSmlxZw?oc=5",
+"summary": "Benefitfocus Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Thousands of Journalists' Personal Data Stolen In Cyberattack In France",
+"source": "NDTV",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUU13dDR6ZDRXcTllTEhBTmxaZ1RSS1VMS2NiZUVSbGZXdnFVX3NodndKZWhEbnRVRUF6T1pUa3FMUFZTdzdyMVlaZ0JudVN5V3JTV3IzV2x1elo3M2oyU21aYURnTjRiZ3cyY0RYZWxYWFBRdUw4cUxBWEJRaUx3S2dxekVWR1F6SGJ0OW0ySFhvVFBpazNsS1RpODBvb1k1R0pvVmlOSTNFT21xa1hWTdIBuAFBVV95cUxPbTl0NV9yeTJ5Nmk5RGdvY2I5YTUydVQ1UFFSRjI5aUpha2IwTnZ0UGhYNUJZNEdoVTFXYm1lcXhkbGdPVDBod2V2YzBFNWVMTjF5aDczejJjcy1mVndxQ1VLZDdmRVczY2xaWVF2SXdYZ25ha0loamJsRzI3SWZjNWtrV05NUVRwc3dubXBuVHJuOXBqUC1GN1N3Mk1VdVlTWmFUZFY5NVphYUZ3SHdLTWZlOTJVMDFS?oc=5",
+"summary": "Thousands of Journalists' Personal Data Stolen In Cyberattack In France NDTV",
+"india": null
+},
+{
+"title": "Benefitfocus Data Breach Exposes Personal and Medical Data",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83QXhqVVNiSUpCUG5OMHBzQVdjemIyR0RYbjFLOGFmc1NPMjlzcy1QMzZHZ2lzc2JmSVdzSDlfZ3dITzRldk0zeEdCODN5UlhUeDZjOXRudHJ0T3JCT1Q0UUwtaE9RdVJPU3dn?oc=5",
+"summary": "Benefitfocus Data Breach Exposes Personal and Medical Data Claim Depot",
+"india": null
+},
+{
+"title": "CERT-In issues high-risk warning over severe Apple device vulnerabilities",
+"source": "MacDailyNews",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWU1ZUdmZVppbmtIdUEyb2JJaGdnOEhLN05Ed1dGTmU4LXVzZFZmSlktbks5bWx5Z194bkh0LVlYVzFYd21NMlF6ck1BaGJwTTI1VGh4NWdVMTMyTU1ScFM4Tk5zbTRSTEVMamczWVdRZXVuY01PZTQ2Q3ZaX2hhOEYybnhueWFheG1xR081TnUwRVUtbXVEQWU4RUdPVHhYODI0ai1jV1B6LXBrQ3NZ0gG0AUFVX3lxTE5YZVBnMEFRNVd2OWRnSGZVY3VtMXAzWnZtcDF5YWItcERad2FYUndHZXpuanU0d2xacm9ESUhOVmpKTDJJUU1sUDdBRHh2MXBvMFRwcXRQaUdhRnAtSGlGNTl6c215WEo5YkRhZWxNNXpkMWoxV1FaMVlqTVRLYVEwbURhREg1WklpVFo4eVU0M2FTdzVFZHVScXlQaDJKcG44QTVYdHhlRV9OXy1YZTV3Z0RZLQ?oc=5",
+"summary": "CERT-In issues high-risk warning over severe Apple device vulnerabilities MacDailyNews",
+"india": true
+},
+{
+"title": "When AI agents go rogue: Inside OpenAI’s sandbox escapes, Korea’s 68k leak & CERT-In’s warning",
+"source": "The Hindu",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFNvTDRrTU1ORXJ2cDBJOEdVMWNzQU16enhjTTR4bzdKM1c1Y0ZTSXVhWnA3NXR0S3ZqNjhkSExOckNWM3BXNGFFQXVFcVRZRENkdFk5cXJlcmRhdlZpNUxYVHNtWkFmR1BRMmpfMngwemxzTFJzUTh0eTMyQnFmNU5LTHN3UnppbEduVHJkQXNqSEQ0a2FxOWdwX1gteTBsY3dKT3hkTEpNRnMwaFFSN2ZOal9NQlQxNWF1ODZHcVlCeHRhMHB4SVkzblF4NUlwRDgtMFZB0gHcAUFVX3lxTFBwLVNxNFZyVlhVa1NsamlmQTFvUVRFTEx5b0hka2UydGJoQUwwNTRYTXlSUXZqYXhiLUF2WmJIbmtlRG9ZMkNIaVJ4b2JhZjRJaGFiVHpxdVYyYkE2SmllZ1ZKX3hUeHhZN2JwWUhtTlFTbEE4R2MwYnhJQkRTV3RTT0NQLTVYc1dqSUZWVTZreEZrNVQ1OVBfeFREYWNSY3VIVGFpNTEzVUR6TURza3dMZEtORjM5WU1hNTFqRWF2Qkd2bTl5Y1dST0Vwa3NFb1RuV2tLRExqdVRnNEU?oc=5",
+"summary": "When AI agents go rogue: Inside OpenAI’s sandbox escapes, Korea’s 68k leak & CERT-In’s warning The Hindu",
+"india": true
+},
+{
+"title": "India's CERT-In flags critical security flaws in Apple devices",
+"source": "NewsBytes",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNXRjWFdnSDh3aDVyZkp2OGpLUzhudzdHSENZMnk1Y2tIQmNYb2RlM3NIVVpfSWRpYTVTdFlwdUpTSXRQTTZWZ2dWYUtqSXh4Q0FaaEV5UEIxRXJxTjhsOGdDNUZuaGFkN3hUUWlJV0w0dTlLc1BLcUxBUEFRVVczeTV6ZnJNOHBqWklrTENSUVpiQXY1a3lScURUQlJqMV81Z2hOc1hUTGVnWHhz?oc=5",
+"summary": "India's CERT-In flags critical security flaws in Apple devices NewsBytes",
+"india": true
 }
 ],
 "OT": [

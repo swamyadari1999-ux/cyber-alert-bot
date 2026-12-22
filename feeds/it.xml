@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (14 new) - 23 Dec 02:06 IST</title><link>https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365</link><description>• 'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365 (Dark Reading)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (17 new) - 23 Dec 02:59 IST</title><link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link><description>• 🇮🇳 CERT-In issues high-risk warning over severe Apple device vulnerabilities (MacDailyNews)
+  https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWU1ZUdmZVppbmtIdUEyb2JJaGdnOEhLN05Ed1dGTmU4LXVzZFZmSlktbks5bWx5Z194bkh0LVlYVzFYd21NMlF6ck1BaGJwTTI1VGh4NWdVMTMyTU1ScFM4Tk5zbTRSTEVMamczWVdRZXVuY01PZTQ2Q3ZaX2hhOEYybnhueWFheG1xR081TnUwRVUtbXVEQWU4RUdPVHhYODI0ai1jV1B6LXBrQ3NZ0gG0AUFVX3lxTE5YZVBnMEFRNVd2OWRnSGZVY3VtMXAzWnZtcDF5YWItcERad2FYUndHZXpuanU0d2xacm9ESUhOVmpKTDJJUU1sUDdBRHh2MXBvMFRwcXRQaUdhRnAtSGlGNTl6c215WEo5YkRhZWxNNXpkMWoxV1FaMVlqTVRLYVEwbURhREg1WklpVFo4eVU0M2FTdzVFZHVScXlQaDJKcG44QTVYdHhlRV9OXy1YZTV3Z0RZLQ?oc=5
+
+• 🇮🇳 When AI agents go rogue: Inside OpenAI’s sandbox escapes, Korea’s 68k leak &amp; CERT-In’s warning (The Hindu)
+  https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFNvTDRrTU1ORXJ2cDBJOEdVMWNzQU16enhjTTR4bzdKM1c1Y0ZTSXVhWnA3NXR0S3ZqNjhkSExOckNWM3BXNGFFQXVFcVRZRENkdFk5cXJlcmRhdlZpNUxYVHNtWkFmR1BRMmpfMngwemxzTFJzUTh0eTMyQnFmNU5LTHN3UnppbEduVHJkQXNqSEQ0a2FxOWdwX1gteTBsY3dKT3hkTEpNRnMwaFFSN2ZOal9NQlQxNWF1ODZHcVlCeHRhMHB4SVkzblF4NUlwRDgtMFZB0gHcAUFVX3lxTFBwLVNxNFZyVlhVa1NsamlmQTFvUVRFTEx5b0hka2UydGJoQUwwNTRYTXlSUXZqYXhiLUF2WmJIbmtlRG9ZMkNIaVJ4b2JhZjRJaGFiVHpxdVYyYkE2SmllZ1ZKX3hUeHhZN2JwWUhtTlFTbEE4R2MwYnhJQkRTV3RTT0NQLTVYc1dqSUZWVTZreEZrNVQ1OVBfeFREYWNSY3VIVGFpNTEzVUR6TURza3dMZEtORjM5WU1hNTFqRWF2Qkd2bTl5Y1dST0Vwa3NFb1RuV2tLRExqdVRnNEU?oc=5
+
+• 🇮🇳 India's CERT-In flags critical security flaws in Apple devices (NewsBytes)
+  https://news.google.com/rss/articles/CBMirAFBVV95cUxNNXRjWFdnSDh3aDVyZkp2OGpLUzhudzdHSENZMnk1Y2tIQmNYb2RlM3NIVVpfSWRpYTVTdFlwdUpTSXRQTTZWZ2dWYUtqSXh4Q0FaaEV5UEIxRXJxTjhsOGdDNUZuaGFkN3hUUWlJV0w0dTlLc1BLcUxBUEFRVVczeTV6ZnJNOHBqWklrTENSUVpiQXY1a3lScURUQlJqMV81Z2hOc1hUTGVnWHhz?oc=5
+
+• Hackers breach Microsoft Cloud Partner environments at Dicker Data (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/
+
+• Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain (Dark Reading)
+  https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain
+
+• Premier Medical Laboratory Data Breach? Attorneys Investigate Reports (ClassAction.org)
+  https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUpTOVI3dGlRSW1jWUFjUVN5OVMxVEdfRVNEeEJQQXVSbTc4ai16YVl6V0FDdUVodnBzdVc1UEg0eXhJVk1fbTBOZ241STJrX2s1YUN5NnhWMVFoVm5relJMVXI0SUNrelRXbGF3S0VGUlBnZHJCRVBtWGlXbU5WSWlKc1VxajM1bUVNY0NfNEZIaTg?oc=5
+
+• PPC Flexible Packaging Data Breach Potentially Exposes SSNs (ClassAction.org)
+  https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEpaWEZsam5aSm4yOUZFV1R6V3AzRXV1MWV0Qzl4WGZ5WEVHZGxJbkFmUUxEM19pWS1SeGFNSEpZUTJDZzNTUDljdWg5U1luOTY1MFByS2xaZWFtQVhwWi1jNlUtaWd4NVdXa0FnU1hnYS0yUnYzS3VFbEhaSkpYWk4wWnRKSGd3dm5RcElR?oc=5
+
+• SteelSeries hit by data breach: customers' personal information and orders compromised (French Breaches)
+  https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVpZUmowVS1SeVJXVkdXakwzZi1xM0xySWJ0MjVfZEt4VHFYNFBqYmNRak9jZTBTNDFvSVp3dkk2Z1dZSVhMbnJuVHVGVVRKaGw4ak9RTzVrUmxKRE1rcWhfQkxQbldrNTVObzRaeFZrSW9vb1M3T050Y1ZNSGU1WjQxRkxnMURjMjUyMy1R?oc=5
+
+• National Cyber Attack Affects Missouri County Payments (My Mo Info)
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxNeUFMSmdWLUNHVjZ2RE5FM2xQTTdXLVR0ZGNiclV0c2xxNnhqZWt1WVc2d2FPQkpXV3VValdqT01teG01eDNLSmlka2FZSk1LNXdhejFkTkNxdnBJckZnWVNHV1ZyZGVZQl9DSl83dEVtRGFtUllNczJ5UGNSblhoc1dUOWpYb0U?oc=5
+
+• Cyber attack hinders Franklin County tax payments (Missourian | Washington, MO)
+  https://news.google.com/rss/articles/CBMiywFBVV95cUxOQTNwaWpmS1lQdldYX0hrbXlCUnNweHZDbkRDU1FlR1dRSkZvcTNxNmVJX21UbDZJM2FKUHFhQnlweEsyMnRkNnk5d0JEUF9fb1VwTlJXNUZPV28yRWpfYzF5OVFxT1lDc0xlOHdUY0dSa3Z1eHpxbkx3aTNKV2xnWTZEQUh5R0I4SnVXU2VQRnp4LXF0RHRSMDB3bXhkZEpNQW1IdXJjakZnNURfenR1aDhvcjQ0U0w4Q1JyUXY2RE45TmJVTGNGZ1ZDUQ?oc=5
+
+• AlphaSense Discloses Data Breach Impacts Employees (Claim Depot)
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BUGZ4Tm1kd3pUVnFDWW0wR2l3Zy1EN1NsSXdGSUFORktjMHVPVzd1X1hjRkR2Wkg0bVlzTl9ENGdpNEk3Z3d3am92RVJadGE4RFFIUWdqbzgtTVJCNlNaY0ZhZlhPZnVN?oc=5
+
+• Convatec Data Breach Lawsuit Investigation (Claim Depot)
+  https://news.google.com/rss/articles/CBMidkFVX3lxTFBtWEtJQXZLSV9aQnZHeGUyb2dHTHVNMGVTQTh0SnBra2JRbTdSd2Rrd3FXeWUyS2FqWTdFZDFqVXJwQkJhY2pTeG1weU1hNjIwYkJEY0RxZU44QTl1R1dIZnZTWjdVMWZfd0pQaGRyX2xHbFRZbFE?oc=5
+
+• Parchment Data Breach Lawsuit Investigation (Claim Depot)
+  https://news.google.com/rss/articles/CBMid0FVX3lxTE1CZGNEVHNsMmJWUjV2REd4UTZENUhUaE9oQXNSTmROMHJ4SlNnQWlrMVhLampUQVdBMlhtR1l2ZHpqSU54TTZNSWtXVkRKcGduS2VnQm5vUUtjdEY5Z00zZW5ITGhkUUpvVjkwWnRIVDFvNGFiUFVN?oc=5
+
+• Parchment Data Breach Compromises Social Security Numbers (Claim Depot)
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZVNDQUFsZmdNWFNMUzAyX3dSNUtENzdqNGZvdy1qVVFWVE9oVTVGeTVac1BPTXFkVWQzMWp2clduSXo5WlhsdmlhQmpGUFdQX1hsRDFST08zV1o1dUljQms5Z2ZuNDA?oc=5
+
+• Benefitfocus Data Breach Lawsuit Investigation (Claim Depot)
+  https://news.google.com/rss/articles/CBMie0FVX3lxTFBDM2JJSXJhNDZ6MDlNbndsRjBva2tCaEhQWEg1V3dJYTBKT3V0Z0hXcXUyVzdoRlVaQVAtaE94U25RR0JYNTlBLXI0blJOTjFDT1VvR3ZXUklfQWoyTXE1WlFKSmxGdTcweTNuSWF5eVdjaGhXMkJiSmlxZw?oc=5
+
+…and 2 more.</description><guid isPermaLink="false">IT-1797974950-30</guid><pubDate>Tue, 22 Dec 2026 21:29:10 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (14 new) - 23 Dec 02:06 IST</title><link>https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365</link><description>• 'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365 (Dark Reading)
   https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365
 
 • Guitar Center says 4.3 million had payment card info stolen during Black Friday breach (The Record)
@@ -774,47 +819,4 @@
   https://news.google.com/rss/articles/CBMinwFBVV95cUxOdl90Rl9WMTFqaTRCZk5UMWQxYmpseGRDNlQ5MjhHWUNscUl0N1psNFJISnZ2RXNvZ3JnN20xd1phU05MYXdCSmJJanphR25aemlOYVBRLTVDQW52OExtQjlQa0tsVHVXME44T2RnSURxcG9iaHpKTWZrTE91dWtJU3M0bUFLbXBsSWNHb2FIYXZ1M01xd0syblNNZ0gxeVk?oc=5
 
 • Kingston Police failed to adequately safeguard sensitive records before ransomware attack, privacy watchdog finds (Kingston Whig-Standard)
-  https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVmpfVDZLWVZIQzRrQ0dlWERqTzZBQmRTX1lsb3JWX25zTm4zZjFtYUtidjM0SjRxSWlCemZ0Y1hrQy1kMGxsTzYwOG9jZmZjVnVfT00ydWRvVGI3Nl9XWTBaTUFYLVRmNHpnZnYzZjlMZnhZMG9iN1hacFdYV0dOZHFuVUhJZ3Y1VzhxTVh0YXJYa0tGeUVjc3U2RUl6eGdpZEdxQzIzRFV1dHltWGlocUp4Qzl5STF3ckV5UWJiNTdTLWRuLXRRcXRpVlVXVTM1WnQyaXlMNWxuZw?oc=5</description><guid isPermaLink="false">IT-1797871298-30</guid><pubDate>Mon, 21 Dec 2026 16:41:38 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (15 new) - 21 Dec 21:13 IST</title><link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link><description>• ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More (The Hacker News)
-  https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html
-
-• Coinbase data breach exposes customer KYC verification information (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/
-
-• Hackers target Libyan state-owned telecom provider, disrupting government services (The Record)
-  https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted
-
-• Eurostar cyber attack exposes passenger data ahead of Christmas travel (Beinsure)
-  https://news.google.com/rss/articles/CBMingFBVV95cUxPVWVKQXg4bTIzckFyUi1CZGlRTWgxZlE2R3NNVGZEaENhc09HOTIxdkM0d1JEN2VVTFhDOHQtSlE3MEhCalBhaHBQX1JiQVBURUZhaXdtVnZER1Vta0g1VjN0MmExUGdtY3Y5RHdrUndqOTVKQmxoWTAtODdXZU1RSDRSaVViTkw5SHJCbERCd3pkTzFnbGVfSFlHdGlaQQ?oc=5
-
-• What is the CSG outage? A cyberattack on a billing company is stalling bill payments across the US (Nacionale)
-  https://news.google.com/rss/articles/CBMirwFBVV95cUxOSldkbEN3RDVhZ3h0bmdBQkNWWDJad2FOdEFWZXJvMUVFS2REbUtvcTF3MFg3bXBuUkM3VFR5eFNaQ1gtZmdmWnY0LTNTTmFTOTBFNnMxdFRjZ1NkMmY1YzV2SnNoTTB6Zm5ucXVFQ2ZVZHd6d2dUN1djTnVCQnFkUnlDX2MyVklrMF9fMVZqN3VTejAtdUdRRWhrS2EtSk5ma1VOTzRzeEtPN1lVdjZJ?oc=5
-
-• Governor Gordon Releases Information About Cyber Attack Impacting State Government Servers (GoCoNow)
-  https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkttMk5JRl9uQ1NIbmN4RDN4QmlOWURiNjlyTHVCZWZQSE4tSGQ4VW9uV0J6STZzTktGWWFING5tOFhWd1ZHV2tzTGdfX2o0UFNaM2JYVVppSXJHbTBTSWFaZEoydUNVTzBGVFpQY0ZVdGRmY1RPZ2tWUlRDQ3l5bFFsUXpNQTBNVVF3Wjk2bEZvRG5vMEVGTjdBT3Zzd2tSWHFzOWMzS3p6SW1EWTdlYQ?oc=5
-
-• Rolex has been hacked, reports say (The Jewelry Wire)
-  https://news.google.com/rss/articles/CBMie0FVX3lxTE10SlE4ZzhTdW5aME54bDFIOEJlN21FTkpLWWJFZWVBSnZQTHd0WHZ0V19rVmtrUkdsc0xuUzUzUmVJZGgyY2syclNTRlZfUEhDODVROVBSRkVCaFFGYUx5QXEzcE12OVNaMzRpWllya1lOSk01eW5UUWxRaw?oc=5
-
-• Konami data breach details revealed — Japanese gaming giant says 2.24 million accounts dating back to 2003 impacted (TechRadar)
-  https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM2Z0Nk83VFhHbFFvMzZKTUlkNm9xWC0tdkxjbGJCM1h5RXJsRXhFXzFUalJsbHgzYU5hQlJ5LVF2NTF0cXZ4VnlmV3lJOF9jQnVHTzk2OGhwOGd2VHY4UGhXamVEZ08yOG9NZ29oakFFdTZGMjRBV1AxekFvLU1XUDRkNWZWNGlkeHJlcjdWeXN6TTBhSWpDSkhuSVd4eDBzQVpoTFZhT0FueXFtYmpOZ0VmYVBHSmdzLWY0LXUwWjF5MmRncTVRVWVRNmZTaUhTWDNuZXkyVGNEY29LR2hBSENVRjlkMlU?oc=5
-
-• All we know so far as Portugal’s biggest bank hit by cyber attack (The Independent)
-  https://news.google.com/rss/articles/CBMirgFBVV95cUxNN3F2SWpQNk1faXVQNmdrWTJWTm1sZUxZaTd5dFRodm9qenVqZzlFTWFXa0lfOWFvVXczY2NhdDVuc0JaakV1RU0xcm1MTFZsWjIzMWhxaEh0bnZBSmYzOE5hQ29sTjdkMTdYMEpQY1RrcGVNei1RbmVxc3hkSVhUNklZU19qU2lYanZPdUVuQk8xMTNxbXplVlJwRXFrN2oxMnRPMmJod0ZLMEJQVkE?oc=5
-
-• Shree Renuka Sugars reports ransomware attack, initiates measures to address cyber incident (ETLegalWorld)
-  https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSDFSdUc1SVlaWDhhd19MRkpXVUdLNktoSnVtaHRxNjFOOU01U0dXWEhhX2dLTUFydGJPM2s0Z1gxSGMwakdra0NIWVpKNDJTcFFRNU9aZUU4QVM1STNueXFoNllKN0xEV1N6M25SZVV0a0h6NVNtRVM2UlUzNzBEOHM0NzE2aDhFNGpHa0F3Nk1qeVg3T0R0c09uaUhNbXNSR1pTOVpwSnFkek5lSkk2VTdSWDdNSTYybTJ3c3psVXBIYnVDNGFaeVZYS0E1MERqeFRmYldJd0JpZFNJLTBpWFdEa3BwS2hWcHZUelN4R1ZLQ3hienVGeFpWd9IBgAJBVV95cUxNNmNVN0F5UVlOM1NJZWFoNlh5dk9qd21uOGMxY3l0bW01ZE43eGJVNXZuNTdPSHdCX1VtX3FkQnZ4N0pnMU1MTG9wY0dfRGRDUjV6X0pJLUNGVFNGQWRuZ3hzS3ZlYV9hR1lsWHhHQUs3Y1JjZjI1THlScmVGa0ZsNmtiMUtDSmRrTnBXQWJCdkNNeWluX0RITF9OWTFadmxhT0tMbWkyUmhUMUd4TEV3ZUdsTXVvS1ZmUVh3Vkh1RUVBTV9OYzZWdWE0ZGxxWG1CaG1Wc09tUmk0MG5JVzJHekRYcEFhWG16TU9TTm0xd2ZBQjl3RTRKZXBYUXZHOEI4?oc=5
-
-• Nestlé data breach exposes personal data from around one million accounts (BetaNews)
-  https://news.google.com/rss/articles/CBMinwFBVV95cUxQTWJxSUU4czlPYVgyemZJNW5fRUdqaDB5dHVaNUFDRklVeFZSazBXa1ZUei0zYWJiU2RuME5GVVNIMEdybC12enU3YzBFWTZ6SWFJWE8wbnZpSEVqNm9wTzcwNHBRd0RkNkJGbndXZ0VCOXlXZXFZY3pURldsV09KTE1tMXNrb19Hc19zX2F3QWk4QnhQb2IwaG53MGI2QUE?oc=5
-
-• DoorDash data breach — Customer Names, Phone Numbers and Addresses Leaked (The Korea Daily)
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwcHRzcEhXTWllN2ZPdUJnUURLSl82NFlBVHhsWTIwSmJkZTV0eGJ6ZlhoeXhROGpmR200LTNHeEJmU25pcTFzcmo3emFocXhsTVdYZWRDSzNwX1k?oc=5
-
-• AMP Bank Data Breach Exposes Nearly 4,950 Mortgage Applicants After Simpology Cyberattack (Crowdfund Insider)
-  https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTVBIR0ZmNmZIN2VyUGZyNEZFX2lFY0RoV0R4S245WVl4NjgwdDg2YTdSbTUwWTd1dS1rVXptbVc2TUJ2RHZPSE9jUFJld1hhM0U3c2hCVVpkZHhnc0VWOGo3TURyVFlUN0J3al9DcVFVR2lkb29MQnBMSm5nNHctYlJuUk40eUhoN0JKS2VLclFUX1U4Vm1jT3NWSEFsOFhBMVV6SEs3RmNrTGh5VmktbGV5WEhQQW4tMGQxTGJDbXcwWHBlSTBwYzJraUJTQXBJbDFB?oc=5
-
-• Caixa Geral de Depósitos confirms cyberattack behind multi-day outage hitting 2.6 million clients (Crypto Briefing)
-  https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ec2xETGFkcWtfWWhqYVV0WFpKQmh4VGRnZ1NIQ0NhOEQyYWstNVkwVUk2eFN3M01XQlZmemhQS1N0Zk5DbGgyMk1SVkFJeGdHeEx5WlhQSm43dGMzaHZiMlIxRk9PelVRUXBVYVhTdHNhQVVpQXAyMzBiSQ?oc=5
-
-• How long will the Orlando Health outage last? It has given no date; other hospital cyberattacks took weeks (Nacionale)
-  https://news.google.com/rss/articles/CBMiswFBVV95cUxPRE1yeHJ3Q2NiVGoxTjRldW5lOG85MXJkR29QNVVhNFNSU1RLd3FCNUJ6eXF0clU5cFdBUXRKMUwzd20zYklGc0pXeEt6SFRKTEd0VkJES2hib1dHUlNRSHk0Q0JUY0ZhTVpvYTE2UUphaEpINlYyVWM5bVpoSjhmSm1jUGVkWGJiUjVuRERpTThnaGtBdERmOTBBNGhpM2s3R2FOd3RsOFB4cmRUN20wZVpwRQ?oc=5</description><guid isPermaLink="false">IT-1797867808-30</guid><pubDate>Mon, 21 Dec 2026 15:43:28 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVmpfVDZLWVZIQzRrQ0dlWERqTzZBQmRTX1lsb3JWX25zTm4zZjFtYUtidjM0SjRxSWlCemZ0Y1hrQy1kMGxsTzYwOG9jZmZjVnVfT00ydWRvVGI3Nl9XWTBaTUFYLVRmNHpnZnYzZjlMZnhZMG9iN1hacFdYV0dOZHFuVUhJZ3Y1VzhxTVh0YXJYa0tGeUVjc3U2RUl6eGdpZEdxQzIzRFV1dHltWGlocUp4Qzl5STF3ckV5UWJiNTdTLWRuLXRRcXRpVlVXVTM1WnQyaXlMNWxuZw?oc=5</description><guid isPermaLink="false">IT-1797871298-30</guid><pubDate>Mon, 21 Dec 2026 16:41:38 +0000</pubDate></item></channel></rss>

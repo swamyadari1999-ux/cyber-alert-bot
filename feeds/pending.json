@@ -1,5 +1,48 @@
 {
-"IT": [],
+"IT": [
+{
+"title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+"summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+"india": null
+},
+{
+"title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+"summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+"india": null
+},
+{
+"title": "What now? Trends and tips in data breach class actions",
+"source": "Nixon Peabody",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3ZJVUxyb0VibDJ0ZmhiZEk4NFRSYjJOUTc4QzAxQ2dQMnlwVnZOZ21wcm4yamJSUW5HQmJVSVdjOG5DdkJIRlZITmd6UW1neXFpS3Z0MXVfUWpzUFJTeWZIQjBlV2FPb0dKQlkxTXFKdkdQSjZPMFh6OVNySzF2RjVTTjhrUmt5TlM3b05MRUkyQXVVakt4RXpSSDN5R3A3bGc?oc=5",
+"summary": "What now? Trends and tips in data breach class actions Nixon Peabody",
+"india": null
+},
+{
+"title": "Alamogordo ransomware attack prompts advice on protecting personal information",
+"source": "KOAT",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSlN6YkUyVjFHcHVpelhGbU1tZEV1WEtia0szYWpfMkFGXzNtbjZYdTBseXkxcXJmUVI0eXlNYklVb0lod1Nod0JONk9leFZsNTFIOWxrbmJmZlc0d0FOSDRaY0wzM09nQkZvNS05Z05TZTZqbTBXZWRueU5DX1RYTlJfY3hjNlF1NDRDdmEyd1RjZFJCalNaU1U2OUFJOVU?oc=5",
+"summary": "Alamogordo ransomware attack prompts advice on protecting personal information KOAT",
+"india": null
+},
+{
+"title": "Erie County Cyberattack Follows Global Rash Of Attacks On Governments",
+"source": "Country 106.5 WYRK",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nSHhuVVRGRlBleEtNNDFVX3AwWnM3RVduT1RFeV9GWXJkQm54LTlqb29JU3FqWFNNc25NLWZFR3ptX0NkVlJBVVlvSXQ3Y2dSUFd6VGVTT25SY3NPaHhrQw?oc=5",
+"summary": "Erie County Cyberattack Follows Global Rash Of Attacks On Governments Country 106.5 WYRK",
+"india": null
+},
+{
+"title": "Bank of Maharashtra shares fall 6% after cyber attack, ₹92.54 crore fraud; should you buy, sell or hold?",
+"source": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNHVsTkhURTZCQUxlak1teW5NeDdkZ1AyUnlhWkViZnFScmdDQ0dlS0RxZkljOEZ2bi1sLWtkcnM4TnBWYTN4OC1FT2stMU53eEpGdVBCZTFSTlRtQ3oyNDdBN2xmSGFmLVNMMGl5SXhDNWs2Qzh1a0pOV2dQRk5QdDJGWDJKNHRSSDRkSjgydTRaLWlpdVY3SVctdGRURTRGS011c2xlWVM1ZDRIUFQ2T3ljbHpaLXNGVDg5N015SUNwenItYm91SnllN2JfdVF0T1JRUzV0X1A2S1AxZ3paSW5mLU9xMUZ0WldlUWliVlkySDh4S09LbmJtTC3SAYICQVVfeXFMUHZUMnBvcmJGTzlfVWJzUzVPeFBHZndHT3VfNW9sZ3hwSjZIZ2JlY1NtZ1UtUVRTRnBkMkNrRlJGNmZnUTRNUGVibXppQjZlUUEzZW4tSWtwZHFwcmhndlRZNnpReExURFBNVzVEZzdfa2J3dVBsRHBPLUJEMHFkaC1nVm1YdHkwdEd6a2N3MG9KNnI0c1ZHMzFBWDh3MUhwV0JOZHhLWldvQ3hOd0NOanRoUmw3dWJnRTllOTdCSVV4NDIxUjhFLU1TZklNa2xTSWRUNC1UU19lbE1qbE5zTWZ3UXFieTBHTHpKa1U1d3hjMHFMbHlCZnJqSE9qWlk5S0Nn?oc=5",
+"summary": "Bank of Maharashtra shares fall 6% after cyber attack, ₹92.54 crore fraud; should you buy, sell or hold? Livemint",
+"india": true
+}
+],
 "OT": [],
 "last_digest": "2026-12-22"
 }

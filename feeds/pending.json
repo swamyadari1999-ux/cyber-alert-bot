@@ -27,6 +27,34 @@
 "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlZ3WklsOWVTU1dONEpoc0lSY1V1dWF6YlF6bFJwVGdERnh4VFRKeU5fM3FhZk9GR0ZrMVNQeDFsYUw1YlNjYjVrV1FINVdkUjdIb3JBNmk3MWlydk5MS3lCY2RQVnhBTjU2eUotakd2Q2FBYnRRcW9DS216NHUyaXhBcC1VWXotWHVXcjRhcmpxQQ?oc=5",
 "summary": "Identity verification provider AU10TIX reports data breach SC Media",
 "india": null
+},
+{
+"title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+"summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+"india": null
+},
+{
+"title": "More than 80 companies warn of customer data breach following cyberattack on online reviews provider",
+"source": "Escudo Digital",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGl3MV9ITVNFbUFjZHVNenJIeEtHT2cyQ1NtTVVobzdib0pBY0YxNTEtWjRSeGczX3cxVENBYzNscFV2Mzg2WXZlbFlERk1YeWdmYjNvZHhLakdDNXVpRmh5bGRTMVpFMnluT01oUHM0WHJrVGF4Y2dNeTNiVzJRSDdrb2lVYkxBM1JmOXBfZmttVzR1cC1MaVozb1ZMY19IRDZlNEpTWnZ0TWpvQ3BBOE5DYWFZeTN4OGRqOE44RDNtMkNHWFJYMFNTNUEyS3RBZG5GdUMtTnIxRDh2U3QwWUhrbHVQX1U?oc=5",
+"summary": "More than 80 companies warn of customer data breach following cyberattack on online reviews provider Escudo Digital",
+"india": null
+},
+{
+"title": "Optage discloses data breach affecting customer chat records",
+"source": "Telecompaper",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb3h5VEhueEh0UUV1MlJkem5wVUxVMUY1ZHlHZEg5eDFSZVF1MDdFLWRzTXYwQUY1ZV8zVE9ralU3UjA5UGxEQ3U4SjVRUHI2LXdfczBwVGZ6akxtYXNMRmwtS3J0SU9DbFM1a0lTR0tyc3JGZkRrd1VVRmJJZVRid19uUzlueWQ3bWxQeUVnWDJPd2V1czNOakJPMjI5UXgyb3E1S1hB?oc=5",
+"summary": "Optage discloses data breach affecting customer chat records Telecompaper",
+"india": null
+},
+{
+"title": "Apple patches iOS flaw that may have been exploited in targeted attacks",
+"source": "Business Standard",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQU1uQi1iM3ZjZzM4R0FLSU8tbWJ1WlVzREhVSzRXNjlaMTNud0hsTjdNVC0xLUdhV1RHNFRlazBMbTFHMVFDTF9jV2R3bDNCcU9xRXdyajBaYWdUeV9SNTktUGNHVk1GeHRiZEE5MF9DbXJPZ1BCc1lzaENUdHItZnBWR3NHcXV3ZUtVWFZyQTE1TDBadHktR2ZkbG85eXJNSkJFbGNmalR0V1pJT1h2azZwRmVodnN5aEdLSy1ISVFjdHhiVHNzV0RRMlJQYXlmcHfSAdcBQVVfeXFMTkllYmtrcjNWaWFhYkVmMVE3T0FUSEFyd0Y1R1NfUG5Ob2JTc1ZKQlVibDc0N3N1MzhSQ1J2Vko5Q3otSFp3ZU9LX2prdEs2SFdVXzJuZ0lFNTZIZmt3SDNpV19jeEQ2cldoNmRRUmJNYlJBZVI1NlY5Y3lsd3BVY1duNXVpRnMxOEpydUZCVVZpMWFoREcyaDBOV3U4aExoSlVPNE9pU1UtVEtpSEN2T05KclFHQ3VqcGlLMFotR05zbkZHbndmM0ltOWZ5STVVRXdSUTVDbm8?oc=5",
+"summary": "Apple patches iOS flaw that may have been exploited in targeted attacks Business Standard",
+"india": true
 }
 ],
 "OT": [

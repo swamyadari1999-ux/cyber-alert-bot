@@ -1,48 +1,6 @@
 {
 "IT": [
 {
-"title": "India Tops Asia’s Ransomware Hit List With 245 Victims, How Vulnerable Are IT & Banking Sectors?",
-"source": "Free Press Journal",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbHlSNFVsNVRqN3RuVnVmMVZjcjFDS0lyY3l5bjNGYmpraFFqUV9aVzJPR1dielNJSFg0OEpxVlJpMFBzZlZLVVdTdU1hY2Q2cVJqNGsyX29jLVY4RW5Gd0o3NUNLX2tSMkdMYnMwVzdhcGhuYkwtblRSWXNRaERTRmx6Vjd4V1lGTHVUOGhrdzZrOWhQX0FYLWdXcGp0Z3BXSGVSdG5USjVTOUhJZHBXYUpBM3pZcFB4VW91ZjFqY1h2TlcwZk5USzB4QjDSAdIBQVVfeXFMT0NfaWQweFJIc3ZYUE9KdHlNWHBXMTFCMG9PcndEQm9fWXhLTmd4RmF4WXFHNXgwNlhXcDlJWldDX0tRSTBkVElQb1hXWDFma05qb0E2dkhBTUFscUZzVklQX0FkNDF3Z1UzUjJwWHlsbUlZU25QMHp5SE1ORU5GYnJCbF9tVWpIczF6alpDbFNUQ3NfVmI1eXpvQUJIUHcybzhYQkR5UkgtN0JaLXRObjRDWFRRdm1KNlhEU0RNU3BJWmU3UFlveFFfZ2YzWkZXeTN3?oc=5",
-"summary": "India Tops Asia’s Ransomware Hit List With 245 Victims, How Vulnerable Are IT & Banking Sectors? Free Press Journal",
-"india": true
-},
-{
-"title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-"source": "SecurityWeek",
-"link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-"summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
-"india": null
-},
-{
-"title": "HMRC Hacked: 8.5 Million Names and Addresses Stolen",
-"source": "Digital Boom",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xWkxyeE5YNUdyRS10UXRvaFBaSm5yRWxfNWNHcGhTdndwZnlPc2Zib2djXzRfS0hVemctVloxTWpJRV9iWGd2SW9JaFhRcFhiZ1lJZA?oc=5",
-"summary": "HMRC Hacked: 8.5 Million Names and Addresses Stolen Digital Boom",
-"india": null
-},
-{
-"title": "India records 245 ransomware attack victims in 2026",
-"source": "The Assam Tribune",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN0hudEc3Y3ZoM2xYOHEzbTJjUVJtRVhBUEs3T3k2Zi1BaXJLajY2QVkwN0g1ZGdHMWY5NjZRZFJfQXRITGJPVzRvWnRCTW1raFJ5MWV2WGdPVDEzOVhGS0FZdlc4OUNNNTE5WDk3Q09PZmw1QWJiWUdOcm8xaVJMMENac1Y0R0t6WU5LcWVxTUpDSzIzNE1ZaVJYdVdVd9IBowFBVV95cUxNTWFtWF9fRWVzc2ZkZnp2TGtPdFNCNUFoM1p2MjBGWnh6VjB6aDVuZ1lKaEhOZGdrRW1Ga1hTd3hEOUZ1amNoeFFJdE9qY2xGOG5MY2NyYXc2ZFRXaHJ6NG84VGtwWGhWcTItV29tcEVOU051NTQ4MjFvWW8zbFczaVFhcmU4X1J0QUNjZlQyMHRHeVRFZ1hxc2hmM2F1X05PUTVZ?oc=5",
-"summary": "India records 245 ransomware attack victims in 2026 The Assam Tribune",
-"india": true
-},
-{
-"title": "India Meteorological Department websites disrupted for over a week by cyber attack",
-"source": "NewsViewsPost",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekJvSGZrdW1YVWp5ZjVVa3laVkpjcXFRNExKVVlOTm96eUV3cU1aSU5CLUdmMVRjNDZpS1o1UjNxSVh5Zmk2Z3ctN21aemx5TGJvTHVaQ0t3ZjhNVnlhQjVEaEpVdjkxZ1c4bVlIZ2pzdWUydU5fRE1sVWFYRnhicF9oZE01Z1BsR0VxR2hzeDVWNlZFZ05ha0JqRFlzWVFMc1gzMk1TNXJYOFpZRmc?oc=5",
-"summary": "India Meteorological Department websites disrupted for over a week by cyber attack NewsViewsPost",
-"india": true
-},
-{
-"title": "The Register: Critical DIGIT flaw could expose government records without a login",
-"source": "Digg",
-"link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA5VlZfbE1qTHdyR3pwUExBdGJRUW9lQ21HZlBua0o1TXFWUEt1OEVadDk3dlc2cTdjclE2am1PZTg2SnNH?oc=5",
-"summary": "The Register: Critical DIGIT flaw could expose government records without a login Digg",
-"india": true
-},
-{
 "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
 "source": "BBC",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqb0RvNkczWlhrQkl2amFlQ2p5OGJHT1YxRjhqUWFTZnRicDVBQVNYMGlNX29Tekt3RHQweEMtM2k2R3k1Vm44Mmx6S1lhQjdTcWx3ZE9Wc29lMFE?oc=5",
@@ -1399,6 +1357,48 @@
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGV6R0pjSTlJb0dBRGc1OXloc1dzd2xQS0d6akZEZmdvWU05b0lQQldpNjdHOFdVV2E0QTNCNEFTMDhtdmtKdkdEeEE3VE1qMnpMQUdERC1QYzZTa0l6b1BUWlBrZlRBNHZLWlZVcUQxcVIzUWNRUXl5V2NnRVhIVzFmX2FVYl9nV2hQaTB0QjZWT1IwS1lOYlJrQmppQ0M0WUhaSGtlQTQwb3FWc1Fac3NB?oc=5",
 "summary": "What patients of Orlando Health hospitals can do during cyber attack Bham Now",
 "india": null
+},
+{
+"title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+"summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+"india": null
+},
+{
+"title": "Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach",
+"source": "The HIPAA Journal",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NdGlhakVlYnQwRk9HUUlkQTl0d19yNUNvT0xvUDZHd0hQX0ZUa2VweVhvWXpzNFlVOFlkT0w2SWZnMWlIcHdtZHUwVkRNa3hNb2dhSmZzY2xfRDJkSnUyZmRKYXVrNmFkclpxYlpzV3F5elhpTmRmWQ?oc=5",
+"summary": "Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach The HIPAA Journal",
+"india": null
+},
+{
+"title": "Erie County cyberattack raises concerns about growing threat of AI-driven attacks",
+"source": "WGRZ",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR2JoOU82cDE0SkJxU015SUhleXY3UWZRR1B4VjM0dVh6SVZoY3BZa0Yzdk1XS285Rll5ZzJaS2hQallqN3h4d0FPQ0w5UGFxS0EwRWwwNUI4TUpGVTc0T1ljcnlNS1JNZHpPdlFiVkxRWTlaM2pWelZLSmZONTlzNUFzUzFJQnZfeEMyNzYxek1oT0NBM25yWG5TMXNaV05wdDlJTUdFS1hxYjQ3WnVuWkZVRkVBblhCeDM2OGQ5cDhfc3kzMFczY2tQZkhFNDlTNEFFQTk5ZFF0TlpRak5odDVyVUZHYWFfS3c?oc=5",
+"summary": "Erie County cyberattack raises concerns about growing threat of AI-driven attacks WGRZ",
+"india": null
+},
+{
+"title": "Cyber security experts on Erie County cyber attack",
+"source": "WGRZ",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQmlKeHNxd3Rod3VRTERDUmZiWUNXUU9qMmVhRmt4dGlBVFgtN25UdHlzcnhuY3lIZGk0ZGxZQ1ktMjdVZTNOVmU0TWlqU2VDM0tpU1A2WVY5d19tOXJNZThaQjA3b0FrVllmZ0lqUFFwcm1GVG9PRUV3NkVleUk0UWNTX3hleVM2bW4ySi0ySGhfWFViWnU2Nml5OGprODZ4MVFiZjlkU1NITlNxdTB0ZjNtRlRaTEprMjBtaF9UYUNKa3VCWmVn?oc=5",
+"summary": "Cyber security experts on Erie County cyber attack WGRZ",
+"india": null
+},
+{
+"title": "Floyd Mayweather claims he was hacked after wild string of posts including canceling next fight",
+"source": "NewsBreak: Local News & Alerts",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSkYyM1FNeUhwQkswalRuRHJFTHlLWEJCQ0tuUElPaV9WNDFfc2RkQkRKbWpZeHRUSnlOcHczY1Atdmc5SUVhLThWc2Ryc1E5Z21ScDRqdmFNWmsxdVFQaDJSVlhBbzE1bFVOb2ctX3d1LXBlREpjdDdvX2ZjZnFvZExxUHl4ZDU2blh5dXdlSzZtWDhQTkxLOTVGMF83NjU0MGl4UHZ6djNLYXkyU1NHMXZKQ1hZTmZ1djVzWGd6Z1hIOU9jaFFZa2lfSktnbVF5bEM0XzgzNDc0MWNIaXJOV3Z2eHVBQkRD?oc=5",
+"summary": "Floyd Mayweather claims he was hacked after wild string of posts including canceling next fight NewsBreak: Local News & Alerts",
+"india": null
+},
+{
+"title": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads",
+"source": "Cyber Press",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1seUMtSDRJMU9YblBlMUdyT0VncWQ0eTZkZjUwSDg5M2NNaFlmeW0wWHNzWGdHN3gwRVBOakVkWXlFbmV3dE83UVhGWnM4aWVMN0xFamVKX2YyQmI5NjRTdEUzTdIBY0FVX3lxTE1seUMtSDRJMU9YblBlMUdyT0VncWQ0eTZkZjUwSDg5M2NNaFlmeW0wWHNzWGdHN3gwRVBOakVkWXlFbmV3dE83UVhGWnM4aWVMN0xFamVKX2YyQmI5NjRTdEUzTQ?oc=5",
+"summary": "CERT-In Warns of Critical Apple Security Flaws Affecting iPhones, Macs and iPads Cyber Press",
+"india": true
 }
 ],
 "OT": [

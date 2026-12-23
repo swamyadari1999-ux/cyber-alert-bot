@@ -1,4 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (12 new) - 24 Dec 04:04 IST</title><link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWxDSDN6QlNvZmhkSmlLb3NFbEpSWlFzS0p6R3RyeE5MbVhRSTk3QkhncEpYNDJrclZzajRsdWVseWZOUlRXVTlMaW9oNEV2ck56QmVOeHZ1UHZyN3lVQ1NndEExVFZWQlNPbkdMWEFvbXB1aHJ4aV9WaU54ZFdpcVdMakNVeUVaR3JCTzhkdlZoVzFNYzF4bGhYaGx2T1JuYUo3Wg?oc=5</link><description>• Law enforcement agencies takedown Akira ransomware infrastructure (Barracuda Blog)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (13 new) - 24 Dec 05:00 IST</title><link>https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html</link><description>• Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities (Security Affairs)
+  https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html
+
+• Experts give warnings after CNY Fertility reveals November data breach (WSTM)
+  https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHlQbWphR0lpWXh0aWMyMGJuWTY1TGplMDRUTVZMaXlheVh3R3V1TVRxWlZPdjV1WmZIZzkwNUx3cVd1VERVRldNbm9oSFhGdHNHamUtT3c4NGxyNml4aC1VdHZlT3NBRnhBbzN2LWpNb0J1dmdEaFRVNk1QRWFBTGhhZFpLVEdFdk50U1lZTHlZREhWMGVkSVVWeU1RSklnNl9ta0NEVQ?oc=5
+
+• Quest Diagnostics data breach may expose personal information of 212K Texans (KHOU)
+  https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGx3SUdCbFR5OEFqRHdESlROQzRNVnVLdDNhS0t5WkFtYzhqZVFIYWVUZmNuWXJid011a3Zfb2FESmlvTTFWR0JRXzk4V3RhOUwtbzl2UzRNS0h6cUIzSTFZNUprN1lrMl80Uk5UN1hOYlFGTEFiOG5JSVFFd3ZuUXpNTG5abUs3eGd6TmJYaE1PcldESWxOYUo5UzVDajE3U2FfZlk0eHJSbzM0WjZRMEVFVFA3YWlqXzFHMHY3R0lhZ2ItRjhYX051OWNpaXZZR0ZSM2l1MXAxcTh1cDdrWXJxWQ?oc=5
+
+• Quest Diagnostics data breach may affect more than 212,000 Texans (KHOU)
+  https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLUtfdEFaaHVwMENhZG5TenJQcmhEWm9FMlo1bnJHTmNmUTVrV3lCSjdtNEhMV0FNWVE2cUUzMGtmZ29FNXREX1RWdUFTM2VxTUhJMWhWWFMyTlh4eGp5bFlibjY3am5FdzFlTnVURGdzc1UtLXVhVFJqdjEydkF3NzFsZGE3MExYb25rQUk0SXNOMXI1OENtLThnYjFkRFZIcjJ2X1dGcV9LMVZWTWFoRFRJblJMakFkNnhFNC1vNVhqNjlOSVg1VkM3NkphQVZVbUZHVkU1UmNJM01hYnVv?oc=5
+
+• Hackers target Lowe’s and Spectrum in credit card stealing cyberattack (Newswav)
+  https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmtkMW9ha2dkU0VfS1BKS012bGZyN0JOQTZseXVfVWJWSEdZcENQUGZ2Q3pzT2o2YzdHQktqTlRLYlNFUDB2c0lRQWRHWVk3aUNqc0pXY1c0Vll4cTQ0UXVsM01hX2xkazlqdGl4MW0wTDV5SkhoQlFqZWktNzFOX05uWW5qb1EtNGxrQzVQX0lWUWlMUkNGbzFwMTJwN2pRT2JRV1BKd2ZFd1VkWTB6MQ?oc=5
+
+• Actively exploited: SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017) - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2026-120017
+
+• Actively exploited: Vercel Next.js (CVE-2025-29927) - Vercel Next.js Improper Authorization Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2025-29927
+
+• Actively exploited: Claris FileMaker Server (CVE-2026-86934) - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2026-86934
+
+• Actively exploited: Veeam Service Provider Console (CVE-2026-58072) - Veeam Service Provider Console Path Traversal Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2026-58072
+
+• Actively exploited: Veeam Service Provider Console (CVE-2026-58073) - Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2026-58073
+
+• Actively exploited: F5 BIG-IP (CVE-2026-41225) - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2026-41225
+
+• Actively exploited: Adobe Experience Manager (CVE-2025-54249) - Adobe Experience Manager Server-Side Request Forgery Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2025-54249
+
+• Actively exploited: Liferay Portal and DXP (CVE-2025-4576) - Liferay Portal and DXP Cross-Site Scripting Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2025-4576</description><guid isPermaLink="false">IT-1798068613-30</guid><pubDate>Wed, 23 Dec 2026 23:30:13 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (12 new) - 24 Dec 04:04 IST</title><link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWxDSDN6QlNvZmhkSmlLb3NFbEpSWlFzS0p6R3RyeE5MbVhRSTk3QkhncEpYNDJrclZzajRsdWVseWZOUlRXVTlMaW9oNEV2ck56QmVOeHZ1UHZyN3lVQ1NndEExVFZWQlNPbkdMWEFvbXB1aHJ4aV9WaU54ZFdpcVdMakNVeUVaR3JCTzhkdlZoVzFNYzF4bGhYaGx2T1JuYUo3Wg?oc=5</link><description>• Law enforcement agencies takedown Akira ransomware infrastructure (Barracuda Blog)
   https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWxDSDN6QlNvZmhkSmlLb3NFbEpSWlFzS0p6R3RyeE5MbVhRSTk3QkhncEpYNDJrclZzajRsdWVseWZOUlRXVTlMaW9oNEV2ck56QmVOeHZ1UHZyN3lVQ1NndEExVFZWQlNPbkdMWEFvbXB1aHJ4aV9WaU54ZFdpcVdMakNVeUVaR3JCTzhkdlZoVzFNYzF4bGhYaGx2T1JuYUo3Wg?oc=5
 
 • USPS cyberattack: customer and employee data potentially stolen (FrenchBreaches)
@@ -699,49 +736,4 @@
   https://nvd.nist.gov/vuln/detail/CVE-2026-138442
 
 • Actively exploited: Apple iOS and iPadOS (CVE-2026-145459) - Apple iOS and iPadOS SQL Injection Vulnerability (CISA KEV)
-  https://nvd.nist.gov/vuln/detail/CVE-2026-145459</description><guid isPermaLink="false">IT-1797964857-30</guid><pubDate>Tue, 22 Dec 2026 18:40:57 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (17 new) - 22 Dec 23:09 IST</title><link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2lBaTJ0eTNnVEZsY2lMYWdvNE1UdnNUZTI5amRlS05RQlJ0a0h2dW5JRUFLMk82bzl6MklNQzBrUlFJQ1JQX2twNE9mWXlEVktlM2h1VTd5OGZ2WmFDdjhRdWI0LWlWY0hSejFHS2V2bDl0UndqYzJLUEJXU3JhZW5RVk9GajlwTDZWWk95UHdMSEZjWmZ4SkZ1Tmx2cXVmdzVGOEFMSnRYNUc0bHJKTHlLdjcxbjUyTWZyOWpuYjQ?oc=5</link><description>• 🇮🇳 CERT-In flags security flaws in Apple devices, urges users to update software (The Pioneer)
-  https://news.google.com/rss/articles/CBMilwFBVV95cUxPYW1GQ0FEcDNRVHZUUkFMSFZuMnVNYVZGSENMNlZMOGdXN2czeWF6d3FKSGRJd3ZweWdfa245dUkwbC1YMnRoXzFGTU1CWFh1RHpLem1IUWJpNk9xcWpKTXh2LV92TDVxdUJFbU9lSUJId0lfZG9TOGh0VWJhSHh4Z18zcUZJR1ctYnlkYVdMZ0tDNmVTb2t30gGkAUFVX3lxTE1paTJSYVhicFdkWm9Rd0Ffc21xaHFtQUtNSVVRRjFCMEtWQndYcDFYU1NCTkJMc0FTS3gzRW1mMEl3V2lDaHZlcUpPU1ZJRGtVeWFjNjVleXRFWl92WE1tTUdmdmtueTFyWkc0S3lMRVNIRFRyUElmVWlSdGljTDJQUWZJOEhDNE5XWmVoX19ZSEdaREtCRHM0bGE3RmJqd2tRQm9V?oc=5
-
-• 🇮🇳 Is Your Apple Device at Risk? CERT-In Warns of Serious Apple Security Vulnerabilities (Analytics Insight)
-  https://news.google.com/rss/articles/CBMivwFBVV95cUxPQlR2RUVNQTJJa244LUpYdVJaSGF1c3R0ZFJFcXMwRmtoaUVtN3JkT1k0Tzg4bl9NaW9OZldWRlVoTXkxQjU5ekd4YzEzV0VMUEh3aWU0ODJoeTltNml2MTg2bjlOSlUwTnNxTUNHWTJZbUFlZmJNd2VQVy14dHYxYjZDS29DeHRNaU5IeTF5U05saUhKVGZZTHF1RTdoTEFNN2JYRjNwZDd5RUJaQkkwa0c2LUVaMGloLXdwTGZNWdIBzAFBVV95cUxPX3FJQnV5cHVvWTNYdHB0QUlCMEI4V0ZwSGZZT05qMUl4VUl6MVUxMEl6ZUtON3R3S2d0dzExemVvY2UwdENOeWdyZjZZYlUtSHdOeE5uMHRUWFJCS0NDTEhGaDAydWxhdzVaWWlnRldjc1pCMzRnVzJsZkV2Qk40ZEMzSWcyMERhOFZpOHRKRFM3Q05CV2hIOFRCV3VZdnk2aFJIN1h0ajhwOFBnemt6RUhZWUhFaFZ6UGJKTEVLRk4yVGNHWFpDanl4WDI?oc=5
-
-• Cyber attack preparedness for Australian businesses | Kennedys (Kennedys Law LLP)
-  https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2lBaTJ0eTNnVEZsY2lMYWdvNE1UdnNUZTI5amRlS05RQlJ0a0h2dW5JRUFLMk82bzl6MklNQzBrUlFJQ1JQX2twNE9mWXlEVktlM2h1VTd5OGZ2WmFDdjhRdWI0LWlWY0hSejFHS2V2bDl0UndqYzJLUEJXU3JhZW5RVk9GajlwTDZWWk95UHdMSEZjWmZ4SkZ1Tmx2cXVmdzVGOEFMSnRYNUc0bHJKTHlLdjcxbjUyTWZyOWpuYjQ?oc=5
-
-• Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans (Houston Chronicle)
-  https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5
-
-• How AI hacked the Internet in 2026 (Scientific American)
-  https://news.google.com/rss/articles/CBMihAFBVV95cUxNZy12TFJERVlsZXBLYU1fdUNpcDhBX1lGSXRxZHpfSGpiUHE0NTZWOUc3UWRwQXE3UGZPcmxGeXNBS1g0ckdnOWR1Nml2QzJoTVRUeEZsR3hwb0NSNml6Q2w2NHdVYl9tV2dOQThqdTJHbDhscXoyYnlVWFctMUM3YWhmak0?oc=5
-
-• Guitar Center discloses data breach affecting over 4 million customers (SC Media)
-  https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzhnYlctbEJvdWtNSHp5WHRCb3JTSmJKZExuaXJnQk1hZ19sczU3V0pRbFoxcWNtZ1lWaTJJSmQzYTl1bzkweDBNNkVEbmFNR0Fva1Z5QnNPa21PaXE3dGhPVm1IMURvWGpyYndnMGJCeVRna2tZVURiRlR4bUNUTUJuQVh6YjR1LXV6T0hyX2JNSlJSc2Q0WG5iSTJjWVhrUXc?oc=5
-
-• Yazio data breach exposes information of 26 million users (SC Media)
-  https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0lzV0t0TlByNjBaTVhhWHBVOE5VdmtuY2k3bkpIOEZpRWV1Qlo3cDcyNnlzQl9tWWdvWkJwU2FjdzRnMDlfYS1LNE4yTDBlc2dyY0xYRVk1dXlsVXF0UGVjalB1V3VKVXd2bmdKWGNIX0sxYXZQSjVQMGxIVlM0empycWJLU0RiX3VhQ29QcXI?oc=5
-
-• Hackers extorting Apple, threaten mass leaks if they aren't paid (AppleInsider)
-  https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR2NsbV9nVUszcXpRcU9ENFRNRVhYYnhQSWNBdUgwUmI2dS1XSDBIM2NMX19yNFNPbERKYllQaUFHMGpMcUVFenM1YjJJT2dLSmREQTJmNS14bDd2ZGItSzRjVmM0ZEIyS2pBWlJ5U21KU0hRaF8yOEs1ZXM1b0duZ3poQ0pLSXJsOWxWV0p2Qi15SGxqNGVNTy1CWWxOREVRbkMyaDN1S0c?oc=5
-
-• British Tax Agency Hacked, 8.5 Million People Never Told Their Personal Data Was Stolen (Yahoo)
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGo5bUl3cUpST3RmX3VMZzNMa3dQWjYyWmctaUlMZlRCUmNXemxzSEdCWUNVSFdUU1ktY3ZVR08xejZ1ZEJSMDl2cGtlZ2x2RlBkSnp2bUQ5VzR3X3otVWI0SzFWSnUxMWpfSWROVDVrM0hqcmlGd0lKUHZLV1pIX1VwTldfZTdac3dqWg?oc=5
-
-• Vornado Realty Trust Data Breach Exposes SSNs and Financial Data (Claim Depot)
-  https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiYkNLWVpFMW1YdjVLQjBMcWE2YW1RMFM0YkE3dUtucXFxMmZzZ0x4N0lxZmRnb2RkUVhmcWtFdWNYaENMSkg5RDVPaERtd0JSaUItZ0FhU1UtMUYzYnp0amNLQ0w?oc=5
-
-• Scripps Health Data Breach Lawsuit Investigation (Claim Depot)
-  https://news.google.com/rss/articles/CBMifkFVX3lxTE10VHZRbUUzNEUxdXhQZ29TMHljc2NhdjFUdGNOMVljS1ZuSURLUThEVmI0aEMxSkxDNDhFcG9ad1hESTBPUzVJaEZpSzBaTEN1THNwQURtaE93bk9UcVVFUFQ5ZENpX1I2YU5nRm41bnl2bTBJT2ozNkNDQWJ1dw?oc=5
-
-• HMRC data breach investigation reveals theft of 8.5 mn people’s personal data (Beinsure)
-  https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ05mVS1FcndhQlRTanBFZEctU0pZVUI4SkdyRGtpY2V1UFNfTlhSOVF0Vlc1NGNQTHpQVm1NQlVmbUNnelJHTEdJWmoxdldGUTNxWENacHdqWFhnLU9WRGNlRTNNZWJVdTRWMlpoZC1jRktnY2hjQ3NPTnp1ZjVKenVvTFFFQzlLOXg5VkpCbjI2UnFvN3JwTzd0Q0RNeWNjQVhNQXFR?oc=5
-
-• Scripps Health Data Breach Exposes PII and PHI and Records (Claim Depot)
-  https://news.google.com/rss/articles/CBMibkFVX3lxTFA4SE8tYjJpMUNZWUF2MEtRcERMX0YzOHVHYllVU0tHVHBZUVViRGVyWmR0azF4b2ZqcUJ2NDdNRXF4VUNtUFl3cDIyLVktTzBwcWlyNmxfU3JqMmlwVzEydG03dnFmYWtUa2VETnRn?oc=5
-
-• Flagship Cruises &amp; Events Data Breach Lawsuit Investigation (Claim Depot)
-  https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1Q2VTQ0d0wySTBRZVA3YXJ4QVZadU5IUUFyWVAtcEFrc1Y1Vl9pUVJSYUIySzF5Qnd2Q25ER0laclV6RzB1SFFqTlJZZkFGUU5lbTE1YlhzM2gzVjc2SFNEaVVtSFhnUVY4bkMxSlcxN21veXVLRnFjYTdtNldOZGhaekRVcTdkdlE?oc=5
-
-• Booking.com Data Breach Raises Identity Theft and Phishing Risks (tovima.com)
-  https://news.google.com/rss/articles/CBMinAFBVV95cUxQUjF1anZXdW9DZU1SdFVsZTYwSWM4d1FoSTF1dXVYWVNEV0NGN0hkSXc1bWl6bUpsaHIxWk05Q3o5MkFKUFJqSnFSTTVpVlNEU2Z2TFAwb2I5dlJTaFF5TmdlUElPMmVOd2UzNWtHX2hvUG16bktJZTZKMjZtNERaZHFlcWkxOWppNllzRExmS3VtU2FTQ1VXQ2FqT0k?oc=5
-
-…and 2 more.</description><guid isPermaLink="false">IT-1797961145-30</guid><pubDate>Tue, 22 Dec 2026 17:39:05 +0000</pubDate></item></channel></rss>
+  https://nvd.nist.gov/vuln/detail/CVE-2026-145459</description><guid isPermaLink="false">IT-1797964857-30</guid><pubDate>Tue, 22 Dec 2026 18:40:57 +0000</pubDate></item></channel></rss>

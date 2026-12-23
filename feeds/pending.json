@@ -1210,6 +1210,97 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
 "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
 "india": null
+},
+{
+"title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html",
+"summary": "Anthropic says its AI scanner helped open-source maintainers fix 21,337 vulnerabilities in two months, while human review remains essential. Anthropic says maintainers patched 21,337 vulnerabilities its OSS Scanner reported in about two months. The company launched the free, opt-in tool in October to find flaws in open-source projects and suggest fixes. The scanner exists because […]",
+"india": null
+},
+{
+"title": "Experts give warnings after CNY Fertility reveals November data breach",
+"source": "WSTM",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHlQbWphR0lpWXh0aWMyMGJuWTY1TGplMDRUTVZMaXlheVh3R3V1TVRxWlZPdjV1WmZIZzkwNUx3cVd1VERVRldNbm9oSFhGdHNHamUtT3c4NGxyNml4aC1VdHZlT3NBRnhBbzN2LWpNb0J1dmdEaFRVNk1QRWFBTGhhZFpLVEdFdk50U1lZTHlZREhWMGVkSVVWeU1RSklnNl9ta0NEVQ?oc=5",
+"summary": "Experts give warnings after CNY Fertility reveals November data breach WSTM",
+"india": null
+},
+{
+"title": "Quest Diagnostics data breach may expose personal information of 212K Texans",
+"source": "KHOU",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGx3SUdCbFR5OEFqRHdESlROQzRNVnVLdDNhS0t5WkFtYzhqZVFIYWVUZmNuWXJid011a3Zfb2FESmlvTTFWR0JRXzk4V3RhOUwtbzl2UzRNS0h6cUIzSTFZNUprN1lrMl80Uk5UN1hOYlFGTEFiOG5JSVFFd3ZuUXpNTG5abUs3eGd6TmJYaE1PcldESWxOYUo5UzVDajE3U2FfZlk0eHJSbzM0WjZRMEVFVFA3YWlqXzFHMHY3R0lhZ2ItRjhYX051OWNpaXZZR0ZSM2l1MXAxcTh1cDdrWXJxWQ?oc=5",
+"summary": "Quest Diagnostics data breach may expose personal information of 212K Texans KHOU",
+"india": null
+},
+{
+"title": "Quest Diagnostics data breach may affect more than 212,000 Texans",
+"source": "KHOU",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLUtfdEFaaHVwMENhZG5TenJQcmhEWm9FMlo1bnJHTmNmUTVrV3lCSjdtNEhMV0FNWVE2cUUzMGtmZ29FNXREX1RWdUFTM2VxTUhJMWhWWFMyTlh4eGp5bFlibjY3am5FdzFlTnVURGdzc1UtLXVhVFJqdjEydkF3NzFsZGE3MExYb25rQUk0SXNOMXI1OENtLThnYjFkRFZIcjJ2X1dGcV9LMVZWTWFoRFRJblJMakFkNnhFNC1vNVhqNjlOSVg1VkM3NkphQVZVbUZHVkU1UmNJM01hYnVv?oc=5",
+"summary": "Quest Diagnostics data breach may affect more than 212,000 Texans KHOU",
+"india": null
+},
+{
+"title": "Hackers target Lowe’s and Spectrum in credit card stealing cyberattack",
+"source": "Newswav",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmtkMW9ha2dkU0VfS1BKS012bGZyN0JOQTZseXVfVWJWSEdZcENQUGZ2Q3pzT2o2YzdHQktqTlRLYlNFUDB2c0lRQWRHWVk3aUNqc0pXY1c0Vll4cTQ0UXVsM01hX2xkazlqdGl4MW0wTDV5SkhoQlFqZWktNzFOX05uWW5qb1EtNGxrQzVQX0lWUWlMUkNGbzFwMTJwN2pRT2JRV1BKd2ZFd1VkWTB6MQ?oc=5",
+"summary": "Hackers target Lowe’s and Spectrum in credit card stealing cyberattack Newswav",
+"india": null
+},
+{
+"title": "Actively exploited: SAP NetWeaver AS ABAP and ABAP Platform (CVE-2026-120017) - SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+"summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+"india": null
+},
+{
+"title": "Actively exploited: Vercel Next.js (CVE-2025-29927) - Vercel Next.js Improper Authorization Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+"summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+"india": null
+},
+{
+"title": "Actively exploited: Claris FileMaker Server (CVE-2026-86934) - Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+"summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+"india": null
+},
+{
+"title": "Actively exploited: Veeam Service Provider Console (CVE-2026-58072) - Veeam Service Provider Console Path Traversal Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+"summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+"india": null
+},
+{
+"title": "Actively exploited: Veeam Service Provider Console (CVE-2026-58073) - Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+"summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+"india": null
+},
+{
+"title": "Actively exploited: F5 BIG-IP (CVE-2026-41225) - F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+"summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+"india": null
+},
+{
+"title": "Actively exploited: Adobe Experience Manager (CVE-2025-54249) - Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+"summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+"india": null
+},
+{
+"title": "Actively exploited: Liferay Portal and DXP (CVE-2025-4576) - Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+"summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+"india": null
 }
 ],
 "OT": [

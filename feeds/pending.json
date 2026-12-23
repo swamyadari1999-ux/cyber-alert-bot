@@ -741,6 +741,97 @@
 "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVFdPUk9yWmMxSGZIeGdxQWhrM1FrZ1BIWHkxSHdPeTM2NTRJWEVwX200WWZUczlGNkJYaDNEZEh3WFJiWVdwU3JlVU1KVXZWWDc4VndSdkVhRTBnQy1vUTJTZXJPeFVXbmtPRVRuS2RZNFBjR0JaNEtXYzNtSHlvUHZn?oc=5",
 "summary": "Yazio Breach Exposes Fitness and Personal Data of 26.5 Million Users eSecurity Planet",
 "india": null
+},
+{
+"title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+"summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+"india": null
+},
+{
+"title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+"summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+"india": null
+},
+{
+"title": "Fidelity becomes latest UK investment platform to report data breach",
+"source": "The Record",
+"link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+"summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+"india": null
+},
+{
+"title": "Apple's TikTok Account Apparently Hacked",
+"source": "MacRumors",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSi1TcVMyeHZKZ0R6Z2pUR09mRGttVHVNY0w4c0Iwel9QS3ZTbkh4d0dvZy1Jc3VWUVVsUlFObC1qUzB5SWFLV2NPcnRxUThtY1c2dmthcERBMmVlckg4bEo2amFsLWxULVl6WThJVHJLYUxQY2xOV0ItVkl2am03YWtiTQ?oc=5",
+"summary": "Apple's TikTok Account Apparently Hacked MacRumors",
+"india": null
+},
+{
+"title": "French police investigate cyber attack on database of journalists' details",
+"source": "RFI",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNk5SQ0Vyd3VtTmN3V3Vzc1k4eC05UVJTT0c3TWZhVGR0b1RhQWlxLU5HTTBkVzVsZHMtMGVWUnNSU2xKTDBKa1FPODl6V2xjLWg4NGkwU01EaTFIcUFzYmxkVGNwbms1RTh1NkZQeV9EVGgtbjdZV0NIdko2RTBrZ2dZRlMzcWpZc0JaZjhYS0N1cHRPM0tXcmk0QXVYQjNaZWRiTHJpWEVEVy0zX2w5Yg?oc=5",
+"summary": "French police investigate cyber attack on database of journalists' details RFI",
+"india": null
+},
+{
+"title": "USPS Cyber Attack: Contained, but Was Data Taken?",
+"source": "Digital Boom",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VaXpQUEdPS1c1bVNsdG1fbTVteVhULThwMFIyT015dW1IQ0U1MlBYTVhpRW1JN0hLRzY3bTdDbzhKWk9fZjZBbnJtWGFSWWNLSnFWRmkxZ1NwZ0Q1?oc=5",
+"summary": "USPS Cyber Attack: Contained, but Was Data Taken? Digital Boom",
+"india": null
+},
+{
+"title": "HRO Insurance Agency Data Breach: PHI and PII Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52SmlXdVVPUC0wcTQ0MGJUZjFnMnhvNEZOUmJMTk9jZEdLZm1NQy1MaFZfSWVIMWdHbkoyT1BrOXYtaFFIOEdyNVBPSF9JZDJxQTF2WklydWR1QWduN1U3ZEV6ZVZxcWlPTjlRbngxdEFJV1pVdXc?oc=5",
+"summary": "HRO Insurance Agency Data Breach: PHI and PII Exposed Claim Depot",
+"india": null
+},
+{
+"title": "Orange County Head Start Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHdmR2h0dHB2bUJzUlFKenpKVVU3VDNwd2tzeUZhOG5GVHRzQmE0RjN1VWZiVE9MUWJ6SHQ2SUFWazlfUXVMNEx4TkxGNERzaFd1Y1h1eU10QU1najEzSi1OTXVWRW1wSXZRMTBHTUxyZ3l4RmVwQUIwQ3pUbEY1Wk9NaXc4OHJvVC13?oc=5",
+"summary": "Orange County Head Start Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "The Commerce Insurance Co. Data Breach Affects 14,720",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oc3k1UGwyakI2Z2RqYnRkbGdKd2N6SEl6RWlCVFRPTGxYWTd5cW80SXZKV2E1bjBRT0s2ZTdNOHJpQWs5NnVSTFIwb3c0cjhJaVd5SVlyTnBrZ09GRzR4aXE0R3lQcjhZMGJlT3ZfbkRuU1k?oc=5",
+"summary": "The Commerce Insurance Co. Data Breach Affects 14,720 Claim Depot",
+"india": null
+},
+{
+"title": "Fidelity International Data Breach: What Was Taken",
+"source": "adigitalboom.com",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZZTB5ck1XblBqemU0ZU4zemlSclNHOHJxMzdUQ2FpQkowY0g0MTZqb3dBZG1qSWJRUk1faFdwWHZ1VVVoY0IxUE5iVnlCRjRNVkZ3OXVEZzBIUWxRbU5BNk5Jd21QemgtUGFiR3M0SGNpbFk?oc=5",
+"summary": "Fidelity International Data Breach: What Was Taken adigitalboom.com",
+"india": null
+},
+{
+"title": "Floyd Mayweather Claims His X Account Was Hacked As 50 Cent Weighs In On Video",
+"source": "Sports Radio 93.3 KJR",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSGZkMl91aWJIVWhMM3VkZkp4ZjdBRExibDZTaWhETWFrcUczYWVkYmI0dUZhWEZzdjBaZkFRQ3gzUHI3TUw2WnNWTk5XWjU0NkdVeUEtdjFxMlpTdFVGa0pTWVRkekVvWVUwNHc1RWxkeGp0MGEtRGRnSy1TcHdkNVN1UFk5VFRPQU9wSU1xODlQeUt1M3VhQ0xld1AtQ1d2UmltNHFWV2hTZ2xMVWY5TTVhaTBvXzhMcUhiakhHSS1Sdw?oc=5",
+"summary": "Floyd Mayweather Claims His X Account Was Hacked As 50 Cent Weighs In On Video Sports Radio 93.3 KJR",
+"india": null
+},
+{
+"title": "Blood test giant’s data breach exposes 2.45 million patients",
+"source": "Kurt the CyberGuy",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ05BTnczMy1hQ0dWcVV6M05WT010ZGdSUGxBaUdEVUUzeWRMdE1JcEtNYWUtWjU1SllsRDVrOGpBdGtJTGRWS2JuVVJLMFB4WGJPQ3VhR0RBOUFZemVTT2dHaWFBbkdXNnVOMF9tSTBZSEN6b2o4bWxkN2FfOTljbkZHTzFDWmJZQW1vZzcyVHRpaVU?oc=5",
+"summary": "Blood test giant’s data breach exposes 2.45 million patients Kurt the CyberGuy",
+"india": null
+},
+{
+"title": "Boone County experiences outage with property tax electronic payments",
+"source": "Columbia Daily Tribune",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUU5Q1ZzZW5UeXdDempuWWR3UU1XNUw3S0pCNzdrcjVvU0pZbktXOE5LVHAyX240eGhEU18yT2V4ZGZySFVnS1RYWkhOTjVKU211cWpwOXljYWtvM1hxREsyaldnenB3OTk3a0ZaVE8tVVZUT3dfQnhmNGw1M3FvU0E0c1E3bnN2dS03TUZVQXVpQ09fMEtfUVhJa05YX0ZLcWNIUGtXUzNqY2ZSb3Fha25KMFd6RlVCbzZn?oc=5",
+"summary": "Boone County experiences outage with property tax electronic payments Columbia Daily Tribune",
+"india": null
 }
 ],
 "OT": [
@@ -784,6 +875,13 @@
 "source": "IndiaPost NewsPaper",
 "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa0dsQ1lsMWc1Yk1YdkF2Zy1Pd3NlYXRYalRneV9YTGhMbnlrQmtKSlV1a3c1bV9wdW9ja0VhYVphdWV3UWZWMERLemRWcDBHOGJvaEY5RkVqclRxZGNnUnlCN0puZGNkemprbzJiVF8zR2h5S3E5aXJMbEpJbkVjb01lNjZCNWExeEZ3aVpSLWhJRkphc2RWTGtlUzZrMlFTUXRuN2FFWE9jczZCVE1IQjZhOFF5Qld6dzBEWnhjdzJrMDAxYTRZ?oc=5",
 "summary": "Britain Launches National Cyber Action Plan as Government Targets AI-Enabled Threats and Ransomware Risks IndiaPost NewsPaper",
+"india": null
+},
+{
+"title": "Dragos identifies simple malware that interfered with over 300 controllers at water and industrial sites",
+"source": "Smart Water Magazine",
+"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTmRsRDYzblFiX1A2dUJBa3dhRTFUY0hUWF8zRzJPbUVYd0xkQVZJSkpzTnp4S0ZtNk1Wc1hFbnI3VTdoaVhNbkI1R21oZjFLT3lmQWVxRG5STDlhY0NPX0M0OW9GZlZLUkdTZTE1ZDdiUUFkaXFqQno4ejcxNG4zTFljLTlzT25kZFV5SmNBdXNlYW80Y3lmOHJoTW5LMVViNmZEWjlGSGFrS3VTbldLNnlZMmlUSWVyZFY0N1JwLVBaWHlFQXNsNl9hUUpTTVRldGNCTFpvVjY3X2xyMVlJaW5jRVV5em5QVXRnWkU0S1p0NGs?oc=5",
+"summary": "Dragos identifies simple malware that interfered with over 300 controllers at water and industrial sites Smart Water Magazine",
 "india": null
 }
 ],

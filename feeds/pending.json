@@ -258,6 +258,83 @@
 "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEpYUUoyekpWLVFleUNCMUgwTWkyNnJNSTlsLUFQM0VEaERzOTV6WDZXenFuWEVXSTdFT3FNX0JvUWhzU2lpTk1pZkZQeXFPeWU4a2NMNDNfOTNSR1FNSVEtQThnRWNiMFoweU5pQ3JpZEFidmtobFNfTUVmOXNtVmlodExTYWs?oc=5",
 "summary": "CERT-In Warns Apple Users Of High-Severity Security Flaws Sarkaritel.com",
 "india": true
+},
+{
+"title": "Financial services giant Voya discloses data breach affecting advisors",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+"summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+"india": null
+},
+{
+"title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+"summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+"india": null
+},
+{
+"title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
+"summary": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack",
+"india": null
+},
+{
+"title": "Fidelity International data breach exposes customer details",
+"source": "The Times",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQby1LMGlUbmJHTWZNV0lLcy1aVXhFQVpIdWFueTFEdE1uSjV1OTlhaUs1b1huVjhKU3R1bVZ4Ym5LdERIQ09IU3l6a3VMTXFhMHlsdm1rTWg3NTVFdWQxdWFuSXNBWXpOaGlxbkpOOHhEcnE3X2RRTGlLZThfcUNnZl9kZmtVU2dTWFVQZUt3M295STAzRjNlamhLbGZmWk1PNDFYdmM1ZEN4c3dDWXNHd01zajhFV1BlQmx1cG1UV1lUZ3RqazJlRUpORDI?oc=5",
+"summary": "Fidelity International data breach exposes customer details The Times",
+"india": null
+},
+{
+"title": "Cyberattacks Are Surging. Sweden Just Recorded 14 Months’ Worth of Breach Reports in 30 Days",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByM1RrYktLcUFhcV9GelJCYzFGQ2tiSmdhbU5LUmhwR1VkY0Fpc0xDdF9ISFhkRUtTd0xrNWIwTlYyMGgwc3BFY0lfSGVTMHZ5VWZGQWVsNXltMUFxeVVGc0NTUGpmZnptaUE?oc=5",
+"summary": "Cyberattacks Are Surging. Sweden Just Recorded 14 Months’ Worth of Breach Reports in 30 Days Hacked.com",
+"india": null
+},
+{
+"title": "United States Postal Service investigates potential data breach",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2RuLUJFU2lrLUZDWnV5ZC1DTVd6Y3VaMzg2eloxRXN5S2IxNFl0RHR1bWNMc3FZSnpxOGl5VVZ2Zlh0WXRxWkZvWlJscDdaY1FybURidHVFc2hHaWhkNmpDM0xKRk9OdURBZWcxODU0R010NHNxUVlFZExSSFdyaTMzbm1uQ213NkVvVERoLUNMa1dSRzFlcg?oc=5",
+"summary": "United States Postal Service investigates potential data breach SC Media",
+"india": null
+},
+{
+"title": "OnlyFans data breach notice posted online, impact still unverified",
+"source": "Cybernews",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWNvZjNWem8xc213U0ZDM2FfSEU0WEF4QzdBbmhlblNQbktCbHJEdTFtMDZNUzVUdERQSm4zY1RDNW5OOFZaRjJuczJMRWtuNld0bEpna1NJUnFOZTgyY3VEaFFlb3FmdVMxaXRZb2I0b1dHZDd6bkxNNUhFNzVsSGhhZ0k?oc=5",
+"summary": "OnlyFans data breach notice posted online, impact still unverified Cybernews",
+"india": null
+},
+{
+"title": "Rolex Hong Kong data breach may affect 157,000 people, says privacy watchdog",
+"source": "China Labour Bulletin",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakhjMUd6YjJvZm5yMks2dGx1WXR5clIyV0NzV2ZYSm5aMXp2dVkyS0FrNVBsZExhek9ZMEdBSkk0d0ZCcU1pMVVBSEp6WXpGcVVXY2g1eDQxeEMwX1ZSa0VBV0FCY2pTb2N6S1hGOUo2STVaLU1kcHlVbFFHWW1aOVJRT3VPS3hxMEgwNFByY3VfWkxhVXU0Szk5OFNoV2xm?oc=5",
+"summary": "Rolex Hong Kong data breach may affect 157,000 people, says privacy watchdog China Labour Bulletin",
+"india": null
+},
+{
+"title": "Trellix HX Zero-Day Vulnerability Exploited to Gain Unauthorized Control of Appliances",
+"source": "GBHackers News",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qdGdEQnE1STlPOGFLOHBmYUFKMUlWT2stX1RSQkdydXB6bURBUzBHeWw4Z0sxRG5PdmgxWEJPb0RnNlNkTV90Nm1CUjhUR1g0dHFuRmwycVRWOEpEUmw3Z3BEN2h2WGfSAWxBVV95cUxNaG0zMnoyN2kySFFMc1NLMTdaQ2N2eDgyQ3BjLWd4OGM0QjhIMmRXUFVTLTE0djYwUlZzLWhhNVFUdF9DaWh1UTdfS2xVYlh1V01oYTZseDVLOEhqemt2LWo3dlQyUHNLTlJVU3k?oc=5",
+"summary": "Trellix HX Zero-Day Vulnerability Exploited to Gain Unauthorized Control of Appliances GBHackers News",
+"india": null
+},
+{
+"title": "Indian Bank denies cyber attack; says: Temporary disruption was part of a precautionary security maintenance",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNb09IR0hhajUzcTVYN2xzOEpMUGF3OUJ0OGVHSzJ3OXN1OGdlYTNocWpWT3g0SE5TVWFraUxuMlhvWWVaaUd6MXR6NXFxaEp3UVFfSmZWaTBpV0wwTkp6RlJrN05QS3JaTXQtd2NSR2Mxd3R2V0xrbVY2NnVQX1dxWWp6UndleDdvNXlTc2VSVmg5TzRPMnBUTE9LX3pqNEtIWURReVNiNnMwVWRidnVDaE9hOVFabXhMb1VWdU95NUZNWWJSYmxsNUdGZWxmWHgtMWJWUVpXYU5yczJxNXRUNktsY1BsbEQyZGNRaDhZYkNGZ2dfaURrNW1lcUl2TDVTeEcxSzFJWU0wRGV4SjFGTjh0SWU3MzVu?oc=5",
+"summary": "Indian Bank denies cyber attack; says: Temporary disruption was part of a precautionary security maintenance The Times of India",
+"india": true
+},
+{
+"title": "CloudSEK allegedly hit by cyberattack, hackers claim data theft",
+"source": "www.thehawk.in",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUFrbmZrQjlDaXRQRTRvX1RwNmdzWU5KaE1xQVhqbmpLMmIyVFFVNFp3THlrTmpXT1dVU21vOU51anhDQUVxMzNPTUZaSnAtWkZ0eDJKMXZCYl8xdDl1OWl3WjFnQ2pPQ2trTTV6azJjRGxuQS1WUU9pdkl4RHEyOU9pMGRRQTB3UXFYMWxFWnhsNUZXc1hjVjF3SjdIc2xlTUtyYk9jajdadDBCWTJ0NA?oc=5",
+"summary": "CloudSEK allegedly hit by cyberattack, hackers claim data theft www.thehawk.in",
+"india": true
 }
 ],
 "OT": [

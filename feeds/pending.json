@@ -370,6 +370,97 @@
 "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcnNQTHA4bGNhMkFfRWxfTVRSbTNuTmsybHJWY0x5MEI3ejFRc3NsbEZUbzB1eDlpWk5JbGtvazZDVW5iUWRTdy1wUDdGUUpwTFhwWnAtZDJ1QzlrX2hnUmFMR0hITDF5XzZtMlhYVUxJTjZGVGpIcHVwSDlOVjRYYXc4VkdQYkRncklTUVoxZzF0LUk3VlVEZk5UTm9FcjZ2MDV4a1Z1TEtMN2ptUTcybjcwcE9HUTBScDNNaVFqanhYdUl3eHBPRlhZd3Z5TFNudW5Pdm1xQdIB3AFBVV95cUxPMVJiaUJPQmVnUEVfVE1MOVRJR1NmaDZoM1hyWnlhdG5janRabWlidGs0M0FlREZfRk9DbEQ5RlFncGRaVVRFYlliYWlqcmh6cXBEbU5ZTGpPTXFTOGlqYzJ5QmgyZzFyeDMtQ0hfd2Ntb2FDVVVMT3lVV3VMSnJIdEtvbDdzODZ1cWFWVEYxUE9MRFNvNGlUOHc1NmJjQzB4QWV0YlFMbnRuUklBamJ3MEVLV3JjczVqLUdMdndha1Z4anVBN2xWY2RuOE0yMWtRLWRBaWZWUF8yQ1c3?oc=5",
 "summary": "CERT-In flags high-severity vulnerability in Apple devices ET CISO",
 "india": true
+},
+{
+"title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+"summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+"india": null
+},
+{
+"title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+"summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+"summary": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
+"india": null
+},
+{
+"title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+"source": "The Guardian",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2tmWVZJSlEwSUJrNEJLNV9ZaW1oVTZqU0FmQXl0aVpPQXBVMlR3WVlhMWlzaFcxbGRSYzFMVzFROG1EeVh1WnJZNWUzVXh5UEk3SEhZcW5teVQ3TFo0bTc3OXg4Z0xwOUJqSFV3UkFPblJFeXpzWDlvMk4wV1BPVDhwWmZTaE1XanJGM2hqWno1X1NNb1VhTVJLakxaa1RpaHlqM3hNa05UOFgyYWVV?oc=5",
+"summary": "Pension provider Fidelity says customer data stolen in cyber-attack The Guardian",
+"india": null
+},
+{
+"title": "Cyberattack at Cegid: hack of French giant disrupts banking services",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc0Rqc25ZQzAyTGZYbjdZZDdWMGFQY1JhXzBXYkNTOVh1YWpNVzhTeWcyYXBrTnk4cFptMUV1NF9GdmdZSHF2OWwzM3I5NnpwaDc3UnZIRW00bUVlNHVMMTl2YV9uRjNYT0xsV1pER1FJMHVNNHE3NXRhR0NkVHlJeXV4Zw?oc=5",
+"summary": "Cyberattack at Cegid: hack of French giant disrupts banking services French Breaches",
+"india": null
+},
+{
+"title": "Total Waste Solutions hacked: 143 Belgian municipalities affected",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQWYweWNaTF9oREZRUDhSc3JrMXBoTkpXbGdZZnJSNE5TeXA2Nko4NGxQOFpCbGZnb3lWZU90LUMxY2dhNWhpY18zOUROeGZSRmZuZ2taT1Q2VWp0ZE9QaWszS0ZwWkFtY2RWM1drYV8xS1ZheDd6UzhIa1lmVWdIQUEyZjY2OTN3R3NmeThPbmFrYUZkT252MVRPNlA4Y0hnU205TUhJSFZPRGxNbEN6Q2hLSnphUER5TXlZUWxJclhDZw?oc=5",
+"summary": "Total Waste Solutions hacked: 143 Belgian municipalities affected French Breaches",
+"india": null
+},
+{
+"title": "CVE-2026-145459: Apple MobileBackup Zero-Day Exploited",
+"source": "SOCRadar",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wZzNZWFlNWDZGbnpVUHRyTDdtLUc0RTNEckpRZDBtc3JjX0c5bm1uSkI2SDNhcWxPVFRqLVA0S1BIZU96VmxSLWZ5MkNpUFpZdGNVamYwMmEyQlAteGhYMGtDWFo1S1BXdjAzLWpreVlTQ1BEeFJpbw?oc=5",
+"summary": "CVE-2026-145459: Apple MobileBackup Zero-Day Exploited SOCRadar",
+"india": null
+},
+{
+"title": "Fidelity data breach exposes UK customer details",
+"source": "Computing UK",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRl81Sm40WUZvN1NvS2lGTDRKckhURkFTNXNTenh0em5hTG9GQnQ2VVlFWVl3Z0tZOFdiSlZFbDZ4OWcwVDNjZjRLaDdjTTAyMVhhZ0lWMjRhVzUwcDZIUWU2MmRjV3JESmhWZ0tNR0F3YkFNSmt0OGl6QmVyOXFsRzZ5S3JxWkVUc2ZVaDJoZ3Y2OHdYREk2b3J2WQ?oc=5",
+"summary": "Fidelity data breach exposes UK customer details Computing UK",
+"india": null
+},
+{
+"title": "Fidelity International Data Breach Exposes Personal Information Through Email Platform",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1abFZqOTVkRVRBeVRjTUFpVVVkRWNCc2FFSmNPWWRVYVotZ0Q4bDByYW03dHdCZXhWU3ZxLU02R3Q1Si1LT29JRFEtNU9BelZYOHhiSm1HN2N4WFhreDNseC1iRmdlV21abk5WcWFVcjRlUEHSAXhBVV95cUxQbFZrWW1UUlpRNUZ2OGdxWUxxUmUxWXJzNVlqNUNtaUJ1Z0dKbldwMDI5TTZybWs4TmxVTG83cm9vRGpaU2tkOXRfZWVOYXM3aHg2U09qck15bUVBellXWk02Xy1NNzVrOXN5ZW5xS2xWVnktbGpmNHc?oc=5",
+"summary": "Fidelity International Data Breach Exposes Personal Information Through Email Platform CyberSecurityNews",
+"india": null
+},
+{
+"title": "Fidelity data breach exposes personal details of UK Personal Investment clients",
+"source": "Investment Week",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOC1TUHBwZUpLUVZVZ1d2bmhBYV8zVXUxNGJxdXBHcGVNZ01ud0RCYl9OX2JsN1ZNcHY2d0x3cVZIeFhZRW1UT3BQRjc4YkRDRlN1dmdDZVBOdjc5RjU4NDFZaWhPQkJJWWN2QTVfM1dXOUVVYkhGQzdSUG5wZ1VYaE9paEJIYm4yenlQX19qZnJXcHR0ZWVUS1RfX01vSnhmdzU2VGJjSVlJaWFrWllsaVRSTHZldnJP?oc=5",
+"summary": "Fidelity data breach exposes personal details of UK Personal Investment clients Investment Week",
+"india": null
+},
+{
+"title": "Nepali Ambassador Acharya's phone hacked via 'Pegasus', Indian intelligence suspected",
+"source": "TechPana",
+"link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNcWU3aWtrWnFyU0h1U3JFd0dYc21BRmJWRjlQbHRGZDBtS05PSUFLemtXckw5YUNEakNwX2V4dlY4b2kyWHN6b3dZVEQwbi1TaTBaRkFRN1NtWWctYnNQWFFjN1Q5ME1pclhNazYwWE1BbGZCbjBnbEQ1RFBxLUhSY2NMOUR3bFR2NTNYb3NfVUtLckVSVVJYWVNiLU05b2dqVFJrS0tabGFHTHhabnJKSmZxZWgxSldEcUpnem10MVZhYWEzWVBZRktRemk3LWp2ZkV1ZHQ3YWE2UWFWX2VISVUweTljTmZMaWlkVmtzTDBXZ25CM2pZNDdiRTNncjZKazR6U2kyejBVRjBLY3dkdndld18wT09tYXVyaHNGaHdVSVoxNVJRNDN2d2QtM1pLR1hrOVQyMVoxclRL?oc=5",
+"summary": "Nepali Ambassador Acharya's phone hacked via 'Pegasus', Indian intelligence suspected TechPana",
+"india": true
+},
+{
+"title": "CERT-In Flags Vulnerabilities in Apple Products, Assesses Severity of Risk As ‘High’",
+"source": "G Plus News",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTNiMmRITHkycVBaOE92ZDBUR1RHZUdLOFFmOFVPQnBzS2xuR1ZrbWg3LVNZZ05vQUZRWlJrejg4THgtSVNMamhLMjRQeWMzcXdCdHJpaGpTSmFEemZFelB4S21JUUtVdE5SaEhBbEdneG12SWI5YXcyLXV3eDJ2NVRaWmhiNlBBQ3oxWGhOQUVhQ3Q3VE9fSGo2T2tSVDJCck5lX24xQzc0WV95cUE5dHk2YjNXV2tWYWRsNEF5T29fUQ?oc=5",
+"summary": "CERT-In Flags Vulnerabilities in Apple Products, Assesses Severity of Risk As ‘High’ G Plus News",
+"india": true
+},
+{
+"title": "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know",
+"source": "The Indian Express",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y?oc=5",
+"summary": "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know The Indian Express",
+"india": true
 }
 ],
 "OT": [
@@ -399,6 +490,13 @@
 "source": "New Civil Engineer",
 "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQVlUUXZ2Z0xyMlNxb2Jfd3dlRDA3YmJXeEphT29LX1QwSnJXQXl3OTRVVy05akV4X1RnTFhPUGN5cXpKZ25rcUpzbjZ3bjVVZkZlcVpCa0d1ZzBMXzc2LUQtS3RyYnZOcWJ5WGpIQUUwT3llVjBiX3EtSjBsYnIyRkRuSzlFLXZSUUFORnpqelo0bm5Oa19NTE1jaUJ0TlF6cTB2d2VqLVQ5MW1uSzZfczlmdXg2Y2JFU1Q4NXQ3SDJLTFhWQzdpN0oybVR4blJ1REE?oc=5",
 "summary": "AI attacks expected to heighten risks to UK infrastructure, Mitsubishi Electric warns New Civil Engineer",
+"india": null
+},
+{
+"title": "EDITORIAL: Risk of cyber attacks a serious concern",
+"source": "Penticton Western News",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0Jnb29OWWxsQ0wwY3p1UnA5RFRJMUhCUUlUSzRmZlJMeE8xekVlT1BiNGFSblV2ZTVFcXZfa1VmNEdNZ1IwbGxhSFJuUUtXVGtYZTBraFliMHRDVWx5NzZ5UDFMYlczQ1NtZFVPZ3R3OEdocVJrZFFwOEc1VmZCam9YNFotamxVOTdSNU9LYTFFSnEyZnB0bFZB?oc=5",
+"summary": "EDITORIAL: Risk of cyber attacks a serious concern Penticton Western News",
 "india": null
 }
 ],

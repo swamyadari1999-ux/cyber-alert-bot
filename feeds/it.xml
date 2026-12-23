@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (13 new) - 23 Dec 23:09 IST</title><link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link><description>• New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords (The Hacker News)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (21 new) - 24 Dec 00:12 IST</title><link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link><description>• W3C resets all account passwords after hackers breach its systems (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/
+
+• DigiCert, Barnes &amp; Noble sites compromised to steal credit cards (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/
+
+• CISA Adds Four Known Exploited Vulnerabilities to Catalog (CISA Advisories)
+  https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog
+
+• Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/
+
+• Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET (UK NCSC)
+  https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
+
+• Voya Faces Lawsuit Following Data Breach (plansponsor)
+  https://news.google.com/rss/articles/CBMieEFVX3lxTE82UkVqTU1mdWV1QzZnekIzZUIxekFSWWF6Wmh2WGpvc1AwaEdNQ3EzaXl2TTBBU3MzTDAxdmNyWFkycVJaelFqUzR5dEJWei1tWVg5UURaLVBaWDhxVEg1MFB0OGU1YTMtYU8zZFNfZDBQdHJsd1U5Ug?oc=5
+
+• Ransomware group takes credit for cyberattack on Omaha city, county systems (Omaha Reader)
+  https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWc0Q2dnVjllY19oSEk2WWpNTk5WMUlXNWtiZkZFMVdoRkU0RDZaQjNvRFlOUWU5OEtKcEhNaEJ2OGZ0bGVvT2dXZk1iRmRyVUhYbTNzM1BJMDd6bFhWZzY5c1kzbjI5dWtGSGQxV3dUQ3A4VEZrSEpuS1dUaDR0V1Jhc1VqcTR5ZEdzNlNsMXJ0czEyMGdQU1J3cWxaSGZ4N0lNRWY5MEY1NnEw?oc=5
+
+• Ransomware gang claims 54,000 SSNs from N.D. credit union (American Banker)
+  https://news.google.com/rss/articles/CBMilwFBVV95cUxNa3UwejV3aWJvRHg1b2RCeFE5ZnkxWWhnbnZBSzgxcmdBQ2VXRndfVmt4VjdVMFNKWk85RjNhblZYbXJrQk1Wc0Z1Mko0OExYeElHd0U1bERGREt0Z3d6eVczdDhQc3RLT0p5S2tWeFNfLTl0QVpnQkdjcHVKM3pfeElXZzgzdTRPdTJ3cmlGYnB5TjZxckZV?oc=5
+
+• Data breach victims could get up to $2.5K in refunds (Cleveland.com)
+  https://news.google.com/rss/articles/CBMimgFBVV95cUxOWVN5OG1tSUNOYUdPTURQZlRPbm9IZVg4bEx2cllBbmZJY1B3S19GTVJ4bDJQTG5tRWhWX09LTi03NVlHNlp3ZXFab0REMWtZbXAyTTVONlJjSW50M0NMb1NlZW9TdmQtNTdhUmVGU0JwMlh2RGQzT2dDT184UGQxV2s0V0tSOUhpWEtOR0Zva0ktek9fN3Z6TFZR0gGuAUFVX3lxTE5fTGlQb0RuQ3F4SGdjaEh5V2d3YXdwajd5SXFnZmc0cmNyRUZGc2hEUUdaalNZRFg3QUMxemV3eHpGaFp1UE1lV1p2RkM1UEhXUS0wUTFTYVcyTEt5ZHNmSmdmeHVoa0pfdTVPclFqdkdLV3BWTmtOY1RqSlBfYVIxUzFBSVZFc1ZuNU1NcF9uYUdCMWxNV2NwRVNmM1dZelpaSkp4QVJ5TjdUa0htZw?oc=5
+
+• More than 212,000 Texans affected by Quest Diagnostics data breach: What we know (KHOU)
+  https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1sVmhXRzl1VHp1aGVWUlR1d2JmaVd5alNaSHJlc2NaODBKWWhjcXd2Zkp6cGEzZ0x4TnZTUV8zOFNHMEhrR0U4TzJ3ZGtpU2hyV0pMbTRscU5DRjloNDI3S283VEFrSVBxTHQ4Y05pUFlhYmdEVzJ2OUNMaUdLdTBTRjBoX1pUMFJEeURRb2NGNzY5MFVtSUk5dUhWem5tRFh6QzBmNjFDM0tDQmEtZS1hOGJPbUZCem94V2ZoYw?oc=5
+
+• Officials Address Westfield School District Data Breach (TAPinto)
+  https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnpVc044Wnp6Um1KZ1BrOEdrLTZ0dHA0R0k0bXdOTnlwem1TV0lsV29YSlJpOEhBRF9lRzJSZG5uQ2pmcXdXM1R3aXJQUGdWUUpEZk5zN2VKR0hMbXkwaWxva0VHb1Z6Z3lKY0RJaUY5WjREakw5ZjZSdVp2U0FRcTlUX1M2ekg1VVo0d2g1TloxVy1vNEZqeXJPbUROMktTWG9ZNEdCdGZDTGVoNzI0MFRmTGhRd04tVjlySWRmdDA?oc=5
+
+• MySchoolWorx Data Breach Lawsuit Investigation (Claim Depot)
+  https://news.google.com/rss/articles/CBMie0FVX3lxTE9oNWotVnFLNkh1d2JNaUIzeDJhTzgtX3V5QVh5US1YREpzTEhrZUNNbldLSF9seDIwQzdEY2ktcjEzTC1oT0xlNW9KTkx5SUpTTnp0cjBaRFRsM2IxbXpFNmpSSTlpemJOcDVwNGR2SFg4dUliUHlrM1JNZw?oc=5
+
+• MySchoolWorx Data Breach: Students, Parents and Guardians Impacted (Claim Depot)
+  https://news.google.com/rss/articles/CBMia0FVX3lxTE5CREFrSE9PUXg0WUJPbzQ5ZE1LNHV6emNyN201NEYwWm5FWkdCSnBlMF9uVnNkZGE0WUZfQy03Rm5kZGNOVnNCaThJY2VPSUl0ekxVdURTMDRVRTJVdDNnZERpX0JRU1N4ZkxZ?oc=5
+
+• Commerce Insurance Data Breach Lawsuit Investigation (Claim Depot)
+  https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmpfMzAzYlc4NURBdVoyWngyZHpUTGMwazd3ZE1HQ0pBRnJWN1ROem1ESFh2MW9JdkNOdjQ5S1BpQWpSOW1FSEl0cGNhQklza3VoUFVWckpXYk0xOXN3Y3BUQ0o3eDlVNHZyS19VU3gzLVdRX1RIelZjbnJ6R0ZiMk5qMA?oc=5
+
+• Vaudoise Assurances hacked: IBANs and customer data stolen (French Breaches)
+  https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjkxa2Q1TTJJVTliS3hUYnB2QkVVM240V0ZrYlVJTmJUend0eUUzNWdCeUZteEpicTd6NFVIZXJvYTJyd1hkYkx6eEl3a3ktZG1DWE5nY01yajhGM2dsSHVFNTgwYnRGVVdSRUpRSFRya2wwd0FPekxwVVNKRWowR2ZUR1FzUm8xSGdtZlFZS05JWU05alZfaXZEMmRXMGxQSGZLdjVTNmZzcHhjUWRPRGI2Q3hIOE1qWFE?oc=5
+
+…and 6 more.</description><guid isPermaLink="false">IT-1798051321-30</guid><pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (13 new) - 23 Dec 23:09 IST</title><link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link><description>• New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords (The Hacker News)
   https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html
 
 • Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords (The Hacker News)
@@ -717,49 +762,4 @@
   https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0JDUzY5cXZKc2t5NXlOMF9LazlLLUpQRUhBTmxxclI3bUVjcWY2OW1tVkhYVFNXSHViQlZkNFBQSURRd3I1cW8tTmJvajd5U3ZqbHB1ajczWVRxbGFrYkpTOGFpRGMwUUhpQUJaVjVtSF85YnFKYUU4cjZrZzhCUGh5N1Z5MHoxeFNmVUpKOTE4X050aC1CTFY5SXk5T0h6VHh6aW1ScVdoUE1MbWNEUlhiTUI2dURLNnREWkZnaXA?oc=5
 
 • Cyberattack on Spain's DGT traffic authority may have compromised data (The Local Spain)
-  https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1NZSVBHT1l0am5JWjhLUWhpTEg1NzdUeFZsdTVsSDFwenkyOTlqVEJvY1F3dGZkVGZySldSYjNudXVQc1NqZElnWTg4RmotSEc0UXJtWktkVnZ3OVhSQ3plekZTLWtoT2wyWnRtbkI1M0VQOUxYTzEza0ZjX0lDMnB0cG56ZkNOZDRyVVI4R3VVTHlodFlfc2pfTjdJLTJEdGN2aw?oc=5</description><guid isPermaLink="false">IT-1797947687-30</guid><pubDate>Tue, 22 Dec 2026 13:54:47 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (16 new) - 22 Dec 18:17 IST</title><link>https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/</link><description>• 🇮🇳 CERT-In warns multiple vulnerabilities in Apple software, Google Chrome (BusinessLine)
-  https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRkU0YmMxYnJmbjRRRURxV3g0NkI4aXBJcGIwT3JFbGN5YzZvWDVJYnRINzF1UUE5MEczalllbVVMcUtCVDJDRGNwc3p1S0J4ZE1JT041X0IxMnpMR2lMUzJWQlZlUm9sNnZLWnFXZVpndlhFSkU0WjlKeE9iZFRoeGNTaWtIbWV0Z2FidnVjcmw5NmtheE5ET1BpVmNHdEdPNU1sWjJuc2JjaHNXdkpFZzBPMUVUODAxcHpKU1pCa0FiUUNIVy1RamNaRzVVd3J2Vkc40gHaAUFVX3lxTE1sSVlyYV9heHRVam5sSWY1VDVaYUxpS2JIQ09KNG9jNnctZkxmYXRuWkR1bHhMM2lvUEt4VVhHLXFmdGE5bDJsLThQZllVaGY2ZENGOHpLWDhrVkk4WXBuLWdCU0ZKNDl3WFBqdUQxblhNZTNrUUhMREpCZ2d5Wl9TVXJFQ3U1VXE1VVl5U0JjdS1JZHlTTUhreTc2VjFSNzJacmRBM0xSeURsaXE4NndSZE5VMmdxbnhFa1FPOTlyd09VRHJPWDNBWUJnRVFtUWplSGVfY2paSF9B?oc=5
-
-• 🇮🇳 Cybersecurity agency CERT-In warns of multiple high-risk vulnerabilities in Apple products (The Tribune)
-  https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMjJxc0pVd2NMX2R1T0liRGxKc1pFT2VjTUNXSlFUSGhMdVNzc3JTZGlBNU5wSnpUdFhnWjlrZFJBNDlWb2lxWkZpZk0wOXFvQk1IdmZtWkVtZXpCbGlIbTl5QUF4TzhuMDhNN29hbDd0d2tKZ3F1aEJrU2NocUp0YThhdmFFT3ZrRXlhTExiQVROeGFqWGhpYVc5dlI5SExFb2JuX2FLdHhtajkzRlZvYmN0RTBsSVZqUXloZm0yV1FjdlVoa3pWM0xaMHdsQnVnZTNQODdYdzZEMDFS0gHgAUFVX3lxTE9oVEdSYzUyU21mdFZRTUx1Ukl5ZDI3cF9DRi1QeTU4aWktTmFrYWRzSWJVYklIUkU0d0NZbjRyNU5yRUZVZUZBMnlSd2k0aUtjRmZ0aVFYVG93SF9tV01QdllnekNiYVR1a1RRUkticEhvMnJBYnJ1RW5LcVJLanpuamg2amNCVENtNjA3REtseEpmZW5VMi1XUFhoUnowS1E4aE94elZVMTFpQlNnR3h5RWFPVmNaM1NSUVcydkdadmx6a3Izbi1GYzRmdXJNTXdpd3d6cnlkR3gwZzRhLThk?oc=5
-
-• 1 Million Email Addresses Exposed in Nestle Data Breach (SecurityWeek)
-  https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/
-
-• US Charges Two Suspected ShinyHunters Hackers Held in France (SecurityWeek)
-  https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/
-
-• British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen (The Record)
-  https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism
-
-• Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw (Security Affairs)
-  https://securityaffairs.com/206148/hacking/apple-fixes-exploited-iphone-zero-day-and-serious-tls-security-flaw.html
-
-• Yazio Data Breach Exposes Personal and Fitness Information of 26.5 Million Users (Bitdefender)
-  https://news.google.com/rss/articles/CBMie0FVX3lxTFBMbUF0SmxBWjJBNndaV09WRXNuMVFXckNjdmNfYjVJZDNvZ3NvdkI5MW5TSzJxOGh5YmVmQ2NuLUxWTmFjZjNMcHh0N0lxTFhuZXduUWhaclVLR2drT243SG9rZzI1alF0dEpISi1kQWxJLUpnVXpkc1B5MA?oc=5
-
-• Queensland Health confirms data breach affecting nearly 29,000 individuals (Intelligent CISO)
-  https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjRaQlhjZHdYZ1R3Nm5ONkhEbTVPUFpfb3Nqd1BRaEFwMExEUllzdmlNQkJBR0ZZMk9IMlhIelNRcHFoRzV2bnZ3OGFLaDAwclZtSFphemtISWFfQ0VKZG1UeXZZeFJTSVYwcmRadlJYQjQ1aTdESExfMjBDRE4xWGhLSkFfUWhicGg0RjdJZnhfNzZtbDNFOHctM3JUVXFtTVNvUlo0VjRiVVprd3RnUGZVY1hRNy1H?oc=5
-
-• Apple has plugged an iPhone zero-day that may have been used in 'highly targeted' attacks. (The Register)
-  https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGNqZGsxakpRbGl3YVZrVVhIZ1hNWDhHYjRDY3NWQUtRNWJrVHhIU2lsRUV1c2tvU05PeElGaUMybUdzYjdHR09WNVdYczZFRWR0OS1tN1NCb3RjYjlLY0laZ0NJVHp4am8wZHd4UDlnQmtNLWl0TGczUVlBRWlpbXA4Zkh5ZTZnb0praTEyNDBBSGdlMTZlYzNGLWtuODFYWkNpcWpjaHZSeFlmOEl1bWI2Zy1POXJqenFaZEFn?oc=5
-
-• Massive AT&amp;T data breach to cost carrier $371M, customers get $177M of it (9to5Mac)
-  https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3h4Wk5VTnhhRmJ2amF3dkVMX2ZvTFFfcEZWNTRzVURvMkRXZDVaMDRBMzlSX1R1X3g0TlB0aU8yS1lSaWcxaFk5VEU1ZFoxb0NwcjJNd2c3em5BSjZMRzE2bUVJSno1aTJyY0NPU2NKYnVjN0lWN3U5NElkX3pCWnhlX3UwYmhLUnBEb2tkc2dIWnZ6UUtOWGt4UGdQMXhoVHFZ?oc=5
-
-• Popular ROM-Sharing Website Vimm's Lair Has Been Hacked (Time Extension)
-  https://news.google.com/rss/articles/CBMingFBVV95cUxORVdqaC1ZbWlGTE1USnZrWldsY2NnZUg0Q2ZWUEd2RmZhYmk4THJJSW1GWEFmdTZGejBXY2ZwdEJhLUVKMGNTS2p3aTBWX2tnOV9WYkNZYmo0ZXE0SkI1ZFc4YnVDdFhVSmQ1Y1l4YXpjWHk1UHV2RWlEaThwNGxTUDB2bjQ4T0ppWjBIMVhmNHlrN05pcEM1WlJDZWJaUQ?oc=5
-
-• Delaware County website potentially hacked, appears to show Iranian military (CBS News)
-  https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3pubGlpdnd2QlNoT3c5blJfNkJtd1VidUlYUjVqQzZuVW1fcGVmS1VXT3lMS1dLT2YwNjVyRFo2RXh3UkFXa1ViZmZIS3JFWDZ1RTduN2lhMExaeEdQYTlLazRwUFRaaFM0Z2s3d2RlZ1hkdVlyd2pMVU1uRlJNX1BFNXBTTFVFdTAydHA1a1M2SUVFTTFCZU5DQUlMQm4wOTJtMlZkMFNqX2k0MkVIcW85RXRReUdxSmxR?oc=5
-
-• Starbucks Japan hacked, about 930,000 data reads on its member site (Pasquale Pillitteri)
-  https://news.google.com/rss/articles/CBMikwFBVV95cUxOU3lhRU9weUk0VmkzcFZpb1RlNU9hQ0xMS0h4R3locEhodkNZZkJqeUktWmhtQ2otQjBfczJfWHJZMHRMM3YzNXVjaFZDQjAxbGJ2QlpNU2RONUZLbERUYkZIX1Y2QlFuV1R0ZTJJSi01WS1VMVpVVkdEOHZNNE1kRWRMZWpmVXN6RGdlQks4MVZPM1k?oc=5
-
-• Sorry Ransomware Exploits NemesIIS Vulnerability to Encrypt Windows Server Files (CyberSecurityNews)
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaUZPem1UN2VHdVI0MkV0bnpzRkNaUW5CRS05MUVnZkRIdlFvSnNHT1A1UVJ4a3dFbnRsSW5NQmJtTU8wMlB6dDdWYmxmMVJOZDBKcEJueXZoaWPSAWBBVV95cUxQU1FqU2FOMEd0TFdKYXdkaXZJTXlSUFpmeGF1SUg2dTBuWUJVSXhCZ21DVnp5SlYzUU9KTXpUeE1vSFZHaDAtLS1SWUQ4Tzd2Q0poMXV4bWJNUC1fYWI3MXM?oc=5
-
-• Apple users warned of vulnerabilities that could expose data to cyberattacks (Telangana Today)
-  https://news.google.com/rss/articles/CBMibkFVX3lxTFBzRVFPMTFwQjN0WHN2TF83OE5VU0ZFc2dlcjNoSVRaWE5xUWtiOUVGSDE1WlBxeWg2TGdqSVhWV1p1cUJObXByY0huWTBlaFVMY2cyS1IxUW5FWGI4RHE4SVpZWWFfSWVvSGZsZ1BB?oc=5
-
-…and 1 more.</description><guid isPermaLink="false">IT-1797943667-30</guid><pubDate>Tue, 22 Dec 2026 12:47:47 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1NZSVBHT1l0am5JWjhLUWhpTEg1NzdUeFZsdTVsSDFwenkyOTlqVEJvY1F3dGZkVGZySldSYjNudXVQc1NqZElnWTg4RmotSEc0UXJtWktkVnZ3OVhSQ3plekZTLWtoT2wyWnRtbkI1M0VQOUxYTzEza0ZjX0lDMnB0cG56ZkNOZDRyVVI4R3VVTHlodFlfc2pfTjdJLTJEdGN2aw?oc=5</description><guid isPermaLink="false">IT-1797947687-30</guid><pubDate>Tue, 22 Dec 2026 13:54:47 +0000</pubDate></item></channel></rss>

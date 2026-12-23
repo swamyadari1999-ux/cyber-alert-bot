@@ -832,6 +832,153 @@
 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUU5Q1ZzZW5UeXdDempuWWR3UU1XNUw3S0pCNzdrcjVvU0pZbktXOE5LVHAyX240eGhEU18yT2V4ZGZySFVnS1RYWkhOTjVKU211cWpwOXljYWtvM1hxREsyaldnenB3OTk3a0ZaVE8tVVZUT3dfQnhmNGw1M3FvU0E0c1E3bnN2dS03TUZVQXVpQ09fMEtfUVhJa05YX0ZLcWNIUGtXUzNqY2ZSb3Fha25KMFd6RlVCbzZn?oc=5",
 "summary": "Boone County experiences outage with property tax electronic payments Columbia Daily Tribune",
 "india": null
+},
+{
+"title": "W3C resets all account passwords after hackers breach its systems",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+"summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+"india": null
+},
+{
+"title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+"summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+"india": null
+},
+{
+"title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Q",
+"india": null
+},
+{
+"title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
+"summary": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers",
+"india": null
+},
+{
+"title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+"source": "UK NCSC",
+"link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+"summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+"india": null
+},
+{
+"title": "Voya Faces Lawsuit Following Data Breach",
+"source": "plansponsor",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82UkVqTU1mdWV1QzZnekIzZUIxekFSWWF6Wmh2WGpvc1AwaEdNQ3EzaXl2TTBBU3MzTDAxdmNyWFkycVJaelFqUzR5dEJWei1tWVg5UURaLVBaWDhxVEg1MFB0OGU1YTMtYU8zZFNfZDBQdHJsd1U5Ug?oc=5",
+"summary": "Voya Faces Lawsuit Following Data Breach plansponsor",
+"india": null
+},
+{
+"title": "Ransomware group takes credit for cyberattack on Omaha city, county systems",
+"source": "Omaha Reader",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWc0Q2dnVjllY19oSEk2WWpNTk5WMUlXNWtiZkZFMVdoRkU0RDZaQjNvRFlOUWU5OEtKcEhNaEJ2OGZ0bGVvT2dXZk1iRmRyVUhYbTNzM1BJMDd6bFhWZzY5c1kzbjI5dWtGSGQxV3dUQ3A4VEZrSEpuS1dUaDR0V1Jhc1VqcTR5ZEdzNlNsMXJ0czEyMGdQU1J3cWxaSGZ4N0lNRWY5MEY1NnEw?oc=5",
+"summary": "Ransomware group takes credit for cyberattack on Omaha city, county systems Omaha Reader",
+"india": null
+},
+{
+"title": "Ransomware gang claims 54,000 SSNs from N.D. credit union",
+"source": "American Banker",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa3UwejV3aWJvRHg1b2RCeFE5ZnkxWWhnbnZBSzgxcmdBQ2VXRndfVmt4VjdVMFNKWk85RjNhblZYbXJrQk1Wc0Z1Mko0OExYeElHd0U1bERGREt0Z3d6eVczdDhQc3RLT0p5S2tWeFNfLTl0QVpnQkdjcHVKM3pfeElXZzgzdTRPdTJ3cmlGYnB5TjZxckZV?oc=5",
+"summary": "Ransomware gang claims 54,000 SSNs from N.D. credit union American Banker",
+"india": null
+},
+{
+"title": "Data breach victims could get up to $2.5K in refunds",
+"source": "Cleveland.com",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWVN5OG1tSUNOYUdPTURQZlRPbm9IZVg4bEx2cllBbmZJY1B3S19GTVJ4bDJQTG5tRWhWX09LTi03NVlHNlp3ZXFab0REMWtZbXAyTTVONlJjSW50M0NMb1NlZW9TdmQtNTdhUmVGU0JwMlh2RGQzT2dDT184UGQxV2s0V0tSOUhpWEtOR0Zva0ktek9fN3Z6TFZR0gGuAUFVX3lxTE5fTGlQb0RuQ3F4SGdjaEh5V2d3YXdwajd5SXFnZmc0cmNyRUZGc2hEUUdaalNZRFg3QUMxemV3eHpGaFp1UE1lV1p2RkM1UEhXUS0wUTFTYVcyTEt5ZHNmSmdmeHVoa0pfdTVPclFqdkdLV3BWTmtOY1RqSlBfYVIxUzFBSVZFc1ZuNU1NcF9uYUdCMWxNV2NwRVNmM1dZelpaSkp4QVJ5TjdUa0htZw?oc=5",
+"summary": "Data breach victims could get up to $2.5K in refunds Cleveland.com",
+"india": null
+},
+{
+"title": "More than 212,000 Texans affected by Quest Diagnostics data breach: What we know",
+"source": "KHOU",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1sVmhXRzl1VHp1aGVWUlR1d2JmaVd5alNaSHJlc2NaODBKWWhjcXd2Zkp6cGEzZ0x4TnZTUV8zOFNHMEhrR0U4TzJ3ZGtpU2hyV0pMbTRscU5DRjloNDI3S283VEFrSVBxTHQ4Y05pUFlhYmdEVzJ2OUNMaUdLdTBTRjBoX1pUMFJEeURRb2NGNzY5MFVtSUk5dUhWem5tRFh6QzBmNjFDM0tDQmEtZS1hOGJPbUZCem94V2ZoYw?oc=5",
+"summary": "More than 212,000 Texans affected by Quest Diagnostics data breach: What we know KHOU",
+"india": null
+},
+{
+"title": "Officials Address Westfield School District Data Breach",
+"source": "TAPinto",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnpVc044Wnp6Um1KZ1BrOEdrLTZ0dHA0R0k0bXdOTnlwem1TV0lsV29YSlJpOEhBRF9lRzJSZG5uQ2pmcXdXM1R3aXJQUGdWUUpEZk5zN2VKR0hMbXkwaWxva0VHb1Z6Z3lKY0RJaUY5WjREakw5ZjZSdVp2U0FRcTlUX1M2ekg1VVo0d2g1TloxVy1vNEZqeXJPbUROMktTWG9ZNEdCdGZDTGVoNzI0MFRmTGhRd04tVjlySWRmdDA?oc=5",
+"summary": "Officials Address Westfield School District Data Breach TAPinto",
+"india": null
+},
+{
+"title": "MySchoolWorx Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oNWotVnFLNkh1d2JNaUIzeDJhTzgtX3V5QVh5US1YREpzTEhrZUNNbldLSF9seDIwQzdEY2ktcjEzTC1oT0xlNW9KTkx5SUpTTnp0cjBaRFRsM2IxbXpFNmpSSTlpemJOcDVwNGR2SFg4dUliUHlrM1JNZw?oc=5",
+"summary": "MySchoolWorx Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "MySchoolWorx Data Breach: Students, Parents and Guardians Impacted",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CREFrSE9PUXg0WUJPbzQ5ZE1LNHV6emNyN201NEYwWm5FWkdCSnBlMF9uVnNkZGE0WUZfQy03Rm5kZGNOVnNCaThJY2VPSUl0ekxVdURTMDRVRTJVdDNnZERpX0JRU1N4ZkxZ?oc=5",
+"summary": "MySchoolWorx Data Breach: Students, Parents and Guardians Impacted Claim Depot",
+"india": null
+},
+{
+"title": "Commerce Insurance Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmpfMzAzYlc4NURBdVoyWngyZHpUTGMwazd3ZE1HQ0pBRnJWN1ROem1ESFh2MW9JdkNOdjQ5S1BpQWpSOW1FSEl0cGNhQklza3VoUFVWckpXYk0xOXN3Y3BUQ0o3eDlVNHZyS19VU3gzLVdRX1RIelZjbnJ6R0ZiMk5qMA?oc=5",
+"summary": "Commerce Insurance Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Vaudoise Assurances hacked: IBANs and customer data stolen",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjkxa2Q1TTJJVTliS3hUYnB2QkVVM240V0ZrYlVJTmJUend0eUUzNWdCeUZteEpicTd6NFVIZXJvYTJyd1hkYkx6eEl3a3ktZG1DWE5nY01yajhGM2dsSHVFNTgwYnRGVVdSRUpRSFRya2wwd0FPekxwVVNKRWowR2ZUR1FzUm8xSGdtZlFZS05JWU05alZfaXZEMmRXMGxQSGZLdjVTNmZzcHhjUWRPRGI2Q3hIOE1qWFE?oc=5",
+"summary": "Vaudoise Assurances hacked: IBANs and customer data stolen French Breaches",
+"india": null
+},
+{
+"title": "Rolex Hong Kong Data Breach May Affect 157,000 People",
+"source": "International Business Times",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pVVZROXVmM2RIandUdERTWjVBR3RNaWJfQjJGTUpqbEVzWTBtYVotcFNSWkhxXzVNNmZ3U0lxQU95WFZ1OWhkNUxNeFduSmJZYVpqb3c4THFUTTNyc0dzVXByM1hWUQ?oc=5",
+"summary": "Rolex Hong Kong Data Breach May Affect 157,000 People International Business Times",
+"india": null
+},
+{
+"title": "AI-powered cyberattacks, encryption risks and software flaws put global cybersecurity on alert",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcUEwVzFIaHlxRzlLQkdhUHFfNGo5Ykd6b3FxVHdnSFVlZmlYU0tMVDR4bXpyVFNCeUZWaGlTSUk1RXF3SGo0VGotTmpTdWtULWZKYWhFSk1iTHZxS1JXbHJrbDh1YjRscmVyMUloaXAwZDloc2JNT0tJLWNoZ19xeC1neTlsZk5xNlVEWk1jSUJzam1rc3BIalU4SVA1SXVVM2owSDJLNzR5REt5Nl9aWTd5MmZqNENnc3B5Y0wtNG9ZWkxMS3dnRnMyZHNzOEpJcDlFS3R4S3dNTEJpWXo5M1JTMEh0aGcyb1FyZFJSaFh5b1NQdXZVdkE5b9IBgAJBVV95cUxPUUdQYTJ4MnVuQ29VWVRIemFzc1VJZXlKYm5tWXdfSjVrUlAyNmVsR0JNdjB3dWxhTmlCbENjTThaVkppOTFtaGlQS1pBTnlPTGttNnNlcVRoUERHSVlCR1Q2NXpmYjN6aEUtTjQ0RnQ4MlFNbjIxc29nN2pkSnlCcUpqWklJZ3J0VVJNV2Q3aEZZQ2hPcFMweHhkcWNVZ2lwVEhWUmJ2cDNmZUQya1R0WG1uMm1YQWhaUkVzYWlqSnZsdUhVbkV2b2pmcDVBM1JfWURQNWl6SFdFaHFLeVhEcjU4MUpSRzhVMk5sRklmaG5nRjdoV092RnZlWnNRcXFJ?oc=5",
+"summary": "AI-powered cyberattacks, encryption risks and software flaws put global cybersecurity on alert ET CISO",
+"india": true
+},
+{
+"title": "Actively exploited: Quantum CatDV (CVE-2026-156442) - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+"summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+"india": null
+},
+{
+"title": "Actively exploited: Quantum CatDV (CVE-2026-156441) - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+"summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+"india": null
+},
+{
+"title": "Actively exploited: Six Apart Movable Type (CVE-2026-125615) - Six Apart Movable Type OS Command Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+"summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+"india": null
+},
+{
+"title": "Actively exploited: Six Apart Movable Type (CVE-2026-144980) - Six Apart Movable Type Observable Discrepancy Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+"summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+"india": null
 }
 ],
 "OT": [

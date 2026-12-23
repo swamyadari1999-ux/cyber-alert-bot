@@ -1063,6 +1063,69 @@
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnFJVE1KM0RpRkdWWkhVcUNTUDk0VC14Y0VrN1BsOUJqM3N3RFcxMnc3UE5jYUtjem5hb1BPZF95ZDdNbk5lN0V4NFhrdi1jaWhDWUEwWU1NRllES3RWSDl0ZzlaMjA5dUNmSElhY2JpdUNScGs1dzlmWGdER2VCRlptMlJCSU1pY3d1RU4yc2VPQ1lKdV9WWDZsZE9TZFU?oc=5",
 "summary": "Apple Releases iOS 27.3.1 to Patch iPhone Zero-Day Vulnerability The Mac Observer",
 "india": null
+},
+{
+"title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+"summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+"india": null
+},
+{
+"title": "Casio says Yotpo breach exposed 1.35 million customer records",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+"summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+"india": null
+},
+{
+"title": "Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
+"summary": "Trellix confirms attacks exploiting three critical HX vulnerabilities, allowing remote access to exposed appliances. Immediate patching advised. Trellix has disclosed three critical vulnerabilities in its HX endpoint security appliances. Attackers exploited the flaws before the company released a fix. This week, the Canadian Centre for Cyber Security warned organizations about the vulnerabilities ",
+"india": null
+},
+{
+"title": "Report sources Omaha-Douglas County ransomware attack to dark web site",
+"source": "WOWT",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX0NSM3dWTEtyMFkxc2ZpbVJzamF5TkRUWnBnb2x3TDNGeS0xVzJocEhRSnNlZ29HWGdSbGhDUUlZS1oxVE9sZGM4RXk5a2d0X2hhRnlQcjZYRlQ4elluLVM3Z0UxU2MtLXNNb2ZudjRUeG81U09tTllMNDIxMWhaQ2xGRFY0cjczQWMxX3UtQVpwZnZKbEI4ZDZpM1MtY2dDaUE?oc=5",
+"summary": "Report sources Omaha-Douglas County ransomware attack to dark web site WOWT",
+"india": null
+},
+{
+"title": "Lexington computer network data breach forwarded to FBI for potential investigation",
+"source": "WKYT",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnBOVVVWSWZmcTdSR3RjYlEtOWZ6ejJkZWlVTGlnUUhlQ1pOTFBLOHVZb0dUdWd6Q2l2Z0FGbU12bWlLUVZKd05makNzNHVIR2x3NGlHNUpHOS13WlN0X1AyUzdhdm5yd3NKTkR6RmlWUmZGS0VTV283YUJvLTNVSzNWZUNpSWpHM0NpR0ZVd1ZtZzV5QVZqTjlnVlhIb0tLaVFveDZ3YXF2ZHEtVVE?oc=5",
+"summary": "Lexington computer network data breach forwarded to FBI for potential investigation WKYT",
+"india": null
+},
+{
+"title": "City of Omaha, Douglas County: \"Data was stolen\" in ongoing cyberattack",
+"source": "KMTV 3 News Now",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXE5NnUtSnNrcUgxWGFDXzRYc0x3Smt4OW1RdXpnZ2ZyU3EyX29tWURYRU1vWE1fbG1IamxMRmR4bEo3OHdvdnBmWFRHTEFUcHFvWF9tMU1hbmRQcTJQLTd6eU9OMnY0QlBhaWw5VEJaZnhScjY0OGZ2dDlXTXV1ejJTUjhlSEREcUJSOEpxT25TRlpneURXMGhlMTdEVE9NVVplSHhmNUFCdw?oc=5",
+"summary": "City of Omaha, Douglas County: \"Data was stolen\" in ongoing cyberattack KMTV 3 News Now",
+"india": null
+},
+{
+"title": "Cyber attack hits Md. unemployment portal",
+"source": "OC Today-Dispatch",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazUxTEFzVmFZVG90UUExLUduZUktSzRWYWczU1Vja1ZKNW1TSzNWVEQ2dVJ6SlJxeS0zUUZzMlY0VlZkYUI2aVZ6cWd5M09kR211X1F2a1VFZ2k2RXFPTU5XV1NXS3VfeUtGRWw0dVQtQmNsd3NhSlFRZkZZVW9WdzlCcmQzbS16R1I3VENvV2hRQlptWldOYlM3UVd6bEVIclFYVENkc2FFSmdjT3lsekp5dlRBUnBmTEVKalBmZDg5c1hTX1E?oc=5",
+"summary": "Cyber attack hits Md. unemployment portal OC Today-Dispatch",
+"india": null
+},
+{
+"title": "Hackers Steal 18GB Data From Cybersecurity Company: What We Know",
+"source": "NDTV",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORi16OFRuLXRWZW9XT3VOSmRTNVU3Y2VGZkxEQUdWM0FaQk0zVW1SM21DR3ViNlhhdmJ2MDJNQ1NTYXZ0Y0s2WDVhaEhKZkdVaFVhcWtKNzZPUHlDSXpCVE91M2hYWEVwT2s3RW5xMTQycEFHc2tUbkZUMjJDWXJQOVh6Mm95WGl6dFVmQzVhQm0yN1l0MVZ0U3Z1ck8wQTDSAacBQVVfeXFMT2pGbmlONk13TFRDeC1OWEhfVk5WeU51MnIwT0pZZzc1dmVxeTh3OGhsR2h6ay13T2htWGNnZHowOEVoX2hLTldDU1NZaTJaZllyODVPcEZUY3dCM09wQWR0dUdGUnM5N3hNVDJTZzNxenlFcGdLdGs0MDJRaUFtR0kxRVUxY0s3eW80V2piT2JkeFJWNDVxMzM5dHVZdHhCNFhxVVhIbk0?oc=5",
+"summary": "Hackers Steal 18GB Data From Cybersecurity Company: What We Know NDTV",
+"india": true
+},
+{
+"title": "India warns iPhones, Macs and iPads at risk from security flaws",
+"source": "https://dailyasianage.com/",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUE1cDRXRERhYzF4N1gwUnF6Y0owbUw5S0NCWWl6MTZTUHNxOGs4ZTNQSXh3SkdxREltTjBHR01jMXlBbG5nZjNVZUlLd1RFZ25XM2E3YTF1MUs3cUhmaWV4UE5VU2RqX3d2aFpZR1BYQzBzTVZGNG4zbG1mcDZqXzc3OTBfWnJVLWwtQXV1bGs3bG1xYWtFdGRUUWJIXzA1UGc?oc=5",
+"summary": "India warns iPhones, Macs and iPads at risk from security flaws https://dailyasianage.com/",
+"india": true
 }
 ],
 "OT": [
@@ -1121,6 +1184,20 @@
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWl9WbENfMFllMUR0akdEYU1JUGsyb05EX2d4WEctRkd0eGNMUWV3TjNXT1lqRjZPWGNlNkpDZ3lva0ZjUlN6UkkwdmRsVUxzYmNuOUZRM0dGWEdRV3REdjgwZEFhYWl0TzBPODVuZTVWT3RoVGh5QVF5b2RLNFlIOXhWaXN0UTF4bVpfYV9YZ1lzSUYzNVRzbEVyVVJKQQ?oc=5",
 "summary": "Energy supplier in Austria hacked with thousands customers affected Yahoo",
 "india": null
+},
+{
+"title": "Canadian banks are running out of cash days after government's terrifying cyber attack warning",
+"source": "MSN",
+"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPY2lYYXl2U2pYUkh4Q0FPWjJzUzRiOFVsa3E5Q1ZKR21SN1NScUg3bFpERnYySVhhSXlsRlQxTC1EVGVCMGo1dGdJN2hsNS13bnB3U0FpRXg2MG1vbFI3cHlNRU1wSVRYVUFXLWJnVnVYLXZYVW5TMjBXbjBHU3RsYkRndUIyVlBCNmhKMHE3b1pEVGo4NWpxcVhScmVjYlJxVGJldmw4UDlKcU1tczFEcEQyUDRaQkZaRjZtUGJlS3poeDI3RllubXNmM19iWVBtU2ZxekVlUnFvMzJRWHY5amFQcFhWcFlKWU9WVV9Ec1g5NDdIWDRzWlhvUjNBNTA?oc=5",
+"summary": "Canadian banks are running out of cash days after government's terrifying cyber attack warning MSN",
+"india": null
+},
+{
+"title": "Day after banker shot at & hacked in Jamshedpur, probe on",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMTFHejJ6TzU5dzYtd2ltZ21xbEZUZF9Rc0Q5RWNIQlNGVWQ0ekZ6dmZTLTA1TnJvM3R4OVZ6YVNSYl9JZHhoTFlhN2hjOGR6bVNwR0lvMkF2WnllbVlsVkMyMTV0cVhVQnpob3o3VldOVUVQU09sXzlHNk12bnFqUW9helF2VUNEbFhOWTJMbEVjQk1iMld3N2ZrYVZmS1hrSmxpUHk4cy15UFpmS1N3ZUI4Q0dKSG1nOVQtMV81UjF5dHExUG5R0gHMAUFVX3lxTE4xVGxZc0M5OHAzMk1GT0g4X2tqWE44MnIyd0J6Tm5ZQWJOOF9OQnlEaTZpbm4zNTlYNTY0WjVvZ0I5TUFpRTlQOUFZRVdqbkhzSVBPLWl6OFJPUlZmZEh3dUFZXy1MLUNvRXFHNkRSd2U1SlFTdDJMc3ZOaE9sOWh1akZzREdhVHlHYjZYWWlkUl84eS1nUk5SeWdWbjg4REwwNmVjR21ncHBqS2JzcVpycXNBbENHY2NHQnRwcDlvMjZPbGdfZVk1emN4Zg?oc=5",
+"summary": "Day after banker shot at & hacked in Jamshedpur, probe on The Times of India",
+"india": true
 }
 ],
 "last_digest": "2026-12-23"

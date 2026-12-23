@@ -188,6 +188,76 @@
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFZQOHBFSTNfellSSVVjS0xwTnpsb0VFQnozMnBMNE9IWExEdDlHa0twWXNVVkpvY1AwcVcxY0ttU3FaWmRUck5YWV9iMklydXc0QVhRcXU4NG4xRjlVSDBMZUszSVJHRXpNVWRhNV9BQWE4bzAwX3pUR0liOVRzbDh0QVhZdUZpWHRtM3ZEN21Xa3ZmNHN6UFNFYU8wYW8zei1v?oc=5",
 "summary": "​CERT-In Issues High-Risk Warning for iPhone, iPad and Mac Users Over Security Flaws The 420.in",
 "india": true
+},
+{
+"title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+"summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Voya Financial Discloses Data Breach Impacting Thousands",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+"summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Duke University and CMU Restrict Online Access After AI Attacks",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/",
+"summary": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
+"india": null
+},
+{
+"title": "Brookdale Senior Living implements security enhancements following data breach",
+"source": "McKnight's Senior Living",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1ZHSktLUjc1aW5tUnMwb1ZDV1hsZTVsbEJTeG1QZThVd09hZHp2dHBMZEd1aDg2X2tsMFJFR0I1OW10QTVxMWNNNG5aWWl0aDNmUFk1Tm1HYS1ZbXFvNUV3Z1d5TXdPSDRITUVmNnZ0Z1NPVXRXYWY2RTQ2aUNRN0ItNDFqTzZ4dUduT3BrRHhwTno0NlJ5VEZaVW1DREN1QXI1eUFqVUpTR0FhbENwV2NEbXFlVDd1SWE0TWxoTQ?oc=5",
+"summary": "Brookdale Senior Living implements security enhancements following data breach McKnight's Senior Living",
+"india": null
+},
+{
+"title": "Scylla Cloud zero-day attack exposes data of 11 customers, investigation reveals",
+"source": "Crypto News",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtYmxRbGZ4WkhRc0wtV2lMQXVnYVBmclozNl9BSlU2YTY5b0lqSDVHVy1IdWhTN2dTd0hBSTJjamdjNFhEOEFybTFFaFJ1TlF2NWxyRFZWUUpWdEpLdHZSVnlpaG1ERXAwTzJYNXRlOEQ5RTI5U0NQaThn?oc=5",
+"summary": "Scylla Cloud zero-day attack exposes data of 11 customers, investigation reveals Crypto News",
+"india": null
+},
+{
+"title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGFDS2kwdm5YRHZRWVVXWi1LaFllUWVOaWN1b1dvbWsyRGJVZmpOeElnTEloX2IzTFdaUFR0NHRKUjVaMUFadE9wM2lVSThnU2NpU291eWk1dzBuaUFYSE95MTFvSUZGbFYyYlQ1MWItdm9LbTFCYXYzZm9LWU9FQnpUUFJjY0NsWTVQaUxPa0tIdTY3TnBkdkdYa2hTMVNjZWNqNHdrYWxvZGJiTlBiNklKeGVhWlk?oc=5",
+"summary": "Portugal puts cyber crisis office on alert as AI-driven attacks surge Reuters",
+"india": null
+},
+{
+"title": "Fidelity customers targeted in latest investment platform data breach",
+"source": "Scottish Financial News",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZVI0S2ZSb0phRXE2aFpxTmhZSlBmZkdLQ05EQU9JcG9yM1I0NWxvaldacE9ITVJldzA2Znk0alZEcGRZeXI5RUY3OW15d013T2g0cUY3TG01Y1dhVHJyZHpaYWdneldQV1JwYXFKZDAxZVd1ZFJsRWtnUVExMVhPbDQ0c3RwekI1R3BzNmhhdXREdzFWd01PSV9pOUVpbkJ1MkxVTDJZX1lDUWNfQ3BpRURYUGJ1cG8?oc=5",
+"summary": "Fidelity customers targeted in latest investment platform data breach Scottish Financial News",
+"india": null
+},
+{
+"title": "Personnel data of Foreign Ministry’s consular call center suffers leaked in cyberattack",
+"source": "Korea JoongAng Daily",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0t5QjJ1am5HazN2NU9rNHBHek5oeGxTLWJCTV9ranNOSHBpRjJqdzRNQy1ieWtvM2ROeDdENXF2R1hxX05PZDJ6RWhaa1A4ZGl3MVM1ckRPcUJVRXdiNjBaNHpEVG5fa1dEcXpVRUNJcFROanlvSFE2SjY3dWE3TDlzQjF2TUtwVlpsdnA4ZmFMTlg3QVZSNzFYcjJycG5teGt1emF3RzR3VEtjQlQ4RE9xRm1JX0U2Q2xpcHFNZ2xLcHFTMnM3d3FMNmoxYnotR0E?oc=5",
+"summary": "Personnel data of Foreign Ministry’s consular call center suffers leaked in cyberattack Korea JoongAng Daily",
+"india": null
+},
+{
+"title": "In 'Toon: Hacked",
+"source": "Bay to Bay News",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11UXoxb083M2EtaDB4ZzhPVWpjNW5QTDJoNmhMMVZDVldoRnVabHVuLTk0UEFYLUlhV3lKR0hTN1JLelFjMmFSaEZ3UlE0dFk2YnFwY0dmVEo2N3Q3UVpvSHhvTnQ?oc=5",
+"summary": "In 'Toon: Hacked Bay to Bay News",
+"india": null
+},
+{
+"title": "CERT-In Warns Apple Users Of High-Severity Security Flaws",
+"source": "Sarkaritel.com",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEpYUUoyekpWLVFleUNCMUgwTWkyNnJNSTlsLUFQM0VEaERzOTV6WDZXenFuWEVXSTdFT3FNX0JvUWhzU2lpTk1pZkZQeXFPeWU4a2NMNDNfOTNSR1FNSVEtQThnRWNiMFoweU5pQ3JpZEFidmtobFNfTUVmOXNtVmlodExTYWs?oc=5",
+"summary": "CERT-In Warns Apple Users Of High-Severity Security Flaws Sarkaritel.com",
+"india": true
 }
 ],
 "OT": [
@@ -210,6 +280,13 @@
 "source": "ColombiaOne.com",
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGh1eVVaVFRac0RfQWR6blE3bXpfU0MzTzZHVENaOHhobHF5ckw4VTN3WkNkZHB3WkNNbEUwbmhuc3FlZi1nWlRRbnB1TVZITnl3cWRQUy16dGFxNHpqRjFTWXJPakJ2SHp2Z0lQVGFPTENuRHBSdGRrQWROcnFkekVrU3RRMjdmaVlBajRiSzVXUmdpVjVrVkJKVzhZOFZRNTYxa1l3Wno?oc=5",
 "summary": "Colombia Ranks Fifth in Latin America for Companies Hit by Ransomware ColombiaOne.com",
+"india": null
+},
+{
+"title": "AI attacks expected to heighten risks to UK infrastructure, Mitsubishi Electric warns",
+"source": "New Civil Engineer",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQVlUUXZ2Z0xyMlNxb2Jfd3dlRDA3YmJXeEphT29LX1QwSnJXQXl3OTRVVy05akV4X1RnTFhPUGN5cXpKZ25rcUpzbjZ3bjVVZkZlcVpCa0d1ZzBMXzc2LUQtS3RyYnZOcWJ5WGpIQUUwT3llVjBiX3EtSjBsYnIyRkRuSzlFLXZSUUFORnpqelo0bm5Oa19NTE1jaUJ0TlF6cTB2d2VqLVQ5MW1uSzZfczlmdXg2Y2JFU1Q4NXQ3SDJLTFhWQzdpN0oybVR4blJ1REE?oc=5",
+"summary": "AI attacks expected to heighten risks to UK infrastructure, Mitsubishi Electric warns New Civil Engineer",
 "india": null
 }
 ],

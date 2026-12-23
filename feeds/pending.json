@@ -636,6 +636,111 @@
 "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ka0I5bm9lVENlMXEtTW15WHRIdG9GS1h5ejl3RW1takVnR0pFRG1ndVZFUzFFeG92RGV3WDNQbk84cFFmYi0yeEItajBkOTdsLWx1d0JpU2JnWUw3N2NRYk9YQ0bSAWpBVV95cUxNUkJHSnJzVkJkaW11VDc1ak45TTVuemM2SXd2anRBbi1BTzFfVy1WWDFDZnJXd0NFY1dQMXVubTRqS3JzVmZxQTZRMEc5bkRLSWxXNGRpNHg5OTdaWEt3RjlpT29SeGdPRzRn?oc=5",
 "summary": "Hackers Exploit Critical ServiceNow AI Platform Zero-Day to Execute Arbitrary Code GBHackers News",
 "india": null
+},
+{
+"title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+"summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+"india": null
+},
+{
+"title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+"summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+"india": null
+},
+{
+"title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+"summary": "",
+"india": null
+},
+{
+"title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+"summary": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
+"india": null
+},
+{
+"title": "Compass Housing Alliance Data Breach Potentially Exposes SSNs",
+"source": "ClassAction.org",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdWlfcUVJWl82anhNWjc4TVFVZHItWmJ4WHo3N0pIOHg0M2VXWU9FUDl1RGNJdHQzY00tVUxnQjU0SF83eG1BYVdoV3NhQ2dNYmcyUU04V2FlUzI5bGhxRW9lY1B5N01PdXVpT2FZQUZXem10NGV1Ylp3ZVV0MDR3dnN2enJJTHZjb1dNUFpLdEk?oc=5",
+"summary": "Compass Housing Alliance Data Breach Potentially Exposes SSNs ClassAction.org",
+"india": null
+},
+{
+"title": "AT&T to pay North Carolina more than $2 million as part of data breach settlement",
+"source": "CBS17.com",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUFZ4TjJpbk13V0Z6YzJUcEdQanAzUUhLeEpVX2F6OUVLemNieU0xQWIwUTlqSUpqT2ZXNXZCc1E4RXZGQmsxa2d0TTJXUHpKMkhhN3hXRV95Ym44cG5GT3N5QWw2X2tMTmdmT0E1VFREdHJlLVBrMnBDVG5RczhLemFKZ2o5TEQ2dTk5cFdfUW9LUW1oanEzV19RdFRpOEE0TnB5X2xWMVNpaE54bklWMXVGNThEclVhLURxN2pxdjFmeGE0SUHSAcsBQVVfeXFMTmo5Um02MG1NTGFkMmJkclByZUtucUw3dVgxS3FsQXJzZEdfRHU1emVjZUVBdWlNU3ltZVRxenhnQVo4MWZUV3I2amdWcEFaWm9GTkZSYnBodldKYjBHaHlHSHBaOXVPU1U3eGt4UHQxWXpYc1Nidlg5a0g3M2pqeGVtc2VTaXY3UUhvdHQ5VFFjYXhScktHdkJQcUwyMWlPN3VyclNrMXRRdVFxbjB5NVlyRUcxa1VpTUdDVVE1RGMzVm1lX2ZvdmRUTVk?oc=5",
+"summary": "AT&T to pay North Carolina more than $2 million as part of data breach settlement CBS17.com",
+"india": null
+},
+{
+"title": "Barbour Discloses Customer Data Leak Following Cyberattack on Former Vendor",
+"source": "Modaes",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbWc3N00xWnBTOFhZZmNDZF9uRE43NVoySWZrZ1duX0NORi1ja1U1Nmc3dVVMd09ubk9uOVVpSnZlS3Npd3VQcnJQcjZRbi05ZUdIbDJjSnNlRkpvZXhnYWk4cVN4SHJNNUQxSzBnaWNYSk5rLUFhOFZnSWlTZEJRUmVTdWlIenBoVE5hV2E5MmpjNVlDXzNNNFdCS2tmNlVtaGRXeXgzX1lkcU9lczZqam9DRkpGZTFzc1E?oc=5",
+"summary": "Barbour Discloses Customer Data Leak Following Cyberattack on Former Vendor Modaes",
+"india": null
+},
+{
+"title": "CISA orders urgent fix for exploited ServiceNow AI zero-day before Christmas deadline",
+"source": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2s1R3cySU5hUW5GVXJGWVdSdVFWNkZWVm9XYWotN2lVVlNUNU9XTldiZUdEYTIwbWRIY2daUHZ5Y0RqODJqamlQd29YdDJOVGs3NUZIeHBUSEpzUnNnS2ZBazR3QWN0OUt0Z010aHh2VENMRGE2M09SNzlnV3NIcXkwZzE4d0RwNjBNOXJTZlNSamNCeWtlZDBjQW01Y3BCa0JZ?oc=5",
+"summary": "CISA orders urgent fix for exploited ServiceNow AI zero-day before Christmas deadline CEO Economy",
+"india": null
+},
+{
+"title": "IKEA France hacked: personal data leak affects customers",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2ZVczVJellaSWVCR1RYTFdhcnNIY1RhbHhaSzMwdFBSVDBFZ3R1VFpYVTZSYUdpMldTdC1FSU5DQVQtMUNjdlZUanZ2SExFWTRQZUtucTBld19keVM0cUNvNVZyT0NZWkRMaVdSOXZPTWFQcG1xTVVJbUR5OEJsV1FtWXlnU2dkeG9jX3hyTl9SM3FFclJB?oc=5",
+"summary": "IKEA France hacked: personal data leak affects customers French Breaches",
+"india": null
+},
+{
+"title": "Guitar Center Black Friday data breach sees more than 4.3 million customers have info stolen",
+"source": "TechRadar",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMTk1NnowX2VGQlhzYkVwTWhDdVdvX2dLeGw3R2hDR3NGcDNiZGVKcUJUaHUtRTBzQV9GZFFEeGZBVjlVNWJIZlZWYmNBd0hId2RrdzJEdm11UjR0bWxGck5yaHh5eWl1aTJ4d3ZRS2dLbGphTGlnOG1zSGEyd09zTU9PY3E3VTNteWFvcDQxN3VwOHV2Uld6YUNwNk1qZEV1YlFoYU5aQXJjQUtjYUhWcmNRdGtCNEZFVFZselV2MTNiYUY1eXNsaGg5WQ?oc=5",
+"summary": "Guitar Center Black Friday data breach sees more than 4.3 million customers have info stolen TechRadar",
+"india": null
+},
+{
+"title": "Fidelity becomes latest UK firm hit by data breach as customer warned of scam risk",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3RDeDYyQjZ5NHRhN2p6UnBJOWpaUzE3Skd6NGZCRzJtdElURlk4eE1DRkN1MzZOWi1EMlJHWHFkUHB1T29qMWhaVW5adkItdDloMnFSeFJvbzFlWVBTTDBzZkVhaGtQV3A3LWVLMFUxOV81VnVrelZYY1YwQllid2VwV05MOWZiSjZmUG1jb1pLdw?oc=5",
+"summary": "Fidelity becomes latest UK firm hit by data breach as customer warned of scam risk Yahoo",
+"india": null
+},
+{
+"title": "All the major organisations hit by cyber attacks as hackers target Fidelity",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQl9DLVkyZUhHSGc3MXBKeWdybEZRMU81WWJ2cmFBNVViUG9fcEVLSzlpWW84X2Q1X2lPemNyZGtFS0ljU0Y3TEFQbUdrOG03a2loOS1nN1RENDB5eERjckpQYVFqNlVKUzB4VDNVSkhvQS1XNmpSQnVvYXBRbnZZZTRZWDlNTkc1blBNYkxpa1MxYzl5bTFlV043WW5NanVJNldZN3d2cUx3UXBhUEhQNXVFQlQ?oc=5",
+"summary": "All the major organisations hit by cyber attacks as hackers target Fidelity The Independent",
+"india": null
+},
+{
+"title": "CBiz MOVEit $7.2 Million Data Breach Class Action Settlement",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MSHFmaXRRLWg0Y2NNeWZWU1d2UUNLemVkdWZUSWlYTXpaaEtEZFlyTVJVZVpRYkNxVll2ajBWSXFZRm5OXzV3amF3UVRYeU5Fc3JEOHlXSUdCT1pnNkt3eUx3MGd5dDZCcDVjcFRHMA?oc=5",
+"summary": "CBiz MOVEit $7.2 Million Data Breach Class Action Settlement Claim Depot",
+"india": null
+},
+{
+"title": "Speedo alerts its customers after a data leak at Yotpo",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMlV1c25mZHRrNVFPVXc5WXlCZDNfWE8wWXRYQzI1VG83MXk0bXRuVlZzTzl2a0I5Q0ZQemppNll6XzJ2cGZSWmxWVGplV1JKM1JsRUMtWWVhNFZGVEZtUXR2MTBzbERkbVJydFlIZENiLWlvWjRLSVhBMVN4djhiQ1RXelRfcVU3bnRGTmVrRzd6Mk5CdFdTOWI0UzY1aVJNWFE?oc=5",
+"summary": "Speedo alerts its customers after a data leak at Yotpo French Breaches",
+"india": null
+},
+{
+"title": "Yazio Breach Exposes Fitness and Personal Data of 26.5 Million Users",
+"source": "eSecurity Planet",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVFdPUk9yWmMxSGZIeGdxQWhrM1FrZ1BIWHkxSHdPeTM2NTRJWEVwX200WWZUczlGNkJYaDNEZEh3WFJiWVdwU3JlVU1KVXZWWDc4VndSdkVhRTBnQy1vUTJTZXJPeFVXbmtPRVRuS2RZNFBjR0JaNEtXYzNtSHlvUHZn?oc=5",
+"summary": "Yazio Breach Exposes Fitness and Personal Data of 26.5 Million Users eSecurity Planet",
+"india": null
 }
 ],
 "OT": [
@@ -672,6 +777,13 @@
 "source": "Penticton Western News",
 "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0Jnb29OWWxsQ0wwY3p1UnA5RFRJMUhCUUlUSzRmZlJMeE8xekVlT1BiNGFSblV2ZTVFcXZfa1VmNEdNZ1IwbGxhSFJuUUtXVGtYZTBraFliMHRDVWx5NzZ5UDFMYlczQ1NtZFVPZ3R3OEdocVJrZFFwOEc1VmZCam9YNFotamxVOTdSNU9LYTFFSnEyZnB0bFZB?oc=5",
 "summary": "EDITORIAL: Risk of cyber attacks a serious concern Penticton Western News",
+"india": null
+},
+{
+"title": "Britain Launches National Cyber Action Plan as Government Targets AI-Enabled Threats and Ransomware Risks",
+"source": "IndiaPost NewsPaper",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa0dsQ1lsMWc1Yk1YdkF2Zy1Pd3NlYXRYalRneV9YTGhMbnlrQmtKSlV1a3c1bV9wdW9ja0VhYVphdWV3UWZWMERLemRWcDBHOGJvaEY5RkVqclRxZGNnUnlCN0puZGNkemprbzJiVF8zR2h5S3E5aXJMbEpJbkVjb01lNjZCNWExeEZ3aVpSLWhJRkphc2RWTGtlUzZrMlFTUXRuN2FFWE9jczZCVE1IQjZhOFF5Qld6dzBEWnhjdzJrMDAxYTRZ?oc=5",
+"summary": "Britain Launches National Cyber Action Plan as Government Targets AI-Enabled Threats and Ransomware Risks IndiaPost NewsPaper",
 "india": null
 }
 ],

@@ -335,6 +335,41 @@
 "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUFrbmZrQjlDaXRQRTRvX1RwNmdzWU5KaE1xQVhqbmpLMmIyVFFVNFp3THlrTmpXT1dVU21vOU51anhDQUVxMzNPTUZaSnAtWkZ0eDJKMXZCYl8xdDl1OWl3WjFnQ2pPQ2trTTV6azJjRGxuQS1WUU9pdkl4RHEyOU9pMGRRQTB3UXFYMWxFWnhsNUZXc1hjVjF3SjdIc2xlTUtyYk9jajdadDBCWTJ0NA?oc=5",
 "summary": "CloudSEK allegedly hit by cyberattack, hackers claim data theft www.thehawk.in",
 "india": true
+},
+{
+"title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+"summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+"india": null
+},
+{
+"title": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+"source": "Intelligent CISO",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOElZbEJManJuTFhZX2h0ZmRFMWFudmJMQWlzTWlZZmxqeDFEbHkweUFIZU10TmlsQ0c0MXlUOGcxWTZ1b2g3al85STVoVk05d1NMbENHcjVkN1NiaUhvc3dUaTVQMkdkVW15R0lCMS1hMmxaWFktM2RLUTFxRnM2UW11RFNSNHVyQjQyZWpoZHBYMm1uU0IzODBuOXlBd245UjF0bkJ3ejZneU9ucVViUmZIWEcwNnRaNTRpa3NoUGtvYWRP?oc=5",
+"summary": "Sompo Japan warns of potential data breach affecting 27.6 million customer records Intelligent CISO",
+"india": null
+},
+{
+"title": "SafePay ransomware gang claims Apple hack, threatens to leak inside information",
+"source": "O’Grady’s PowerPage",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGhQWmwxMTYzaWV0YkF4c2Q5RVhGWnZrY2Z6TS1wQ1k4RFBjSHdQYktUUTZUTU00U2thN1ROYVVKdzdxY2xGOFAzZzRDSjM0TDlOQUVIZ2dFNW9sN1VzNFcyQW03U2kwV09sOXdJWkV4bE1kbnpSX1JubkV1aURpZE9qSnljbFowXy1USldzSXpHbjh2aGtOVVFWZXhMU2kwTEk1aUR0bEM?oc=5",
+"summary": "SafePay ransomware gang claims Apple hack, threatens to leak inside information O’Grady’s PowerPage",
+"india": null
+},
+{
+"title": "Swiss insurer Vaudoise says hackers used AI agents to steal customer data, including bank details",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNE91Y0xhNXRPTk5Ya3hMZlktZUFjQXdLUXlQT2UwSUpjbnJSTUFlNUcteFVHcnhFN2FXbFlpOGVUYXJaRXRKRDcwMXBpRDM0OXRWVEFfU0NQTU1xTUhwMnQzRHE?oc=5",
+"summary": "Swiss insurer Vaudoise says hackers used AI agents to steal customer data, including bank details Hacked.com",
+"india": null
+},
+{
+"title": "CERT-In flags high-severity vulnerability in Apple devices",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcnNQTHA4bGNhMkFfRWxfTVRSbTNuTmsybHJWY0x5MEI3ejFRc3NsbEZUbzB1eDlpWk5JbGtvazZDVW5iUWRTdy1wUDdGUUpwTFhwWnAtZDJ1QzlrX2hnUmFMR0hITDF5XzZtMlhYVUxJTjZGVGpIcHVwSDlOVjRYYXc4VkdQYkRncklTUVoxZzF0LUk3VlVEZk5UTm9FcjZ2MDV4a1Z1TEtMN2ptUTcybjcwcE9HUTBScDNNaVFqanhYdUl3eHBPRlhZd3Z5TFNudW5Pdm1xQdIB3AFBVV95cUxPMVJiaUJPQmVnUEVfVE1MOVRJR1NmaDZoM1hyWnlhdG5janRabWlidGs0M0FlREZfRk9DbEQ5RlFncGRaVVRFYlliYWlqcmh6cXBEbU5ZTGpPTXFTOGlqYzJ5QmgyZzFyeDMtQ0hfd2Ntb2FDVVVMT3lVV3VMSnJIdEtvbDdzODZ1cWFWVEYxUE9MRFNvNGlUOHc1NmJjQzB4QWV0YlFMbnRuUklBamJ3MEVLV3JjczVqLUdMdndha1Z4anVBN2xWY2RuOE0yMWtRLWRBaWZWUF8yQ1c3?oc=5",
+"summary": "CERT-In flags high-severity vulnerability in Apple devices ET CISO",
+"india": true
 }
 ],
 "OT": [

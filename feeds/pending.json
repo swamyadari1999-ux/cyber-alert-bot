@@ -111,6 +111,83 @@
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTNuLTRKN0ZtVFJYek1oOTdUMUdKb1BCNjRwRk9pbF9HdEN1SHk4cVRQZktodzJnRXh3aWNtbk5MX1ppeUhINGZpVXVjb3FaY2Q4YkxjME1WUVhneFJ3eWRPbHJkUFU1MHhWMC1LUERVbWtPNERPaTRYT1RzY2w2ODJpcVFQVy1KUWIwbnhtQdIBlAFBVV95cUxQRG5tY2M4R1lZZG9mY3BSUTZneG1DX3JZTHpHNThtbk13b1RKNG9ZNThrOE5GQWQ0ODkybXpaTEtXR2x4V0ZxbTJ1ZUt3cHFIRTVoN0phRnhRRGFYYzFpZnBDejNtRFRHelFCWUNKalFfbFp6VlRmbEJwQTJTZ2oyYUtUNjFva0g5RDlVZEZ4cWl0Zms3?oc=5",
 "summary": "Bank of Maharashtra cyberattack: Rs 92 crore stolen, latest updates News9live",
 "india": true
+},
+{
+"title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+"summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+"india": null
+},
+{
+"title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+"summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+"india": null
+},
+{
+"title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+"summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL In",
+"india": null
+},
+{
+"title": "Crypto Attacks Triple to Hit $9bn in Losses",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/crypto-attacks-triple-to-hit-9bn/",
+"summary": "TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026",
+"india": null
+},
+{
+"title": "Dicker Data Breach: 62 Microsoft Tenancies Targeted",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX19XS3pROU1ueUVyNTBUTVJaZ2tOX1dma2FvNUZkQlVsc0gzVFhEc25ULW81RzhiWU1WU1ZaelVhczZKTTZBdE1DX0w3ZUw2b3FCVmR3akl3MElNNVhwdnlfWEx0Z29wdm1KaXRnOUNURHgyMVlfWmttQ1VLU2FEODJOMkNFTWhGZFFSSzhPemw2YTM3eUpaX1FhYkl3OGtkaUpF?oc=5",
+"summary": "Dicker Data Breach: 62 Microsoft Tenancies Targeted shattered.io",
+"india": null
+},
+{
+"title": "Rakuten Securities faces damages suit in Japan over asset data breach",
+"source": "MLex",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQU9BMFptX1hqelUwaHVTTnlMUzhocU43dDltOGNjZ21XVW1sTHVnenFsNTgyWTN4ZFdPNUNjRGFkb0Mxc3dWVXR5SGRWbGRRcTI5S2FEdEZFWmlsbFFvaFljT1d2clFVSndZYlRpNkVFQ1hscXR1MFpaNmRvM3IwRW1fRmM3a005aFBjeHRMNkd3Z0xncHdWTjRZOGFSQTUwSDl5WHRzTHYyd3pvbjJ3aDl30gFaQVVfeXFMTVNIYXlXTlBVRXFQOVhhYlRTbjZjcXN2bk9hZVNidGtpNG5mQ3ZjcEEyeDZ4SFlWQWZaMXNvU0hubWNQb3BqNWFqY2RYaXJRVDBrTlQxallqNUJB?oc=5",
+"summary": "Rakuten Securities faces damages suit in Japan over asset data breach MLex",
+"india": null
+},
+{
+"title": "Apple Patches iPhone Zero-Day as CISA Sets Dec. 25 Agency Deadline",
+"source": "ClashReport",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRG1tNk9yMllmaE1qeHZ0R1ZwSU9ZdEdCNC1rSUE5Z09OSmlTUU1GOG9qUjJkQU5FdFA5TEpCN1VjNE1uZkNuUVdJUmUyd21FYzJNakl1dHRfU3h2amhPaTlJNnZaa09RMkRXM1Z5VkNteFlLNlFrNTU2enVxeGs4eV9jc0pvS3JERVZJNEtNeXhGczJNZzlaM2xhS0JtVTFoOWhFOWp0Q2xCX19QVUtwMjE1end3N1BH?oc=5",
+"summary": "Apple Patches iPhone Zero-Day as CISA Sets Dec. 25 Agency Deadline ClashReport",
+"india": null
+},
+{
+"title": "News - Quest Diagnostics data breach affects 2.45 million people",
+"source": "teiss",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFJuY2t0UHRGWDQwME5SMV9vMzNBbXc1dXI2cDVkRXQwbEJ3YkcyZ2dScTI0eDhqMl9DT2VwQ2MxLUV6aUlTdks0U1lvaHNaMVBGSTlhSWxHTWpSMGdNajJ0dDJBcFg4RExWSmVnMVBVNDVEVlZ4VFdwTFc1VkxxMUVhTGxQaXlTVVFNdm1XckhXem5xdjRZ?oc=5",
+"summary": "News - Quest Diagnostics data breach affects 2.45 million people teiss",
+"india": null
+},
+{
+"title": "News - US fintech firm Vestwell data breach affects over 675,000 people",
+"source": "teiss",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEJLTnYxak9DR2NfMWlPT1ZhUXQ2djJ1WG5HcDVZWGVvc0RQMVZLaTJVbGVEYjZ6b1NlUHRMXzZHLUpZeWJ6Q3o2dlM4SVY4S0FqVGJfb0s2VUNNWVA5akF0a3hTb1NsYVVRdmtoUEdlMDNXZWtya3BzVmQ3bHFhcWVRcF9ORXJ1bENfVHlBYVM1c09GY2J5WXBEcVVPQzQ?oc=5",
+"summary": "News - US fintech firm Vestwell data breach affects over 675,000 people teiss",
+"india": null
+},
+{
+"title": "Bank Of Maharashtra Cyberattack: IP Addresses Used In Attack Flagged A Month Ago",
+"source": "The Quint",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0ZQMzhoNC1NMS1vMm9MbEt0emRwcjhBWWhuV0RuX05TejlCYlNOeHJQdlN5V3BhN2ZhQThHelNydm9fSlJKYi1Nb2pzWTAwVlRiM1B5ZFM3WjJHLUkyZ1JldGlpalBTVzQ1UkJ0MFhKTC0yNHVnWE9pbmNyNFRITDd5dVB2SFNKTVdNN21rZHo5WGxRYU9uLXExeS0zNVNJWXloSVZENWJsOEnSAbgBQVVfeXFMT0lYWjFhblNoaFhfMkRYaTg1UHlFWTUwRUFESTAtN2FJX1k3QXVfR25EX3ZsUEhHSHg0SWI0dWZmczhDRnNEM2V2TE1ObmI5ZW01a2g1MnhSRGRPRUptWjlWQWlBdTZzZmJ2NTVseHhtYUhRZGFuMG5wczRiT1NOb1g1VlpZRVBSMjBlNWZfSkpVdHZodGVuRXNGOWJxc2tYNWVNbThlTDAwdDd6MlVGRTV6Qkg4bExPaA?oc=5",
+"summary": "Bank Of Maharashtra Cyberattack: IP Addresses Used In Attack Flagged A Month Ago The Quint",
+"india": null
+},
+{
+"title": "​CERT-In Issues High-Risk Warning for iPhone, iPad and Mac Users Over Security Flaws",
+"source": "The 420.in",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFZQOHBFSTNfellSSVVjS0xwTnpsb0VFQnozMnBMNE9IWExEdDlHa0twWXNVVkpvY1AwcVcxY0ttU3FaWmRUck5YWV9iMklydXc0QVhRcXU4NG4xRjlVSDBMZUszSVJHRXpNVWRhNV9BQWE4bzAwX3pUR0liOVRzbDh0QVhZdUZpWHRtM3ZEN21Xa3ZmNHN6UFNFYU8wYW8zei1v?oc=5",
+"summary": "​CERT-In Issues High-Risk Warning for iPhone, iPad and Mac Users Over Security Flaws The 420.in",
+"india": true
 }
 ],
 "OT": [

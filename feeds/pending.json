@@ -55,6 +55,41 @@
 "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQU1uQi1iM3ZjZzM4R0FLSU8tbWJ1WlVzREhVSzRXNjlaMTNud0hsTjdNVC0xLUdhV1RHNFRlazBMbTFHMVFDTF9jV2R3bDNCcU9xRXdyajBaYWdUeV9SNTktUGNHVk1GeHRiZEE5MF9DbXJPZ1BCc1lzaENUdHItZnBWR3NHcXV3ZUtVWFZyQTE1TDBadHktR2ZkbG85eXJNSkJFbGNmalR0V1pJT1h2azZwRmVodnN5aEdLSy1ISVFjdHhiVHNzV0RRMlJQYXlmcHfSAdcBQVVfeXFMTkllYmtrcjNWaWFhYkVmMVE3T0FUSEFyd0Y1R1NfUG5Ob2JTc1ZKQlVibDc0N3N1MzhSQ1J2Vko5Q3otSFp3ZU9LX2prdEs2SFdVXzJuZ0lFNTZIZmt3SDNpV19jeEQ2cldoNmRRUmJNYlJBZVI1NlY5Y3lsd3BVY1duNXVpRnMxOEpydUZCVVZpMWFoREcyaDBOV3U4aExoSlVPNE9pU1UtVEtpSEN2T05KclFHQ3VqcGlLMFotR05zbkZHbndmM0ltOWZ5STVVRXdSUTVDbm8?oc=5",
 "summary": "Apple patches iOS flaw that may have been exploited in targeted attacks Business Standard",
 "india": true
+},
+{
+"title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+"summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "USPS Cyberattack: Hackers Claim Theft of 5,700 Passwords",
+"source": "varindia",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQkVpaGw3azcxU1NMSHBrQUhGek05TDJzaFkyVWh4ZEJ4WThIeWpnWExBSFFLX1dYU21CcTFJUzNMNGxZdFE3OHFTYk1hRkRZaTVCUnRLZ2FoX3VzdEFXUWZmZ1lYNDNXdVktUGtWbTlNaHVnSFo4SW4zdkpjWk04Rmwzb2FhWmtja1BoQXh3?oc=5",
+"summary": "USPS Cyberattack: Hackers Claim Theft of 5,700 Passwords varindia",
+"india": true
+},
+{
+"title": "Global Secret Group Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+"source": "SOCRadar",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEI3YzlabFY2VmVWbGxJdzAtNVBEdXU0WGRTSjRvZ1l6MGE5X3JDaE5KYnZyZHA3ZWhyVTRlLXEwYnZQQWtpa1RTYzQ1ZHlTSUN4NjFfVmFUNkJNZUc3RUlIWVhseFUwNkZjQWgwaXNXQ1U3UEFEWTdmYnJaeFlzOFRJRnFubXNE?oc=5",
+"summary": "Global Secret Group Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
+"india": true
+},
+{
+"title": "IPhone, iPad and Mac Users Alert: CERT-In Flags Multiple Security Vulnerabilities",
+"source": "Mashable India",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTNETFU0a2Vtc01lNE5WaVctaHAydW54TURGckNkTlpSbVZQYk9vQU1MSEpkdm1LOU1VZHBRWl82TW1VV3lPV0ZkWUlmbVU4aVFxY3hiWjlWOFlMdTlWWm1TRk03a1AwQnF1b2d0cF9COVIzNW9xR1NTczRzYjV4RUxwV0VqWTFTU2prZVQtajdudlRxRmFCYnRzWnhmemx6ZkZmWEN5T0hrR0x0ZWVoNGlQY2RkUQ?oc=5",
+"summary": "IPhone, iPad and Mac Users Alert: CERT-In Flags Multiple Security Vulnerabilities Mashable India",
+"india": true
+},
+{
+"title": "Cert-In flags high-risk vulnerabilities in Apple, urges users to update software | India News",
+"source": "Hindustan Times",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcjRpblRKTER4a3VuZDl1MmVCdGlrbnFsOF9PLWZSVUtKRG9KUnRTOUgxZzRNdE1Va2I3S085SVJhSWNzVkhtbWR4QjRDZFUyX0tvR2tXamxhcndKZ1JiX0xzLUEtZk1saE9xb0NsQWEyeXJVSzFXX2pIekxqNk9ESWxzUWE0NEJiT1FDR2dPV3hleEh5V3cwZEtyWXhHZWFEeVRUWnplQ0NQQkROOUdtclJ5S0lfUFgxSkdHRXZxU0hFTFp5bmd3WllFQVhzQVZQTUFveGkycUNRQlp2NnfSAd4BQVVfeXFMTnI0aW5USkxEeGt1bmQ5dTJlQnRpa25xbDhfTy1mUlVLSkRvSlJ0UzlIMWc0TXRNVWtiN0tPOUlSYUljc1ZIbW1keEI0Q2RVMl9Lb0drV2psYXJ3SmdSYl9Mcy1BLWZNbGhPcW9DbEFhMnlyVUsxV19qSHpMajZPRElsc1FhNDRCYk9RQ0dnT1d4ZXhIeVd3MGRLcll4R2VhRHlUVFp6ZUNDUEJETjlHbXJSeUtJX1BYMUpHR0V2cVNIRUxaeW5nd1pZRUFYc0FWUE1Bb3hpMnFDUUJadjZ3?oc=5",
+"summary": "Cert-In flags high-risk vulnerabilities in Apple, urges users to update software | India News Hindustan Times",
+"india": true
 }
 ],
 "OT": [
@@ -71,6 +106,13 @@
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcUxUWjVrNmxUUW1GNTFoaDhTaU5zR1RKQzBycDJOc3cwQzRlWGhNUnZLeEFHRXRIZF9TTVJLMEpjME45dzdhQ0xvcDc1c0FtdTA0QzlHWjhrQnFNUzRQZV93TGw0NDZYdmVJMW9hMVNadE1kX1pDa01OQS1nVE9UNVp2LTJ0SVRMVmNCdnlBbUE1dGg4QTdyZWVEYw?oc=5",
 "summary": "Poland Sets 19 Cyber Steps for State Firms After Orlen Hack TechnoSports Media Group",
 "india": true
+},
+{
+"title": "Colombia Ranks Fifth in Latin America for Companies Hit by Ransomware",
+"source": "ColombiaOne.com",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGh1eVVaVFRac0RfQWR6blE3bXpfU0MzTzZHVENaOHhobHF5ckw4VTN3WkNkZHB3WkNNbEUwbmhuc3FlZi1nWlRRbnB1TVZITnl3cWRQUy16dGFxNHpqRjFTWXJPakJ2SHp2Z0lQVGFPTENuRHBSdGRrQWROcnFkekVrU3RRMjdmaVlBajRiSzVXUmdpVjVrVkJKVzhZOFZRNTYxa1l3Wno?oc=5",
+"summary": "Colombia Ranks Fifth in Latin America for Companies Hit by Ransomware ColombiaOne.com",
+"india": null
 }
 ],
 "last_digest": "2026-12-23"

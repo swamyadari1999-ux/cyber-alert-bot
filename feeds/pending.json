@@ -97,6 +97,83 @@
 "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
 "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
 "india": null
+},
+{
+"title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+"india": null
+},
+{
+"title": "Cyberattack at Basware: a global e-invoicing giant used by major French companies hacked",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTN0SXNvSFV1VDRfRGNCTWRCSUY3TVZIQ1htdnVUQ09nNXlTSHlCT3JwLWs1MHpTMkVWLVVDVkVHcmpFQ1JMdXl5NHV2cUxuejhHMENWLXBQUXR2NDVTMjctaU9MdmtWRGNJUVk4VzhnQmZlUVRrYlQxWVVnQXJaSXhZcWFwOWRVSjdkdHpBQm1fbmJoWnNpR1RDaFZaMXhGZEhiZmZvOTloTnYzN20tbEhKTzZnbU1QMjJ2TkRUMA?oc=5",
+"summary": "Cyberattack at Basware: a global e-invoicing giant used by major French companies hacked FrenchBreaches",
+"india": null
+},
+{
+"title": "Cyberattack at Basware: electronic invoicing giant used by major French companies hacked",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeXZxeWpmak8zazJpVnh3UnZ2MXFXZ3o3ZXQ0RXFmZk1fVmtKYzJtdURaVjAwTWtRM1dSTGZRMkRFcVZ1SmJZRUFOTEZlbDRUZ0NvaG1EQVZiR3R5M204ZGVSSVNKakdkdEp0cENZZjQyVVU4cWdac1NrcDE0cEZjdVM1eE5sRV8yTEE?oc=5",
+"summary": "Cyberattack at Basware: electronic invoicing giant used by major French companies hacked FrenchBreaches",
+"india": null
+},
+{
+"title": "Renault data breach exposes customers' contact details and vehicle registration numbers",
+"source": "Escudo Digital",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmtHLTBVeXRobjQtVE9UTVN1bnVwM2hyZmhIWFRjejk3eGtoamRra2pRUnVvZldOUkFpTDNPSFZnckFISEs2XzFKc1JheDJlQlF5elVZVXdKSXFBbHdGemJSczBsTTEwX1ZuSUhBaXZxVlZUM1NPUmt0VXJyNVlHVzFfdDNzZ0F1OFlQbS1fYzNfLU1teFFCQ1BjYmhldlNEQk5RYjlrdmFYZk1yU3NvQVk4a1JUM1UydjF0c3MxVERqQ2h2RnItSEkyWnFjODg?oc=5",
+"summary": "Renault data breach exposes customers' contact details and vehicle registration numbers Escudo Digital",
+"india": null
+},
+{
+"title": "H.I.S. France hacked: 560,000 records at risk",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVl1TTFfek5nN1NmUHhTclhsb19KUXRPeE5iTF9TTThCWlFoVDRFVWVwR2swNWFuNFEyNjFEUHZLb20wYjF1VEdmeTBTejdmWjRmVDRQaFhjNzNIN0tQWWNzV2Y4T1JoZlV5V1pHZmVHN3pDMnltdHFfTjhRNEFta09QSlJtWHNTdjJReGEtaE8?oc=5",
+"summary": "H.I.S. France hacked: 560,000 records at risk FrenchBreaches",
+"india": null
+},
+{
+"title": "Data breach at Rolex Hong Kong may affect 157,050 people",
+"source": "Nation Thailand",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tZXk4eDQtdUVXbnFnYWV5Ti1vdkh6VFhsV2FveU1RMGNPaG5ZNVFtLW1NR3VleXlWc2hhQ2o0dHNmWkltZUJtemNYdVFHUTRNbXVVei1kd1dxc1loVGRZ?oc=5",
+"summary": "Data breach at Rolex Hong Kong may affect 157,050 people Nation Thailand",
+"india": null
+},
+{
+"title": "South Korea power company data breach exposes six confidential military documents linked to Air Force project",
+"source": "Firstpost",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd291dFRqYnlWOWhncFY3dTBTeFlCLU12bjZkbGVsN3lST3FPOHpzbE1rZnMxaXRaSGFDRmFqSWliYVRFR2s4Vm9VSXBnZmZ6eDI1WG1Sb1psb0VncHRVT2hUTENGSzhBc0taTWdpYURJMV8zMHQteEZsMXlCbFpJNjN3MXJPSGxrVDkzUDVNREFrbXJCQWF1aE5vUkREc1R2aWViaFRxYkF6X1dVWlRVVm9pbFYySDlTTUtPM254S1hLZVlTRVdsUFFnaGhrT2tvQ1VwbklfS2RySnNBTGJJZ1VaYlFzOEwxanc?oc=5",
+"summary": "South Korea power company data breach exposes six confidential military documents linked to Air Force project Firstpost",
+"india": null
+},
+{
+"title": "Casio confirms third-party data breach affecting 1.35 million customer records",
+"source": "Neowin",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkRhMmpqdXFLYkZFR0ZxdWgzUVdqVFRFd0xBWjNkTVdMcjNHaWtyX2FpVEpYelFjMkNldlpRekZ2Sm1ZX1Jjc0oyMTkzU05WakhMZXZNallFbnJwQW9FNExuRlYtMTZla3YxNDRjLW9Ed2o1NGpzVXR3S285TmxQYmVtUEljTE14ZE8xOTc4UEtZX01Md3l3TTJ5TXRIYXNYSWluZ1JLbmQ2dw?oc=5",
+"summary": "Casio confirms third-party data breach affecting 1.35 million customer records Neowin",
+"india": null
+},
+{
+"title": "Data breach notice",
+"source": "The Korea Times",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiYnFiX0VkQ0t0NXlkamVoRTVHd0lPaGdkT0RMRFFkSzdjUzZGUVNNWS03cHg2cUZYOUl1RTJUOHNaRFRHb3A3dzdjV29DOWI3MVRnWnM1Y1FhbTAyV1hUWVFRYktTZ0VyNkkxU2U2eXd0cjFDQ0h30gF3QVVfeXFMUGJicWJfRWRDS3Q1eWRqZWhFNUd3SU9oZ2RPRExEUWRLN2NTNkZRU01ZLTdweDZxRlg5SXVFMlQ4c1pEVEdvcDd3N2NXb0M5YjcxVGdaczVjUWFtMDJXWFRZUVFiS1NnRXI2STFTZTZ5d3RyMUNDSHc?oc=5",
+"summary": "Data breach notice The Korea Times",
+"india": null
+},
+{
+"title": "Hong Kong: Zurich Insurance data breach hits over 38,000 customers, sparking probe",
+"source": "Asia Insurance Review",
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRlpST3ZBbnNkcFB3Q1RrWHQ5SE00c3lfdS1uNFV1d0FrUnRZRUxqNVIwNHgwTktycUYySHk3cEFVM1NPWUZEN01PcENSVmd2SElHNF9sa3ZMRU42Nm5sX1V5bXU1VTIybzc3YmRrbFp1M2NVaHVXUkJnejcteklmZGpPRjdfTVZZUzVzLUFIdS0zYXkxRGtLM05uN2hSdmh0VUN5R1BpV09EcTVzZEpKWTh2LWFxZE43allPd2ZjdTZQY0dNTWFVbG5oRnBRaTFtTTIyNnVib01ZWTVLZGMxejFUNUFfQWpWaVgzcW13TWJ3dWlCTjBN?oc=5",
+"summary": "Hong Kong: Zurich Insurance data breach hits over 38,000 customers, sparking probe Asia Insurance Review",
+"india": null
+},
+{
+"title": "Is your WhatsApp hacked? Why users in India are suddenly getting a ‘SIM Check Required’ alert",
+"source": "Business Today",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQnBMeV9IQVZwQkNubEJyc3BodmpKTk9tV3RzUlhRZ3hEbjh4MEpTcnppR1VUakhUR1YwYzlTOGttZWI5UlgyWlcwTFpNcnA5WWZOc0tQQkZ1cWtNbm9FbDU3dWcxWGZPTkh3YWhpUnlWREdxbS1ZSjVCck5JbVQ4SVFzUTNndDZsMEluZEVpblJvYk5fUjY0anowd1J1OWNkSHpheTA1NFpBc0s5YmQzMW5yN2xWVzFUZ3RZMjlnUWRIMjl6VzdkYzc5X1ViT0I5RlVXR1dRY05keENCN2g0MDQ4X3hiSi1VblcxSzlCbzjSAfYBQVVfeXFMTkxpOF9rdkpCWnU0cUJZYzRNZlVnOGd0QklOcnZDQVZ6WTdoX3VjenZRWFN4QTVYMEh6TTVJZHdqS0V6UnR1d2hwNFpnUXJMNkJTVDh5YmliVF9pa2hnWXhZVXU5UW5iWk5oRjhpc2ExNXZET0szNnVzNU85ZGEzWFdjV014eWJjSDZ2LVNxdWtURURseF9MNVRnMWtjRDVfeUhMczFYR1lya2lhNmctRUpva2RWeGlINU5zMDY0ODBDY08wWkZKMUd5a0tTMUlGV0JsUFBMTXNTLTVzM215UG5MS1ZDRkZEb09wd0xvSjJmZ244bXh3?oc=5",
+"summary": "Is your WhatsApp hacked? Why users in India are suddenly getting a ‘SIM Check Required’ alert Business Today",
+"india": true
 }
 ],
 "OT": [
@@ -119,6 +196,20 @@
 "source": "Goa Chronicle",
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHB4VW9yM0Rmb3ZmMWl0cGwyNmxpdVBQN3p3UVMzNHBhNGIzSzNTZU5FWTc1SEJ5M3ZfLTlVZkFWVngwNWxHMlRFeWJPUXl5R2picVhCd19HbjlzYy1PWDI5algxN0FkNjcwTHpxX1pXaE1PenBEb2JIRzZUY0wtMEpMRW5sV3JtUmhfbDZBOTZjOE0wbmc5Wk1xV29YeklrcV8wYzNPTWlCWTRYbkFYaENYMA?oc=5",
 "summary": "Six classified military files leaked in data breach at South Korean power utility KEPCO Goa Chronicle",
+"india": null
+},
+{
+"title": "Christmas cyberattacks sweep Europe: Why hackers target the holiday season",
+"source": "Business Standard",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUFSTjdjVnUySG9EZ3R6ZnFFYVZFZDJuYnloTC1PUlI4N3M2clRQS3Q5VTJVZ2YtVm1mRUo0blFJQzNpcnRxMG9yZXRTeXlTZzRzMVluOVJMem1UUDFzRVVDaUlRVF81ckVXM2gyeXVYOUVPTzE0aHZTdDFxTFFfUUFsOUNINHlOaTl0Z002dlcxTEhaUlNBSk1Ca0pfS0RlZU1BXzNjeEhLS0ZEa3Fhc0E4SXhrZ2JibUJfUUdhcGNWbkZlbFFja2dLZHBHQXc0UUxjV9IB2gFBVV95cUxQZnluVWc5MTFIT0NkbHhyMDQ0QUlLalU4Z290dE5USUxIXzl5aFFfaGc5ZVJXVXhyalQxOEktU0hIb1BYcWVLQ1lodVN5eHJ5dmpJZGlnMWFySjl0SXFrRXQxYUpxZm1pYi01UFdOaThCZWxwUEJ6cmxNQVhKVVlocGd0emk1ZmlnRnlVcU1FUnlJcUhxWnpfcFR4VkQ0MV9CWlU2YzFnYnROQmpKNmF6c1ZzcXdLRDVDMXN5VHRDOGdRVkU4NzVHXzJadUpMMFh4bTF4R2g4akVsUQ?oc=5",
+"summary": "Christmas cyberattacks sweep Europe: Why hackers target the holiday season Business Standard",
+"india": null
+},
+{
+"title": "460 Files Leaked, 6 Secret Military Blueprints Exposed: South Korea's Power Giant Hit by Data Breach",
+"source": "International Business Times, Singapore Edition",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV0xodUhydHVyWmhDODhNMEhzTFhOMWF5MkdzRTRyV0xxRGs3Z2ZjREZ1bzNzR1pZREhzRktyOTZPUTlCSmJYdUgwYVI0akthQlJnSEpHWVpLeUNoanJ1cFl5N1Y5YVBCb05IM0VOZVlHalZubnd3YlNCeGlWc0NBdXd2aHJ1ZU5Lc0VzaFZ0Vmt0NTEzdWVtOHotazZLd3dneTdkY2VqaTE0Q2YwWUZDSFNsYVYycUdadWNtSlpxU2I2eHhB?oc=5",
+"summary": "460 Files Leaked, 6 Secret Military Blueprints Exposed: South Korea's Power Giant Hit by Data Breach International Business Times, Singapore Edition",
 "india": null
 }
 ],

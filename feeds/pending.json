@@ -860,6 +860,27 @@
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaG1tWHFRWkZ4MHRpRWE5TEI1YWxoaTJkOHdHLTVsNko5amlBcVJPQ09EVjIya3FKR0N1d3dxQnJXdzg5TWxxdjZlQkRjeG1ZakZUcXNJWVpDMjVLa0tuT3pUSzBGdUtrVko5QmR3MDFJRFVMZ2YyQi1LRVRkNWkxakpyVC12X3ZnbDFBNE1PcVFTcThwZHFMb0N3a2ZjaTB4Z1I2TkJCLV9tQmMt0gGyAUFVX3lxTE1Cem5fV3U5bkVLTXVQRGt6VzF4ZkhzWGtlcjhHUjJWbWZ3VEU3ZnpORjUyWVNWcWpndUpmbTE5RzZ1UlBVeXhYaGhjVGpLRlFhbXlkZ0dUZFpiWGs1UFBDYktiQ0gyR041WU1ENTBadkhPOVVla2tPQnV2RDhzV1NQUTgtRDdiSTFoZjFaZ0xLT1RjZFFpV0taZ3QwcFVmbDZNV1BqSkNiY2Iwa1dwVF9XZ3c?oc=5",
 "summary": "Hackers could slip in through your Apple device The Hans India",
 "india": true
+},
+{
+"title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+"summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+"india": null
+},
+{
+"title": "Redis Swaps Signing Key After Attack on Its Build Systems",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
+"summary": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
+"india": null
+},
+{
+"title": "Bank of India suspends fund transfers, QR payments after suspected cyber attack: Which services are hit?",
+"source": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYk9NM1BMcWdKNkJDMFhqcWxlVV9QSnNvZ1lVdGc4TnFRTnBfaFRpM1UyWlJPZ1dmVkhJTlpZS3B0LUNxaDhyMkVxVjAxUEFmNDAzZ0M4amp4Y2hPSVppbnltRHJfSEpGVG9lNGVodDJYWEZGOE5WTVozcnRSVEloRDFBRmZyOWJXVjdGRDY5MW5XaFRIaVI1SUozRHF4YUQ3R0FDaFpIcGQ2TE5uYWFFNWZsRF8yYlduMWlnZkZJR1VBQktXaVlKRWExTmtvZkY1OTVMbVZqalo4YTIwSGhUZ1ZScVBacUxvOUVhMEozONIB9AFBVV95cUxNYmE5OHhsRDZ1VXR2VmdQaUNvR0tSZWFTNE95dnYwd0UzeTctME5KMldmQjIxZk5Ba0pDOU9yZThIZkNKc1dNSXMwWTJmVzJpR3h5Q3l2Y2c5d3lfdlhxQkYxWHlNc1V1ZEU4c3FzRjhSR3lmMnNFTW5xX2dUeXBoZExSMVk1ME5oTmczcEZNaHJTR1doaGxRSnl4SjZyQm80R2NRTnhtVVVyb1VwT2EyZDl5SDZ2SW4zb0VDQ054Vl8xOURqM0gwMXg3T0ZCTVc1QS0yN2NjQ0VSMEptVVE3MHZodWZBMjVlRHNLTUsyZ1A5N1Bt?oc=5",
+"summary": "Bank of India suspends fund transfers, QR payments after suspected cyber attack: Which services are hit? Livemint",
+"india": true
 }
 ],
 "OT": [
@@ -931,6 +952,13 @@
 "source": "The Hacker News",
 "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
 "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+"india": null
+},
+{
+"title": "US Govt proposes new rule to block Cyber Attacks on Power Grids",
+"source": "Cybersecurity Insiders",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVZSOElWV3MyOEJLSUVaZ2plTC1URDk3T3czUEZMUFFLR192TzhPekZLN29DSThDa1BSM3d2c2IyUXdBSkg2TWExUUFiaVBYeGEwcXZWUnlHR2dsb25xVlJIdm1QeG9yWEF0ZFllbGNhQXVycWhOYzNEdEJwQmZBRlAtNjF2ZlpQdVZFdjh0MWt0TlRBc0hQWUE0R0hlVHNDeWRSSmJn?oc=5",
+"summary": "US Govt proposes new rule to block Cyber Attacks on Power Grids Cybersecurity Insiders",
 "india": null
 }
 ],

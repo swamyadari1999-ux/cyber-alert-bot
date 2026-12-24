@@ -944,6 +944,55 @@
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GOVNvYm0ybGpfY2tDSUljaFlDbHkwT1ZiYTFicHhpa2oyLXlDQjk0Um1Jc0cxaHpkWkxtcVBUUDFKb3RzYUpCcFZyWDNIcHExNkNLSzMtUzJmemUyX2ljOHZaZFd6VUp4aDFrbg?oc=5",
 "summary": "Ikea Canada says customers impacted by personal data breach Global News",
 "india": null
+},
+{
+"title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html",
+"summary": "KFC Japan warns that a data breach at a cloud provider may have exposed personal information of up to 17.45 million app members. KFC Japan has disclosed a data breach involving a cloud-based analytics service run by an external provider. The incident may have exposed personal information belonging to as many as 17.45 million members […]",
+"india": null
+},
+{
+"title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
+"summary": "A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language",
+"india": null
+},
+{
+"title": "Vail Resorts Confirms Hackers Got Into Its Systems, Staff Warned of Payroll and Tax Scams",
+"source": "SnowBrains",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tcUkwa0Z3NExJZ0FqZDZTcVlUeUxjcWZ3TE82SU14ekY2N0RxZk5xUWtpVWQ0WU1UdUVmeWhSbFBsUlpQY1BTd0VGSFNuWTQ3em1NSnIySERLUjVO?oc=5",
+"summary": "Vail Resorts Confirms Hackers Got Into Its Systems, Staff Warned of Payroll and Tax Scams SnowBrains",
+"india": null
+},
+{
+"title": "Isautier hacked: data theft confirmed in Réunion",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zbTJWX0hsalZ5S3FacnJUalZ1djZiaVN6VHluc0JGZW9qTUtXWk5jY1d6cEVTTFdqUUFTS2FBNEQ3cTd3dGotRHRETVNyWXF2UUZWdGRteU4xbGk5XzhkWnJ6M1dWSmJuRXZ1bnI3OE8?oc=5",
+"summary": "Isautier hacked: data theft confirmed in Réunion FrenchBreaches",
+"india": null
+},
+{
+"title": "Active exploitation of zero-day vulnerabilities in NG/MF servers",
+"source": "Field Effect",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTZTbmtWeG05QTBWdGg3U1lnZG92Ykg4a3RRbkJtZE5vdXJhbzRNaW5OWFg0YUdwYnpWUFh2Q0JaNFgxaFZGcVRYNE82dFFfZHoyb19KTnJSOGhEaU5mZWJGQzNrLS1PQmxnUTFhSUpCT2E1UnJmaDN6SWRpa002M1o1Z3Jqb1hYa3dZZVZaenN2Q3hIdE1n?oc=5",
+"summary": "Active exploitation of zero-day vulnerabilities in NG/MF servers Field Effect",
+"india": null
+},
+{
+"title": "Labour ministry website hacked ...Public told to ignore unauthorised messages By EMV REPORTER The Ministry of Labour and Social Security says unauthorised persons have compromised its official website and published content that did not come from the ministry. The ministry has urged the public to ignore the material while it works to recover the platform. \"The official website has been compromised by unauthorised persons,\" said a statement issued by the ministry's Principal Public Relations Officer, Mwaka Ndawa. Ms Ndawa said the content did not \"originate from or represent the views, position or official communication of the Ministry of Labour and Social Security.\" \"Members of the public are therefore advised to disregard any such messages appearing on the website,\" Ms Ndawa said. She said efforts \"to regain control of the website and restore it to normalcy are underway.\" The ministry regretted any inconvenience caused and said further updates would be provided as recovery eff",
+"source": "Facebook",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFFV19aZloxTV9sUkxvaGhFS0tSdmFPTnR6d3NiZnptLWZFd2w1b3RzVlBnS2M1eS0tRVQtc1M2MHVCcGlVSlctSm5LdTNjSXVXWVNFNnhNWlQtYWZBb3hvV0NkcldrSlpTZkpodlYzejlZSG5DZzVJRTFhWXQ1ejFmMFhiQkdPRHlFaDJfcExQREs1c3JPVVM0aDFLakVCdzdzc185WmZqX082ZmJsY0txOGlxTDBoU0o5OGpsZHJCaGhScnY2YXVfWGRua2VldEdJSGt2VEp5NTFRTUpHV3h3c00?oc=5",
+"summary": "Labour ministry website hacked ...Public told to ignore unauthorised messages By EMV REPORTER The Ministry of Labour and Social Security says unauthorised persons have compromised its official website and published content that did not come from the ministry. The ministry has urged the public to ignore the material while it works to recover the platform. \"The official website has been compromised ",
+"india": null
+},
+{
+"title": "KFC Japan Discloses Data Breach as App With 17.45M Users Is Exposed",
+"source": "Arageek",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTNDNmhDdmRrYTZ5eDA2WUZFbFlYV0M4aG13eFgwMkdnQTBZUG9EdUhsUjNQY0Q4R243UHN4M1Jmdkg2NGJ0X29Xak5VSnllcDRheExPc3dTVHFTdjYtTUctcGhpVzdfbEtxdkd3UFJjVV8yS1VyNzJGa1dIQlo1VVlfb3BfVERzdXdxQlBCTHV5cnJ5bWU3aDBNZEZCLUpQUnhz?oc=5",
+"summary": "KFC Japan Discloses Data Breach as App With 17.45M Users Is Exposed Arageek",
+"india": null
 }
 ],
 "OT": [
@@ -1022,6 +1071,13 @@
 "source": "Cybersecurity Insiders",
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVZSOElWV3MyOEJLSUVaZ2plTC1URDk3T3czUEZMUFFLR192TzhPekZLN29DSThDa1BSM3d2c2IyUXdBSkg2TWExUUFiaVBYeGEwcXZWUnlHR2dsb25xVlJIdm1QeG9yWEF0ZFllbGNhQXVycWhOYzNEdEJwQmZBRlAtNjF2ZlpQdVZFdjh0MWt0TlRBc0hQWUE0R0hlVHNDeWRSSmJn?oc=5",
 "summary": "US Govt proposes new rule to block Cyber Attacks on Power Grids Cybersecurity Insiders",
+"india": null
+},
+{
+"title": "SyncPress campaign targets WordPress sites with multi-pronged attack strategy",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLW9id1lzTTl6MFJRYkRCRG1pUmc3RlFSSlJkRHJKTFd5U2czN09teGdhMXhvWnNsNUMwaF9RTktubXlHc2hZay1hTzR6aHhmUUhvSUVRaDVmT1Y3eVY1cHlBX2RPZEI0NHdQUk1HWksyMmVqbGZTVF9iYmoxeWtVRXNucWFHbjR0SFQyQzZzVWlYN2M2ZDBFdU5GV1Y3WDNZWERoWFUwMXNWREk?oc=5",
+"summary": "SyncPress campaign targets WordPress sites with multi-pronged attack strategy SC Media",
 "india": null
 }
 ],

@@ -1126,6 +1126,48 @@
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODRsUkdYYW9WUlpURzlYSUtvTXJBYmVzUWd4ZkFkRnd2ZHdQb1pSRUI2NUstY1ZQQWVyUEY2UmJ3TEhfbkNVNG9sbnE3XzZlT3RYa3FJZTdUaml5N3pzdkZ6cVBwQ0tzN0NjQy1ZRHp4XzVDczJpdGxWc0tnUUx3cUdZT3E3UDZ4WTJHTlVFRTRxaS1WMlVsMWdHcWNhLWY5VVc4MW90Q0FHenBlbG5vanA1OTZKWGVlSUktbWFrcEljZHhtUUZKNzRR?oc=5",
 "summary": "Cyberattack exposes personal data of 1.1 million in Singapore NHG Health breach The Standard (HK)",
 "india": null
+},
+{
+"title": "Singapore healthcare data breach impacts 1.1 million people",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+"summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+"india": null
+},
+{
+"title": "Endesa discloses second 2026 data breach after attack on IT supplier exposes customer details",
+"source": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFNVdVRqNFlkRFVoT3c2anNMYjdKRG1WRHBucTZrQnlZcndrM25NYzBybW5mSmFVUVBBTDBCSlNFZm1EQmdUczF6WEs1R3lxc25uYmNFcEtHelhNOFZxMUt2bXFCemtieDZwUHIyMWp3Qml1d09NallZRFp6Zko3d1ZkekdWWGExOURBc3BFcFA2Mkw1UVpnSElGV1ItcXBYRHZv?oc=5",
+"summary": "Endesa discloses second 2026 data breach after attack on IT supplier exposes customer details CEO Economy",
+"india": null
+},
+{
+"title": "TotalEnergies hacked in Belgium: customers alerted",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWUdlczBYak5LNlZVb2lodm1xLWIxbzhfWjNJX242aEFEX0VNLVhyUTdqdFZYSjV1YmNKckVobmp2VXZ0dGk5bU03RXZFS2FUREp2dVltcWczQXh2WnQwMjZrNVo2SVRQSE5uQ1hGYlJyMVZFWXRhNDlXLU9oY0xjMXhjUkg3WGhSakNQdlRCN0Z2aFNDUHh0alRlYUV3Z2s2b1ZfSUtVci1WRU0?oc=5",
+"summary": "TotalEnergies hacked in Belgium: customers alerted FrenchBreaches",
+"india": null
+},
+{
+"title": "Cloudflare reports 3,000% rise in cyberattack response calls as AI attacks spread",
+"source": "The American Bazaar",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnBzTUFKUHFkNnhYMzgyT2JWSks4SnZoSy1sejVralBVNVZSU1h1RDZqdXhVMEVNRF9qdXRKUWR5eVZZSFdGVTlzNk1NLS1iemhGZXdIdzBwMk10WDhsMGxsZGphbmNMLTRRdnUxeG10N1JzOThGQUd0UXFQN1JGV3VJSHFFLUduVWtNVFZzM0ExcWNPc00wMzVRelV4SFNqcm81UDFFQW9heE1BTHlqdm9pcGg1aUlGc2Zab1Q0dERYUQ?oc=5",
+"summary": "Cloudflare reports 3,000% rise in cyberattack response calls as AI attacks spread The American Bazaar",
+"india": null
+},
+{
+"title": "Actively exploited: Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754) - Barracuda Email Security Gateway OS Command Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+"summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+"india": null
+},
+{
+"title": "Actively exploited: Drupal Core (CVE-2026-154269) - Drupal Core Missing Authorization Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+"summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+"india": null
 }
 ],
 "OT": [

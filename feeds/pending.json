@@ -412,6 +412,69 @@
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcDI2N1g0TkRLaGVQMHJ2YmNRNTJRLUdGT1lSTy1KMmxWMGFSaHA4eWJwNGg4bzVXNnZmXzlrQVcxeGNGa1lnaWw2NnRXZGZsZ2JmZEJhTmEwcTRrVUJKUEswMXhuR3RjR2FCaEhsVWhZMDJvMjZJZEFDRFpQWjJkM1VzX21RaExraWh5LW1iV0Zkem5JZk1CUTJDdGxuNjZ5RzU0MEZCeFRUZEJwX0R3RElrODROVkNQdFE?oc=5",
 "summary": "CERT-In Identifies Apple Vulnerabilities, Urges iPhone Mac Updates rswebsols",
 "india": true
+},
+{
+"title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+"summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+"india": null
+},
+{
+"title": "Ankama hacked: new data leak at Ankama Shop",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdE9TX0o3RmZMSzRGU3NGOTUxeFBUa1BrbXV5UGZsQXE0X3VnRXExdEJiN1RCeTR0d0QtSVJwSXRlelQwcG5OTnRHdnNxNE9ESWVLQ2JrMWxpVk1EdF9VYlQyR0pfOHpJcFh2a3NaemV6SHVEdmhOUnR3Uk12eGxGTTN3WnJaRFZZREdQWl91dUs4UldYQ1pkNk1EdEZteXN6Qi1oNmNR?oc=5",
+"summary": "Ankama hacked: new data leak at Ankama Shop French Breaches",
+"india": null
+},
+{
+"title": "Barbour warns customers after Yotpo cyber attack breach",
+"source": "Home of Direct Commerce",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjl4SjlET2JxVmxSWjVKWXNpYUp0TGJsSlJvOUVJeVNkdEcxYThzb3FsX0pGWXNvTGljZG5td3l5bkRra2VXRm5md1ZQWnNFZlJIdFBVQ1NDMm9Ea2dkSHFSZGgtV2pPU29TRUM3d1dMY0pVMDk0N0lFLU9zZVYwbXVfaVliMzdM?oc=5",
+"summary": "Barbour warns customers after Yotpo cyber attack breach Home of Direct Commerce",
+"india": null
+},
+{
+"title": "Endesa data breach: customers’ ID numbers also affected",
+"source": "Teneriffa News",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkt2TmU4ODZKRmxZdGlTbjYxXzZUVzluLUx0VXdNcTN6UjdrbHJqeXg3MTV5QllBNVBjajRsNTB0dDdzS3JyRy1MWV9CNGZZdi1VWXpCOThpeVROMFRQbGRFT3BycXdwZ0xycWF5UHcwYzJJbEVZMHBUbHo4R2xacUpSblg1TzNNYWpNSTVpTmp6a0k0cFNZbGowY3lFbUxEdlUyVy1ZWXpxRUYxVXJOQ084RXczUEZmNXVHRzhhb0RUY2lHRVRn?oc=5",
+"summary": "Endesa data breach: customers’ ID numbers also affected Teneriffa News",
+"india": null
+},
+{
+"title": "Was IKEA hacked? Data from product reviews was taken through Yotpo, and what customers should do",
+"source": "Nacionale",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEFJRWk3bnFEcjBac1F2cnFILW40UnczcUpyYUNJbUpVWDhXNUFGWHNwOVFUck83aHN5VjFBTlJLOGpQejRwNlVqNGloNUEwU3dZODQtQ3VNdVpJUC1vUzUyUEpMa3N4UG9DeVV1MGFicmNwSnhSMkdNa3MwTVhlRTR1VnN3cDBMVjJDc1pVVEtiT0JncjVDelpLZVFlcV96WHRFZzl2ei1ESGJSUkE4UVNB?oc=5",
+"summary": "Was IKEA hacked? Data from product reviews was taken through Yotpo, and what customers should do Nacionale",
+"india": null
+},
+{
+"title": "Outage or Cyberattack? DJI Osmo Pocket 4P first look & tech-packed JSW Combat | Tech Today - India Today",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRHJwaG1tamlSN1ZsaWN1U1d2T19mS3R6SWR3NXEwTTAyNEFvcmlYcno1UWRfWGVwUGhUT1RBd3BkU0hwUEhfOFg0UEgxb1dPeHJCVGUwcEFJYnpSaHNhQ041UkdLWjVkU1RBckJodmdjWjdTUTk2ejVmSFliOWNsQ0xsbU5SRzhNZ0Y3aVlRMWlGMC13OGlRQWh6WjE2YUo1ZkZnUkRpWml0RVNFaW95M0NxeHUtMy04cFNxNkV6MEVFalNZc0RpT3ZYeFhFY0NvVl82TWxxakhVeHRwdnFaRXZfZWdfNHlTV3ZWNzVQNzlPTFJV0gH0AUFVX3lxTE1EcnBobW1qaVI3VmxpY3VTV3ZPX2ZLdHpJZHc1cTBNMDI0QW9yaVhyejVRZF9YZXBQaFRPVEF3cGRTSHBQSF84WDRQSDFvV094ckJUZTBwQUlielJoc2FDTjVSR0taNWRTVEFyQmh2Z2NaN1NROTZ6NWZIWWI5Y2xDTGxtTlJHOE1nRjdpWVExaUYwLXc4aVFBaHpaMTZhSjVmRmdSRGlaaXRFU0Vpb3kzQ3F4dS0zLThwU3E2RXowRUVqU1lzRGlPdlh4WEVjQ29WXzZNbHFqSFV4dHB2cVpFdl9lZ180eVNXdlY3NVA3OU9MUlU?oc=5",
+"summary": "Outage or Cyberattack? DJI Osmo Pocket 4P first look & tech-packed JSW Combat | Tech Today - India Today India Today",
+"india": true
+},
+{
+"title": "High-risk vulnerabilities in Apple devices: CERT-In",
+"source": "Ahmedabad Mirror",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVRLSmloQWFCUTBrMXNTTU81UFpKclZTSFQ2aFVmTGwtMmhNWlp2UGltX0RaYkNLY09fRTFyQWdON2J4dkNIWjRXbXNlbENKZzY2ZUdIUUp0NThncDNublFtbmdmNHZUM3FTTHdSbjJWUU54ek1RRlFsLVZlWnYxUmNFQVBDX0V4S1ZqUUh3RXBSRkhtSTUtV3lKMC0?oc=5",
+"summary": "High-risk vulnerabilities in Apple devices: CERT-In Ahmedabad Mirror",
+"india": true
+},
+{
+"title": "Apple patches zero-day flaw in iOS versions before 27.3",
+"source": "TechGig",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTGxCSl9FWUZkaWw3YVJ6TTZiTGpRbmFWeF9meG5oVUZNRTRoa0xORmI4RG1NN1J5YUI1SjJVcnBVeVNEREE5bm9rSkg0YzRuc0VSX1E3VVNSd2NmLU5pRWhYalFCWGtOZzFxY2h1QXJwbWhtMFZYSDlQVXNhY0E0WTBtTW1SN2Y1SUtMTjRlWVJETzlYUVhyd2xWN3JyUjBOTmg0UlllQmZsM2lfMVRqbzFSRFNKc0FYSTNNMkVhWWdZQ1Z5QklHVkJmQm5seEQ2M3R0OE1lMG93U0VH0gGsAUFVX3lxTE9rYmkwQ2x5dC1KSmI4dHBiN0Z2UENGWXNZNnFjdUNxSFJsWGVLTXM1M19pUHNIMkFOdnhFVlBfb1pBUGFiS3VDTk9JVWpNcldUeko4VjJPOS1OMDk2WExiZEMzMHF2NkotZTFkN2x6MkdpMXViMm1ZSzVndVdxNWFEX2pRY3FsOWp3LVN1dTNxUjdlbVJhNXc4SWVtUGhxN25lWXZzMHFkZGZDbTM?oc=5",
+"summary": "Apple patches zero-day flaw in iOS versions before 27.3 TechGig",
+"india": true
+},
+{
+"title": "Apple Warns iPhone and iPad Users of Security Flaws, Releases Updates to Fix Them",
+"source": "Sakshi Post",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazM5cWdZcDZsYWFTTHp3LUs3LTJnNXQ2TUxpd0NFZXRvQ25UWnJhbzRMM1ktaFJIZzdDaW0xX3lKQVd3WDcxWXREcFlrc0FnSHRneHJ6MWZRcG9nWUhoTnNFb2hlTkFmbzk2NjJ4bnhaSHBYSkQwbXNCaHdyRFktakNFQTE1Mm5FeWZOVUgzYVJ4VVhyVHJEM0R2Q002Q2g1Vml0bzBmeWdRdU5zV3FNMm9JaEdGMGlYTTVrekVabVlsUQ?oc=5",
+"summary": "Apple Warns iPhone and iPad Users of Security Flaws, Releases Updates to Fix Them Sakshi Post",
+"india": true
 }
 ],
 "OT": [

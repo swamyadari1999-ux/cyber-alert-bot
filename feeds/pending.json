@@ -1,5 +1,63 @@
 {
-"IT": [],
-"OT": [],
+"IT": [
+{
+"title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Inpu",
+"india": null
+},
+{
+"title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+"summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+"india": null
+},
+{
+"title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+"summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+"india": null
+},
+{
+"title": "Indian Bank restores internet banking after bot-based attacks target platform",
+"source": "Moneycontrol.com",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX3RjdHZJcVlhNlMtbVkxNmNrUFlYTmFHRm0wZ0pjN1hvOUdyYXdvLW9OSmc3OFpxeUxScWM3aTloOF81dUM4cktlVUowSnJ4YmlNSHNqN0JCYTJzYXB0aEsxaUJORUg1UnRsc053MnhfSHdYSEJHcWFwb2czSk5iSlN5VW9lanQ0Vi03SUJHVVptNmt1dlBnX2EwTEs3d2VyX1ZJZlN5NTRNdVBXVVkwQldfWmttTjBsemFVLXlUMlRFWV9rNzB3LXlhcEt0STBib1A1TDdaVdIB3AFBVV95cUxQd2M4Q3VWanBTVmdpQ29FTWtlZXVUTWM5NjM3NWE4LXdBUkR6RGRENHU2RUQ0YllKRUJERGkwblJuTVR6X3NmUzRaRlhPU05SZzFFOWF0OGFvQ3JhMjNmNFN5THp3dWNrZlFrcU1FSXUzcTBiNmhLNVBKVjlwQmxJQ1hGMnc1TjFpdDIwNU05U085dGJDSi1RUTF5b25WdVpWbm9yWGhWUGZVeGJnRWNHUXAtSHlHMUc1Nkt3eVZKXy1vSlBVV185RFh4Z01aZ1JHV3cyTzJQMERiV1ZF?oc=5",
+"summary": "Indian Bank restores internet banking after bot-based attacks target platform Moneycontrol.com",
+"india": true
+},
+{
+"title": "CloudSEK allegedly hit by cyberattack: WhiteArmor claims theft of 18GB of confidential data days after cybersecurity firm exposed ransomware group",
+"source": "ET Now",
+"link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOMXNGWUFwNUdpWUJRaU1UM0RmQXhOWFRPUnN4TC1kRmcwc1NpX1o3V1Njck5oRkM4RnlEbW9IU2NxUklPX2I4UE5icjcza0hfQ1pOUXdmc3RXUGZRNVdjV3VNX3FxMDRpcV8xc0FydEdjalBpbmN0LWNfWWJPOXJGblhKUHMwT2gwUE1Cd3dxTUpWYklQeUUtREc0QUdabTM0Zi14eVIxY2lBVUktcDVYZkI0YklqTFN2T2IybVNUek5TbU1rcXJXQnQxWGlhbkdoNmVZblhZU2VFV3FtTTF5UmpDRk5OWUgtMGhKZDZPOE9aTm0yRHpjX3pzeW4yTDRUT0dkSTYxSWktUjFhcjVUcVpRZ0l3SW4wRl9SMVVERdIBpAJBVV95cUxNcUtzbWhqUUNBWUc0WGNwNUxIVWJXc2gwNXJfVENDTW1uZ1FVa1ZqNmdrM1RVbE0yTGdYbVBMWjA1cTl4UTF4Z2U0U3d3c3JWSXZZaV9FZ3Z3S0ZTSkNxZGttTWM0dldqeENRc0xIMWdlSG1PY0JTZ3BLRGdhVGdoLU5LYmQ3bE5ENWtWWkRVYVdxc0picG43VlFQSHNXSkpGNEJpMlRVMmo2THBobkF0OFhESjBqN3d2bXFCYjZtaHRCTHg4SndPNzhaYnpKc2g2dnpJT253OGNqanlibC1ac29YOGNuOEVuNVhLdXNZN2NaN21YOThkeFJPNWZaUWZCaS1Od1pPVXdidWxVaGZjMU44SnBOdFl3cEE1Y2o3SUx6cHEz?oc=5",
+"summary": "CloudSEK allegedly hit by cyberattack: WhiteArmor claims theft of 18GB of confidential data days after cybersecurity firm exposed ransomware group ET Now",
+"india": true
+},
+{
+"title": "Indian Bank Confirms Bot-Based Cyberattacks Behind Internet Banking Outage",
+"source": "The 420.in",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNREZ3OVFTLThBcUxEYmtMdkpzSGFCa1F2NHVsdGgxeHNSbDhGMkFLMmpwZjk5WlJvNlZTZjh0ZV9QNFBnakZwYjFUTVYzRVhNNUJMUEJVU3VkVUNGY245ZTU0TWVIMVRRbUc1S2hTRE94V2JXYmU1dHRTd05pVWJPeGQzUHM?oc=5",
+"summary": "Indian Bank Confirms Bot-Based Cyberattacks Behind Internet Banking Outage The 420.in",
+"india": true
+}
+],
+"OT": [
+{
+"title": "US at Risk of Crippling AI Attacks, Congressional Panel Told",
+"source": "The Good Men Project",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1diRG80TG5GTkJVbElTUlVpWUM0WXJPTm5saXR3WTBjOENOYTdqdjJjX0NxUFQ3QzdIOWU2UWQydk1BdmFJZy1GZ19sNC1lTjl1UURRRG01WWZhU0ZxNWlUUF96QUlYeGJSM1lRU0thMUZmSlEwTExvVnR6LWxJbk5YdEFZOTJWRVpjdFBxeXBXZWtsTnNRZEtveEJwNmRrREdzTFByMA?oc=5",
+"summary": "US at Risk of Crippling AI Attacks, Congressional Panel Told The Good Men Project",
+"india": null
+},
+{
+"title": "Why is Poland warning citizens about AI Cyberattacks? Orlen Hack sparks fears of cash and fuel disruptions",
+"source": "Business Upturn",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd3kyaENBUG9LejhITEsxS0VSb05aY0dYM2NCYkVsRWhqNFFGQXdlZmlfMnJfOHVDTHBwU1VJTm5iSDZmNjBXTy1aZ3BqUGlTc0hVSXVGWWxRVmxoZGRyRnBaWldDZkt2SkZacEV5WEt4NUk2MzBOTGtVYlBvYXdSWWdPOHVtZFBiemNRN2x4X09rbTZXSkg4Y3JIV2RyXzA2UHUtOTVsZ2UwSUhUUWRoQVJSc2RKYm05X0tkUFRnVXpOZGhsWHRxdWhBN3d4Q1pHbnF6al9qVldySUNtWnY2SkxiV2IxZw?oc=5",
+"summary": "Why is Poland warning citizens about AI Cyberattacks? Orlen Hack sparks fears of cash and fuel disruptions Business Upturn",
+"india": null
+}
+],
 "last_digest": "2026-12-24"
 }

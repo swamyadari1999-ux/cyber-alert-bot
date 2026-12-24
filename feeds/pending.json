@@ -349,6 +349,69 @@
 "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOazNqYmFCRU9zMFZhbE5JblNNRnpxYWNiMk9tUGYxWlUxMFRROE1nRzFZb05WdWpZeGUzZE9JSFFWcUZWTXFvTEJYUk9hcWFMY2pBWFAzdWE0OFFZT0ViUzVNTGpZbzdxVWZxUHNYamVFQ1pCV3dLRG43NGt6YjdmLXlMNUJkOU9mSThrMGRSV2sxMW5RZks1MDNIN3JrRWVnclJzbThYRXdkRjJjVjYycFRFeGplOEpoVWE2d085Y04tMHdkRVVOTkNiMFJBUnVqZnNKRWloZnYtcm9iRWlIU0tkWlp2XzhpVEFMZzdOYlJvZGdBbGNJ0gH8AUFVX3lxTE5TNXF1aDQ5MFdnb1FVUUxlVWRiWDNUZ2M2WWRlTDhFS2t4VnFhUERidWpNQlVBaU0yUGRYSUhjbk9aT3BYRGVmZ2x6aGxfVUgyUlExNHVobEpPQ3NjdmdjeVBMOHJ2NFljTE5UZERMcG13Njh1b3RHemp3aGVjanEzN2RoUmFDOWdEelhvY0NseV85WEotNklPMUZ3NXZfSXJKLWNFVzRWUDNFQjk3MVNGYzdnMGtfcnZSNXZiWUVmWlQ1TElYNVJFZTdXUjlad0x0aW4yVDU0RTNwUTBVRXNJMVJJN0p5SE9FTGNkNEcxOXQzM211a3RsQm1fWA?oc=5",
 "summary": "AI agents, faster vulnerability exploitation to reshape enterprise security in 2027 ET CISO",
 "india": true
+},
+{
+"title": "MongoDB warns of critical flaw enabling admin password resets",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+"summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+"india": null
+},
+{
+"title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+"summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+"india": null
+},
+{
+"title": "Fidelity cyber attack: Pension provider reveals customer data stolen in cyber attack",
+"source": "IT Pro",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHNhdFZHWjdFVy1Wc1J3eVpJODVUN3Q0QzR5Si1MRmFnbXZFNk13amdFUkVSR2prOWVjdjh2aUR4bm9ha1QyWTJ5Tl9ZZlU1UWR2SkJWZnBidFFiY0ZaNmRoTDlySHAzVEFSMHBUTENtLUVWa1pYSVJBOWNnYzRoWlFhWnBJQTJ1anNfbVVJSWN3bUEwVXZQc3liYTI0RTU2TEdFdWFhTENuRzBoU0o0c1pfQnh5eTRYYlBGbzd1SnF1OWZ2TjhqaVRvUkRhSzFtWlE?oc=5",
+"summary": "Fidelity cyber attack: Pension provider reveals customer data stolen in cyber attack IT Pro",
+"india": null
+},
+{
+"title": "Voya Financial discloses data breach affecting thousands of advisors",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU0V1YVdtaFdZVGI2TEdJZHVRcGFLWm9USzlTTTlBVllvT1hhLV9kZE9Ba1VkR3FoS0pvMUdVNHA1OGNJc1NFVUhYOVJZNGgxY2JpVG9rWWNreGp1U0htSmFZSmJPak5KY0IyUkZua25mMWE4NUFxOHJhWXNjaFFrNjlOZ1BNOFE2LXBPZjVhQ1dpMGNZYVpKd09rOW5yUWs?oc=5",
+"summary": "Voya Financial discloses data breach affecting thousands of advisors SC Media",
+"india": null
+},
+{
+"title": "Matchworks reports data breach, hackers accessed jobseeker medical data",
+"source": "www.mojkraj.hr",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXo4Q09aX3VQTTQ4cjBGRHptUFVzeXBDOHlRcEhadWUtclZwdXpzUEN5VWxxNkRkMXBnRDJzc1RYUVBxMFlTU0kxUzNscUVoV2o4ZVBSUnhCVWl0R1VJY0MxZ0tZYnNHd28yU0pRSFRJU1p6bFpzZ0lvbE90SWR1RVNjMTk3Rll2NTgzVkJlTnhQcmFSMEoyTm51Q1ZIRktOblg4UzRIU2hhOEE?oc=5",
+"summary": "Matchworks reports data breach, hackers accessed jobseeker medical data www.mojkraj.hr",
+"india": null
+},
+{
+"title": "Rain hacked and customer data exposed",
+"source": "Telecompaper",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdHdDUnJhWGJFdjV6TExta2NkRTQyaXpTSTJVZHduOHh4VjdVSlB3YUw2d1BuMVRXRjNPc0lOWmloOW1sUm9YcU9hMGdZQW05ckZ1a1VHUUZEd1FrclczV0tsYVNBX3BTS1M4UVRpUXJpWmtrZDl6Wm51ekJ4MHFFZ09HYmVBQzA?oc=5",
+"summary": "Rain hacked and customer data exposed Telecompaper",
+"india": null
+},
+{
+"title": "Ikea apologises to Danish customers after third-party data breach",
+"source": "InteriorDaily",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0h6aFdhODZFRk8yZHpUbWpaOEZ6WFF4NFowekh4bGttTmQwQzdBWXlnY3FnRmhPME5KbUwxeTJyaGxYVEpRMHRSeFVNRzREQWFOTndrSEd1OGlWYi14TkZTZXAtQ3F2VXB2akhFNklhcnBkVHpYUm9qMlROVVE4VlZ1ZHBVUXp2VnljOWswTXM3UzEtVGlRYVpTYUZkOWpSWkRPSDc4Um12VGNpUERGbjVR?oc=5",
+"summary": "Ikea apologises to Danish customers after third-party data breach InteriorDaily",
+"india": null
+},
+{
+"title": "Ransomware attacks surge in India this year",
+"source": "Magzter",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLTRrdjQtWGVjcmdWMjhoN2d1MHREVDdYWC03MFdPWjFpcDI1anI3a3VETkVYYTY5S0hZR2JMRm5sT0V2dUtPSm8zaFBYSlhCdld5R0gySnEwZ3ZEQjN5SklFekJMbERjbGM4RlhTN1Zqelg0YjZtLS12aVBsbnZ3V1NQbzU0Mm1yd2xFelFSQmQ5ZDBoT0hfSndqRQ?oc=5",
+"summary": "Ransomware attacks surge in India this year Magzter",
+"india": true
+},
+{
+"title": "CERT-In Identifies Apple Vulnerabilities, Urges iPhone Mac Updates",
+"source": "rswebsols",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcDI2N1g0TkRLaGVQMHJ2YmNRNTJRLUdGT1lSTy1KMmxWMGFSaHA4eWJwNGg4bzVXNnZmXzlrQVcxeGNGa1lnaWw2NnRXZGZsZ2JmZEJhTmEwcTRrVUJKUEswMXhuR3RjR2FCaEhsVWhZMDJvMjZJZEFDRFpQWjJkM1VzX21RaExraWh5LW1iV0Zkem5JZk1CUTJDdGxuNjZ5RzU0MEZCeFRUZEJwX0R3RElrODROVkNQdFE?oc=5",
+"summary": "CERT-In Identifies Apple Vulnerabilities, Urges iPhone Mac Updates rswebsols",
+"india": true
 }
 ],
 "OT": [

@@ -1,4 +1,63 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts Daily</title><link>https://github.com</link><description>Daily cyber incident digest</description><item><title>🛡️ Daily Cyber Incident Digest - 23 Dec 2026 (200 IT, 21 OT)</title><link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHh6ZEFGN0trVFR2ZVJGWU9mX1dQTnVLTEpfZVZYZVQxUTJNRWRiSHBfZXJBZW1TcThHcW5FbFRjSnBNbEl3TktJTTJ3cS1jcTV5amtfLTlWZlZFa1F3VkN6azJYaEpNY0ZlR1Q5NGxJQjM0U2ttekNFa2FRRzZQVUI2OHhCWUVsT0E?oc=5</link><description>🔥 TOP STORIES (most reported)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts Daily</title><link>https://github.com</link><description>Daily cyber incident digest</description><item><title>🛡️ Daily Cyber Incident Digest - 24 Dec 2026 (198 IT, 12 OT)</title><link>https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbUp6Y0xqNU1mQVQtdzloWDJTYlJKSE93YUZReGQ0UHJiNHhpSFNLVW4tU2JwUHFSX2NpeHI5Nk5YZmozR3prX3JNTjM4ZjF2WlBDSGJHbUxHdXZhbkFWUFRjaU5oWm91N1JicnFocFloNEZpQUk5R3ZCeGh6aWxTZnVoeXgzQm5WUU11NHhHX1ZpMFJ6ZmhKc2Mtd2NpcEhaOWUzTVg1NXdMWXdZQmNEelk3anJiV3BxZThuaTQyUUNtZ1lMazdNLTJhQ1NXWkFFMGJ5MHVtMEN1cGJ6czlHZFFVZnd1U3RGZmlyUWR3?oc=5</link><description>🔥 TOP STORIES (most reported)
+
+• 💻 Fidelity becomes latest UK investment platform to report data breach (The Record) - 📰 11 reports
+  https://therecord.media/fidelity-uk-investment-platform-data-breach
+
+• 💻 U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog (Security Affairs) - 📰 8 reports
+  https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+
+• 💻 🇮🇳 Cert-In flags high-risk vulnerabilities in Apple, urges users to update software | India News (Hindustan Times) - 📰 7 reports
+
+• 💻 🇮🇳 Apple warns iPhone users, hackers exploited flaw in extremely sophisticated cyberattack (India Today) - 📰 6 reports
+
+• 💻 Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk (SecurityWeek) - 📰 6 reports
+  https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/
+
+━━━━━━━━━━
+
+💻 IT INCIDENTS
+
+• Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day (Krebs on Security) - 📰 5 reports
+  https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+
+• 🇮🇳 Hackers test bank accounts after cyberattack on French accounting software firm (The Record) - 📰 4 reports
+  https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm
+
+• Critical Trellix Vulnerabilities Linked to Zero-Day Attacks (SecurityWeek) - 📰 4 reports
+  https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
+
+• USPS Cyberattack: Hackers Claim Theft of 5,700 Passwords (varindia) - 📰 4 reports
+
+• News - Quest Diagnostics data breach affects 2.45 million people (teiss) - 📰 4 reports
+
+• Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools (Infosecurity Magazine) - 📰 4 reports
+  https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/
+
+• W3C resets all account passwords after hackers breach its systems (BleepingComputer) - 📰 4 reports
+  https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/
+
+• Actively exploited: Veeam Service Provider Console (CVE-2026-58072) - Veeam Service Provider Console Path Traversal Vulnerability (CISA KEV) - 📰 3 reports
+  https://nvd.nist.gov/vuln/detail/CVE-2026-58072
+
+…and 80 more stories.
+
+━━━━━━━━━━
+
+🏭 OT / INDUSTRIAL INCIDENTS
+
+• French police investigate cyber attack on database of journalists' details (RFI) - 📰 2 reports
+
+• AI attacks expected to heighten risks to UK infrastructure, Mitsubishi Electric warns (New Civil Engineer) - 📰 2 reports
+
+• Poland Sets 19 Cyber Steps for State Firms After Orlen Hack (TechnoSports Media Group)
+
+• Colombia Ranks Fifth in Latin America for Companies Hit by Ransomware (ColombiaOne.com)
+
+• EDITORIAL: Risk of cyber attacks a serious concern (Penticton Western News)
+
+• Dragos identifies simple malware that interfered with over 300 controllers at water and industrial sites (Smart Water Magazine)
+
+…and 4 more stories.</description><guid isPermaLink="false">daily-1798080340</guid><pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate></item><item><title>🛡️ Daily Cyber Incident Digest - 23 Dec 2026 (200 IT, 21 OT)</title><link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHh6ZEFGN0trVFR2ZVJGWU9mX1dQTnVLTEpfZVZYZVQxUTJNRWRiSHBfZXJBZW1TcThHcW5FbFRjSnBNbEl3TktJTTJ3cS1jcTV5amtfLTlWZlZFa1F3VkN6azJYaEpNY0ZlR1Q5NGxJQjM0U2ttekNFa2FRRzZQVUI2OHhCWUVsT0E?oc=5</link><description>🔥 TOP STORIES (most reported)
 
 • 💻 🇮🇳 CERT-In flags high-risk vulnerabilities across Apple devices and software (ET Edge Insights) - 📰 15 reports
 
@@ -821,42 +880,4 @@
 
 • Ransomware Attacks on the Maritime Sector surge by 224 percent in 2026, Report Says (Cybersecurity Insiders) - 📰 2 reports
 
-…and 6 more stories.</description><guid isPermaLink="false">daily-1796697440</guid><pubDate>Tue, 08 Dec 2026 02:37:20 +0000</pubDate></item><item><title>🛡️ Daily Cyber Incident Digest - 07 Dec 2026 (33 IT, 5 OT)</title><link>https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDZrcVVqdHEyU284Z2Z6WHl0VDlwMnE2MzhIM3psOFBaRDBrOG1YWGtOakY1TFBZYUVsaGtudmVNMF92MFJObnlVQjBxN1VWanJzZklJSmVJeU5RM1N0bTB0eW9vckU3VUd2MTZkQXBIZ29EZmwxNlhhX0pCTmp0ZXFpTWd6UQ?oc=5</link><description>💻 IT INCIDENTS
-
-• Federal data breach sparks security fears (Global News)
-
-• Somerset Council fights off hackers and protects sensitive personal information (West Somerset Free Press)
-
-• Arbitrum Project Dory Hacked After Attacker Mints 1M Tokens (Coindoo)
-
-• Hong Kong Baptist Hospital data breach under health department probe (China Labour Bulletin)
-
-• Liberty Mutual investigates data breach after hackers email customers (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
-
-• CMU's Niloofar Mireshghallah: No Personal AI Agent Offers Zero-Day Retention, and That's the Real Privacy Crisis (BigGo Finance)
-
-• ChristianDatingForFree Data Breach Hit Member Profiles (openclassactions.com)
-
-• ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
-
-• Researcher Discloses SignDrop Windows Zero-Day (Wisevoter)
-
-• Preston North End’s streaming provider StreamAMG hit by cyber attack (Blog Preston)
-
-…and 23 more.
-
-━━━━━━━━━━
-
-🏭 OT / INDUSTRIAL INCIDENTS
-
-• Transnet declares force majeure as malware disrupts five container terminals (Digg)
-
-• LG Energy Solution Stock Plunges After Cyber Attack Halts Global Production (조선일보)
-
-• Breaking: LG Energy Solution Halts Global Production After Cyber Attack (조선일보)
-
-• LG Energy Solution Halts Plants Worldwide After Cyber Attack, 32% of Revenue Affected (BigGo Finance)
-
-• LG Energy Solution halts global factories after suspected ransomware attack : Business/Industry : JKN (재경일보)</description><guid isPermaLink="false">daily-1796612105</guid><pubDate>Mon, 07 Dec 2026 02:55:05 +0000</pubDate></item></channel></rss>
+…and 6 more stories.</description><guid isPermaLink="false">daily-1796697440</guid><pubDate>Tue, 08 Dec 2026 02:37:20 +0000</pubDate></item></channel></rss>

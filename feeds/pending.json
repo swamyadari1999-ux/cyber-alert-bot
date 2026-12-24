@@ -1301,6 +1301,27 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
 "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
 "india": null
+},
+{
+"title": "Itch.io discloses data breach affecting accounts from 2015",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkFySDhzWDdXMWNUeFhkcFljY1NKUElPR1llRG90QnZrdF8yd0dNaGdCdHlzckhzQjhNcjA3V3o0VWR3OE9nNDhmT19ZYmRNLUtvSHR1bjN0TjNldnBmR05zbmtITXR2cnJRU0JhUEF2aUNkR3E2dG5OSktIQUt4MHVPbXQ4ZDVoM0hvcVVUVW43Zw?oc=5",
+"summary": "Itch.io discloses data breach affecting accounts from 2015 SC Media",
+"india": null
+},
+{
+"title": "Omaha-Douglas County officials say IT system hit with ransomware",
+"source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnpQSFZqWURWOENqM2tyXzIwZGtTSmRXakwxMDlubl9XejdPYWlEaVFpaGF5Zm1KeFdSOFZyUEp0cWlocmZfd1N5UTBLcUFuZDJKLWtrUVQ3SHQ3RU9uZFhUNUlZNEhyVHROcVVUZ18wZEFEeXdaYnd6UVo1dnlEVVd5V0x6YmFNa0l3QUZTWnhGdGNqTUY0YXBJUllmVC02SDZuRnB2YU5PQQ?oc=5",
+"summary": "Omaha-Douglas County officials say IT system hit with ransomware KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+"india": null
+},
+{
+"title": "Data breach at Ohio appellate courts leaked sensitive info",
+"source": "State Affairs Pro",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSTnlpelpzc0RYRlRGZzVQeGtlQUwwdldhQkVmUVN2N0VFSXFYRW5CNFdVeEdjTmhqT3doRHp5NjNWXzhFMVJ0ODRJa2h6UkJoZVV0X1dydlpJTTNUN1ZSaTI3SDdHTXFvbGQ3RFVla1VDcHI0b2c?oc=5",
+"summary": "Data breach at Ohio appellate courts leaked sensitive info State Affairs Pro",
+"india": null
 }
 ],
 "OT": [
@@ -1373,6 +1394,13 @@
 "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMTFHejJ6TzU5dzYtd2ltZ21xbEZUZF9Rc0Q5RWNIQlNGVWQ0ekZ6dmZTLTA1TnJvM3R4OVZ6YVNSYl9JZHhoTFlhN2hjOGR6bVNwR0lvMkF2WnllbVlsVkMyMTV0cVhVQnpob3o3VldOVUVQU09sXzlHNk12bnFqUW9helF2VUNEbFhOWTJMbEVjQk1iMld3N2ZrYVZmS1hrSmxpUHk4cy15UFpmS1N3ZUI4Q0dKSG1nOVQtMV81UjF5dHExUG5R0gHMAUFVX3lxTE4xVGxZc0M5OHAzMk1GT0g4X2tqWE44MnIyd0J6Tm5ZQWJOOF9OQnlEaTZpbm4zNTlYNTY0WjVvZ0I5TUFpRTlQOUFZRVdqbkhzSVBPLWl6OFJPUlZmZEh3dUFZXy1MLUNvRXFHNkRSd2U1SlFTdDJMc3ZOaE9sOWh1akZzREdhVHlHYjZYWWlkUl84eS1nUk5SeWdWbjg4REwwNmVjR21ncHBqS2JzcVpycXNBbENHY2NHQnRwcDlvMjZPbGdfZVk1emN4Zg?oc=5",
 "summary": "Day after banker shot at & hacked in Jamshedpur, probe on The Times of India",
 "india": true
+},
+{
+"title": "QuickFetch supply chain attacks compromise major retailers and service providers",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnhGSlB3NWM1ZS1CMnNmaUZIWDdCc0hNcm9MVmR0Y0lwUWt5UHZEejFCeWVJeldKb2poMVNQM3g1a1djM0lSVFZ1Y0VkXzBCZFZiYUhGYmgyNjc1S2dfZDZzX3RnTkYwcVo1TDJHdmxjWkJOTmN2MWt6ckdVZ2ZHSDNCU1dZbVo2c3NlOE9QLVAtVEg5THlJLXBtazBOQ0kzWjRLcU1sNmlSY1dmdEx3?oc=5",
+"summary": "QuickFetch supply chain attacks compromise major retailers and service providers SC Media",
+"india": null
 }
 ],
 "last_digest": "2026-12-23"

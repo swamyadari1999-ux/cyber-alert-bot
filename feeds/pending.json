@@ -601,6 +601,41 @@
 "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5idTkwZzVJU1BzWjNmU1h1cG1BRVRFbE5sQTRMem1aVzFGRXFyd1lEaFVkVXphRmZIYmFj?oc=5",
 "summary": "India's Rajasthan State Shuts Down Over 100 Government Websites to Stop Suspected Ransomware Attack, Says No Data Stolen Howl.link",
 "india": true
+},
+{
+"title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+"summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+"india": null
+},
+{
+"title": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/",
+"summary": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
+"india": null
+},
+{
+"title": "Coinbase Hacked Through Deposit-Processing Flaw, Losses Estimated at $86 Million",
+"source": "bloomingbit",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Fb3RYM21hSGFOZ2VKLXkxbVRCUnpqOS1xTjZ2Z3FzRW9HV0ZDdTg5UElrMHppUlpJLUp3b2NENHQ1VnVMZWROVV9OSm40TndUUDVDaQ?oc=5",
+"summary": "Coinbase Hacked Through Deposit-Processing Flaw, Losses Estimated at $86 Million bloomingbit",
+"india": null
+},
+{
+"title": "Ransomware attacks drive costly ransom payments from Indian firms",
+"source": "NewsBytes",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNelpOdk9OMGpybzl3UDlPbWFpd0gtY0lJc2ZKRkJIU3dqRFVmY09RLWFxNWVSUU5EZXJFaUNEc3NmQkN2eUVSeDFJVDJQUTVyVVZyWEp6T2xpbS1SbnJibkdqZ3M4ay14Z2tTRWxkTDZvdmNJdHdzTFZDek9mMURBeVl3V0ozZThhdVl2LVpMblVxbk5CVFJHZmJtdHdOeC03SjJWZVNrUXdGWGhLdXRwSDRn?oc=5",
+"summary": "Ransomware attacks drive costly ransom payments from Indian firms NewsBytes",
+"india": true
+},
+{
+"title": "Bank of India Cyber Incident Halts Online Transfers; Customer Logins Suspected Compromised",
+"source": "Tech Times",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVJjeXNQM1hnZVdON1VqWi1RSEZfRTRhQlRDSUJiMmlCRTVqSzlGeVFQTk9kdjFIOER3ajVQc1BDZFhkMW1ZOXg0eDZxX3RXRGtXaVZRX0tTVzl4S3NhbUlYdTZnb0xxVHZkN0g4R3hFbXgyUTZoQ0dVcFdReVJWYjFrcldKb3E2OWxBNk5ZcEdTU0libFRKZks2UDQtRG0zZU5YWlllU1pkWUxRbW1XeTRYanVYRk1QNVV3WE82dXN3R1FTSzZuOWdYMk4zb2pMbF9ud0tjZEg?oc=5",
+"summary": "Bank of India Cyber Incident Halts Online Transfers; Customer Logins Suspected Compromised Tech Times",
+"india": true
 }
 ],
 "OT": [

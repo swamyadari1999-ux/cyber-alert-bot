@@ -97,6 +97,48 @@
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPczhUcU15MjY0RTFHczZnUmYtV1BlNnF3c0otci15ek15WG5RYnJzNVJqME54WE5zSFRCZEN5TDQzSVlJVWhpelRBWHJheHN2TTdFMEVheE9UNXZDUE4zbFdBb2p2bG55WTY2cHotVEZjZ056cEt2SFRYTFJPdUtad1VwREpESTh1dlAtS3pR0gGTAUFVX3lxTE1iaWVrVnlIdTZReGhZMTRHTW95aEZtODlOQTVwOEdpRHVDbDNIWXVNMjdWejhOell6eEtxZE8zU2t5LXNMaGx2bFZkUjNTTjNzTnI3TTBJX0xiMUdSU1V2UG5QOGpaTmlnV3FoYVZ5QVJhME15ZXlWd3VWWnFUeUU3a0x5eUJDYVJPLUhfMkdQNlFobw?oc=5",
 "summary": "The new face of cyber threats: How AI is reshaping attacks and testing business security PCQuest",
 "india": true
+},
+{
+"title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+"summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+"india": null
+},
+{
+"title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+"summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+"india": null
+},
+{
+"title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+"source": "Security Boulevard",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE5fSkdGYk5hdngxbm1DeDFjZmdfbjY4cXN1dldFVU5ncG1kcFRKZUJjbjZ4azFlWXFrbG5qOXNCQU1wQmhPRkhXUGR4WVNkaGdacHg1VjhmeVdyMi1VVzVIeFN5d0xkN0M3eFdLMGkzSUM1cTAtNDRHa3I4VG0tU2tjdXdOZW40WTdMZVFpcU9PX2JqSG9TQzVXanJGS2p3dS15MzZNTUJnaTBRNG9qVg?oc=5",
+"summary": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities Security Boulevard",
+"india": null
+},
+{
+"title": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
+"source": "Yonhap News Agency",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONG1mSGY0dlVZQ3VBOXFJbWVxMjA3ZGx0aU1GYllNbEpqbEFhakdOSlNMXy14Wm1DeW9oSzNTblJiUV82Uk9Vbm5LMmFRbWlIZXdsc3llRkoyQQ?oc=5",
+"summary": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies Yonhap News Agency",
+"india": null
+},
+{
+"title": "Korea Customs Service Traveler Website Hacked, 860,000 Personal Data Leaked",
+"source": "조선일보",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkFyZm9fMWVJdjRUOXhFSDNYNlZhUlB4S3NtTEM4eHZ4NW9LM1dneGh1ZXlYa05wUWhDcHN4dC1fM1d3dk8xSE9TVmdrSllqci1oSDBNdlF5clRhZWVTZDNpLXJ5QWo3N3QxUk9aUWFEUTQxSERyamtXd1VDTDRWVGhCS0hxMFI1cUtlcmVn?oc=5",
+"summary": "Korea Customs Service Traveler Website Hacked, 860,000 Personal Data Leaked 조선일보",
+"india": null
+},
+{
+"title": "Bank of India Halts Transfers After Data Breach Bid",
+"source": "Dawan Africa",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXpENDVxbGFyVUo4WDRMWS1tRTBFOUFoSFdpblJabDNpdDd3NFN5ZVZkR2ZGVHJEWmIwR0lGeDU0WmxubnJhUkVWV1BrNkFYMzR2RTRhNU45cGdEdE11MnptaUVTd2RRaTZOa3dUMWM0cGNfbEY2cWFmU2FPSTR5ckVlbHFXQm5r?oc=5",
+"summary": "Bank of India Halts Transfers After Data Breach Bid Dawan Africa",
+"india": true
 }
 ],
 "OT": [

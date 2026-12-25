@@ -139,6 +139,111 @@
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXpENDVxbGFyVUo4WDRMWS1tRTBFOUFoSFdpblJabDNpdDd3NFN5ZVZkR2ZGVHJEWmIwR0lGeDU0WmxubnJhUkVWV1BrNkFYMzR2RTRhNU45cGdEdE11MnptaUVTd2RRaTZOa3dUMWM0cGNfbEY2cWFmU2FPSTR5ckVlbHFXQm5r?oc=5",
 "summary": "Bank of India Halts Transfers After Data Breach Bid Dawan Africa",
 "india": true
+},
+{
+"title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+"summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+"india": null
+},
+{
+"title": "Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies",
+"source": "The Korea Herald",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01aThPT2pfSkxBc0VOVGJ6eEVfNE5SVVdfOEFvMXRxR2pYcTZRby1tYVY4WlpUdVVtTDNIU29ZRXdxa1M1NUgzTTd0UVNpeS1rZEV4Q1Nzaw?oc=5",
+"summary": "Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies The Korea Herald",
+"india": null
+},
+{
+"title": "GMO abandons hacked Onamae.com desktop cloud service",
+"source": "The Japan Times",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbkFDTHNHdmZKeFNtX0pRNUVRZUFabjhYajNNQmhJbFZZb0M1QlpETE9vWXR0RzlTd0FNaDlodFplSVZUX3hZNWVsemlDRVM0SnphYzAwQlhEQW52OW4wTnA3ZXcyWGNOTVBzOS1ibHItMk9wQ0ktcU5vbmo3U003THJFZkE?oc=5",
+"summary": "GMO abandons hacked Onamae.com desktop cloud service The Japan Times",
+"india": null
+},
+{
+"title": "J. Front Retailing Confirms Data Breach at Subsidiary PARCO",
+"source": "www.marketscreener.com",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXMzRk4yRGNXM0dNS1ItbE1TaWdwcl9WSkZBWnlWTVhmTEpCRzFvNkNqRzJSeEhPOVRCQURXbnVxN1puTkFwZUFoRnFnQWdzbTBKVE44SWFFUkk1SW1jV0Fld3Q1RmxwbjB1dnVYZHcya0hpaTdKc3pLVXNNUlUwTC1TMDVxVHRfQnZyLTBxcHhBNlktU1VKeXdlRGVhWHBWVzdwelY5WFR4X3plcXBIRg?oc=5",
+"summary": "J. Front Retailing Confirms Data Breach at Subsidiary PARCO www.marketscreener.com",
+"india": null
+},
+{
+"title": "Korea Customs Service data breach — 860,000 Traveller Info Leaked",
+"source": "The Korea Daily",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nRFMwOWJrY2lKUFlhb2wtNXp2c3NReFY1X1E0Q2JtS2hwNnl0VHZVdHhFUW1jM3QyVm54YTMxaDllaC1iNGdfU2JxeFcwdGJEZzNsMUR4aXl5S1ZGN0U1UzhBVUctSHktZm5rVg?oc=5",
+"summary": "Korea Customs Service data breach — 860,000 Traveller Info Leaked The Korea Daily",
+"india": null
+},
+{
+"title": "J. Front Retailing Subsidiary Hit by Data Breach",
+"source": "www.marketscreener.com",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjY2QUEwdkdZRENGcl8xTjJZVUxCVkZPNllmb2xzUGdKZkZvYnk4RHJSby1NTGYwWkRKMU1idzBSM3NnU2Ffd25vRm1vR2ZIalNpVXhmeWt6YkotY3VSdWdtOXFfN3J5N01nNW0tWkJGRXBIcGNGSjVEdElQTDY3QWNHTEdiMFJoTEVmYldBWXVJenFxSm1IVGNNS0F3NldSMmc?oc=5",
+"summary": "J. Front Retailing Subsidiary Hit by Data Breach www.marketscreener.com",
+"india": null
+},
+{
+"title": "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected",
+"source": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNHFmWGVsZVZpZHdwTGhEUnJ5bjRJbERzRS1iekJlVG1WWTVQQlZPTlVIZkNSN0hPWU9rYTRmcXNkNzBqREhWUExtbm9MSVQ1YVIzNzB3cDRWQXlsb25Vd2RLZEY3QjEyeldrdk9VRm9GVXltVm5oOE1LUW9ubkYxX1MyZnhLS1MzWDNnOFVKZ3J0U1RmSlQwUm1LRGhhX1Q3MEV2dTR5Z21jRGVFZy02UVQyd3ZNM2pBWjFrMDUzLV8tZW9WZU03RmFRUGlpNTJzTXlibkgzcUNKSlBVY0JYRnNfdmRsdS1NRDJOODNwZDh1RC1FekHSAfsBQVVfeXFMUFFpeTdFQ0xzU2g0UVlqVlZZc2tURDNEX0x0Z2JIYzV2akY1c3pBc0ZybTNZTU56aUR5SHdmVDEtSDRKZFcyZ3BmZGtNbkk0UTRObmlWWXVPQzRLN29NQWQza2UxVmRycW02Z2sybWdyXzZ3dnN3enJwN0dPdDVReVVSTnFPUUl3NnMzdFQxZ0FQaWJ3T05VMFBkeF83Vl96WFpqc3JKMmlkNlVSX3RLYS1UOVkzT3Axa1RJMU1VNGdsMjdJUmNZbWJFNk1oc2g0UnhVVVlQQ3R5TWxjSEdPSEZqZmktZFkxaDl6NXJwQkVKNXR6akZkdVR1Skk?oc=5",
+"summary": "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected Livemint",
+"india": null
+},
+{
+"title": "Rajasthan pulls plug on 100+ govt websites after suspected ransomware attack",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeWhvUnR5X241T1ItREJ4TTZyd0ZSbENLb1RSOUJtb2lhclF4cFg0bGZHeVpwSkZ6RWJkMDVMcHFRNHlFSjdzaGRla2g5eERNSWlFTXEyWndOUGFfRTlhSS1qOTRZVGctOWpWbElYYWtsUTZVTm05ckFHUFVnN2tlQVpvOFJ0TDFuTm96VXFoNmFTZl9CZUNVUTdmMllMVDZweVdraUZKOTc4MFdEQWNzelZNS2F4Y2VfbEdWclp5WGw5RmZnYTJyLUZfRnFfdzZyLTVyM3psUC1MeGtsa1kw?oc=5",
+"summary": "Rajasthan pulls plug on 100+ govt websites after suspected ransomware attack India Today",
+"india": true
+},
+{
+"title": "Indian Bank cyberattack: Net banking restored after bot attacks as Bank of India suspends digital services",
+"source": "IBTimes India",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdnlEbXlYREVfMjdNdFdkMlpxRHAxTE1lUUE1YmRWbktIV3Z2MmF1MW9zNzd3YzBtbldHRUI0LXN4WlhYUEgyNHhPUWg2OFFGSGRIRVBacmdndXZxZTFfcFJiSzBaT1dELVAwbWtfUFZCRGo4cXRvdldyQ1pWSmtlNHdFUFI0WjlhcHhYWDh2ZUw1NmpjQjNrUmY0WHZGajFGUWx1Nlg2UEdrVmcxWTdWVXVwcmcwVm1IVUZxRDZHN0Y?oc=5",
+"summary": "Indian Bank cyberattack: Net banking restored after bot attacks as Bank of India suspends digital services IBTimes India",
+"india": true
+},
+{
+"title": "'Few customers suspected to be compromised': What we know on Bank of India cyberattack threat | India News",
+"source": "Hindustan Times",
+"link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPaDAwUlNXYnVDVHIycEJ3WU4tbmhzc1lVRFE0QnljYURWcm1SWG1tbC1rT3A0SkZoRzZONXM2VV9vcE15ejgwdTN4cnB3dTB6eDBwY3ZBdHdJWDY4dkxUSGFvOHgyZmFSUDZ6MHkzWEJhRW1MQ0lJZEUtNU9vOVVQcnJWY1hDcmFSdnBwaktpZWp3LVlKdjRJaVIwb0VNWnFEa01mTDJfajg1RmpSZkprcVBTbjZTR0Y4emt2YVYyNFYwR21rRUo5bDE2Z3JfbWJxMTM3cklycTMxdjdfeVBaV2Zua2ZuNDBOQlVmalp3QlFFMG1mWlJQVDczNS02ZkpvQVIwaHFrMFBRckZm0gGSAkFVX3lxTFBLMnpoY2d4clJ0ejFpVmRiUGVjSFBFM2ZLTlRTazA0ZVo5SkZUTFowSWw1TTlmanFFVXlFemZJREVQckF2azBGalBrWGVjd3pRM2JzME9BaTRjUDVGdWx6RnFHM2hCWVFEMUpnUENpLTVSX0lrM2E0RFh6M0xldWJmN1JrMGxLYnBDOTZ4V2JpellpSzNwQ1lrbFlKZ0RCZHF6ZFZudnJZSWZCVDhKSTE0RV81V25vTWVGaVVPOGlvUWtyd200ZXRHZEdTY3I3Nm13UEdYVG9iUWJkOGpQdjJCMFNINlZTOV9BdTR3R3NTd0pCVE5VR3lKNGtIU1R4ZnVTemJ0aDQxRjl5OGFUaTlkT1E?oc=5",
+"summary": "'Few customers suspected to be compromised': What we know on Bank of India cyberattack threat | India News Hindustan Times",
+"india": true
+},
+{
+"title": "Video | Bank Of India Cyber Attack BREAKING: BOI के ग्राहकों के लिए बड़ी खबर, डिजिटल ट्रांजैक्शन पर रोक",
+"source": "NDTV India",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzk4T2dMbXQ1OEU3NHJoeWU2NnpTRTVtXzRjNjEwcERacGFoR1RKdWNyLVpEZFlDbUhndFBIT0wxSlc1S0tYZDRXUWFodXhlQk16dlVPTUd4cXFPd3gwOTg5MmlTMmNCS3dyWVUwWHNGSHJmUndaN0pQLV9MVkdBUmQxT0JkYW1zWlp4Z3lRc1Rad29jQ2RjLVhXQWVJdTBNcXozd0NOR3lXZw?oc=5",
+"summary": "Video | Bank Of India Cyber Attack BREAKING: BOI के ग्राहकों के लिए बड़ी खबर, डिजिटल ट्रांजैक्शन पर रोक NDTV India",
+"india": true
+},
+{
+"title": "Bank Of India Halts Fund Transfers And Mobile Banking After Suspected Cyber Attack",
+"source": "Telangana Tribune",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaVZ3YldTejhTNEVFVkRnSHlaeGZCS2ZoMXNSZjZ5TlppQnBmRm9iQURWVTduM0dBV2FmNXVuUHU1WFF3Z292RWhfMEFlbUFjcFlHRnZRX0lzYlphRnZXSTBhNW1neFY1aVNhS1RjVzhxTkgxRVhBemNsY3kwLUJ2TW14RDM3SkE4UUFGZGlpV1RzaS1UaUF0VjE3RmtocG43QXZ5Q2dqYjZxTnFRU2NMSE4xc0pvaFk?oc=5",
+"summary": "Bank Of India Halts Fund Transfers And Mobile Banking After Suspected Cyber Attack Telangana Tribune",
+"india": true
+},
+{
+"title": "\"No data stolen\": Rajasthan minister confirms \"unsuccessful\" cyberattack on state's \"govt data\"",
+"source": "India's News.Net",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM29oREduWjVYb05UVVBTcW1WWjNUWE1nNmZtd0QySThmWDdnYW45TU5aMWNpVmlUR0ppS0ZDS2x6Qk4xTXd0UWl5cGVnUko4LUlNNHJoaWdES3d2RUdnUzI5bjhFWHpISElGTVAyTl9tMWd4bnF4WTVYX202X3d1UkllWGZ0MWRQdU9VMUU3dFpNdTRqZUFpQlpqeXotVkZnRkdDekNrVFN6eE5wVmF6U2dRbVpaM09sWXlmcUVyS1JFbkJ4VlRn?oc=5",
+"summary": "\"No data stolen\": Rajasthan minister confirms \"unsuccessful\" cyberattack on state's \"govt data\" India's News.Net",
+"india": true
+},
+{
+"title": "Bank of Baroda Faces Fresh Data Breach Allegations as Hacker Claims 5TB Leak",
+"source": "The 420.in",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXdXA5OEUwU1ljd1plbi0xZFE0R1VaQ1kxUm5WMDlPWHg2LVFKT3JIdWdUdTVFNE1EOHBMWFVNTXhXcmdyQXJqWE9jUmpxeVdYaklVMlJCZTFKeHpvQ25F?oc=5",
+"summary": "Bank of Baroda Faces Fresh Data Breach Allegations as Hacker Claims 5TB Leak The 420.in",
+"india": true
+},
+{
+"title": "Rajasthan cyberattack scare: Nearly 100 govt websites taken offline after suspected ransomware threat; property registration, e-filing hit",
+"source": "ET Now",
+"link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdmRBOEp5WUhMdkpKWWtrUjAtQUNEWUZpcmpvQ1N4YThHREdWbFpHVWY3V0FSZUthWG1WWHFTcTF6bkVRMExIY1BPU3RTdDFLRktta190TkppTlFkbzZ2a1ludmVTRWozNVU0VkVwampkcDZlX3JYMjRSMHZYWXpjM2hTSXI0NV9hN3M1dzhTN0ZKcVJoV0dSa3RmbHFDRDZuRmJaY2pEV0p1dHBzOE9XMjlxOGd3ZDhocENqREs0TklQNTZ0bGhvamVOUlk0WFRuNlhZTDNwdVloUzEzOUJrSEpYSzhFc1Y4TVNSNmN3Uk9ZcE94UXY2LWdjVU1QYXdLT3daQjRNS2pjcTdnSnZZcUlR0gGXAkFVX3lxTE9VTUk4cTBpVW1fbW5tdVpQWHNfQUhzRTU2ZlFnSnV2OUhWU2NkQ3V5S01qY3lPVTJRVkNwSFhoRV9Xckk4WHFxVDBlSWhSSUpFbjctUzFUd2NyWC0wNjhJNnZ3SjNNc2NsMy1ZQnZDeVpkSTBHWnZmdmF4M2ljWFlPalY1Qk5ZMUdUeWh4OW9nQVdsTE1pT09VYWdCeEh3VjZmamQ2WUhlVlF3R0VFM085RlVOVGJNb3pRcjJYQ3AyV29zTjVQNW5aWVZsX0NSWVJoRHNDd1hWdzJZWndPZGlqbmdfRGJIRXk1Y28wNVIzTlhsYlUzUk11eHhkckV1RVBvNTBBY0FJSmRzNFJrUGF0Q3FxVVNvZw?oc=5",
+"summary": "Rajasthan cyberattack scare: Nearly 100 govt websites taken offline after suspected ransomware threat; property registration, e-filing hit ET Now",
+"india": true
 }
 ],
 "OT": [

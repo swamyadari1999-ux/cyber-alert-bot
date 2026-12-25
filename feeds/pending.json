@@ -636,6 +636,104 @@
 "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVJjeXNQM1hnZVdON1VqWi1RSEZfRTRhQlRDSUJiMmlCRTVqSzlGeVFQTk9kdjFIOER3ajVQc1BDZFhkMW1ZOXg0eDZxX3RXRGtXaVZRX0tTVzl4S3NhbUlYdTZnb0xxVHZkN0g4R3hFbXgyUTZoQ0dVcFdReVJWYjFrcldKb3E2OWxBNk5ZcEdTU0libFRKZks2UDQtRG0zZU5YWlllU1pkWUxRbW1XeTRYanVYRk1QNVV3WE82dXN3R1FTSzZuOWdYMk4zb2pMbF9ud0tjZEg?oc=5",
 "summary": "Bank of India Cyber Incident Halts Online Transfers; Customer Logins Suspected Compromised Tech Times",
 "india": true
+},
+{
+"title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+"summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+"india": null
+},
+{
+"title": "Critical Cisco Vulnerability Under Active Exploitation",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
+"summary": "A maximum-severity bug in Cisco products has been exploited for days before patches were made available",
+"india": null
+},
+{
+"title": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/",
+"summary": "Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle",
+"india": null
+},
+{
+"title": "Iberia cyberattack exposes passenger data in lost luggage system breach",
+"source": "Euronews.com",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5",
+"summary": "Iberia cyberattack exposes passenger data in lost luggage system breach Euronews.com",
+"india": null
+},
+{
+"title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+"source": "Al Jazeera",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEdPV1JheGpERmhRRnBmbzFaUzY1cVpVczRBdGI5dVhvSG1JN1pVQ3FHa2hsLWNpbFRvVFJpX3lmRmZVaDhJOEpkam5OWnI5eGlOYl9LZ0ZNMmhqV1N1bUtKVUhTN3VVVkpaYThhVzlRTDBuamVUdWtKanBPekM2N2ltcWRjeW1nRmNXN1RNN1djbmh3Q2lFWi1TX0FHUFR6ZUNiRngtcDE3Z0pCQTl4eDJR0gG3AUFVX3lxTFA4M2J4UHVMcmR6ZWN0NEkwVUtKWnpVaEt2SVIya0RkNnNweENsQWxjV0FuUU5NMlFKQXM4MWNCUjlpMVBMUkpKeEF4eDBrTTJYN1dnLTBhT1FRV2Y4Y2xGUkJSVUtVWk14ZnJqUnlrT2daa1FTQkdLMldFTVZ6bEt3Uk1ZU25VblV4WjBGSFJFSXpLelo2T2lMRzBvdVRZdkQzd2RqSE9JX0ZjVmpfTTRzcEk1cEYyTQ?oc=5",
+"summary": "Suspected AI hack compromises data of 860,000 travellers to South Korea Al Jazeera",
+"india": null
+},
+{
+"title": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
+"source": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0lmbnl0cDdzSjVuM1BLQjQ4NGlRZ2lxQ1p0LUkwRmNlLUVUMTZkaGJqTEFOckxSQ24zcFpsNS1McVhORTloSEFlTUNVVGwxU3FjZzJUMnZlZFR6QkFiSU5TQVRXbHNMU04xcHlUNm13MkR6RmlubW56YUhkdjlBZUY4MjNONjBjcG1hb2QwOXBhUmVHbjZBaTAxa2x5Ykha?oc=5",
+"summary": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit Yahoo Finance",
+"india": null
+},
+{
+"title": "Taco Bell hit with class action lawsuits over data breach",
+"source": "Top Class Actions",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnNGaEEwWktDZVRaLVpzTzQwNDM0ZzFvalNCcVdOa2pucUlnOWZkSlhEMkNidmx2VEx2Zzh2UzRZT0E1b2dmMnEzZkdoYUNFVS1nTzJTNURKLUZCMFpYQUlHZTF5Zm4ySWdERkFNbGNKNmFQeVBlMm5RZFl3Sk82dEN0ZmJFeWx0NkExb0VhbUtiU2RIaDRjMFVWWHZhdw?oc=5",
+"summary": "Taco Bell hit with class action lawsuits over data breach Top Class Actions",
+"india": null
+},
+{
+"title": "KFC Japan Data Breach Could Impact 17.45 Million App Users",
+"source": "GBHackers News",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaOWdXTlJBbERIeTU0NXF2bEtoRXdNcGtvRkdack5lTWZtVExNakNRM1NwSFF5NVEtUGZZc1ViWlR4TmFyNUtzVk5KNWdRSTRVRERWWmJ5QdIBXEFVX3lxTE53QkVyVW5HQXdZUzJqZjJGUm56RkRTdExyRndsbTE3VWZLZ2hMdGxjeXZXVVZyQXM5VWFXVmZMTUVQbzluNHZGT3I5d2FiNVY0R0Z6TEV3NFFLN1Jy?oc=5",
+"summary": "KFC Japan Data Breach Could Impact 17.45 Million App Users GBHackers News",
+"india": null
+},
+{
+"title": "CSX Data Breach Claim by WhiteArmor Remains Unconfirmed",
+"source": "Gridinsoft",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01Mjg5YWdoOUxacEIzeHZVMVc1M2Q1T2ZYZ2ZhbC1FR3h5akF6ZXlhSTRoYktoTnVRQzc5cXh0ZVdnMW02RmcyU2xWQVhoNVhIMHRlbDZGUGVsMnZNaUlzdEFrNTBmelZiV21JTVRR?oc=5",
+"summary": "CSX Data Breach Claim by WhiteArmor Remains Unconfirmed Gridinsoft",
+"india": null
+},
+{
+"title": "Japanese food maker Fujicco says breach exposed 2.43 million customer data records",
+"source": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV29hN2M0VzJvZXBIdkZoclY2WHY0LVZJTHl5QnFGUV9IbEhYZjFFc203bUdGZERmWEZ4ZFlEN2VjdGRXR2F6ZVY4V2ZmVXhuTFJYbEE3a250UmkxVVN2a3hwZDJKdmNlckFJdVo4Nk1QQU9Pc05xYkxnUXdQU1YybUVITk9VSk5OY2xrem1ROE1pZDBaREdOQnpaWG9pRTJoUVE?oc=5",
+"summary": "Japanese food maker Fujicco says breach exposed 2.43 million customer data records CEO Economy",
+"india": null
+},
+{
+"title": "How to recover a banned or hacked TikTok account (2027 Guide)",
+"source": "Condia",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iSU5DUVlkSHp6VDJ4SVI5cmpiejdJZEV5NGxMVTlIR3hKZEtzbXhQRWY5a2lqY0Z6OXIyMldxRl82Q1dMS1JtV1NCemZCZFQzUEtqbVJGcjF6amhwZkRxUXUyRGJMOXpjUUhv?oc=5",
+"summary": "How to recover a banned or hacked TikTok account (2027 Guide) Condia",
+"india": null
+},
+{
+"title": "Smart+vehicles+malware+risks",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZaW85R1pIUk0zdHNBMnB0Tnljbms5RVNTUElFUDZFd09VbjZEaE5xaVpCVEM2VmUzMnVXVjlZQWxaamRKcVRDeU1PMHlNbHM4NTZ1X3NabUZGcWR5VUlhS3JUZjVkQUgtcHpVWTFZa1NTaTlBQzNIYTBtQk9KRUU?oc=5",
+"summary": "Smart+vehicles+malware+risks ET CISO",
+"india": true
+},
+{
+"title": "+cyber+attack",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlNVV4d043dWNCVDJYVzNVN2diV1MtZnFXcFctbHhIWTNHdjZXcEFMSnI2cmxUUFJsakJfcXNFczRwTnc5R2dBME1MdWxHMi1PNTlPOGNPWWlWVXVWQmxXNkFiT0tyOVJtLXY0?oc=5",
+"summary": "+cyber+attack ET CISO",
+"india": true
+},
+{
+"title": "Instagram, Twitter crack down on resellers of hacked accounts",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2xIQ01udEZPMHNiRXoyT1A5VzZiLU5UUFhQWmtGZDRyRHl5TllCOWNyNVhoYTdwclAxUy1TX1duRTdxZ1BXMVo5eWV2VC1JS1c4Y2ZSbG14dmdrbGNMOXJTYk9CX0paZm1TbExnNTFpNWhlb216dDI3aXRvbk5QeHVVYjRoR1VCbVBjZWo4Q29RZmZXVWJLbXZ2R2NSWVlwVDhHWDkxekhjemRMbUpTb1gzN2NCVnRuU3UxdGxrbTHSAbwBQVVfeXFMT1NqTjBmbVBUUk5ENkZUV2kzM1hVM0NkMDRwUWNUaS1heXNMT1pHSmlBY0JhNjVMekJIOFdFM3hPZktOaGhPWENhZ3dOb28tNzktS0xnaFFUN0NTWlFMaDVmSk5naGoxU1VQWDNmeUEwdU9ZLXVvM1BkWmQzWUZPZmNkNVB1Nkt4cUV3Njg0TEQxaHFqYVFhZmU0bnJCMnhSX2dmUHQtbjZjbUU5V19FZUViMlpjSDlZY21WX0Q?oc=5",
+"summary": "Instagram, Twitter crack down on resellers of hacked accounts ET CISO",
+"india": true
 }
 ],
 "OT": [

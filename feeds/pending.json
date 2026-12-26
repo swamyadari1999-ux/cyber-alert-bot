@@ -258,6 +258,41 @@
 "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JXzNMY0wtcW82MURQQ1RLaFpEb0JaUHYxdGpUZ1NDR2xwNk5CVjBzMGpIRzNBaFFVNHFZb0trbWxKZ2lod1B4aXM4eVdWUlBHXzc4SnpieTR0d2pkaXRXQ3JjYTBxb0RxMjNGR2ZUOG1FUF94UHd0dFJR?oc=5",
 "summary": "AI-Powered Hacking: ARTex Raises Alarm as Months of Cyber Intrusion Could Shrink to Hours The 420.in",
 "india": true
+},
+{
+"title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html",
+"summary": "Google found a year-old Anacron backdoor in Debian that lets attackers with local access run payloads as root; Ubuntu 26.10 was hit as well. Google researchers found a root backdoor in Debian’s Anacron package that sat in the source for a year. The code lets someone with limited access to a Linux machine run a […]",
+"india": null
+},
+{
+"title": "Belgian party members got word of a data leak from MR’s own email address",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oTjRaWHUyWGJWWDhYdlM3WEhVUVpzODJhUTVOVG5heG9zRlB4MUk0VE10NXZPenBHYWt3SllKUXozbHVudjVCRWVDd1kzR3o3ZGtvZXk4YVVXVzQ1Q2tuZW0wY0hhdVVxSUx6Wk1n?oc=5",
+"summary": "Belgian party members got word of a data leak from MR’s own email address Hacked.com",
+"india": null
+},
+{
+"title": "Fujicco reports a leak of 2,434,597 customer records · Dec 25, 2026",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaTkVJN2JTR0pCNEFXdm5yeU9OQkhpN0p5dmlqRG05OF8xc1d5MmpINXpMcEFneVBZeWN3a0xUZEs2bG9JVnY4RVI3VEZPMFdKNmJqa3lkSHZSV0NvdzcyWjRuOA?oc=5",
+"summary": "Fujicco reports a leak of 2,434,597 customer records · Dec 25, 2026 Hacked.com",
+"india": null
+},
+{
+"title": "Cyber attack fears as criminals strike faster and supermarkets warned they could be next",
+"source": "Daily Express",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdi1fTUNNRlVzOVVTNHYwdk54UmFEcmZvV2dGVFd0WXIwWUhGTE1pWUtfSmJRWUI3OHpIQ0J5NnNEODI1MGtRTW8xR3NlRElmemVCRURMSkRnWXZVRWVwaG1xVTVPTGxzSUtGSlRtSm5YY2VHYWdjdDctbV9FMUQyM2Y2MV9NRm05WmfSAY8BQVVfeXFMTk5sSjlJMXU2VGktNmk4TVJwRFJWdmN1Tmpicm84TEVaVURSaDJCU05lVGh1eTRFdk9BcC11Z0tzVHFaWERuMlZXMjlGTFphUWhSRXJQMm5QRHR3aEw2akhqRVM5MDJhbDlhV1ZHMGNhTGdZbVhMSTZKb1lHOXc5bTc4dEtldm1NRGtrM29sUkU?oc=5",
+"summary": "Cyber attack fears as criminals strike faster and supermarkets warned they could be next Daily Express",
+"india": null
+},
+{
+"title": "Ministry of Education Urges Universities to Strengthen Security After Hacking Attacks",
+"source": "조선일보",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnlreWVLeF94QzMzOGEtblFpS202dDZxOTVtRGM5U3BWUkNXY0Q2NFJ1VDRNN1hYaTFZV2R3WDk4VFVlQUE5bVpLM1BYZjJPSU9UM3p0aDVXTUk3YnQweDVrSExMc2laa0h4eEIyeHNSS3B1aUVTdTlLVkVtSXhXMUxITV92cnB6?oc=5",
+"summary": "Ministry of Education Urges Universities to Strengthen Security After Hacking Attacks 조선일보",
+"india": null
 }
 ],
 "OT": [

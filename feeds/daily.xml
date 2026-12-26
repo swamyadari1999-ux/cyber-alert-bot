@@ -1,4 +1,60 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts Daily</title><link>https://github.com</link><description>Daily cyber incident digest</description><item><title>🛡️ Daily Cyber Incident Digest - 25 Dec 2026 (184 IT, 18 OT)</title><link>https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</link><description>🔥 TOP STORIES (most reported)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts Daily</title><link>https://github.com</link><description>Daily cyber incident digest</description><item><title>🛡️ Daily Cyber Incident Digest - 26 Dec 2026 (137 IT, 13 OT)</title><link>https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5</link><description>🔥 TOP STORIES (most reported)
+
+• 💻 🇮🇳 Bank of India Halts Fund Transfers After Suspected Data Breach (Bloomberg.com) - 📰 17 reports
+
+• 💻 The new face of cyber threats: How AI is reshaping attacks and testing business security (PCQuest) - 📰 9 reports
+
+• 💻 🇮🇳 India's Rajasthan State Shuts Down Over 100 Government Websites to Stop Suspected Ransomware Attack, Says No Data Stolen (Howl.link) - 📰 8 reports
+  https://news.google.com/rss/articles/CBMiO0FVX3lxTE5idTkwZzVJU1BzWjNmU1h1cG1BRVRFbE5sQTRMem1aVzFGRXFyd1lEaFVkVXphRmZIYmFj?oc=5
+
+• 💻 Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds (The Hacker News) - 📰 7 reports
+  https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
+
+• 💻 Orlando Health confirms cyberattack, nurse sues hospital over system outage (WFTV) - 📰 6 reports
+
+━━━━━━━━━━
+
+💻 IT INCIDENTS
+
+• 🇮🇳 After Rs 92 crore Bank of Maharashtra hack, Bank of Baroda faces alleged 5TB data leak (India Today) - 📰 5 reports
+
+• Korea Customs Service Traveler Website Hacked, 860,000 Personal Data Leaked (조선일보) - 📰 5 reports
+
+• KFC Japan warns of possible data breach affecting up to 17 million app members (Pasquale Pillitteri) - 📰 5 reports
+
+• 🇮🇳 PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers (Security Affairs) - 📰 4 reports
+  https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html
+
+• 🇮🇳 INC Ransom targets City of Omaha and Douglas County through Microsoft NemesIIS security Vulnerability (Cybersecurity Insiders) - 📰 2 reports
+
+• Another bank hit by cyberattack, customer money stolen | Bank of Maha also saw cybersecurity incident | Inshorts (Inshorts) - 📰 2 reports
+
+• Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL (The Hacker News) - 📰 2 reports
+  https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+
+• Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian (The Hacker News) - 📰 2 reports
+  https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+
+…and 50 more stories.
+
+━━━━━━━━━━
+
+🏭 OT / INDUSTRIAL INCIDENTS
+
+• ‘Not in the clear’: The biggest mistake Australians could make after being hacked (SMH.com.au) - 📰 2 reports
+
+• In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw (SecurityWeek) - 📰 2 reports
+  https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
+
+• SUEZ hack: at least 24 water services suspended in France (FrenchBreaches)
+
+• Data breach hits 31,000 Swiss railway customers (SWI swissinfo.ch)
+
+• Nice Airport: data leak after Isoskèle hack (French Breaches)
+
+• Cyberattacks and sabotage: Europe steps up protection of critical infrastructure (Цензор.НЕТ)
+
+…and 1 more stories.</description><guid isPermaLink="false">daily-1798252823</guid><pubDate>Sat, 26 Dec 2026 02:40:23 +0000</pubDate></item><item><title>🛡️ Daily Cyber Incident Digest - 25 Dec 2026 (184 IT, 18 OT)</title><link>https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</link><description>🔥 TOP STORIES (most reported)
 
 • 💻 🇮🇳 CERT-In Identifies Apple Vulnerabilities, Urges iPhone Mac Updates (rswebsols) - 📰 10 reports
 
@@ -816,64 +872,4 @@
 
 • Thousands of websites at risk: Govt flags dangerous flaw in WordPress that hackers can exploit, check details (Digit) - 📰 2 reports
 
-…and 8 more stories.</description><guid isPermaLink="false">daily-1796872804</guid><pubDate>Thu, 10 Dec 2026 03:20:04 +0000</pubDate></item><item><title>🛡️ Daily Cyber Incident Digest - 09 Dec 2026 (171 IT, 30 OT)</title><link>https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZ29tYk9pX3VMM09aYVprZWRiNEpvUzlTOUhVYUhZQjIya090M3lkajRCVFV3anlMZUs2TG9sN3dmeTFwM1YxVUppbUVRSWg3b2g3bHVQenVDUldiWGFXdlNaV3NNZ295RlVmZGFkTHFBRXg0T1N4Zk5TZHbSAYIBQVVfeXFMTXhBLXJoUEl0QXZSSWpIUWNKUHMwdFlMN3RXbG5fd0NHWFJpTUxJSzBrWnFHbEozT3VFZDBsQm85ajdUSFlpZlF3VlYxQll3UnVRM1BCdC1jSldtNDN6N0k5VUlWRFoyZTZ6djQ4VGdXRXV4bVhzdkUzSTVwc3ducDlGdw?oc=5</link><description>🔥 TOP STORIES (most reported)
-
-• 💻 Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft (SecurityWeek) - 📰 14 reports
-  https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/
-
-• 💻 U.S. State Department payment system hacked, shut down: NBC (CNBC) - 📰 13 reports
-
-• 💻 Woolworths shuts down website, online shopping after new breach (BleepingComputer) - 📰 10 reports
-  https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/
-
-• 💻 Australia Post Breach Hits Five Million Customers and Staff (Infosecurity Magazine) - 📰 10 reports
-  https://www.infosecurity-magazine.com/news/australia-post-breach/
-
-• 💻 274 Million Emails Potentially Impacted by DoorDash Data Breach (SecurityWeek) - 📰 9 reports
-  https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/
-
-━━━━━━━━━━
-
-💻 IT INCIDENTS
-
-• Nestlé targeted in $80 million extortion attempt following alleged data breach (Escudo Digital) - 📰 7 reports
-
-• AI-assisted hackers stole auth secrets in Apereo CAS attacks (BleepingComputer) - 📰 5 reports
-  https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/
-
-• CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts (The Hacker News) - 📰 5 reports
-  https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html
-
-• South Korea's Hyundai Card suffers data breach following cyberattack -reports (Reuters) - 📰 5 reports
-
-• When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks (BleepingComputer) - 📰 4 reports
-  https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/
-
-• JPMorgan investigating alleged data breach, finds no evidence of leak (Reuters) - 📰 4 reports
-
-• Wockhardt Limited Reports Ransomware Cybersecurity Incident (Multibagg AI) - 📰 3 reports
-
-• NHN Payco Data Breach Exposes 5.7 Million Users' Accounts and Resident Numbers (BigGo Finance) - 📰 3 reports
-
-…and 53 more stories.
-
-━━━━━━━━━━
-
-🏭 OT / INDUSTRIAL INCIDENTS
-
-• Ransomware attacks on ports and shipyards more than triple (Port Technology) - 📰 5 reports
-
-• CISA orders feds to mitigate exploited Exchange flaw by Thursday (BleepingComputer) - 📰 3 reports
-  https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/
-
-• LG Cyberattack Exposes Manufacturing Vulnerabilities (varindia) - 📰 3 reports
-
-• HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack (The Hacker News) - 📰 2 reports
-  https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html
-
-• South African Port Giant Transnet Reboots After Malware Incident (Infosecurity Magazine) - 📰 2 reports
-  https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/
-
-• November 2026 Cyber Attacks: Ransomware Hits Record 1,123 (Check Point Blog) - 📰 2 reports
-
-…and 11 more stories.</description><guid isPermaLink="false">daily-1796783950</guid><pubDate>Wed, 09 Dec 2026 02:39:10 +0000</pubDate></item></channel></rss>
+…and 8 more stories.</description><guid isPermaLink="false">daily-1796872804</guid><pubDate>Thu, 10 Dec 2026 03:20:04 +0000</pubDate></item></channel></rss>

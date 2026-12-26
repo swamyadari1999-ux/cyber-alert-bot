@@ -111,8 +111,128 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
 "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
 "india": null
+},
+{
+"title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+"summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+"india": null
+},
+{
+"title": "International Police Take Down Chaos Ransomware, Arrest 4",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+"summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
+"india": null
+},
+{
+"title": "Japan Investigates Data Breach Affecting 300,000 Mynaportal Users",
+"source": "اسلام تايمز",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEppUEV6cXg0UTlFUVVtQVlOTjh1MzdMX1dKa1FUYUVDdkVlQUZJMGQxdEdWVjZ1LXByOTJRUmVqdW1lYjMtcXU4d1UwN0oyYXNkMzM1ZFZ1YVZNR3BtRWlVUVNvdEhRdWw4dDdEdG44VG1CVnAxclE3WWF5VjZ4UU1NSHBnUGNzaldMcnZFd2pPMFRhbXhDOEJaWGNWcFVmWGRzc1otQkM1M0RP?oc=5",
+"summary": "Japan Investigates Data Breach Affecting 300,000 Mynaportal Users اسلام تايمز",
+"india": null
+},
+{
+"title": "Was Coinbase Hacked?",
+"source": "Coinpedia",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OWUZobTl1Mm5VTW12YV9YVFNCNWQzVUlScktWMVFyWTVpZFdmRjBXSmx4ZVVWb3JuNnRiMnpQNlZaZHNxTWo2VVNLYXlKM0FhTUZFM01YdnZteE9xbzdJbi0yRlFCdHFibE1B0gFwQVVfeXFMTlpHcGNLUzBOcHB0a0ZHcXpJeEtNeEQ0d0x4RUJKeWk4QlYxSDRlaW9TRHA3MTZxS0tHbVJQRlBoekk3WC0yZ3dlQXhsOEZrbzhEcHh6ZjRXWWtod1NVMEpfZ3p2LXc5OUltSGh4b0VtWA?oc=5",
+"summary": "Was Coinbase Hacked? Coinpedia",
+"india": null
+},
+{
+"title": "Ukrainian extradited to S. Korea over university ransomware attacks",
+"source": "Inquirer.net",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDhzV1NVWTk3ejh2akptNlRkUlRqT200NVJYRVNzSzVPb2NiTVRfRHBfQndhTVNZM3o2YjVVaXhQbGVIVDR0ZWxtSWpmT2oxYlBlc1VsQmFrTHBmWDVlRnVnZTRSNkxkYU5pU1NHTTVwMHJIcVJ6ZTVRQWN2U2xHYUVveTlmaG0wakdwaktmczRIVkdMdzZLWlhZYTVNTEtXWHFvc3c2VXVCbGvSAbABQVVfeXFMUFIyVE9IZmJ2SF9hQTd1WXpzN255akw0NWtCLThLQXpBUzhLdENHMVY4QkdEbkJ0V1dWNVBSYnh1RDZSdzNjVEtmcXdFc21JQmdMSnYzSlBtbVNhcUlRMGdFWGNZTFFLeldHamx1V0FBVjZ3d0VuQmJMTjN2X0pmZXJLVUdOVlRfT21Ddk5Nenh5T0YteFZNT3hiSjhMNy1SNXNrbUxwanFCTXNBdmFKV0E?oc=5",
+"summary": "Ukrainian extradited to S. Korea over university ransomware attacks Inquirer.net",
+"india": null
+},
+{
+"title": "Ransomware Scare Rocks Rajasthan! Government Websites Go Dark",
+"source": "Dynamite News",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZUFzeTYyQTFfLS01MGpGbXNnbXM3N0FELV82QjZQM04yUkNHc01Ca3NRODJxQ0lhUkFGb1YzRGR1dFo3QlYwS3RGSEc3QTBqSlN3TjJUTmpqOHZ4S1lyMWZaYThHRGpQd2hRU3lETTM2QWMtTmtMVVNQVm1TNEFjemdfemRkcWg0SFpBM2ln0gGTAUFVX3lxTFBUbU9nbWpPT1NLaHFJOWlaZTI1UTdNTzlOQTltMVVOWDJueldFWEVOQWRrVnQ1S0EybWkwMmxXSW1yRlJfamd0MXp2M3JWZndUMTJueHN1VDdQdjhib1J6UldvSURqbTZ3Yy1BYUQxLVZETzMyckNxRkRsaWNQTkZtb3pHN050cHFXc0xDSXpQMjRNRQ?oc=5",
+"summary": "Ransomware Scare Rocks Rajasthan! Government Websites Go Dark Dynamite News",
+"india": null
+},
+{
+"title": "Indian banks under cyber attack: How safe is your money?",
+"source": "News Today",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOVFMazJEODFwS1l4R0dyMTZEYmpGNHdRVmswVE1obXpicDV0ZEx6QW45c3dyUDdBMTI5ZzBMLThUTzUtb1dFZUtjUGphVkVhekluaU5YODJOUlFodjhlWVl5dno5bWVqYWN6NUJjaHUyX3lkWG5oOG8yUzhHNnlmMGVPUmRrakl3LXFYOEJzWHVubHItaUE?oc=5",
+"summary": "Indian banks under cyber attack: How safe is your money? News Today",
+"india": true
+},
+{
+"title": "Coinbase Suffers Suspected $86 Million Crypto Heist, Software Glitch Opens Door To Hackers",
+"source": "Free Press Journal",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzhpaDEyZWE2NXIyeE41UFA4RzNYbk5JNzdkR2ZndnV3U2dwRkpmUXhDeWNiclpRWHY1eDd6bFEwR3FLUEdZODdEU3JwdUpfemJlbDBmOV9NLXhCTko2Ym5OT09VM3BGcm9DaldIdC1uZzZ5RGZSb29heUVocXhfdk5uU19IOVotWDBVNjJmajBQalVLN3VqSnVRSlNvMExfREo5YkxIdUlPazd4WUN1QkxKY3ZsbG4yWWZ5RGJzMUUycC02WUVHbNIBzgFBVV95cUxPSERGSzRKYmNYcHhPWHBOSWFvckF2eWtQazEzdXpGUG9oV3dRUTBJN3FaUWQ1QkI4RVRDd0VtemNpT0NObFlDSlZvNC1XSS1DTjBXaXN3dXJ5M2VYQkdZMjNyWGhwVVdCX28ySF85SFZjLVJXY2EtSXJiRk1oSnpoWUZ1aTVzbXFfQTg2ZkRCTGdmUkZ0M2l2LW1jdHlyMDViQTdaUlpTSFN5NlVORnA1Z2JXODl2OTJVRlI0THY4ZzFDLWp2dHRxOWxrVHNWQQ?oc=5",
+"summary": "Coinbase Suffers Suspected $86 Million Crypto Heist, Software Glitch Opens Door To Hackers Free Press Journal",
+"india": true
+},
+{
+"title": "7 in 10 cybersecurity professionals losing battle against hackers",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRmgxUGNQMGJNQ3pYRmxWa1NFOU01eURIZHJuVVhIZEVTaXJ5d1puZ3FlaU56S1ZFWTQ2WGxfMXp5b1VfNVRrWXdDd3BEWVBxODZMOUJmc05FdFVMbjRKMFdRbTZSQm80Y0J4RTN6V3lWblVjaEg1eWhZYXBSUUFhMEd4QW1jZGRfbFp2UVM4cEsydHRrZlpDMVhtRDZDZlBFdlF0aFA4N0JQdjdIdGZSa24wZkd3LWFndUlWMVp5bEZtaG1rR09z0gHDAUFVX3lxTE9yY2k1bE5LcGpRUUZXXzlkbVdoWmllVnQ1NHBDSkVRUDVfWXZMN0NZZC1rUExKQWNxaS1pQmM2ZGFjMjdUMjJvQlJIaGViaUhlUjlxTlk3YWRyaUtEZUNhamUtNHdfRWtHMVRUdGRVM0VPcGlJOEtmRkV1M2d1Xzd2TmdBbk1hM0plNGFiUl9MWnY4V1ZENjVYWFJyRTA5bmlrYXlPX0dDeFFTRUplVEcwX0RFZEdzd3JjV1NodFgxTVBUSQ?oc=5",
+"summary": "7 in 10 cybersecurity professionals losing battle against hackers ET CISO",
+"india": true
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-146879) - Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+"summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab and MiVoice (CVE-2026-146868) - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+"summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-146859) - Mitel MiCollab OS Command Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+"summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-146857) - Mitel MiCollab SQL Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+"summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-155117) - Mitel MiCollab Untrusted Search Path Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+"summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-155111) - Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+"summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-155112) - Mitel MiCollab OS Command Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+"summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+"india": null
 }
 ],
-"OT": [],
+"OT": [
+{
+"title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+"summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+"india": null
+}
+],
 "last_digest": "2026-12-26"
 }

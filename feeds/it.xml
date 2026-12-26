@@ -1,4 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (5 new) - 26 Dec 15:00 IST</title><link>https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html</link><description>• CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron (Security Affairs)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (4 new) - 26 Dec 15:38 IST</title><link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link><description>• Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs (The Hacker News)
+  https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+
+• Sveve SMS attack prompts warning to Norwegian patients (Hacked.com)
+  https://news.google.com/rss/articles/CBMieEFVX3lxTE1CaG9RR2QyUmh4a0lvQ1JZcGZXVUhxYXdiY0VNQWNnSW1IOFdMSVk0dXFES3lpR2Y3WW5EZnFSWlg4ZFlqOGhCWFZVRkZIcW4tZFh1VnNsZE93aF9wM1NZcEJlbTBxMWtfX0xvVDhBZXFnUGZkSlpOTQ?oc=5
+
+• PointClickCare Christmas outage hit medication records (Hacked.com)
+  https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDBoQ3hNRHZYU0dxOF8zOVpvRGdOd0pGZGRnUzljZ09UWEN2alJjZ3REQlJyUm84Vk5pUGxzU1FpWnNqNGFPY0tVM2RwdTZCQVpLeWtpRTYxcUNUQ29odGpqUG5qTDB1S2h2RTV6UnNjTGJYUDFIZDBHSTMyay1UM293?oc=5
+
+• Cyberattack hits Nexi: Hackers steal payment data, card details from European giant’s app (ET Now)
+  https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV0N3cm9JdDcxOElyWGpPNVpMT2VKaHVlQl9BdXM5RzhfQlQ3VnhRTG1TQjFfRGV1Mmt3MFlyNW5jUm1nLVdJck5kbWI3cy1seDRkZHRvSFRFWmVPbkx1c3dXUDNPTnNuUFVQbDlTM2FTVi1lZXNTUk9UNFhYeWhHc0lrVERpS1dwT0RNWU1faHdObF9pbXVrNG51QUFSSlQtYzVScEJUY1NRTE51R0Z1Y19uejVvVkRmSlozWEhQWkk0MzVDNzZRTDcxVjdtQmRwbUhjTHJ3WFLSAd4BQVVfeXFMTnJNXzZrd1ZiYjdsY3RrR0VsTUVQN19iT05BakpHZUdPN1d4Vlo2WVY0QjluRmpVb2k2MEJmc3BOTmhIQTNJaXA1OGZlemx4Ui1tRW1UU3JXbVpHNFhxOFk1bVJqQ2JfZGlIQjZIZTJSNzBXeG9XU1ZLc3ViN3A0Mzg0b0xzRW82NW5QMEphMmpreUpXNmt3alJUY2oxRFYzUEM1TEJ2MmVsTVhKZXBNc3BlY2NydmR2YXNsVlFCYlVMUUFiMWloVWJsX2R3WG12TzNhV2RjODQ0dVZiX2RR?oc=5</description><guid isPermaLink="false">IT-1798279721-30</guid><pubDate>Sat, 26 Dec 2026 10:08:41 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (5 new) - 26 Dec 15:00 IST</title><link>https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html</link><description>• CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron (Security Affairs)
   https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html
 
 • Belgian party members got word of a data leak from MR’s own email address (Hacked.com)
@@ -476,8 +486,4 @@
   https://news.google.com/rss/articles/CBMisgFBVV95cUxOYjhMSkxlNkVsRHpTelhpWlFXNUcxYmpmTlNLTW1mRWN0WHRjbUgxeGVpaHZCQ1gzZ1VXejFtUTk2V3I0c0U3TGliSjNPVG9senhiOVdKMk1BY2NEbDZVMVN3bm56UkNBU3VPei1HbFdnalVDT0xaNzdkQmR2YWJJV0gyTUZXbjJLQjhGWDZJVE1hdEMzVjFBRXE4eTF4QXotZkpkWjRaMFFLT1pCVjctUFBB?oc=5
 
 • Actively exploited: Ping Identity PingAM (CVE-2026-133146) - Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (CISA KEV)
-  https://nvd.nist.gov/vuln/detail/CVE-2026-133146</description><guid isPermaLink="false">IT-1798174162-30</guid><pubDate>Fri, 25 Dec 2026 04:49:22 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (2 new) - 25 Dec 08:14 IST</title><link>https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html</link><description>• Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People (Security Affairs)
-  https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html
-
-• Thousands of customers’ payment details stolen in cyberattack on Aussie clothing brand (Nine.com.au)
-  https://news.google.com/rss/articles/CBMijgFBVV95cUxNbS0tdXBHalVQQld5bHpJNGZNcndobmFxY3NXYXUxVlRoRC1BNTM5aFFDRHFxTV85SWlSSGtkUHdLUWs0MHc4ZWY0YWlOVFBRTUxhWjNUOXBWdnB0YVh5T1RiTXBlcnVYaWljQWUyZklocWQ3QVlnSnUyN2ZZel8zSE56LXRpbEpTWHduTWJ3?oc=5</description><guid isPermaLink="false">IT-1798166672-30</guid><pubDate>Fri, 25 Dec 2026 02:44:32 +0000</pubDate></item></channel></rss>
+  https://nvd.nist.gov/vuln/detail/CVE-2026-133146</description><guid isPermaLink="false">IT-1798174162-30</guid><pubDate>Fri, 25 Dec 2026 04:49:22 +0000</pubDate></item></channel></rss>

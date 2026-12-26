@@ -293,6 +293,34 @@
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnlreWVLeF94QzMzOGEtblFpS202dDZxOTVtRGM5U3BWUkNXY0Q2NFJ1VDRNN1hYaTFZV2R3WDk4VFVlQUE5bVpLM1BYZjJPSU9UM3p0aDVXTUk3YnQweDVrSExMc2laa0h4eEIyeHNSS3B1aUVTdTlLVkVtSXhXMUxITV92cnB6?oc=5",
 "summary": "Ministry of Education Urges Universities to Strengthen Security After Hacking Attacks 조선일보",
 "india": null
+},
+{
+"title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+"summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+"india": null
+},
+{
+"title": "Sveve SMS attack prompts warning to Norwegian patients",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CaG9RR2QyUmh4a0lvQ1JZcGZXVUhxYXdiY0VNQWNnSW1IOFdMSVk0dXFES3lpR2Y3WW5EZnFSWlg4ZFlqOGhCWFZVRkZIcW4tZFh1VnNsZE93aF9wM1NZcEJlbTBxMWtfX0xvVDhBZXFnUGZkSlpOTQ?oc=5",
+"summary": "Sveve SMS attack prompts warning to Norwegian patients Hacked.com",
+"india": null
+},
+{
+"title": "PointClickCare Christmas outage hit medication records",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDBoQ3hNRHZYU0dxOF8zOVpvRGdOd0pGZGRnUzljZ09UWEN2alJjZ3REQlJyUm84Vk5pUGxzU1FpWnNqNGFPY0tVM2RwdTZCQVpLeWtpRTYxcUNUQ29odGpqUG5qTDB1S2h2RTV6UnNjTGJYUDFIZDBHSTMyay1UM293?oc=5",
+"summary": "PointClickCare Christmas outage hit medication records Hacked.com",
+"india": null
+},
+{
+"title": "Cyberattack hits Nexi: Hackers steal payment data, card details from European giant’s app",
+"source": "ET Now",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV0N3cm9JdDcxOElyWGpPNVpMT2VKaHVlQl9BdXM5RzhfQlQ3VnhRTG1TQjFfRGV1Mmt3MFlyNW5jUm1nLVdJck5kbWI3cy1seDRkZHRvSFRFWmVPbkx1c3dXUDNPTnNuUFVQbDlTM2FTVi1lZXNTUk9UNFhYeWhHc0lrVERpS1dwT0RNWU1faHdObF9pbXVrNG51QUFSSlQtYzVScEJUY1NRTE51R0Z1Y19uejVvVkRmSlozWEhQWkk0MzVDNzZRTDcxVjdtQmRwbUhjTHJ3WFLSAd4BQVVfeXFMTnJNXzZrd1ZiYjdsY3RrR0VsTUVQN19iT05BakpHZUdPN1d4Vlo2WVY0QjluRmpVb2k2MEJmc3BOTmhIQTNJaXA1OGZlemx4Ui1tRW1UU3JXbVpHNFhxOFk1bVJqQ2JfZGlIQjZIZTJSNzBXeG9XU1ZLc3ViN3A0Mzg0b0xzRW82NW5QMEphMmpreUpXNmt3alJUY2oxRFYzUEM1TEJ2MmVsTVhKZXBNc3BlY2NydmR2YXNsVlFCYlVMUUFiMWloVWJsX2R3WG12TzNhV2RjODQ0dVZiX2RR?oc=5",
+"summary": "Cyberattack hits Nexi: Hackers steal payment data, card details from European giant’s app ET Now",
+"india": true
 }
 ],
 "OT": [

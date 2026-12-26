@@ -678,6 +678,27 @@
 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDRjcEV6X1hyUkg0OGhzZHFUajRwQ1dNa0tXUHNqTkc0RHF4bDRSVGN2QVVMWXEwa1BfdzNITkpTQkdHU08xOUVJeTluZkMwbFVocjZJYzZXS0pLS05qTHlFbDJGQ2JWZkJQYjNrRFRUMnAzaXBLUGF6QVFpZnBNaURBZ2tpQ1JRaGZhT2xDeTF0eDlDMVBBZ2I2M1g4aW9qdWgyU3lmN0J1UQ?oc=5",
 "summary": "Can I sue Rogers over the data breach? No class action yet, and what the law allows Nacionale",
 "india": null
+},
+{
+"title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+"summary": "A Linux exploit chains kernel bugs to bypass KASLR and gain unauthenticated root access through a standard TCP listener. The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation. The attack requires no authentication and can target a service listening […]",
+"india": null
+},
+{
+"title": "Rogers tells customers 'never click on suspicious links' after breach",
+"source": "The Next Web",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmFnTUFRcjU2UU5EVE5BeXk0TEJudUV0ckF1bExrWjFsOEFUenJqXzctaG1LUEpQUDRHa0pITzI0ZjJEVTZiUUU4aUs3dkZsd1lISDBvQUtkXy11cTNWWGdmeUNza0lId0NLLXkyVHB1Z1NKRTB1TUJZRW81WV9iSg?oc=5",
+"summary": "Rogers tells customers 'never click on suspicious links' after breach The Next Web",
+"india": null
+},
+{
+"title": "Canadian media company Rogers Communication hacked. Here's what we know about it",
+"source": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQT2pwZ25wNWtCZHF2dnRncDJ3OVVtZDZ2OGZVVmNTaHFXNlBlVVg4NUtoaDFveVZTdTlfR05pZm1MSjNSSUh2bXRLZjVHbnVRSTNaVjIzZDU0UmRYcFpEcmFMWWZicVRvMFVFdGpFMkh1TEY0dFpqQXg4SHViYzJoZXNqU3gtZ3lQOUptTnNhT0pabldmUC1pd3BBRktkaGd1TkgtejNLOUFCb0lVb2J0QTVzLW5FdWZMcXVwbndyMWJJdDNIOUd0UkJjaGN0Z0hNX01OWjM4ZjRDNWMwLVJfZjFkTDVsZUxuMGZVVS1jTjBGSzlh0gH6AUFVX3lxTFBjX01MUmNDbkprZE51Y3l2ekQ4cVFSbVhqd1VBZ04zeXMtLWdORmQ3a2Y2LXJ6SmU3RmRXTUtvQTJTRzh4MWpHSFJ4cE1ZZTlRVmJNeEg1ajNaS0g2ck1KTjVpMW0wNzNsU1MtR3Jxd3ZRS3RtOE5XSDFxWUFvRGdJdGNucXNxU21UaVl3MHl3UjdxQ1UyZ1dTQVM0enFNejZlMnQ0Znh2RnBkVXAtWTVVbFBmWE1ROEtLbjBVbjZ2SGpWX1dtWjk0NUhPQ3U5WnlYaEtMZnJhdTJaQzVsZm93dWxZUkx6a3BuaE9qSGFMaG52RjNydnJGUlE?oc=5",
+"summary": "Canadian media company Rogers Communication hacked. Here's what we know about it The Economic Times",
+"india": null
 }
 ],
 "OT": [

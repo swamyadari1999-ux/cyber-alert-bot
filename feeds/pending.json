@@ -909,6 +909,34 @@
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS29lYlNEaU1XbGx3djJVQjBzQ29mT1ZKRG5HbTE1U0VFRzNfbFZEU0JGbjFGS3J0dE9EXzNEX3Jjd1dyOHlDRk1sY1hVUXQ0LVFTaFRfYkEycUFiY0ZnOV9xNWRwcThENlJsZWRPNjVmOVNaQjU5d0N1U2dnRlRDY0NEWVJnTjBRMWVQVy1LY1FINWJ4d1pfaGtHVmxmU1otVGJiem5aQUlNRk9BSm9RY2pjWTVwT1k?oc=5",
 "summary": "NRB Bank recovers Tk19cr of Tk21cr stolen in cyberattack, refunds customers The Business Standard",
 "india": null
+},
+{
+"title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+"summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+"india": null
+},
+{
+"title": "La Ciotat hacked: 11 GB of personal data claimed",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS19xQjczckN3OVVMSnlHT2JEdVEzeXh4X0JuZ2pKRFYxTUpsSTI1NmI4dHh0eGNxam9OaEVGVlZKY1pMNnE4OThuVjBwMzZDN3QwbWFjLTFwYk4yQ1QzeUdteXZ2TVRmLUJBNF8tZTdvZVhJV2s3ZEplNGRUTkxTSmZKSDlGTmVpaGZwaVJUeV9NNFhmZXlXVzk0V2FlRFZ6Q201RWtjblFxYll6eS1YQw?oc=5",
+"summary": "La Ciotat hacked: 11 GB of personal data claimed FrenchBreaches",
+"india": null
+},
+{
+"title": "Naver Cloud reports data breach in public-sector service",
+"source": "Aju Press",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBORHFtWkZFaTR0Sl9WNHpMMXlIRHlMN2FibzhSdTRJVmljTENvRTR0S0tiaW0wbHE2ZzhQblQ2dHJ2Z2VMTThzMUdJSlZ2NlFuX0NhcDBGbzJuT2M?oc=5",
+"summary": "Naver Cloud reports data breach in public-sector service Aju Press",
+"india": null
+},
+{
+"title": "Data leak: 41,000 exchanges from a major law firm with offices in Paris and Brussels",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVlVDbFE2NTRrZFNLaFNIQnRJV3NMVFc4T1RLdUY5NnFVYy1FSVE4eWNWUFZXMmJMYlBldUJPVzR3ekV0MENaOWZYVk10SXI1REV3VE44ZGtZZVBmclZ6NE93ZjJEXzM2Q004bmo4bzUyaUV2N3JNTGZwby0xR2N5eFRSdmJNY0tCR0E?oc=5",
+"summary": "Data leak: 41,000 exchanges from a major law firm with offices in Paris and Brussels FrenchBreaches",
+"india": null
 }
 ],
 "OT": [
@@ -994,6 +1022,13 @@
 "source": "Times Now",
 "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLVJQZTNfN1hqR2Z6ZkRySUx3cVp0UVJpemx0djItNnRRd3VEQ09vMHMxYWF6aWVKa0RwMl91Mnk4MnEwSHlydmlXYWtnX0J5UDFCQjBra0VRQ0dncnhkMVExSldLOHY2ZjBoUzQyV3RoNkdXOWpVWGVZVTlhN0Q3ZVIwNExqX1BCVzZ2R2dYcUl2MktUOUhlRWc5TW8tWlRVSWhna3JFZ3FaX1FMRndJSnV3QmJXeTNwR3g0aktzSW9jVk0wbFZrZ1d6RjFzUmRkNm81a0ZqTnA3Mldv0gHiAUFVX3lxTE10QUpwbUNjZ1E2cFhZS3l0N1o5OGVpNDR0THdpUkQ0LWkzUUdfcTVOeEZIUU1kWmJvUGlqakpZdVZnMndOQlJITm5pbk8wUEFOd2s0VFBtblVvb2lpbE9ESmYzSkllUjVnTENMYmt2QV9SYWRVRkhqRm1kSktrVHU5ajZXd0YweExMaGJySVFyZmRib0NNTWV5N1ZaSEpxdzdtdHhjRmNvRzVIRDlDRkxoUFRXbzNCM1VrVWFWbnBfZTEzaW9CUUs3U2dLbzc5d1hMc3ExeU1idWNsWGZHSUJLLUE?oc=5",
 "summary": "From France To Poland, No Christmas Break For Hackers As Cyberattacks Rock European Governments Times Now",
+"india": null
+},
+{
+"title": "Windows SMB AES-GMAC Flaw CVE-2026-126983 Unpatched: Use Encryption on RDMA Systems",
+"source": "Windows Forum",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUndPNFRFV1ZhdXVrakFEbzFaNGd6NXdLWU95ZVJLR0pfcXRVaktrbURCMWZ2Q0tCZks0YjRsczNQQVJUSmpTNG1XeFlJYzdDUDdPUHI5Qm03eDRldGtqRW4zazViUV8zeEJ3cVFUanFUN3dXbUplZ250cklLVzFadTVQY0NHajE0SV90VWRvcU1haXlaanlpckF2bDhHSHV1TGZVbEJhOWhDemotOFNLekJSZjVfMWxHNTI4Sw?oc=5",
+"summary": "Windows SMB AES-GMAC Flaw CVE-2026-126983 Unpatched: Use Encryption on RDMA Systems Windows Forum",
 "india": null
 }
 ],

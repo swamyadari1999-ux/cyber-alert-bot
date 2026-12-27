@@ -1,6 +1,13 @@
 {
 "IT": [
 {
+"guid": "IT-1798346613-30",
+"title": "💻 IT Cyber Incident Alert (3 new) - 27 Dec 10:13 IST",
+"text": "• ServiceNow Zero-Day Gave Agencies 3 Days to Patch (shattered.io)\n  https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDNyd2E4ZzEtbWNYOXVHQV9GbXA3ajJIZHZYLTlGY3lJQUZBMFNQWVZrWEVRYzB4OFhCMkJDem5DTjdQM0RlWTJmVy1LelRVclA2NzNqR2RYMXByblhuNTdXUkh6cTRfM3lZMHFiN3Zza21FRXFSSFBLd2tqQS1lT1h4ODh4cUhKZmNVbVBPaVEzZUtx?oc=5\n\n• Crypto exchange Coinbase hacked, attackers steal 'corporate cash' by exploiting system bug (The Times of India)\n  https://news.google.com/rss/articles/CBMijgJBVV95cUxOOHNTaC1iTmMzNHVzWGgtOUMwMjFXSTVIR1JUNF9RRlBaUU5EaGxZMC1xekpXNVJUTmJKejl5aW5hcTduTlFtUVhfNFJJMW1GeFJ1cGNqRDdZZlFRcGpUM3lCRjZCVnA0OU9JeDJPc2NVTU83U1VVUjBFaHlUWU1UMW1aQmVVcVRGdmlKNE5EUzVsRkg3U3cyVUNyVldlaWdiSTZpdXhZS2Q1S0V1eVNFRjJfT0cweEt6U0lORk95ZXEtTzgtSWVKVXhKTXVRRTNweXduaXRGbERwdzlWak9EYWFPb1ZWRDI1ODk0enhLMFFEbXJLeW1oXzBkOU1wOG9TOTV4dW1qV3FZcEJ2YXc?oc=5\n\n• Yonsei University Suffers Second Data Breach in Two Months, Exposing Resident Registration and Bank Account Numbers (BigGo Finance)\n  https://news.google.com/rss/articles/CBMidkFVX3lxTE13c0ZOUmpTSDU0NkRPWU5LdEsyc2RfY3g3bnNmdkFzRVhXc1ZCZ2FzNWloWFhfMVZTQktTTU83aTVNSElrbmZuZWlJUU14cGZwakNUU0N3M0xNT1VqQWd6WV93a0hrVjhicVJsRngwbzc4NWNURlE?oc=5",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDNyd2E4ZzEtbWNYOXVHQV9GbXA3ajJIZHZYLTlGY3lJQUZBMFNQWVZrWEVRYzB4OFhCMkJDem5DTjdQM0RlWTJmVy1LelRVclA2NzNqR2RYMXByblhuNTdXUkh6cTRfM3lZMHFiN3Zza21FRXFSSFBLd2tqQS1lT1h4ODh4cUhKZmNVbVBPaVEzZUtx?oc=5",
+"date": "Sun, 27 Dec 2026 04:43:33 +0000"
+},
+{
 "guid": "IT-1798343011-30",
 "title": "💻 IT Cyber Incident Alert (2 new) - 27 Dec 09:13 IST",
 "text": "• Bunnings data breach could be larger than first thought, email suggests (ABC News & Headlines – Australian Broadcasting Corporation)\n  https://news.google.com/rss/articles/CBMisAFBVV95cUxPR01BTElaa2NSY3JhZ3QwbklMWWkzaW9ydGNtRXVTYkt3TkF6ODgtYTFESml6Z25NdG5XSEZDeEdXamNaM3JTR0Y1S05sbjZNLTBIX2Y4NnRyU2J1aVBGOHRPbHdZZmVsbEhvM2JpVEMtVFVMU1Bld0tTU3BhYjh1bGhlRjY0OWJEdnpKN25aY0QwT1hrLUtPTk9GVUEtcnEtR1BvTEozOG4ydlA3Um5oUw?oc=5\n\n• South Korea's Orion Partner Portal Hacked; 2,440 Records of Personal Data Including Resident Registration Numbers Leaked (BigGo Finance)\n  https://news.google.com/rss/articles/CBMidkFVX3lxTE9MblFUZGp5ejUzNGZvVmYxeXkwODZkUGduM3lDc3VLVnNTVmg4dmtYU2k0LXVtQ3R2RFZ2QkxlVHg0SVFEcXpMVmZCbldvUkJ0QTVCRzV4eWJmcFh3d1NqMnFWTWxSN0Q5QWlFNjNZVEJKSHBySXc?oc=5",
@@ -202,13 +209,6 @@
 "text": "• Köfteci Yusuf data breach · Jan 27, 2026 (Hacked.com)\n  https://news.google.com/rss/articles/CBMia0FVX3lxTE95WTl0UklxbkpkdWQwV01xWWFOYnZ3UHNjU0txdWxxWFZoTHdJckRDZ0RpSVYzNzJGSWZzZzZuMVJLMElOd3NGQXJwYks5Z1hJVUU1YTRnaGpqcThiSE1zTkZVaUJWZkNkV2FN?oc=5",
 "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95WTl0UklxbkpkdWQwV01xWWFOYnZ3UHNjU0txdWxxWFZoTHdJckRDZ0RpSVYzNzJGSWZzZzZuMVJLMElOd3NGQXJwYks5Z1hJVUU1YTRnaGpqcThiSE1zTkZVaUJWZkNkV2FN?oc=5",
 "date": "Sat, 26 Dec 2026 03:38:38 +0000"
-},
-{
-"guid": "IT-1798252823-30",
-"title": "💻 IT Cyber Incident Alert (1 new) - 26 Dec 08:10 IST",
-"text": "• CISA Adds 10 Known Exploited Vulnerabilities to Catalog (CISA Advisories)\n  https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-"link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-"date": "Sat, 26 Dec 2026 02:40:23 +0000"
 }
 ],
 "OT": [

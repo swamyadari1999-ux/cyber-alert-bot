@@ -1,97 +1,6 @@
 {
 "IT": [
 {
-"title": "Can I sue Rogers over the data breach? No class action yet, and what the law allows",
-"source": "Nacionale",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDRjcEV6X1hyUkg0OGhzZHFUajRwQ1dNa0tXUHNqTkc0RHF4bDRSVGN2QVVMWXEwa1BfdzNITkpTQkdHU08xOUVJeTluZkMwbFVocjZJYzZXS0pLS05qTHlFbDJGQ2JWZkJQYjNrRFRUMnAzaXBLUGF6QVFpZnBNaURBZ2tpQ1JRaGZhT2xDeTF0eDlDMVBBZ2I2M1g4aW9qdWgyU3lmN0J1UQ?oc=5",
-"summary": "Can I sue Rogers over the data breach? No class action yet, and what the law allows Nacionale",
-"india": null
-},
-{
-"title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
-"source": "Security Affairs",
-"link": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
-"summary": "A Linux exploit chains kernel bugs to bypass KASLR and gain unauthenticated root access through a standard TCP listener. The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation. The attack requires no authentication and can target a service listening […]",
-"india": null
-},
-{
-"title": "Rogers tells customers 'never click on suspicious links' after breach",
-"source": "The Next Web",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmFnTUFRcjU2UU5EVE5BeXk0TEJudUV0ckF1bExrWjFsOEFUenJqXzctaG1LUEpQUDRHa0pITzI0ZjJEVTZiUUU4aUs3dkZsd1lISDBvQUtkXy11cTNWWGdmeUNza0lId0NLLXkyVHB1Z1NKRTB1TUJZRW81WV9iSg?oc=5",
-"summary": "Rogers tells customers 'never click on suspicious links' after breach The Next Web",
-"india": null
-},
-{
-"title": "Canadian media company Rogers Communication hacked. Here's what we know about it",
-"source": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQT2pwZ25wNWtCZHF2dnRncDJ3OVVtZDZ2OGZVVmNTaHFXNlBlVVg4NUtoaDFveVZTdTlfR05pZm1MSjNSSUh2bXRLZjVHbnVRSTNaVjIzZDU0UmRYcFpEcmFMWWZicVRvMFVFdGpFMkh1TEY0dFpqQXg4SHViYzJoZXNqU3gtZ3lQOUptTnNhT0pabldmUC1pd3BBRktkaGd1TkgtejNLOUFCb0lVb2J0QTVzLW5FdWZMcXVwbndyMWJJdDNIOUd0UkJjaGN0Z0hNX01OWjM4ZjRDNWMwLVJfZjFkTDVsZUxuMGZVVS1jTjBGSzlh0gH6AUFVX3lxTFBjX01MUmNDbkprZE51Y3l2ekQ4cVFSbVhqd1VBZ04zeXMtLWdORmQ3a2Y2LXJ6SmU3RmRXTUtvQTJTRzh4MWpHSFJ4cE1ZZTlRVmJNeEg1ajNaS0g2ck1KTjVpMW0wNzNsU1MtR3Jxd3ZRS3RtOE5XSDFxWUFvRGdJdGNucXNxU21UaVl3MHl3UjdxQ1UyZ1dTQVM0enFNejZlMnQ0Znh2RnBkVXAtWTVVbFBmWE1ROEtLbjBVbjZ2SGpWX1dtWjk0NUhPQ3U5WnlYaEtMZnJhdTJaQzVsZm93dWxZUkx6a3BuaE9qSGFMaG52RjNydnJGUlE?oc=5",
-"summary": "Canadian media company Rogers Communication hacked. Here's what we know about it The Economic Times",
-"india": null
-},
-{
-"title": "Large Research Publisher Offline Due To Major Cyber Attack",
-"source": "Forbes",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNME54S3d5NldDbExaaFg4dEg5UGptay12UjFjRjRvY1B6c3FTcGwzREpWZDRURUxHZzdHT3BXUTBWa0puYVlheGZVdUM2UU1YMlI2a1N1M240SUdHZmlKdnpiaEI1OFZDV2pfQzVyRXFFLVJTdHY2cEZodk9hWFBScWxBOTVWZjN6TDhpY1FxTUpEZWtHMWlScUZLM1RHa0daVXVEUU5nd2tYSTEzNFBnTEtXUGFpUQ?oc=5",
-"summary": "Large Research Publisher Offline Due To Major Cyber Attack Forbes",
-"india": null
-},
-{
-"title": "Rogers Data Breach May Have Exposed Account Numbers of Internet and TV Users",
-"source": "Startup Fortune",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmo4dGstME50c1NSU2x5OVhkc3Z1a2lhTUFOcnlBWFJXZnNUeXZJaHJJUWJ6VUQ0Rnl6NU1qV0U0bjVBWEZ1YVlMakZDT2pzelpyRnlvVVU4Ym91NDExbEphejd3TUxTaHlFc2JRcVdHYlJBczlyVUI4WDBmOV8yM0xQOWJfaExRekxiaURVTG5BbDctLVJzNnJBSGVQaWpBTnVnUV9PQQ?oc=5",
-"summary": "Rogers Data Breach May Have Exposed Account Numbers of Internet and TV Users Startup Fortune",
-"india": null
-},
-{
-"title": "Iberia data breach 'has not been massive', airline sources say",
-"source": "The Next Web",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aSjlNS0Nzcnc5WDkxZHNLeHMxSWNPTUc5aVBJTHhxd0RBR2hmZkpSMUc0a2NJOFlEaEVJTEtKV3hrOXhrMFhuSElPTXQwT2pVOTlSUkN0bkxhNXhzUklQV2dpdWRsRG4wNVdiaVUxaTJTRkxr?oc=5",
-"summary": "Iberia data breach 'has not been massive', airline sources say The Next Web",
-"india": null
-},
-{
-"title": "Steamgrator brings a native Steam client to hacked Nintendo Switch 2 consoles, with Windows games running through Wine",
-"source": "Notebookcheck",
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOS1cycE56amxOREFpdlF0UnE1dEQ3U2Z1UW81bmJHel9COXl3Mnd0TnpaRW4xYzlXVTZlZHE1LW55TTVVbmZhdTBlamZ2djk2bHprXzFjdjZ0dGYzZEFSSmNRSWZwQ3hrWEVKd1pmMzhUdHBSXzlEUVVPODF4NEFERlMtbDYzLXNQRTE0OEpvMkJzMGlOWXlTRHZwcmh5Z2psa0QtV296cXVtSXRDWGpabXdlUnR0UHNJUUUwQWVtMWItYWh0Nzh0eTd1MDhOUXA5UXRXRFlVT2ZidGp6a1J5eEdDZVpqek53MTdBejRtNnhJb0h2?oc=5",
-"summary": "Steamgrator brings a native Steam client to hacked Nintendo Switch 2 consoles, with Windows games running through Wine Notebookcheck",
-"india": null
-},
-{
-"title": "Technology & Strategy: data leak after Maileva hack",
-"source": "French Breaches",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMDVuZUNVY1F6NGZVbFdzQmZ2c0l5MzJpZ2diMm85aVMwRFBHVVNOd1kzeWpsdHJneXBDazBSYWpCVExEdjNrRXV6VVFrZm9EUzNvQ1dJREJKSGstdjVrZUlmZkN1RHpxRUR6UTYtM2I0RERDRmtMSlg5aGFwRkhLT1dzbW1LSjFBb0duMER0MkhiQXBSSEZybjVLUl9IcTA4T1Z0OTVFS1JlbkE?oc=5",
-"summary": "Technology & Strategy: data leak after Maileva hack French Breaches",
-"india": null
-},
-{
-"title": "Shields Health Care Group to Pay at Least $500,000 Over Data Breach Affecting More Than 827,000 Massachusetts Patients",
-"source": "New Bedford Guide",
-"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdGRJWXhXejhzekZBUHB0c0kyMm8wVlFrNGJXMDJZZE1kWmlBZE83NDlqaklpbU5yVC01Z3NTMGhtLXJIU0hRRWRBcUxvOVJjYVNPRVlfdThUdVVzNE4tY2dobFhvcE44TW55b3N5NkVBTVdnWEVYNWVrWFBweUJhMTk1RF90Uy1jYXI1NlFTLU04SDgzN19NRWhscnFCYXdORkY1cHhCbkZjWUFpeTVFNVhWUUFWd0gzU2RISUktWGdzUXhiamdKelFxWDR4LTZ3aml4RlVJQlczMEVSblQ4UVJtcjZqbXhaUDJFN3Jnaw?oc=5",
-"summary": "Shields Health Care Group to Pay at Least $500,000 Over Data Breach Affecting More Than 827,000 Massachusetts Patients New Bedford Guide",
-"india": null
-},
-{
-"title": "Venice Ransomware and .venice File Recovery",
-"source": "Gridinsoft",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RaEdQc1hNQWVIVDEycEo3RkROVHJ3b0dvRWY0SllzeDhZVEFjNG1BMUFHaFQzQTlmTHBMa29HeXdMVHU0ekZPbTBza3NDWExaWi0wZkRuWmZiQQ?oc=5",
-"summary": "Venice Ransomware and .venice File Recovery Gridinsoft",
-"india": null
-},
-{
-"title": "Iberia confirms data breach, ticket numbers and routes exposed",
-"source": "Pasquale Pillitteri",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlFZNS1VY0RpTERyMEJkbGZneW9GZC1EZEVjVlNraUVCVlBfVnpxWkMyVDA0VUZRZy10UEZyVGVpUWg1Y3dXM08xTEJBVVZwMVF1VkEwa29yQ1V1a3VENWFWRVpxeThTRXRQMVc0dVFFTUlyLVBxN1ItTGpTaVZvOEliVTJ3NXM5TzBtVA?oc=5",
-"summary": "Iberia confirms data breach, ticket numbers and routes exposed Pasquale Pillitteri",
-"india": null
-},
-{
-"title": "Japan Post Bank Data Breach: 45,000 at Risk, 379 Hit",
-"source": "shattered.io",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFQwc3NNUE15ZWYyTktibkVrSkVzTVM2ak1QcWJRRExmWXZEWlRCR3hDZDlYRWlIV1hxNHpqNjBqa1FWMFlSQzhOVThKNF9IUEh0Y0VUejZHbTVGRWtIRGNNLUFMcElUYVB6ckstU2VuaHpUb1A5X2lnejNFZWJqdGRBS3JoUWhMOFZYR3BHV2J5QjJGM0x0QVhwQjdYbkJfSlRJ?oc=5",
-"summary": "Japan Post Bank Data Breach: 45,000 at Risk, 379 Hit shattered.io",
-"india": null
-},
-{
 "title": "Manière De Voir hacked (via Yotpo): customer data and orders stolen",
 "source": "French Breaches",
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEVMTTY3WXc2S3U2OXAwZ2ZzX3NSTGpiZS1NRHoxQlNVX2dFMkxSQ042dmUxbjI1RDJOdTQwTnB3Xy1aVkdHVno1elBWLUpfaThMZEVia0t3a3d1SThnb3hHUnpLbGRIc0c1TGtyNWZWeGxEM0V1ZTA4Sk94SHhvUEl3RzRKUVYzcGc3OGI2SUZvYTQzcWgwTl9YZjdYWElHRUJnUld3?oc=5",
@@ -1399,6 +1308,97 @@
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTExzUnZKRnpDWHAyY2NVQWtiT0hlMS1zNzhad3NKb05EQi0zXzk1TXZDbV9VeUNCYldqb0VNNkQ0Qjloa0w1UEJWaURRdmgwYUVkb25mWURjbzFKdDlWVk9VMEtRRnFiTmkzLTNCYlZnVGlMaEFXdFNwNDN3bTE2MENjUHcxX0RXNU9pXzUxTGxZdEZEeGFYWkZXZmkwLWI5?oc=5",
 "summary": "Canadian telecom company Rogers discloses second data breach this year Neowin",
 "india": null
+},
+{
+"title": "Cloud Vulnerabilities Surge Fourfold in Less Than a Year",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/cloud-vulnerabilities-surge/",
+"summary": "AI is amplifying the impact of vulnerabilities, long-lived credentials and other cloud risks, says Datadog",
+"india": null
+},
+{
+"title": "France Blames Iran for Supermarket Fridge Hack, Requests International Arrest Warrants",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/france-blames-iran-supermarket/",
+"summary": "The French authorities have tied the cyber-attack targeting supermarket fridges to Iran’s Islamic Revolutionary Guard Corps",
+"india": null
+},
+{
+"title": "Binance Investigates ShinyHunters Breach Claims",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/binance-investigates-shinyhunters/",
+"summary": "Cryptocurrency exchange Binance says ShinyHunters’ breach claims appear to be a scam",
+"india": null
+},
+{
+"title": "Jailbroken AI Agent Ran Two-Week Attack on European Telecom",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/operation-snowball-ai-telecom/",
+"summary": "Jailbroken DeepSeek agent spent two weeks attacking a European telecom, Malbear Labs found",
+"india": null
+},
+{
+"title": "New Supply Chain Attack Compromises Tens of Thousands of GitHub Repositories",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/supply-chain-attack-thousands/",
+"summary": "Security researchers have detected a malicious workflow affecting tens of thousands of GitHub repositories, including Uber-owned ones",
+"india": null
+},
+{
+"title": "Email Addresses of 2.2 Million Sega Customers Leaked in Vendor Breach",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/email-sega-customers-vendor-breach/",
+"summary": "Gaming company Sega warned customers to be vigilant for suspicious emails after hackers compromised Japanese email delivery provider Arara",
+"india": null
+},
+{
+"title": "Zyxel Switch Patch Missed Flaw Behind Wave of Attacks",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/zyxel-gs1900-patch-missed-flaw/",
+"summary": "Zyxel’s June GS1900 patch did not block the exploit used against 996 switches, Binarly found",
+"india": null
+},
+{
+"title": "China-Aligned Group Abuses Sogou Input Method to Deliver Malware",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/slippynunchucks-sogou-dns-hijacking/",
+"summary": "SlippyNunchucks used DNS hijacking to turn Sogou brand promotions into a malware channel",
+"india": null
+},
+{
+"title": "3AM Ransomware Used Human-AI Hybrid Tactics in UK School Estate Compromise",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/3am-ransomware-hybrid-ai-uk-school/",
+"summary": "Bitdefender highlighted a unique human-AI approach during a September attack on a UK school estate, which resulted in financial data being exfiltrated",
+"india": null
+},
+{
+"title": "Hackers Exploit BTCPay Server Flaw to Steal Cryptocurrency",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/btcpay-server-flaw-cryptocurrency/",
+"summary": "Attackers drained hot wallets on outdated BTCPay Server instances, with $1.63m traced so far",
+"india": null
+},
+{
+"title": "Armadin Tests Find 88% of Severe Flaws Outside Vendor Advisories",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/armadin-severe-exposures-missed/",
+"summary": "Armadin found 88% of critical and high findings in its client tests fell outside vendor advisories",
+"india": null
+},
+{
+"title": "Vodafone has been hacked: How worried should you be?",
+"source": "Sky News",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0xiMzRvdm9qVVExVU9sUmJPMGJsakJYVFJ5eHRjOUlXSXluOVhsdndLdUFxckI2VnJ4YjhUaVpMY2s1SkFyVTdWN040Wkd3RGdDNUZoTEdwMTRvQjk4UHhnZTFkd3VTRjRWSEZWMFlFUS1BcGN2VW90Y2FPYVZqWXlDZWVnU29mZHk1RUh6Zw?oc=5",
+"summary": "Vodafone has been hacked: How worried should you be? Sky News",
+"india": null
+},
+{
+"title": "Is your money safe in the bank? FDIC insurance won't cover you if hackers empty your account. The little-k",
+"source": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONEZjOG9tbHBSTzE5Y2l1VlMzY1Fnd2t6T05ucFJJTFc1OGVHbGtNcURZQjI5Zk5rZS13UjJkRkJpZHpaRy1JVm1aWThVSDhUUkdCNWdUMkZIaUg5OTMwZ0ZxdVBUUzFQdWZsUGR3RUJORUMyTkJNdHZRdzQwdlNOSTYxbENhVk5wME5sWGt0b0d4ZDc5bUNRVHFwdEtwN1dkR2J5Q3hqY0lfNVJVQm9kWXl3SDhpV0FacVFaM0xzeTktY3JiRlV6VGZXZmROeGY3Y1ZkT1VzV0VQOVdxTnRYQVVKdkVlYVczSGptcFJNUDVEX2h5VGFfNFM5Y1IzYklYdWJQV1Z4bWNjQk43cjBma2s3ZWhOUdIBmwJBVV95cUxOU0oyNk5WR3NEUXdiSVVzbmVmOWY5emt6eVdoeFk3dm1xcEtCb2lON3o1Y1JHdUhYOERLZTR1YmVHZmROTXZhY3U4UzFfQ1BPY2hBcDhxV18wWVFkel9pcTFtcndxa2hMZkJLaEJOemJlaWdibjN1RDVYVXVXVWNJbzBxOVNtdEFQMFBwR0RPS1hOUVNIRHM0bkFLV1NiaS1rR0NtZHJfOFRuVVM3d2ZXR3dGTTl3N0dxMXl0Zkt0VmF5Y0ZpQTRUNVlxYWJXMTZfNW1iNkJzbVR6d0tidXhZbDhKOURJTmN5a2dlRG1uODkyYXB3U25iNVdXVEN0cXZZelVmXzJPYm1QNWJHUnlvRGRXMkFUUW9mSVBB?oc=5",
+"summary": "Is your money safe in the bank? FDIC insurance won't cover you if hackers empty your account. The little-k The Economic Times",
+"india": null
 }
 ],
 "OT": [
@@ -1470,6 +1470,13 @@
 "source": "Infosecurity Magazine",
 "link": "https://www.infosecurity-magazine.com/news/optimizely-hack-malware-178-orgs/",
 "summary": "An attacker abused an Optimizely flaw to plant malicious code on websites of 178 organizations",
+"india": null
+},
+{
+"title": "NCSC Chief Warns of Imminent AI Ransomware Threat to UK Critical Infrastructure",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ncsc-ai-ransomware-threat-uk-cni/",
+"summary": "The UK’s cyber chief has warned that AI-powered malware is highly likely to feature in ransomware attacks targeting British critical infrastructure by 2028",
 "india": null
 }
 ],

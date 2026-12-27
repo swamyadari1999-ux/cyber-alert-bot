@@ -1147,6 +1147,55 @@
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSzd4RWgxTm5ZR00tTTdvUVNPZ3J1Z2RzNFM2TXdHaWxXdnl1RVZxSGtYR1Buejg5dE0tdE0ydzR4czNxbzM1X3d2dVhWT1FoOXljRVppTW55QUs4MjB1Qk8wYk8zaFAtNXlIbmY5TmVMLU5DYVNjWFE4NmpxWDIwU29zVGNXX29CUElqNw?oc=5",
 "summary": "LockBit Ransomware Hits BESCOM Solar Portal, FIR Filed TechnoSports Media Group",
 "india": true
+},
+{
+"title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+"summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and",
+"india": null
+},
+{
+"title": "Who Runs the Ransomware Group Qilin?",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+"summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
+"india": null
+},
+{
+"title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
+"summary": "Orlando Health confirms an Artex AI attack forced hospitals to use paper records as it works to restore systems and contain the breach. Orlando Health has confirmed what it had only hinted at for a week: the IT outage that sent its hospitals back to paper charts was caused by Artex, the AI-driven hacking tool […]",
+"india": null
+},
+{
+"title": "Yonsei University Data Breach: Bank Details Exposed",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeDNxU1o3ZTVyVG9NNG1Sb0V4MVE1SXdGRVRmaEJja2tONUlTMkZ3WjItVElEcUVXTkJmTEVWdU94aXJaNWVmUDJHeFhfM29RWWo3NXNXTnZSbENnVHJFTDhKVXBBX2tYR0taSzVMT1ZxS1lVX1FraUtMQVdyM01rSXdrSEdGOWkzTmp0VFdiWFhDbUxxVnc?oc=5",
+"summary": "Yonsei University Data Breach: Bank Details Exposed shattered.io",
+"india": null
+},
+{
+"title": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
+"source": "Bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnpwUUlhNGpLUjdkdC1QY0w2OU1hcVZtTTVUS0FOSWs5ei1IU3d5N0ZEX0JfQUtqa0NVZ21tNXNzbHl1bDdCN2Z2VUNJMUc1VzNCNDhkMjBvbkktVzJENWJPRGQxOHpiekt4Y1FKMjRaZDdrYzE1bHdlZjRZVUVCV1Q1bXkxTE1ybUZQQlF4MVFZWTBDT2lIMEhHOF9nNnJNMFhPUXhLTXp2NHBJNWl6aFZnMA?oc=5",
+"summary": "South Korea’s Yonsei University Says Hack Exposed Bank Details Bloomberg.com",
+"india": null
+},
+{
+"title": "Data breach at South Korea university exposes military service records | University has asked police to investigate | Inshorts",
+"source": "Inshorts",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSWxhd2QtT0o4RWhJb3UwZEUxZnFLajVzdmhoOWdHSDd5SDlmMmN2RGF1WUZDOWpjd3kxWUc5U1NYejZCc0owNFh3QVMyYUVrN1JsSUwxOXJnT2Rvcl9WdXNLdTN6a2RYODZoVzNhS3hkendGdnZnY25xNUFlWUItcFVDcHpLR0VqTi1qWVRFNm9TeWVOQi13TVh4WTc0Y0h1cFVWa29kR0xPYlBKaDZvYTBNZV84ZTg30gG4AUFVX3lxTE1JbGF3ZC1PSjhFaElvdTBkRTFmcUtqNXN2aGg5Z0dIN3lIOWYyY3ZEYXVZRkM5amN3eTFZRzlTU1h6NkJzSjA0WHdBUzJhRWs3UmxJTDE5cmdPZG9yX1Z1c0t1M3prZFg4NmhXM2FLeGR6d0Z2dmdjbnE1QWVZQi1wVUNwektHRWpOLWpZVEU2b1N5ZU5CLXdNWHhZNzRjSHVwVVZrb2RHTE9iUEpoNm9hME1lXzhlODc?oc=5",
+"summary": "Data breach at South Korea university exposes military service records | University has asked police to investigate | Inshorts Inshorts",
+"india": null
+},
+{
+"title": "Russia hacked 2,000 British flights and sent fake GPS locations in ‘reckless’ spoofing attacks",
+"source": "The Sun",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZmlYX29WOUI4aTJERWFZNi1HN0diMkFaSW84Z1VPdEViZ1Y4RU9hWmRCMTVucDJsSGRyamp1eWhUMXlucnZ2REdBNzBaMFlicE1VWThsTXY3SlVPbUVjMTQtcW5NdG4zZjYwV19UbDBtUUtuUmlXdm9IcDFHdnhSQUhQekNyZ0U1?oc=5",
+"summary": "Russia hacked 2,000 British flights and sent fake GPS locations in ‘reckless’ spoofing attacks The Sun",
+"india": null
 }
 ],
 "OT": [

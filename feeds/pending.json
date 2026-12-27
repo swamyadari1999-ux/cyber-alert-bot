@@ -1196,6 +1196,62 @@
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZmlYX29WOUI4aTJERWFZNi1HN0diMkFaSW84Z1VPdEViZ1Y4RU9hWmRCMTVucDJsSGRyamp1eWhUMXlucnZ2REdBNzBaMFlicE1VWThsTXY3SlVPbUVjMTQtcW5NdG4zZjYwV19UbDBtUUtuUmlXdm9IcDFHdnhSQUhQekNyZ0U1?oc=5",
 "summary": "Russia hacked 2,000 British flights and sent fake GPS locations in ‘reckless’ spoofing attacks The Sun",
 "india": null
+},
+{
+"title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+"summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
+"india": null
+},
+{
+"title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal",
+"india": null
+},
+{
+"title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabili",
+"india": null
+},
+{
+"title": "New Zealand Police suspect data theft in Christmas Eve attack",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PNVlwWXotQnRCWk5NYmQ4Zk5xZ3k2OHYyTmhLVTZCTDVEQVFQc2ZGQmVqbHpxOTJHTlByRDdPRk9tWHpnc2JkZWhqRDNQaDBuQ1dtWS1tOF8zRHZrOXotdDN1S1l2S0ZPSzNGelpENndzZWFYNkhQNA?oc=5",
+"summary": "New Zealand Police suspect data theft in Christmas Eve attack Hacked.com",
+"india": null
+},
+{
+"title": "One of the biggest Florida healthcare systems hacked by same AI tool that targeted 51 US government websi",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOdmY2anFlN09BcG0xcFM3d1Q0TnhBTHZVRUR2V18wYXlxZXhPYTZDZWNxR2xFVFNiVXZreHVCVkJTbkktMW96UGxTMkZYSTQtLUVodzJ1YXM5ZWpHUHM5SHlrZ3prMHlhd3BzSi1oeGtUVVduM3Z2bVJKUXdhVHFhVkUxRThrNC1ITUtudW1ueG1jUjd6TjM2OEpEcmtyWXBZN0pVVjBpT1had2g4bVA4VGxUUU1KLThLbDViWFNhS3d3T3A2NDFBNlVCQ1FhT01jVmlpMHJMWFRQdEdBMXFONndDR0RwMDFLek5jNWVRQ2RDR1dsUC1tSVd3cGZPdk5vaGhzS0Zfb3dFN1Y5ZXNZZ1dJb0xCaGxNVVlYdTl0a24zM0tQZEZsTFFGSk9BbG54cFhjNlQyQUY4MF9wRUZoX2wwejE3QWNKeEtsYW5pd2NabjNnenVDRl9vN1F6WlRYMGJMVUVmSGx6Z0FY0gHyAkFVX3lxTE9idFZfMGxyN2ZlZkpjNzl5cXhDU2V4VUpmVXlZdnExZk5NNEtZRTVEY0txZW9ncHVCRTZNeW1mT1pRZWVZOTFJeHNqQ3pZSFVuS3dFYkQ3NDVnbHZWMU1lMzViaVFZeHhOVGxMemh4RHBCSjNIb2FQSkdiQU55bDg4OV8xeVQyVGdiV2t0YWxXb0ZyanZRMHVDYTV4Ukp3Smdwd2drWFd6bXVEUzZJSVctVERpbVNkQWpRMWNXYllMRFBDTjN2Z2ZZTHBndlptbF9zdy0tMjZGSGdpVFVzNGJveW81dFZZVDJlUENGeFJwRko0THczSy1OSDByTlk2cVlzOG9mYk54dXFYNkgzMmU2MTVRV0pCYTV6UncteGFtTXZjYzNwZ28wM0FyQWkyZHBhLVRCd3JwLVZNT29nRk53YUN4Y21faVljM3lrMU5WV3M3NVFyZEFENW9xQnpzTkNvM2dYdExIdzFVMXFfU0Z6bUE?oc=5",
+"summary": "One of the biggest Florida healthcare systems hacked by same AI tool that targeted 51 US government websi The Times of India",
+"india": null
+},
+{
+"title": "Five Binance Employees Were Hacked Before the $6.3 Billion Heist",
+"source": "Cointribune",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSVpaLW9QaTR6U0U5MlYwVHZKclJSYjZvZU1WcVNBX3VlM3pGNWM2NEhJSkVqcGo3dzMxa3ozMFdSTHJPY2hVYWZ6MEFkTFEwLTZFNlM2dTgtRncwQ0ZmaFc1dUJRWl9HaUZQNm9MMktDTFNILU85aXF1cUxpbkhUUlYwcUsxQVZFN1hZb0tJaU9wM2FqZDA2ejIwMA?oc=5",
+"summary": "Five Binance Employees Were Hacked Before the $6.3 Billion Heist Cointribune",
+"india": null
+},
+{
+"title": "Cyberattack on over 50 payment service provider companies in China using AI; millions of yuan stolen.",
+"source": "TechPana",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12WWd0dXVyMnpFTFp3bC1mSUpURW1DSGxrdU1xR3VHdUxyaWlVWFpXRGstaTJkTl9VN01sLWlGazg4eG1aNGFzbk5Lb19PdGhGY0w0cm5lYUpFUTk1LU1rRGJpOEM5cHNQdl92Yk9ZdndLUQ?oc=5",
+"summary": "Cyberattack on over 50 payment service provider companies in China using AI; millions of yuan stolen. TechPana",
+"india": null
+},
+{
+"title": "Rajasthan: More than 120 government websites shut over cyber attack threat",
+"source": "News9live",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEtDWXJwLVFONzNJSm5WMW5tSFpIN3J2NVpseEJQZDl4ZXRyTW1MampvZVc3eEFhNFBVR2tweDBYaXRTSVZsTUg3U3ZoWkpzd25KTGd1bzlDTExtSzdFSlJLNnpmcTdwZkVIS1N2TEZISjdoeVh0Z2JodUVuSG1LQUlCUGZWVHZsNTM5aWdzeW1EY0V1OEFXT0dXQnNIV3ZKam1LUzZyeG5UQUlRT0Nva3F2SdIBuAFBVV95cUxOeGpSay1ZV2U0aU9vLTlSMUJ1UjItM3o1UnhlN1d0MnlPVzMxTDVZSTQ4Y24xZ3htUi0tVDJDcjlnR2F0SWgwaUIzR2dseFJKUW9vQVBWMWFxbXpCaFl1TGx5YXY4QWcyVkVVREtxeWttWElENldBSFFVZjdZSTlfZWxTMUVBYWF0bFVXN2IyTnZXWUx6MnZ4S2dtS3RQTjItZlRNYTFUUUM5UWlFUmJqVC0tN09HNTN1?oc=5",
+"summary": "Rajasthan: More than 120 government websites shut over cyber attack threat News9live",
+"india": true
 }
 ],
 "OT": [

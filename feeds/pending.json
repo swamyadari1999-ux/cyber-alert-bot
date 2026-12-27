@@ -1,104 +1,6 @@
 {
 "IT": [
 {
-"title": "Luxury yachts prove no safe harbour from cyber attack",
-"source": "Financial Times",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVjZsQnhJVHRTcUpMek5yVE5DcFFNWWN6MUZqUWlSNnNmemNsMUd4REMzU1lmOXRpMWpyOG5adERKSmNCVVZfZ042Z1JTTnZhVHlVX2dFVHNLRTV1ZUJxMFYwd3hfTGJJakJIZFZJd1R0MlJZdUNZRnhkTTZtT0hiSFZLZm8?oc=5",
-"summary": "Luxury yachts prove no safe harbour from cyber attack Financial Times",
-"india": null
-},
-{
-"title": "Ransomware threat knocks 121 state government websites offline",
-"source": "cfo.economictimes.indiatimes.com",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcEduVTdNTjRiYWJCa1FnNDhkOUc0c0pEdlZOWmM3Um82OS1neGkxVDhMN1VOTTF0akVaM3cwMHFHalQtbFBURzJ4UkxBTHR5MG1ySndwR1BmV1hyak9zSW52ZDFvRjhqUURMbDVFcUFfazlXTnFzbVJFRG1PTzlXd1JsNlBjQ0Y3R2RvcW1Bb2F3dW04OFFUcnRNYkFudjVPWHVYNDVWRnR0OEtIOGw5U3RyMWQ3bVBNVzZXcDhwVWZ0YnhBbGFZMUNvNUtMZW5TS0dhcdIB2gFBVV95cUxOUjhwa0RuRThHUVBsLW5VZzhNQm5VVVdQMEJrMUJwUmpIUzdhMGptQUJlNl9sOGhNLWZ3UnU3OTlqUWx5REhHWlVwNXdlaDZWRkpJWlZkcC0tQk8xNGVSQ3A4Tm5JUzctbTBmY1dEbElnNWJfaFJCUHdTaXBDUlRwOTB4dzVYeU1HZll2UUxWN1BaYXhKVjh6YmhkSWpDWmVqamxKaVp3aGN0NTlKY2ZiREkwVTNxVGdxcFZaSGxIN0djVVV2RS01QjhKaUhLX0NFMjJGVDZkY0J0Zw?oc=5",
-"summary": "Ransomware threat knocks 121 state government websites offline cfo.economictimes.indiatimes.com",
-"india": null
-},
-{
-"title": "Rajasthan govt websites remain down amid suspected ransomware threat",
-"source": "The Times of India",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWjJtVWhNNUdtbGZ4RW1SaFh4TkFhUUpvQXRQY2xURXAxTURiSUZTMmkwLWljQVB4UWNja0ptREVIR2RRRm9uWDBFai1lUGpCQlFXMnA2c3labXg2Z3o2djRKaDU5VTZJaXVlaGJnSThkVmxOYzBOV3QyWk5MbDRkOWJxajRJQmxNLVVKRnpJUlBIbURpYVk1c1VnVTMtYUk1TnRXX0ltb05BT18tWlI0LXZkdWlfSU1kaV9GMEpYYTJRY0Z6Vi14MGM5X2JncmRJRGfSAdcBQVVfeXFMTVZ6d25KeU1rMVR3Yl9RbG56N1REaEN3c3R3Q2ZwZkI1cEdwM1BzaC1XU1ZjUjZaTHYwSFA4VF9MdXBJM1RqcXZjM0FBOHE5c0lGQnJiOU5zWHpoQUxCbUZhN3habWMwUzlLVTNLUDF2TElFLVJmaDJnWkJ3VjNTSEJEblFtamx5TGIxSmhnQ2sxX3FMT083WE16UFQ0TEJTX2x6UnZHRmIwNDluanM3UDBvTzBnUDRCU000em9nWk1LREp4ckhITUNJMjJOVGktbVJsdHhsdlk?oc=5",
-"summary": "Rajasthan govt websites remain down amid suspected ransomware threat The Times of India",
-"india": true
-},
-{
-"title": "Taiyeb warns about massive cyber attack ahead polls",
-"source": "New Age BD",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sam53bnpvU1lHay03Zkx3dktWNzFwTDNudFVWUEtHbkVhRmxhR2w4LUxPa2NzcElBTG00MkxWOTNJZmlycldJRnNVTGNGNFg2aU51OHZnQ1lRUnZVU2hySlBueklXNGZhUzU2eW9ldWVLQQ?oc=5",
-"summary": "Taiyeb warns about massive cyber attack ahead polls New Age BD",
-"india": null
-},
-{
-"title": "Several Rajasthan Govt Websites Remain Inaccessible Amid Suspected Ransomware Threat",
-"source": "NDTV Profit",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1RNS3pxYmNNaDZDRnRBWWpaeHJyUWN6RnVSdTlyRDU2YlloemJseENPeEhhYng0R3B1WVdVbGJKajBuU1JMdkJMMGtaR0VJc3VZNTFLYnhwNDluTVhLSTZCdlNJSkdKeEE3bnctQVJhdHZNaGNwSndxc1djLUVaVkd0R2hmd2JpYXlwMUs5SmV4bXVQWUxVY2h5NHBQNnNvcHVjcHVnOExkVVlvRXYyNlJRSlVzYWtmSVFzNFN3clJTR1h4?oc=5",
-"summary": "Several Rajasthan Govt Websites Remain Inaccessible Amid Suspected Ransomware Threat NDTV Profit",
-"india": null
-},
-{
-"title": "Why are Australian government websites offline if they weren't hacked? A precaution until 4 January",
-"source": "Nacionale",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVWJ6OUZJc1plQlU4Uzk5cFp6cG8wbWx2LW85ODloNkJ2ekE4WDJuR3dkUDAybU1mTmVtbG1QSnRhcUg0aUxQMGZ6NVFrWE1Pa3JBSnVydlAtZ1g1RVVVTmtSMXRqS1EzZnh3UHlrUzZTcVZCSFIyT0pibkt1UVI5elpvNWtUTXdWWURzSnpFWUZONDZkaGt1TkdGMUZxcE83bTByT053Q1dyMks5YTNweFlrQjczMVZYV3FLTS1FZ0dQWU5ZSFE?oc=5",
-"summary": "Why are Australian government websites offline if they weren't hacked? A precaution until 4 January Nacionale",
-"india": null
-},
-{
-"title": "Rajasthan Govt Goes Into Cyber Lockdown, Shuts Over 100 Websites Amid Ransomware Scare",
-"source": "Times Now",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2FSS0Vid2ZyUU9RemJSdElONlNNYzVHYjFueUFWanhGQVd5N3lFRGlLcnJVMlkzQXB2Q1JLaHBJZm9MVTFyYlBYek9ZZzhHM3FVOWM4WXBGMXU3cWI5bEhrOXpOLUQwNDktQXZ1UmtJel96eWxCanZPbExrQkNReHg3Rmh2NVN2d19wdGVVc28yZTFKUnJQVE56S3I4WTZFUUdlRHd2X1VKZm5kZTRrWm1UOE40ZmZzTHk5eURYVEstSXZFRDd1THN4cFRIdl9Yc1NiYdIB2gFBVV95cUxNd0hpOXhBeWVlZzBhVlE3SFJITE5faHNjVlFoZTc5akwzeDVUTUtkTWRjQk5ieEFGQWtCb0l0MVpFUlgzek9EQ0QwcWRTazUxdHlPUklmTG9zX1J0U1llZjE4czEwMDBhRTRGS3R2S0k0b0RUSjROMGFzX25KMDJuUHA0SWo0cDk3YjQyNm1xSjZZdkxFM0VFUTBmS0lCbFlsVmFDLVRPTk5WT1FTWGUzMzVPQTR4Ui1WLVZSdDBybVBReGxtOVRJSFpXQ1U3N0NsemdVYUd4ZkNGUQ?oc=5",
-"summary": "Rajasthan Govt Goes Into Cyber Lockdown, Shuts Over 100 Websites Amid Ransomware Scare Times Now",
-"india": true
-},
-{
-"title": "Actively exploited: Acronis Acronis Backup (CVE-2026-152070) - Acronis Backup Improper Authorization Vulnerability",
-"source": "CISA KEV",
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-"summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-"india": null
-},
-{
-"title": "Actively exploited: Acronis Acronis Backup (CVE-2026-152079) - Acronis Backup OS Command Injection Vulnerability",
-"source": "CISA KEV",
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-"summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-"india": null
-},
-{
-"title": "Actively exploited: Mitel MiCollab (CVE-2026-146888) - Mitel MiCollab OS Command Injection Vulnerability",
-"source": "CISA KEV",
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-"summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-"india": null
-},
-{
-"title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-"summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-"india": null
-},
-{
-"title": "International Police Take Down Chaos Ransomware, Arrest 4",
-"source": "Dark Reading",
-"link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-"summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
-"india": null
-},
-{
-"title": "Japan Investigates Data Breach Affecting 300,000 Mynaportal Users",
-"source": "اسلام تايمز",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEppUEV6cXg0UTlFUVVtQVlOTjh1MzdMX1dKa1FUYUVDdkVlQUZJMGQxdEdWVjZ1LXByOTJRUmVqdW1lYjMtcXU4d1UwN0oyYXNkMzM1ZFZ1YVZNR3BtRWlVUVNvdEhRdWw4dDdEdG44VG1CVnAxclE3WWF5VjZ4UU1NSHBnUGNzaldMcnZFd2pPMFRhbXhDOEJaWGNWcFVmWGRzc1otQkM1M0RP?oc=5",
-"summary": "Japan Investigates Data Breach Affecting 300,000 Mynaportal Users اسلام تايمز",
-"india": null
-},
-{
-"title": "Was Coinbase Hacked?",
-"source": "Coinpedia",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OWUZobTl1Mm5VTW12YV9YVFNCNWQzVUlScktWMVFyWTVpZFdmRjBXSmx4ZVVWb3JuNnRiMnpQNlZaZHNxTWo2VVNLYXlKM0FhTUZFM01YdnZteE9xbzdJbi0yRlFCdHFibE1B0gFwQVVfeXFMTlpHcGNLUzBOcHB0a0ZHcXpJeEtNeEQ0d0x4RUJKeWk4QlYxSDRlaW9TRHA3MTZxS0tHbVJQRlBoekk3WC0yZ3dlQXhsOEZrbzhEcHh6ZjRXWWtod1NVMEpfZ3p2LXc5OUltSGh4b0VtWA?oc=5",
-"summary": "Was Coinbase Hacked? Coinpedia",
-"india": null
-},
-{
 "title": "Ukrainian extradited to S. Korea over university ransomware attacks",
 "source": "Inquirer.net",
 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDhzV1NVWTk3ejh2akptNlRkUlRqT200NVJYRVNzSzVPb2NiTVRfRHBfQndhTVNZM3o2YjVVaXhQbGVIVDR0ZWxtSWpmT2oxYlBlc1VsQmFrTHBmWDVlRnVnZTRSNkxkYU5pU1NHTTVwMHJIcVJ6ZTVRQWN2U2xHYUVveTlmaG0wakdwaktmczRIVkdMdzZLWlhZYTVNTEtXWHFvc3c2VXVCbGvSAbABQVVfeXFMUFIyVE9IZmJ2SF9hQTd1WXpzN255akw0NWtCLThLQXpBUzhLdENHMVY4QkdEbkJ0V1dWNVBSYnh1RDZSdzNjVEtmcXdFc21JQmdMSnYzSlBtbVNhcUlRMGdFWGNZTFFLeldHamx1V0FBVjZ3d0VuQmJMTjN2X0pmZXJLVUdOVlRfT21Ddk5Nenh5T0YteFZNT3hiSjhMNy1SNXNrbUxwanFCTXNBdmFKV0E?oc=5",
@@ -1398,6 +1300,104 @@
 "source": "Socialnetlink",
 "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtRGVSX1VhMVNDaXRxRG5RR0dkSU9RVkxqUmhPR25yZXVGRk1TWWpkMjluc2dKc3dCQ2hKSUVwNXdhc3BSM21FNUpSV0VaaUF4cEVWbUhkTzNOSm44bjJ3UjlvWGVrX2lybkx4REczTkZSb1BXVUNqUnlMWDV6QmM?oc=5",
 "summary": "Cybersecurity: West African Development Bank BOAD confirms ransomware attack and data leak Socialnetlink",
+"india": null
+},
+{
+"title": "Rogers warns of data breach impacting internet and TV customers",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+"summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+"india": null
+},
+{
+"title": "DoorDash Hit by AI Attack, Customer Data Breached",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+"summary": "Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access",
+"india": null
+},
+{
+"title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/",
+"summary": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed ‘ReLeak’",
+"india": null
+},
+{
+"title": "Vodafone data breach reportedly affects nearly 25,000 customers",
+"source": "Anadolu Ajansı",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcG16WC1ITUNOYnJIMk9mcVNKYTd0UnRodklQZEVQNjB6YmlvT3ZIeFNia0w5M0hSWlNvdDNId1dab0x4Zm1RSTBvQVhJUkwwZi1RdjI5dExmdUd0b0tKeTgxRlA0WVh5RUlleE9mR1dKVWNmcDFkYkZ3RmJMNUpNT2lxOVZMTTIyQTI2dzVqdDlyM2hIU0JWaWl3S1lmdzNIVEJickZB?oc=5",
+"summary": "Vodafone data breach reportedly affects nearly 25,000 customers Anadolu Ajansı",
+"india": null
+},
+{
+"title": "USBC was hit by ransomware attack, source tells 11thFrame.com",
+"source": "11thframe.com",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2ZLRVRqT2drTXh4V2VwRFVtNWhqNUJtRlNGUmhhVXE1Vl9sczllN0t4MEZyUk5xdkc1YnlxdEZHNGdIbHV2dW02bGd3YjNoM29WVEFRdzJ4Sm9sMm5LRnJpZTBob3I3NzVqV19aY3Uza0dsdzJiNFlQMjdUSlBUZXJRblJBT0ZMVlR6Q0F5OUZMUGhLaDNzSDdVcFhRQURicDJzdTRraw?oc=5",
+"summary": "USBC was hit by ransomware attack, source tells 11thFrame.com 11thframe.com",
+"india": null
+},
+{
+"title": "Vodafone UK Hit By Cyber Attack, Confirms Customer Data Breach",
+"source": "NDTV Profit",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdVR3UEpPTDBqYmpsWm5wMmVEVGNPbkNUY3ZkM2VoU2NPSlhRbEtCS1o1ekJTRGdKTWtENG9YZjZoMXZXMVZ0UFRTZ1FuSDk4YUZQSGlDTGdyU2xJTHU2Y1MwOFdVaWhWVVp2ME54UnhBTFE5RFQyNTRwUjdOQnZWMzVWbUlCTEM0N2lyYmRyXzBuMmEwY0daRHhrTzlnamszVEJOQy1VaFBrZGEx?oc=5",
+"summary": "Vodafone UK Hit By Cyber Attack, Confirms Customer Data Breach NDTV Profit",
+"india": null
+},
+{
+"title": "Vodafone confirms cyberattack, says hackers accessed limited customer information",
+"source": "Firstpost",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbWZCc1RIbE1lNDlRX3dreHZjRDVzY1JZM0tsUGpEQlBCRFh4b0Yzc3BCdmxwRTJqSTFWNzFVS05SLXkyU0ZjRmw0aHFSMFNSREFXaFpUdHRUU2pZNkt0YTNGTHdFSHozTHZOdVl3TlhvSmwtVFJfanJ2c0dZNVA0U1NYaDN3ZjdPTEQzQmtza1BfZkhhNWd2UWV0Nmk3WWFhZ0xmek9SNC1ULTZ4YU41ZGxuc1hUMl9mbHFDengxVHRiaFJ0dVHSAcsBQVVfeXFMUGFqbHlHSDVQS2U5TkNzbmlSSmRjczNpekExSi05czZZb0JYdnlhZFlld0pQU0JNTHJzWG83bVEtdFBCd3FqVnV5b09ueVNvcEJZbnRUQlZybUVXU0cxaW52RTBvNVRkS2ZTSzl2UU50dkZjdThjLVpDbHktdDl4bDlqQlM3WUR4WGlHQl9SakhvUWRXUnU1eExiV2Rka3E4Y0FjTjlGVExpNnFubHNHZVVQd3Q2LXRfa3BNRzliMC1yZm9NelN4T3BDU0k?oc=5",
+"summary": "Vodafone confirms cyberattack, says hackers accessed limited customer information Firstpost",
+"india": null
+},
+{
+"title": "The Range cyber attack: What to do if your personal data is stolen by hackers",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEtiTTNHdTV3QVFtY2REc29USzFzT2h0Vk5OX1phX3dBMWd5TDRfWi0tVy1OVERtaTBPLTFxdVJMUG9PQVRiM2NaeURkSXdtMXowRnVNQXo3UGJraVhaTVFCakVrbVNmZld5LWZoYU1Va2dQRWM0aDdrSERFc2xkYlVvX25ISTFSaWt6N3lSYVo4UQ?oc=5",
+"summary": "The Range cyber attack: What to do if your personal data is stolen by hackers The Independent",
+"india": null
+},
+{
+"title": "SOWELL warns its customers after its provider was hacked",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSVk2c19uaHI4Yzc1SzYzclE5VEo0RmZzODdXdFRMRnFyVF9wRDNKVXhvaG02X0g4NkZFVEl5WkEza1pIcmx3bUhEa3czb000c3dKa0JpNjRycDZSM2p0c0pMdHBXVzVpRmpDZTh0WTAyMmZWVmRUbmZVZGxxT181RGtraWtwSVNnc0NzNzh2OGhaMGtTXzdXRDdQb3ZrN2J3ZVdDZQ?oc=5",
+"summary": "SOWELL warns its customers after its provider was hacked French Breaches",
+"india": null
+},
+{
+"title": "Can Your Boat Be Hacked? The Garmin Flaw Rated 9.3",
+"source": "Powerboat News",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaNlRwT1k3MEI0c0hoZEpwVElBTVhMekxKcUVwQlRkbnozYlkzZXhFNHZ5NUZVLXJxNk5xOWwtUzdaRkJwbnNobjhucHMtVmRjbzVGQ2stbGttY1VTdU1weGZqNy1hWmxndVR2ZndWVGdHYS1qS3c?oc=5",
+"summary": "Can Your Boat Be Hacked? The Garmin Flaw Rated 9.3 Powerboat News",
+"india": null
+},
+{
+"title": "Vodafone cyber attack confirmed as 25,000 customers contacted",
+"source": "Yahoo News UK",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcHZxY0RhZ2pJQWxoUWRLQzhkZkRia3VqT09yRnJNYTZsRVNYM2UwTkFDVGJnZ3UwOW1QR0xBZnFIMjZkdGx2RzFpd0FYQVhTTnFyNi01ejc5TkcyLUpMWk9YUGM4M19xWVVNN2ExdWhvaHlTNTR4RERIVU9fcTdndQ?oc=5",
+"summary": "Vodafone cyber attack confirmed as 25,000 customers contacted Yahoo News UK",
+"india": null
+},
+{
+"title": "Vodafone confirms cyberattack, says hackers accessed limited customer data",
+"source": "The Pioneer",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdWtzZmQ0Tk85TWdMQ2hEcV90TDg3a3pGQ2MteW1iVmYtTkNweU5SN0owRkNZS09xY01Xa2haV1BGVndvRGYzZl9kTzUtUGJ3aWMzMjg2MmFCcWZhMXpTOFNUandfQ2NYbnVLZVFjMWpralhnOGpzdTNma2k2dHRUMTM3LXZ5MWhpc0NsZkk1UF9nU3AyQk92VTBGNTk3bkhXLXh5aGNaVktwZkZXZWfSAbsBQVVfeXFMTjZpancyb3lZTnRIRWV2aHdnSVVGUnY1TDV0THROcEhuMi1INjVaUHRfenBidmI5c2VYLTBfZGpZdlNnU3VudngzVzN0NlMwLXpUczA1d1NsVFZ2RFJabTVXMVhBQjZ4QVdZZTkyMl9kTHFYdjJOei1JOS1mczJ2dUlfaUJaalp3S3VRMml4YmM1aDRDbVhYMGZ3MEw1aGxFYnk3ZlFZRFN3ZE5mWkJXSVp6SkJSdGM3UEpQRQ?oc=5",
+"summary": "Vodafone confirms cyberattack, says hackers accessed limited customer data The Pioneer",
+"india": null
+},
+{
+"title": "Vodafone data breach: were bank details exposed, and what has the company said?",
+"source": "Around Prague",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFdBSlZkYVB6aGNpMEp2bmxaRTFYVHphaXM3NzVtckl1c01FZ2lFYzVBUm1NNTEtX0dVWGk1cnlIR1pFWS0zYm1sdk1MLUh4LW8zTTBuZ0NWVVFzY29MbGZ1SFk5NExmUHN3OV9SLXQ3WXNJSVZPZ1dzc1pqS0kwWUhHYzRxbmxSVHVhcUkwcDI5OGd1aFR2VU9oMlM1djQtdHhLMFlCU0VVcFZ4dGlZaw?oc=5",
+"summary": "Vodafone data breach: were bank details exposed, and what has the company said? Around Prague",
+"india": null
+},
+{
+"title": "Hackers use AI to attack payment systems of more than 50 Chinese firms",
+"source": "bdglobaltimes.com",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zOGNQZFpKcHgyd3RlenJKSW9GMHA1YnRWY2ZtMEx2ODFnM0ZPV0JrRE5hZFhVSFd5M2hqNHE2YlFocWdMV0c1ZWdNMlNsU3ZiX2dtdTBScjMxUV9PRzRGUWZCWjlpQVAwVlZLUC1jR1I2d2lZ?oc=5",
+"summary": "Hackers use AI to attack payment systems of more than 50 Chinese firms bdglobaltimes.com",
 "india": null
 }
 ],

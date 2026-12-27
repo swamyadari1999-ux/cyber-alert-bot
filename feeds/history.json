@@ -1,6 +1,13 @@
 {
 "IT": [
 {
+"guid": "IT-1798343011-30",
+"title": "💻 IT Cyber Incident Alert (2 new) - 27 Dec 09:13 IST",
+"text": "• Bunnings data breach could be larger than first thought, email suggests (ABC News & Headlines – Australian Broadcasting Corporation)\n  https://news.google.com/rss/articles/CBMisAFBVV95cUxPR01BTElaa2NSY3JhZ3QwbklMWWkzaW9ydGNtRXVTYkt3TkF6ODgtYTFESml6Z25NdG5XSEZDeEdXamNaM3JTR0Y1S05sbjZNLTBIX2Y4NnRyU2J1aVBGOHRPbHdZZmVsbEhvM2JpVEMtVFVMU1Bld0tTU3BhYjh1bGhlRjY0OWJEdnpKN25aY0QwT1hrLUtPTk9GVUEtcnEtR1BvTEozOG4ydlA3Um5oUw?oc=5\n\n• South Korea's Orion Partner Portal Hacked; 2,440 Records of Personal Data Including Resident Registration Numbers Leaked (BigGo Finance)\n  https://news.google.com/rss/articles/CBMidkFVX3lxTE9MblFUZGp5ejUzNGZvVmYxeXkwODZkUGduM3lDc3VLVnNTVmg4dmtYU2k0LXVtQ3R2RFZ2QkxlVHg0SVFEcXpMVmZCbldvUkJ0QTVCRzV4eWJmcFh3d1NqMnFWTWxSN0Q5QWlFNjNZVEJKSHBySXc?oc=5",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR01BTElaa2NSY3JhZ3QwbklMWWkzaW9ydGNtRXVTYkt3TkF6ODgtYTFESml6Z25NdG5XSEZDeEdXamNaM3JTR0Y1S05sbjZNLTBIX2Y4NnRyU2J1aVBGOHRPbHdZZmVsbEhvM2JpVEMtVFVMU1Bld0tTU3BhYjh1bGhlRjY0OWJEdnpKN25aY0QwT1hrLUtPTk9GVUEtcnEtR1BvTEozOG4ydlA3Um5oUw?oc=5",
+"date": "Sun, 27 Dec 2026 03:43:31 +0000"
+},
+{
 "guid": "IT-1798339323-30",
 "title": "💻 IT Cyber Incident Alert (1 new) - 27 Dec 08:12 IST",
 "text": "• Court overseas data breach wider than earlier reported, risk exposed (The Australian)\n  https://news.google.com/rss/articles/CBMitwJBVV95cUxONlZjcWlNeGVmMmROR1JpVkNIbXFvX2FhQ3E2dTVKRlZwOEtZOWxVNkhCcUpaRndzcDUybzQzN2xSeldjb2tzdm5KM3JIT3IwdlptQ1FSY0ZqZ2NtVlcxMUVyWFlZa3k1UDUzODlsbDJ5NVBOWi03ZE1SdW9kVVJoWXBPMUJRVEtBRUZDc2JYdl9Fd2kxRXU3ZDFFQlczRHBlamotUEpEREFtTVdGelFTQzFlYTJnbGJKVjE1eHltdGw0MXlMUlFkMWV5Y3RMUnVfekw4SEJJOWRTR0x1U21GYkFvM0xidWJodjF5R212NHcxTkdhRzJESWxOdjZKN0FLam0yNmJyQkJTZXdpOHpIQ3lwbktEUjhyREwzbFctdF9zNkJnN2N0ck5oNjY2X3ZfX0tHU2h4aw?oc=5",
@@ -202,16 +209,16 @@
 "text": "• CISA Adds 10 Known Exploited Vulnerabilities to Catalog (CISA Advisories)\n  https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
 "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
 "date": "Sat, 26 Dec 2026 02:40:23 +0000"
-},
-{
-"guid": "IT-1798249863-30",
-"title": "💻 IT Cyber Incident Alert (2 new) - 26 Dec 07:21 IST",
-"text": "• 🇮🇳 Steamhouse India Identifies And Deals With Attempted Data Breach (TradingView)\n  https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEk2dzMyWndjSERSV09OVEJJaTdfcnhjc3ZoTjhSZUVVYWpZS2NCSUVDblJGcWdiOS1JdjhuSEotRHlxU1JaNmRCLUZsVnRfZjBzN0xaOFFhOWxkY2VmV1EzdXBTdDhUbDhZcUxaUDVhcTdwamhqUWw1S0pOTTRRdFVuVzNxUnMxTXNZY3lhUGZhczM2NXl0ZkV6ekd5U3h3UVJiajdFeDV6SFJNQVhEdFVfbWhMQllvbDdoQXlOQmlwaFZXNHo1RjQ5RkduSEU?oc=5\n\n• La Ciotat hacked: 11 GB and identity documents claimed (FrenchBreaches)\n  https://news.google.com/rss/articles/CBMirAFBVV95cUxOci1rWVg0UmFiM2dtSEFaLWV5Q3N4UlVjSWk3YTBFVVMyWUFFQ0pKQlRUQkVWZnBIR2JjaXRFYW90WGJ2WmFVcXVXemFUM3pPMjBKZFFUZ250WkNYV1NDY3piYkhkMmVzc3FGWlJPOFFlS1MxZnowYkZkRHo0VlA5Z1lvWlViLWhKNnBPMUlQUnNyaGVjdURlWDJUcURLR3RLVmVYSDR2MW9CMVdW?oc=5",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOci1rWVg0UmFiM2dtSEFaLWV5Q3N4UlVjSWk3YTBFVVMyWUFFQ0pKQlRUQkVWZnBIR2JjaXRFYW90WGJ2WmFVcXVXemFUM3pPMjBKZFFUZ250WkNYV1NDY3piYkhkMmVzc3FGWlJPOFFlS1MxZnowYkZkRHo0VlA5Z1lvWlViLWhKNnBPMUlQUnNyaGVjdURlWDJUcURLR3RLVmVYSDR2MW9CMVdW?oc=5",
-"date": "Sat, 26 Dec 2026 01:51:03 +0000"
 }
 ],
 "OT": [
+{
+"guid": "OT-1798343011-30",
+"title": "🏭 OT / Industrial Cyber Alert (1 new) - 27 Dec 09:13 IST",
+"text": "• FIR registered over LockBit ransomware attack on BESCOM server (Udayavani)\n  https://news.google.com/rss/articles/CBMirgFBVV95cUxOdWRZQVdBR0hISGY1d2YyaTRxYVB1LUJpdE1iRTYycmJMX2paLUp6empVeWNSMjZLd2NSQ1gyUnozQ1hqOFMwdVdhOE9iMnNPZWpDakpPeU9qY3Z2ekZ4aERrUzhTUUU3OUtITDVkRjdieEJSbUdIR2ExRkFtaXUtSmdqWnRtWE1pbm1fMGxJZDRTSDdmLTI5c1J6T2hiaVotVmc4Sm5YZk9YWDlyOUE?oc=5",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdWRZQVdBR0hISGY1d2YyaTRxYVB1LUJpdE1iRTYycmJMX2paLUp6empVeWNSMjZLd2NSQ1gyUnozQ1hqOFMwdVdhOE9iMnNPZWpDakpPeU9qY3Z2ekZ4aERrUzhTUUU3OUtITDVkRjdieEJSbUdIR2ExRkFtaXUtSmdqWnRtWE1pbm1fMGxJZDRTSDdmLTI5c1J6T2hiaVotVmc4Sm5YZk9YWDlyOUE?oc=5",
+"date": "Sun, 27 Dec 2026 03:43:31 +0000"
+},
 {
 "guid": "OT-1798300756-30",
 "title": "🏭 OT / Industrial Cyber Alert (2 new) - 26 Dec 21:29 IST",
@@ -414,13 +421,6 @@
 "text": "• Dragos identifies simple malware that interfered with over 300 controllers at water and industrial sites (Smart Water Magazine)\n  https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTmRsRDYzblFiX1A2dUJBa3dhRTFUY0hUWF8zRzJPbUVYd0xkQVZJSkpzTnp4S0ZtNk1Wc1hFbnI3VTdoaVhNbkI1R21oZjFLT3lmQWVxRG5STDlhY0NPX0M0OW9GZlZLUkdTZTE1ZDdiUUFkaXFqQno4ejcxNG4zTFljLTlzT25kZFV5SmNBdXNlYW80Y3lmOHJoTW5LMVViNmZEWjlGSGFrS3VTbldLNnlZMmlUSWVyZFY0N1JwLVBaWHlFQXNsNl9hUUpTTVRldGNCTFpvVjY3X2xyMVlJaW5jRVV5em5QVXRnWkU0S1p0NGs?oc=5",
 "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTmRsRDYzblFiX1A2dUJBa3dhRTFUY0hUWF8zRzJPbUVYd0xkQVZJSkpzTnp4S0ZtNk1Wc1hFbnI3VTdoaVhNbkI1R21oZjFLT3lmQWVxRG5STDlhY0NPX0M0OW9GZlZLUkdTZTE1ZDdiUUFkaXFqQno4ejcxNG4zTFljLTlzT25kZFV5SmNBdXNlYW80Y3lmOHJoTW5LMVViNmZEWjlGSGFrS3VTbldLNnlZMmlUSWVyZFY0N1JwLVBaWHlFQXNsNl9hUUpTTVRldGNCTFpvVjY3X2xyMVlJaW5jRVV5em5QVXRnWkU0S1p0NGs?oc=5",
 "date": "Wed, 23 Dec 2026 17:39:45 +0000"
-},
-{
-"guid": "OT-1798044116-30",
-"title": "🏭 OT / Industrial Cyber Alert (1 new) - 23 Dec 22:11 IST",
-"text": "• Britain Launches National Cyber Action Plan as Government Targets AI-Enabled Threats and Ransomware Risks (IndiaPost NewsPaper)\n  https://news.google.com/rss/articles/CBMixwFBVV95cUxPa0dsQ1lsMWc1Yk1YdkF2Zy1Pd3NlYXRYalRneV9YTGhMbnlrQmtKSlV1a3c1bV9wdW9ja0VhYVphdWV3UWZWMERLemRWcDBHOGJvaEY5RkVqclRxZGNnUnlCN0puZGNkemprbzJiVF8zR2h5S3E5aXJMbEpJbkVjb01lNjZCNWExeEZ3aVpSLWhJRkphc2RWTGtlUzZrMlFTUXRuN2FFWE9jczZCVE1IQjZhOFF5Qld6dzBEWnhjdzJrMDAxYTRZ?oc=5",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa0dsQ1lsMWc1Yk1YdkF2Zy1Pd3NlYXRYalRneV9YTGhMbnlrQmtKSlV1a3c1bV9wdW9ja0VhYVphdWV3UWZWMERLemRWcDBHOGJvaEY5RkVqclRxZGNnUnlCN0puZGNkemprbzJiVF8zR2h5S3E5aXJMbEpJbkVjb01lNjZCNWExeEZ3aVpSLWhJRkphc2RWTGtlUzZrMlFTUXRuN2FFWE9jczZCVE1IQjZhOFF5Qld6dzBEWnhjdzJrMDAxYTRZ?oc=5",
-"date": "Wed, 23 Dec 2026 16:41:56 +0000"
 }
 ]
 }

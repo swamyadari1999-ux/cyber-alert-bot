@@ -1,5 +1,63 @@
 {
-"IT": [],
-"OT": [],
+"IT": [
+{
+"title": "Rogers Data Breach: 6 Days From Detection to Alerts",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYTNDYS1nTHNPejBrRlo2a1Q0bjk3UDFMQ2VtNUtmMUkyZ2w2bnRKM1dxbU1Fa2phSVpWME5rMGxQRFIzQ1lYMnNjWHZfcmpsaFROMEpJQTdrSHZyckozQkNwajFaXzdiek44MFV2RXhma215Um1uX1U3QmRnWEpja0d3VXFaNnVaQ0FNVHltRnRGM1ZkbkhHTEx0N1hUbjcxUkdmSUZheHE?oc=5",
+"summary": "Rogers Data Breach: 6 Days From Detection to Alerts shattered.io",
+"india": null
+},
+{
+"title": "2.7m impacted in US benefits provider Navia cyber attack",
+"source": "Cyber Daily",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSk9IUHVmZXRvVzM1MG01UHBkdzBidDBnZnNQOFNuQWFqMXhDNTZlaDJEc1U2Qk9QV1h3MF9fWnhrYVJjZXQ1RGlZNzlHaUpaUkhwaThwR1VFOXRSRTVDQkRmeV9mVkVtRWJHUHFxNnNnOEJsb3NQUGdxbW9yWU1ZV1BKVWxpMmJoTGxZVFNPTXg3N0NIY2ZVcFlDZXVYWWotZTgzWG96cUQ4dk5OMldKNjdR?oc=5",
+"summary": "2.7m impacted in US benefits provider Navia cyber attack Cyber Daily",
+"india": null
+},
+{
+"title": "Samsung cloud systems breached through hacked vendor, lawmaker says",
+"source": "Investing.com",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjhpWlBFVjJiWlA4VnI1a25ocGpaeURnZ2R4ZEdUTXEwWGZ4RDRJZ1BBUlF1YmZ4RUtTUkRSMWg5SS1pbnlnUVFrTVdZTlVHOXRId0pSbk1HYThveE42N3dlcU5yT1dDNU9FcS1nc1pEQUZPcTJNbkhVUmdyRVlWTW1iRkRPZU41WXI4QUxVRjNDWTljMjdlT2xvTi1WSTVodFB2empEOVdVR2dIWFpTekU0N0psOXd0Sml2M3dmLXE?oc=5",
+"summary": "Samsung cloud systems breached through hacked vendor, lawmaker says Investing.com",
+"india": null
+},
+{
+"title": "Samsung data breach: How hackers used a vendor to steal 1,600 employee phone numbers and 145 names",
+"source": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZHR3UEVGLVY4bHRBNXV1c2xrVHVicWpwZDAzbWJyNmpPYUFBMmdJdGVyWkVRMkJ1NExoNXgxWFVNSkhhbHMydlFVT1BYbVFFR1lJVGIySG05RUl0eEU3N2x4Y2loMW1LbFpHMXV1dUtROTBPSFdXM0UxSXN5cExiT093c3hzck9jbXd6aVBNckNUMkRXX3pEY0RxV0g4QndHWE1ZWHh6Y2dkSDVPQ2k1VDdETTV3aFZYQW8zRXlYcWw1OTgtSi0xRVR3TzZYaUY1MjROV1UyMXg2SkQ4cm1pdlFEbjV2YTJQQThNRWhnZUlCdkVlREHSAfsBQVVfeXFMT21uVkhOZ3F0bnQtNlR0OEZJWjhVTUZXeXVhNkI2bklTTE9RUUFzUVBraFp0aFlyMmhEUThNUTh2aEJwT1lQNTFraVpqemtxTDZEV2F3VFhITjU4NjVENFhBTFVfTUhXVlc3QUdnTDQwYndhZ1JpalJIZ1hWZXRoSlVsV09yY2Ita01UUzI0NGhnN2w5QkdFclRBSmppS25XR3JRZE5RN2xHV0RnVTZuZHJNeVFKVTJGalI5TkJJNHN5c3VZbFFiYXBnT1RWSWMxcTlDd1hFa1VpUFptbjU5MXpKMXNSUjlwWUpjbXkyeDhKeXl3Sm5qaThmRDQ?oc=5",
+"summary": "Samsung data breach: How hackers used a vendor to steal 1,600 employee phone numbers and 145 names Livemint",
+"india": null
+},
+{
+"title": "Hacked Binance Computer Held Keys to Institutional Crypto",
+"source": "Cryptonews.net",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BcXJNSDhEZnFuZVFnUDI1REhuTEhRTG5WVGJMbkhMUUxqLVNuWkRhRnczM3N5OVVjYTVXRDFsQzM0OF9tSV85bzlpR0tEc3lzYmtram50SlE2dw?oc=5",
+"summary": "Hacked Binance Computer Held Keys to Institutional Crypto Cryptonews.net",
+"india": null
+},
+{
+"title": "Electrolux reports four-month cyber attack on 5 sites",
+"source": "grafa.com",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLUE4QUIyOEVvNFFDWGd2NGxEN1ZHaEFWbl9NNjhucERGQzVyd1ozVklsYnc0azhtU0RmdGJhU001MEduNG83R3dQZk85dVZITFV3NHB4UVF3V3RUZVpZbnBOU3dORWJGcDFaRWRhNjMwdm92RVEydGFzSzRyU2poRHVrdTB4a0ludmkyTURFNA?oc=5",
+"summary": "Electrolux reports four-month cyber attack on 5 sites grafa.com",
+"india": null
+},
+{
+"title": "SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On?",
+"source": "NDTV",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRlOHp2WWF5V0VDSkJqOC0tdDNBT3B0Y3ZLUzE4SG1qdmVCY25GYTdzQTUxU1FwV3oxbjJ4bmcza2ZoeUh3aU16U18zLUc0WTBianZRNE9NWUlYc0M3a3lMcF9DR09DNGtwc3luSUo4NTF1V2phMUZIdzYxNlNHQlhOaFZOUWF0LTZpMFEydGdNUWxlQUh1dXFldzQ4U1BQUG8tY3JzQmNkbWRTZkNzT3DSAbwBQVVfeXFMTXNiYTJGaGRhZnY1TzBqbjNrR1F6dGJIMU1RZm1FMEs0VlkxMXpVcC1ZYmNGdWxyYU9valRFSV9ZYjlydllwQnN1ei1SUlc4X1hYVGhWTjhBMzZLYldjWGg0U1V5YTUtSGhFU09zTk5mNEVUSVZTTGZnNkVtZ29uczdmUXZSNDJoYUhmdUlmSFo2VFpUb2t5bGJXRWF2NXNYNDI1TTRKQ0pmR192RWtWVGNEMjZEV1BKTndzLWY?oc=5",
+"summary": "SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On? NDTV",
+"india": true
+}
+],
+"OT": [
+{
+"title": "Banking Breaches and AI Attacks Expose India’s Digital Vulnerabilities",
+"source": "The 420.in",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yVFJFTlM4MVVjNXNUcjMtSXhGMEU5aEx2c1R4QV9rTWQ3WGJhNzZ0SEtGdzlzMVEtLWtQbVF3U240bnBjWmNreXJDSlpkWVBGM2x2M3RfQjRGcXVJMk1GblVWSQ?oc=5",
+"summary": "Banking Breaches and AI Attacks Expose India’s Digital Vulnerabilities The 420.in",
+"india": true
+}
+],
 "last_digest": "2026-12-28"
 }

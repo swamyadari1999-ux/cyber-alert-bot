@@ -867,6 +867,132 @@
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFcE9wajh6akJRZGlaUHNLRDAzV1k4b0FDWlRkUnZJRmg2V2s1VUhBei0zVTl0QmRvQjQ0d2ZuVTlCQzV3b3UzbUYxU1cwSXdKWlFhR1hJUWQwN0Y3SWNUeDNiVkMxREhBM25VNQ?oc=5",
 "summary": "India Warns of AI-Powered Phishing Threats to Bank Accounts bsinews.id",
 "india": true
+},
+{
+"title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+"summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+"india": null
+},
+{
+"title": "Mistral AI discloses breach, asks users to rotate credentials",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+"summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+"india": null
+},
+{
+"title": "Why Ransomware's AI Revolution Has Yet to Materialize",
+"source": "GovInfoSecurity",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTl9lWFd6THRTQmxnd1JCS0VCM2dUZjRpSlU4UnZCU0I3VVV6aXZHVUhmcjJ2cWUyZ1lid3htamVvT0FoOHI0Z281amZhZXRxV05qdk9OaGt5OTlVOU5pckUxeXZLYTFBSVdOeHkwOG5LTzBTTENiOW9GR1Y0d3NUUzdCa3lBVnVubnhER1R0T0lNZw?oc=5",
+"summary": "Why Ransomware's AI Revolution Has Yet to Materialize GovInfoSecurity",
+"india": null
+},
+{
+"title": "Rogers TV and Internet customers affected by major data breach",
+"source": "TechRadar",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFpvTzAxU190cy03aExNT1hPYk1YWnJJQ2FxZWJxZF81MEVCbmV5MllTZ1pJT0tqZGJJUVRwV3FPQUw1b1hNUC1oQmtYeHhmMFBLczVlS3ZtdHQ2ekI2RVowRkFnOFdhcjlyZldIMmhWODRUbEtJRlRQODcyU0RObTdGSW5MTEdsOVNJVG5XeTg3TXlQSFdMUWNLT2RFRXpfeENr?oc=5",
+"summary": "Rogers TV and Internet customers affected by major data breach TechRadar",
+"india": null
+},
+{
+"title": "Samsung Data Breach Follows Partner Cyberattack",
+"source": "remio",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ2cya1czYVRUU1ZBeGUxSVAxZU9yRkIwTTNGUVR4c3hrZkJmSUZibndDdE84d2ViWEpTSmo1ZURUeklVY3dqMEJObEd6UDU3YlpDcEFMYTEyaC14Tk9xZFRNcTY0VUYyQ0ZpbmJ5ekdvdEZlSWcyWlhCZ3VlX1hFZGUtdw?oc=5",
+"summary": "Samsung Data Breach Follows Partner Cyberattack remio",
+"india": null
+},
+{
+"title": "Popular ROM Site Vimm’s Lair Suffers AI Cyberattack, Leaving Thousands of PC Gamers at Risk of Malware",
+"source": "www.levelup.com",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMDFKSDJuUGhxQkpLYzR6X21mcFhLNHYzQW1yUnlkQXBrbEtxRVBUN2tSUFZ2cWttTlRwd2N0b0gzMzJqRjQtRDQ5RUtIdVJZekpIeWN2Y0U3bzY0a2wyelN5NWNURFFFM3VxYmlzTVdDNVhwZVg4b0xWbzE5LXplWERDUGdvZzVTb3FrN2s2X2FGT19rWlp4OGUtNUNfd1VXdXBxLXdZUDFBNGs5STkxV3dsMTlmVzE1c3ZMcVFRYkNQVnRtaGp1cjJCa2EzQQ?oc=5",
+"summary": "Popular ROM Site Vimm’s Lair Suffers AI Cyberattack, Leaving Thousands of PC Gamers at Risk of Malware www.levelup.com",
+"india": null
+},
+{
+"title": "American First Finance Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcU5CWWRDbldYbFJRRk0tbGZldDB4ckpQRUhLaE5QcWJQMmdWMFUtWTlDNDZPcUJ4cEhKLS1vUkhtVGd6NG9Bb2lnMWVLZUdpNWpBS3FYTVNHVzlFSGxQXzdQR1NJREFoQTdKNVBGblY5UVRtUzI1YjIyMXNQb3hpaFNwckZUcTIz?oc=5",
+"summary": "American First Finance Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Lojii (Neoteem) hacked: warning over fake bank details and rent payments",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjduZmxCZGdOb0syZXpTWU5KcjNxZkpVYnhWZmtrNUNkclc4elJUb0VsQ2FneEd3MW1YejVJLVBPOUpzOEl4ZjNlbHk4SWVHZ2FCa2NsSHY5cXV5MkNybjkzRGlNUzBPNzZ1Zmw1b2YtS0hGQUZfcEN6UG1mamhrcEpyZEZEeDFuVlQtT3lvNWlaSVZJN3FzUUZYakVVWktzRlVOeVJlQzVrOFdqdDllY2NB?oc=5",
+"summary": "Lojii (Neoteem) hacked: warning over fake bank details and rent payments French Breaches",
+"india": null
+},
+{
+"title": "American First Finance Data Breach: SSNs Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OTEpwNFVVMEw2TEVUSzMxZGJmZ2NRRUE4ajIzNnBMMExzTnNkaXNaWk9jWDMyY1pCcTB5UHlKMGRYWjdGd1dSeHJic0c0N09UejJPMmZRQWVWbldhbG41MTNpRnBHNVd0alAwR3piUmJVRUFmMnlkcw?oc=5",
+"summary": "American First Finance Data Breach: SSNs Exposed Claim Depot",
+"india": null
+},
+{
+"title": "Penang detects data breach in state administration system",
+"source": "Newswav",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUHBVTDFidTFvc2FPU05BZDJ1TDdJVjRfMm1ETnhlRHdXTjJrdUtmOTlNNnFrNnZNeGNHdkFORS1GREpHZk5kVFAxT2FjaWowSVZ0ajhhdDRDWG95cDJqREVOZWgyT3dzNDZCaElhS3RJa3ZLN3V3V0Y5WkVWaGNxT1NTNFBwVEhacmw4OVY3anRteWM1LS1zMlV4N1pKalU?oc=5",
+"summary": "Penang detects data breach in state administration system Newswav",
+"india": null
+},
+{
+"title": "Starlink Dish Hacked by Students: What Owners Should Know",
+"source": "Tesla North",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbWtBbVk1SzQ2NzdyZXdKdTQxR3J0MjBPSUZRZmdJUGpCX0JUZ2UzeVY1aFhiU1Z1Vk45c1Q4M2FSaFhTZmpISjIwYWV0d3k4eE1SaFBBV0FvVzMxb3VxUG50Vl9TclRTRDJ2TjhmY0NjbmRxMmNfdXZlWDZabjcxaTFJMA?oc=5",
+"summary": "Starlink Dish Hacked by Students: What Owners Should Know Tesla North",
+"india": null
+},
+{
+"title": "Winbond reports intrusion amid five Taiwan tech disclosures",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44NG93Tkh6a0VnOC1xUVRCa3JIRzFrcGVaRzBKemstbUdTZ21jY3VRRGNadVZZbDI1R2V6azV2VjZxenBGM0xmSklNT0FLQlQwUWlqZmJabTZ1M2R5N29BMWJOV09NN3VNanhxdldlNmNjTGJUT0FJRmlPZw?oc=5",
+"summary": "Winbond reports intrusion amid five Taiwan tech disclosures Hacked.com",
+"india": null
+},
+{
+"title": "Samsung chip division breach exposed 1,617 phone numbers",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVHVDRzVzemFia1ZKNUhucjZrWEt2LVRsZGlFMDlMa1hXbkZNTWJmM0dLOXlManZFZ3F0aHM4TjFoYmVRVTQxajdIU2p4bW96Rm9wVTg3UEFrTlRQR05TeTVNMl9pV0lhbXpGVVdwSXBud0pTNU9qbXNsOGgwWTJMZEcwTWdPQQ?oc=5",
+"summary": "Samsung chip division breach exposed 1,617 phone numbers Hacked.com",
+"india": null
+},
+{
+"title": "Everything you need to know about the Vodafone cyber attack",
+"source": "Tech Digest",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnhVS1ZuMG1NeElpNWVHYlZjUkR4d2hueTNVRDBNTmowdWpyXzNQaVN6bVg2TXo1UFhSWkJCUENnSjJySjBQZ29icWxlZWg3SXJuc3pPNVZHMTdKd19jbElKTzBDWjV4eTlUcU1RYkZ5UWw1eS1QOUFnXzN1MUNFLW5oZDhDWG0zOTgyWDJKcnFLYVlyY0NEYkFRQkJQWFE?oc=5",
+"summary": "Everything you need to know about the Vodafone cyber attack Tech Digest",
+"india": null
+},
+{
+"title": "Frost Bank outage blocks online services, customers wonder if cyberattack",
+"source": "San Antonio Express-News",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVpsRjZTZkxUQmo4WVV1enB1UmpIQjFUbU1uS0x4ZW5HOWltWnQ2djBreXIwMkUwMEMtTnZfSUhOdmxpUVBzRU9hU0tnT3FoRnRIbEVDRHo4TWZVU3RoZHJxNEtRM0hhcmZhU0o3OHpqZ1NfUjl3ZFpIRElBRE1UaDl3aHBjb0VDTXFHR1A0d1BCbTFWYzM0ejR6a29TQQ?oc=5",
+"summary": "Frost Bank outage blocks online services, customers wonder if cyberattack San Antonio Express-News",
+"india": null
+},
+{
+"title": "Govt Gives Details On SBI Data Breach: 3.75 Lakh Records Reported, 4,280 Customers Affected",
+"source": "NDTV Profit",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd0M2SHZQb1JaM2VqLUFwQzFKeW94RjYwYWx3RmpnM1FKSXBTcWxRcTNpam94c2cwZnhRQ3RDV0JCUW1kbWxWOXRySlY0RGhjcWE4akUyOUU2VW5NMEhJWTExRjk5RGdINEZtTG5NRjF0MDZuTU9MbzJibXZlME5GNzNYNHZiRE15MGZpeTgtM05ETnA4OGhXaTZlYlVXdjh3S0tCZXhub0E5Tm0zbGM3MlpWTVU0bDZiVTE3UXB3d0sya0wyaDJCREJuMEg1aTBTa2Nn0gHbAUFVX3lxTE9abEJoTFlXY1NnLWNzeVV6SzVwRVNWNExiS28zWTl2MXBhMTlLclkyTnh0eGQ3TkdDUkpXRU1mLWEzelBUSjQ1NjRkMG9aTmVNV1ppMzB1U1poQWQyRmJ2NThZWEkxLUVYTTNNSWFEOHpQb0FyZWRXU2lqR1lTQkVpT3FVUFNPZFhjNF9KcTZadGdUaDFjRGtfdXVFQlhrdVVtQTg1OXpkLTU5cmhWSWpmeGk1MVJTRUg0Z3gzbUJFaEZCRVdFODNNcjdPZ2xkWllDUHp2Q1RzdnlQVQ?oc=5",
+"summary": "Govt Gives Details On SBI Data Breach: 3.75 Lakh Records Reported, 4,280 Customers Affected NDTV Profit",
+"india": true
+},
+{
+"title": "Cyber sleuths in Bengaluru track AI-powered attacks on fintech firms",
+"source": "The Indian Express",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDBzN01vbGp4bmZWc2h4VG8zcUVIN215WDlSaHVGVk13VVE0VjRyb0VVT3ZxOW5TdG9JWGNlckNBOGxmaloycHlpYjZMa3hxMlYzZkhFeGVCTmh5VGk1YUJYY3ByYWRaOXNtVjNRTFE0cUNwWFFuQlNxZ3JaOUlkdjFCUGFLZkZFM2txb1piV0JZRV9HWndNeG1VZWVqS2xpak5UdGhaNVBBNzjSAbIBQVVfeXFMTy1WMkZ3RWk5cFE2MGstRk1VS2FTY0c5cjVUXzlLMHZPWVd6WGZhY2ZxNVkzc0tiT2h6VkhoR3REZmZGOGVZNHJ5UWtEaU5GRUZTMGRVT0Y3bEFEWDVRWEFSUXhKVXQxalFSOTlkeC1MNWlyYnJRWkg1RVdJTFNQMnlYVTJqeTQ5a0d1aHdSQWxXRDc0bTQycEZSS1FGd1Q5WGI2M1FJd0hrbi05NXRSZ1pIdw?oc=5",
+"summary": "Cyber sleuths in Bengaluru track AI-powered attacks on fintech firms The Indian Express",
+"india": true
+},
+{
+"title": "Indian Government Issues Six Rules Against AI Phishing",
+"source": "Demokratis.co.id",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zeUtfZ3lDcVJKSWRyOWFFcnh0cy1WMnA1RzBCbDYwZENVbVNUT19LSV9heExtNl9NNXA1VEhCZEtBcFZ1cTZBQkFRdy00UVFFdl9pWG5fb0kxakdXYWNDNFlJMER2QklLdEE?oc=5",
+"summary": "Indian Government Issues Six Rules Against AI Phishing Demokratis.co.id",
+"india": true
 }
 ],
 "OT": [
@@ -925,6 +1051,13 @@
 "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdmRVeEdXRlZ5b1VPZGl6TWJ6U2E0Q2xUNFBta2J5UjZqeDVxUU0xZ21pZmd3a3ZfX3VOMFVSM2NrUU1Gb2cwTXBQQjlmWDQ5bXlGa1pNbldBQVpQWGNHS241ZkFVMHJldHFaN3J1cnRqb0hHbndqNGlMbUxUc1g1ME5McnVIdDB0YUxLWVlmbkNIZFgwSTVDTFNLdUFXSVRuMkdSeTlRUXc5YTFSX1BneGJyWS1Mcm52YmhHV2N3WV9ET2d5VEt3ZnU5U2plbzJEMDFPRGZkY3ZQRnlDRWFOTEFfZGQ2NTkwLWRJMTg4YUlnZmM4RUNRSUQ5TzlEcTBnX244Nm55WkRuSjZwWGfSAZMCQVVfeXFMTWV4enB1ejJaeUJxNDllZkVYRUUydzdqa0JQbmVZUGY5blBJaDM2X0VXVFhGNmNveW1SUERPaWhPb3JBdU5zX0d6bnRfbU9WMkhlT0xnN3JMYkZXY0tYSDhvekhlZEFDcWVjWExDV2lzZDJKQWlnTTVlUFdOWWlfSmNQWGU5MnFmVUtnbkh4MkxHQV91Nnh3T2FLZmRMdnYzbWNtcnRydTlybEJGcFgyM05mVDZ0elR2UzBaalZKa2gxbUJrSXE3RnZmSVVTRTg4ZTU5V3F3R2c3SGxqamREM1FFSi14STVsbmpjdXpEN0Fza1VuS0VXUUwzdnBjcW5fNTRpQlRkaEFvY1VpbGdsSnZXRjA?oc=5",
 "summary": "Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI - Best stock to buy amid hackers strike? Livemint",
 "india": true
+},
+{
+"title": "Bank of Cyprus: no sign of data leak after suspected cyberattack",
+"source": "Philenews",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalRuSEtPQ2gzX1VaZWhLOWNJYWNLeDYzWjdrd1p2akpIdENDLVkyNXJ3U3NEMUVSRE92b1VZcktGVnJ3c0dReDJ1VmNiTGZHejg3UGNORFlzUHVBN1ZFbmtXRUdfRy1maW42cFUwSUxFcElTaGRBdmYyRXdTV1QxQ0otVEVxT2YwQ3dNYmpaQQ?oc=5",
+"summary": "Bank of Cyprus: no sign of data leak after suspected cyberattack Philenews",
+"india": null
 }
 ],
 "last_digest": "2026-12-28"

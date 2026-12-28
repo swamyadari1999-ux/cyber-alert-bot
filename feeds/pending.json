@@ -1336,6 +1336,62 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
 "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
 "india": null
+},
+{
+"title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+"summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+"india": null
+},
+{
+"title": "Oklahoma secures nearly $1M from AT&T data breach settlement",
+"source": "FourStatesHomepage.com",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUZNOC1XNk5fMFVWR0ZqdnN6TXBFTC01RjFiZThDcVBxd3J0Z1FRRmU2WGl1bHgtdlJEdVVNOWcyR3FnZG5vdEZhSUgtS1kydHlFeDVYUzBoVUxPbUZMdUtJTS1vMVpvM1NobGJncXR2dEJnOHZJaU5fdC1kQnhvYmpfRVJ6c3FVZTNUWjZIQjBTV0ZOQU5EZktSZ0xsTkMyTWNlQ0hLZFfSAa4BQVVfeXFMTnN3RjJNRVVEMzU3Rk9CVEQzZEkyNWZtNVU1V3ViWER4U1JVZzdzQlhlYXpHbWZLa0lrRkF3NDhqMHhYTG41LUtTc2FsUC1CcE9uMl93Sm5aa19sWFZCN0V3dndiaXR6VGZuYk1mWWhxUU1OSXlXSG1OaU5tVFVYWUU4aEdiaDhxRHAtRGtnemhuRkpaa0JpMEJoWjRLZ0NMMm14QlNlM0dieGROSFZB?oc=5",
+"summary": "Oklahoma secures nearly $1M from AT&T data breach settlement FourStatesHomepage.com",
+"india": null
+},
+{
+"title": "Shawnee investigating recent cybersecurity incident involving ransomware",
+"source": "KOCO",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnBYamlNcldBWFN0WnNHOVNQWlNXUDE4bVVMa3poY2gzTkFhTDk0d3h1S002ZnF6SVpYZzJVVHFFUklmTEswS0g0TEJaNUFnVXQ3VUpuRFo2eUxJM3I3bEFoeV8xd1VqMUxlMm5uTTc4bDRVM3FtR0JWZy1VR1FMUmdYZWdLVGJJczZicHVfTTBFdw?oc=5",
+"summary": "Shawnee investigating recent cybersecurity incident involving ransomware KOCO",
+"india": null
+},
+{
+"title": "Starlink hacked: Students take full control of the satellite dish",
+"source": "Tech Xplore",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVl83ajNFUzNLa2RSTFRqOHdWVm1zM3VFZENSZllNT3hESmpMRmtpcjFHVXJUeVo0SWtKN043eXNEUzFhVTh1THE0UFVwUlRDM2FDZXJtbDlPRmxXZTlmdWk0LU82WUM0cVItaHZhTXhncTJTZEhTRmM1QjF6MzRWeEV0Tm8xNFU?oc=5",
+"summary": "Starlink hacked: Students take full control of the satellite dish Tech Xplore",
+"india": null
+},
+{
+"title": "Alleged cyberattack on IBM: the global IT giant in the crosshairs of hackers",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EM3JDRFpLSy1CelRhWDd6QmZfblRydUltejQtX2NmalN5LTF0emFWeHhUQzg1a3h1NUx0d2hpTUFQd2EteGxIZTZLMTlXY3VvMW5ZUy1qdktiOHR0VFM1STlvY3FudERaWlRkUFo5X3N0Ri01WVE?oc=5",
+"summary": "Alleged cyberattack on IBM: the global IT giant in the crosshairs of hackers French Breaches",
+"india": null
+},
+{
+"title": "TrueBlue Data Breach Exposes Personal and Financial Info",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3WExPYnp0LVdwOTBMckNCbHA5N0hqeDdDRnV6Rm1XeFJvemg5dFV4RWdzRmlDeEhWREJVYmZ3aGo5UWtjRGtzNFhZTnIwNF9nOXlKTVpOSGVVOG5SSjlXNFFKZkdpQQ?oc=5",
+"summary": "TrueBlue Data Breach Exposes Personal and Financial Info Claim Depot",
+"india": null
+},
+{
+"title": "Brookdale Senior Living Data Breach Impacts 110K",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1Z045VlhRRTZzUmJnRnVCQmxXR2lxT1RQTWFsY2U2VUhIek90c0c3d0I2RTI5YVJqeWtXaWdRZ2sxQU55Wkw3bEFRZ0JVWHhoS3hycHVVdzJIQlhXdVhBeHZ4b1dhTUpSazdlcmVDdTl4RFByb2FfTF93?oc=5",
+"summary": "Brookdale Senior Living Data Breach Impacts 110K Claim Depot",
+"india": null
+},
+{
+"title": "Tax authorities hacked again: French cadastre data stolen",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1AzSnQtOUxSUnlaTUxzNVBtSE9jaWQzeGNfYXByMlVqdlpTRFdfUGhFclZfbkJmWnZUREZ5YVdiNmNRYW9EbUsxOEwwMW90UldIa0d6WFVTblJsZXhNSEdpcjllZjhxaThQN0oyNHFMQmJ3Y2hEOU9UNDFIUzRyVFNfVFYtSDFlMDhmUnV4YWUtTzlEaXc?oc=5",
+"summary": "Tax authorities hacked again: French cadastre data stolen French Breaches",
+"india": null
 }
 ],
 "OT": [

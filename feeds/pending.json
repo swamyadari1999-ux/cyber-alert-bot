@@ -139,6 +139,90 @@
 "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HT0lJc3AzODllZ3VyeXo5TUxtdTZ4QThFSFA4OUs5aUdVS3d3R2tmTXZGM1IyYUROUy1vUkh3Tlc1WTN2bDIwOTJ1NEV2S2VkbjdjcE5RbmpyNWNRRDE1emZlUjI?oc=5",
 "summary": "CERT-In Issues Six Safety Rules as AI-Powered Phishing Attacks Grow The 420.in",
 "india": true
+},
+{
+"title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+"summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+"india": null
+},
+{
+"title": "Hacked — The Exponent Telegram",
+"source": "WV News",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qNlVHa1N6bndFU2hQNnNqVVdQT1FSS3NfYm9mbG40UDBNbHA2ejdfUW0ycFVtNDJrbURSZ0d1OS1BNU5DWlNMb3JzSzh1SVc1aUk1Wg?oc=5",
+"summary": "Hacked — The Exponent Telegram WV News",
+"india": null
+},
+{
+"title": "Mistral AI says hackers stole credentials in November cyberattack",
+"source": "Chosunbiz",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KZHVsazFBMG95YlRWZnREN0phMkRvZUVPbkQxMGY4dUdXaWZMSnV5TnNza2FtTW9oZ0VKQVlYSGNINjM2UkNrajFEa2JJU0NyUmhnaE13NGtybzFPWUIxbkJRS0FWZ0RmclNRYllkd3JHVmZtM3pGcElB0gGOAUFVX3lxTE5qemV4dUZVZXpQcUdEdVNGYzZqcjIzNFpDMnZib1hQSThKZnduSlBoVlBvLUpRcl8wZElpVUdtenZBNmhoU1gzRUhreEZkUHE2Yjg4NXNUdXNWb0swZWhuX2VXRmJod09VbnZtemgwSGdreUlwOEdkQVlPSTU0MWpybjQ0UEE0dG8zNUw4c2c?oc=5",
+"summary": "Mistral AI says hackers stole credentials in November cyberattack Chosunbiz",
+"india": null
+},
+{
+"title": "Axis Bank cyber attack: 9 Indian lenders report breaches in 2 weeks. Are your money and data safe?",
+"source": "Firstpost",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONFk5b3RVVHduT25WZFJSRlh4cDhCWnlURXVOOGdsVVB1U0ZIT1YwbDVYSmo0V1dFZFhXYlVwNkFYOWVSdU5va2JnMUozUlB4RG91U2dvMEhDY2xSeWg1RVhhYXBBX0NMSmc1RGpuTjc2NG9FbWZVS2g4cW9qTERmOVU1YmE0aHFaT20tS2ZETXBoSm94VlNhV0NJNXh2NmRzOF9fdVBzOHQ3M1VYNVJaYkpEQmxBVl9RQkZTQnIxT29qaG1QSEdqWkZEdkIxZ3REb2UyM3hPR2dDcGkxNlHSAeMBQVVfeXFMT1FUTHhqWUlHQ3M3MmE5MC16cEh6dnZIdlRNNE5VazBETG1nQ3c1Z2V1NDZ3cXBqdlRKTmRCSlJReTBObEl5SlhTLWEyblFfdXFadzhkd1JUaDc3MjJxb18wNFpHZzFOQXBjaGhObnJrUDE2czl0Ulp5ckVtNXk4RnpoZ0ZrZXBzZ0M4anV1WmI2MnloU3RzWTlza1lVV3Q0czdsMEt1eGRYazRKaHFpZzlnSGdnbGplTGJTZHRxQWtHSUxhYWlsZ0lNSlZYX2VlVDRiY1FEYnJjNnNpbmlhZHc2Vjg?oc=5",
+"summary": "Axis Bank cyber attack: 9 Indian lenders report breaches in 2 weeks. Are your money and data safe? Firstpost",
+"india": null
+},
+{
+"title": "Cryptocurrency Platforms Hacked Over Christmas Holiday: At Least 13 Incidents in Three Days, Losses Top $8 Million",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzdFJHNWxHZXVVT1NfQ2lmSXJUN0J1S2N0SEdVTU50S0c1WS1iYVhfelh4MkNuR2p0MnJtaFZuY0xsSG9FeXBLWkZmMUQ5Y1ZWR0p4NE5JVVEwM09UdXJEYjhwVWd6dzVOWmpXdGc2QmRsVVZkblE?oc=5",
+"summary": "Cryptocurrency Platforms Hacked Over Christmas Holiday: At Least 13 Incidents in Three Days, Losses Top $8 Million BigGo Finance",
+"india": null
+},
+{
+"title": "Vodafone data breach: Customer information accessed in cyberattack, company confirms",
+"source": "Business Today",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbkpQa0lxV1RMY2dkWmFfcUVrRVNQeTJBcUJvV21BWkxpMHIxdXZ1cWxhMldpdWJ4UTFGTGNzUWcwSlBPTkU0MDFfdmhlSlQxRVlFck9XUVNjQjNlRjJCdVREQ0Q4NU1yeG93REJjRENPQmFqRGNfdmFWd1ZKNjctajdpSUpPajlSR0dkT1lHbTllX2cxaFJyWXVJN0ZaZ0syS1ZBMHRUcDlJSjJ0WTdXQkEyTTZjUmgyNDV3c0ZFZFlURTlxa0Q1emVzc2doQVR5a3ZGLUZ5ZzBnQjc1aW1QaXZhWEVJUdIB6wFBVV95cUxQM1JXOU15ZzZ6R29WY2RvaEFrT0pNVmRDZWVrWlJVdzZOVEVJbWJ0aUFQWXZtTmY1bVdod3R5UEdYcmlRZ2hDTXJpRUhEYlMxeUlsR3l4Wm5zaFpwa1VMOUttWDZObUdhY2pYbEZtNURjZFZ2NG1WVTNZbnozMm85aU5yQ3JMaV9uVXZTaURSOS1aNHNGZzR5R1hSaTNMRlI3b2JuRUVmc3gxSlhYYTVLdW1wZ2EwNkRmLVNBdkw2cWRaNGVEME5UQ0V4UzVDVEstUHlXTFdkTjc4bVpwc2lnejYza3hDMUlJQWhr?oc=5",
+"summary": "Vodafone data breach: Customer information accessed in cyberattack, company confirms Business Today",
+"india": null
+},
+{
+"title": "Vodafone says some customer information accessed in cyber attack | ITV News",
+"source": "ITVX",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXVZMG1vV3RCeUNScmJndjctNVc3V2s2aXJXSmN0SVlrdlRRTmRBVEN3N1lYUkFxMDNwYkdYekZ1XzRKblp3SkdUWmJVbXl0YWVLM2xxQnR0Z2R4S05WZjhoQTJkMjlSbS1WODdUajNVODhOcjFaa0lreVJOdVlHdmVuSU9EeGwxXzdodVo2MTJhekU5NFpBR3VTd0xEdkFhSkE?oc=5",
+"summary": "Vodafone says some customer information accessed in cyber attack | ITV News ITVX",
+"india": null
+},
+{
+"title": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026",
+"source": "Fortune India",
+"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVlF6ZmFsODNkZ0tqYXh3M09peldZZm5IZXM1aGxhM0RCNXBwR3JyRHFHX2NmbkRjSk1pUVl1MFpfUThtU3dEbFh3T0xka2ZNNDdUeGI4aFo4M082TmFQWTI0dnBYcEo4LTFENnpFQlJFUjlGQXFfTUhpa0lnaGdjRFdoTjY3Ul81M0NST09hUi1QM0RqOWkwdDIwU1MtaWFrZEFOckE1bXh2SkF1Y3IxTVRjSU9FX25vYWpTOGpza3RYT0E5Nzlja2xaZzUtd0VidnVZZWtGOV9Vd2kyU0w2UFhxc3VMNUVneWlGbnV3SEVLN2RKazhvTFFBaWZxcWJiU3NMQUt1UGdRd9IBlwJBVV95cUxNTFpLeWs3dDctREVFR1F5ZHo5am9ETkdwMXV5dGRwaDRJdUw2OXBEVmtFd0RGR0ZTVDcwMjBYNHp5LWlmcTI0Vl9JanJOTWlDMEZxY0kyMGFySjFjWERUTWtvVEVqMGQ0WHd1djZ1X3czMXAwMDV6eE1rUHZiZXFyUnpFY2RMU0k5bkR1TmhnZ0M2OFJob1pDUUtnWGdzbnZ2UG1BQkRnNWNHalZadDNzTTVFQUlXUnVnWXkzNjNVZEd4cVg4Y2djQnJreGV2S0tNUG5MUTZHMlVsdnJxTEEtZnJRQkxMOUowdkotb0FxRWVSMHp2eGNhNUpDbkdyc0hDS1RyOV9uY1Y1Y2JUemhWbnlZWW9VU0U?oc=5",
+"summary": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026 Fortune India",
+"india": true
+},
+{
+"title": "Axis Bank Reports Cybersecurity Incident, Says Banking Services Unaffected Amid Spate Of Attacks On Banks",
+"source": "News18",
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQXRTekdmNWNyZkhjRE9jRWVVdXpBdlFRenl3ZkxVWVFDNTJ4Ty1SOUJULVJkcElsc2VaWUE3b25GclVfY1A0MkVza0hibElMalc2Rm1kRHZLdzNYY3B4Si15bHhPWl8zNjdwQjVwZ3ZNMjdVSXFnWnRLTHFxdkFvNTJXd01mVHRuaFEzX290QTNqMFduUHNKNmRIQ29mOHdUMWg0a3pjYVdhalBpUk9MTjFZMzhmTHRfZ0RxbTgzY2QzZDh4TkllVnFWcVEtSEpYZXgzeGIyMFNfUkN1Y2RybFJRXzBoaG9fbGpfanB0ZnFCeXJrelJ2ZlV30gH_AUFVX3lxTFA4dUNGMkZtLWlPSlh0aHJjdHpQTEVHYlZweEp6NWd5cHJTdklpY3FMNDRfVDVHWk9ONGc4OWxfYXk3NDM1bVNZRUxCeDQxRFZSbFhndWg3T2I3T0hNUncxOUxFem1Pc2RESk1xbzVTeHpjZUdMaVg3dnRxcktUX1FBeHJNTEVyLWE0UUt5cGo3SFEtR1F4Z2gwVUE0LUpXZENncmh5MDJNdXJqRDVlLXMtdUQ2U3RDRWh3di1jTTRwS3puTkJ1bHY3UGc2d3IyZHNuYURaYVBOVTktLU1NSTlvY1hoMW0tS0MyRGo4N1hfWHFjTjA1YnROYWFvYnZJQQ?oc=5",
+"summary": "Axis Bank Reports Cybersecurity Incident, Says Banking Services Unaffected Amid Spate Of Attacks On Banks News18",
+"india": true
+},
+{
+"title": "Axis Bank reports cyber incident as wave of attacks puts Indian banks on alert",
+"source": "Firstpost",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUDBSeWg5YS1mcW1VQjEwTTRuYTFBZm13Tk1sREJwbUJUWEVSN3hYMmhPa19HSE4zSDVESmlGZmY5ekp2ZEtiTVdFd1NqaW1CeFJnbHZZUWUxcEVBeE44V3dpbENKQW1VTXFxYmlUeWJoUWdsU2NwZy1NZDZWTHRSNnc3LWpYQkEtLWR5SWdGZEQyNG1RRWhIQk9lb3BWcU9td3NpT3p3a9IBrAFBVV95cUxQRXBJdHliVW1ZYjJiby1UYUx5LUw1Z3Y4WnBoLWJaNG55bkRLWncwWTRWbzFueG8xX2VuU3preXVxNGJlQ3VPZkJKSG93ZHN6RDU3bndVNDJoc19XNDZFSFAtcmVMSEhoVTFPU0dpZjAzVWh0YTdpNk8tVkpsTXpsOUdBaExpU2xmdmwwNEJDdTZQakhkR3ZhdEZZMGU3d2NzOURUTTktX1hORXZ2?oc=5",
+"summary": "Axis Bank reports cyber incident as wave of attacks puts Indian banks on alert Firstpost",
+"india": true
+},
+{
+"title": "Cyberattack Calls Jump 3,000 Pct As AI Gives Hackers New Ways To Break In",
+"source": "Times Now",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRzNSNTdsSjZHTHVERXMxd3gyQXR5SWh0NFo4RnRTQ3hxX0g1VThrWDdJZE5HU3g3OGF1QWJHZWN4T3I0TVVjLURoS1ZvODJ2Q3ItRkR6MllnaXJHV3ZmQWZlM0NOcE5ZRlAzZDFHS24wZFBNVmpiZTFYRXFqVEtPTlNmTm9aZl9vaDRQdzRyYXQyd1JTcGc1WnRyLS01cnpybnc5Qm9VNS16Tl9QaXZpbkpJRjJxdVdybEZLdXhZdnU0aGx4cnA3ekdLVHNnMGxNMXpabQ?oc=5",
+"summary": "Cyberattack Calls Jump 3,000 Pct As AI Gives Hackers New Ways To Break In Times Now",
+"india": true
+},
+{
+"title": "Nothing Phone 4c Price in India Leaked: Rs 23,999 with Only 4GB of RAM",
+"source": "Beebom Gadgets",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RcEgyRkFqRXJEdjRCNXotck9JcWlXSDRxTUhRWXVfSDlyekZBZEprTGFWbVdnajhhZzRoMk9tLU8zQzd5VWFPNjBjRTlEeTBDSEtlRFdHRDZQUjgxWGNNM2cxMF80amVwZ3dNT1dtOW5jUzNKaEZaXzVB?oc=5",
+"summary": "Nothing Phone 4c Price in India Leaked: Rs 23,999 with Only 4GB of RAM Beebom Gadgets",
+"india": true
 }
 ],
 "OT": [
@@ -161,6 +245,20 @@
 "source": "newstodaynet.com",
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGlxdW0xTkZxbkVTYXRYZ0dQWlVqRFJ2SmtiNktiVkEzN3hjeWswa3NCams2QzQ2eTRRYTV5ZmNWUzNEZWRkY1MyNm5aekpmMUFDN0FOMF9oLW1meDhEWE1MOVhmT0tTOENDQmFXVzMxaklHYWtjU3JQRnNlVWIyWTJyMjdpSHpBUTdtODdR?oc=5",
 "summary": "Vodafone reports cyber attack on digital systems newstodaynet.com",
+"india": null
+},
+{
+"title": "EZTV Torrent Site Hijacked, 498 Episode Links Replaced With Malware",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdXczN2FzTWktdF9VdUt4Q21ZYnFWc2h2NUhqdW9SUmlwaEltcUJiUzRHRkQ4SmtGLWpQN3FYVVU4Um1VMDlGczc5SEJJN0x5UklYaFh1TExKaXBoR01CZkhUN2dSSEpweFJ2bEpCcTVWSTh0MGJZRzVZdE9Md2VuVWl3OWFmZ3paYXRvSE92dUhhLS01SW9pREYtX0N1WGdKV19Pd2JTeVY2bUdJb256NG1FbVVSaF8tbjZfSTZocEE3MnEzMzVCNw?oc=5",
+"summary": "EZTV Torrent Site Hijacked, 498 Episode Links Replaced With Malware TradingView",
+"india": null
+},
+{
+"title": "Transnet cyber attack underscores Kaspersky warning on South Africa's cyber readiness",
+"source": "IOL",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlBkeDZJSVgycllUS0d4MDlqTmQ4bXdpLVJiT1p2ZUtpV2FNTFg1S0JKYUVWemRZRGNFMWdPYUg5OGFFMjluNFA5QmdHM3BqaW4zc0V4V2JSMVFtN2FOSWd1ZTFLbDFaLUMxSnl4MVNGdTJKV1ZPMHpERUdFY1IxUE4xZ3dSN3dqVDNJeHhYSGloaHRTUnFiSEhMT09TNFl0VDBkWERqNERNZ2tTNmVhU2JtQXlVcHRtV0FSc1B2b1puU28?oc=5",
+"summary": "Transnet cyber attack underscores Kaspersky warning on South Africa's cyber readiness IOL",
 "india": null
 }
 ],

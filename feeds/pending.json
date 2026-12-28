@@ -1196,6 +1196,76 @@
 "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbUhmTThYZFBsRmlsNkZ2c1dVOVA5Nl84RVlaVVBZRm1kdHNHOHlNR2NhaUVjTEJQbHJzSW1tRWlsNEUxb0FKRjJJZWtZNDdIY3Bra2VFTVVDWUlfVHEtb25KcE1ta3NtcE12MkJmbXRjcmhpeGEtcHpVZTl1bmFNTGVLWkVsNjlvWHI3MktOYWFoaWJLMVNwNWpWMWZfS3V6bGFkRV9VWXJ2elF5ZnpyTDU4bG5jak1iT1NtSHVESHRGREVBS3fSAcwBQVVfeXFMT3V5dXZQcnBFd181eXJiN3cyTWRBdVlqcnNGZE5yb3ppTWVEaERBWXowdk5UcTlyeUtuV3pObFNKQ2dWTDFZdlUwRWxGb1lCdVczYzVjNzlMRGRGTUhQWDl1MU1LZzRqUnp3LS0yLUUwNTFQMXFRc2FvMjQyMUxhY2dadk5pUzhEN1FpNmV5ME1IVk96bUI3bHo0MTRSUDBTS0xpd25SMW1acjN1ckdZRkVzWnBubjRvdkRFcHVmTk1tX2NUekxubWQxVWZQ?oc=5",
 "summary": "CERT-In warns of Apple vulnerability for second time in a week The Hindu",
 "india": true
+},
+{
+"title": "Vite Flaw Exploited to Steal AI Coding Tool Logins",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/",
+"summary": "A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins",
+"india": null
+},
+{
+"title": "Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/microsoft-exchange-server/",
+"summary": "A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release",
+"india": null
+},
+{
+"title": "AI-assisted cyber attack sparks regional conversations around cybersecurity",
+"source": "North Penn Now",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN09wVFducmhtRG5OWUVBNTI1cFFtNHhlTFJaMlp5czRlbkVIQlZsb1R6bHhDSXNWNFNGN09SMUlsU29rRXBnNW0tTGRPXzRyT3lyOU0ySFZNTXptS2lLNU1Sa0JfU3UzTzRpdTF4aTE3V2dzdWh0M3hVQ1dSZXJ3aTU3UGN4UlpoRU5qX2NGemh3ZjBJeGZuTGQwWG0yM2NFN3JLWUdXejR5cGpURTNvM3BR?oc=5",
+"summary": "AI-assisted cyber attack sparks regional conversations around cybersecurity North Penn Now",
+"india": null
+},
+{
+"title": "Credit Monitoring Deadline Nears After Data Breach Affecting 10 Ohio Appeals Courts",
+"source": "Law.com",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHNJMWlpYUk4VVk5V0JXcUVMc21oMkRxRE1OZU5CSUFXd0dVQ0cyelF5YlNTcjcwbHcwLXJPQ0pFMm1rSHVBQmFLd1pBcG9hTmhHMGNwS3hIWVZlekR0N3E2ZmFwVTNhTXVEaEFYazJVbElyVVNhNHd5c0h0VFQzSVZJWkFHQThSVkxYOXV0aG5DWm9pcEEtSHpJQjJxYk1ITDdvTTNVVWtESlVZLUwwQmZSN3RiZw?oc=5",
+"summary": "Credit Monitoring Deadline Nears After Data Breach Affecting 10 Ohio Appeals Courts Law.com",
+"india": null
+},
+{
+"title": "State to Collect $1 Million for Yale New Haven Data Breach",
+"source": "Huntington Now",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkE1R1BvNHR6Rkc2djBEbk9kTEd6MXN4WUp5UjlhQUJOYzVzeXRMbHZVR254UXAtMW5kMzJHWUI0N2E2VXgzSmZYS3BDb1FCbWt1N0dvaXZRYnFqVmI4RmI2cHNCa2QtWGZyTmp4SG1kb1hraEdXZU5zOFhPNk84a0JwY1dUQU14WlFTMA?oc=5",
+"summary": "State to Collect $1 Million for Yale New Haven Data Breach Huntington Now",
+"india": null
+},
+{
+"title": "Rhode Island Judiciary systems are offline after cyber attack",
+"source": "The Boston Globe",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX3JVVnpOci13UzR1U21fUGhXZzBUUUFuM0ZkdHMyaXFtMXNFV0tJRkoxaDRPY1ZmMFlGcVlfYkVWTnlwaEhUTjIzTE1TQ2VRd0Z5S003blAybzVxZFk0a3piQ3Ewc3BjdmdQZUFnOFBGQS1Sc3FTVjZvUWVQN25NTE41d3ZSWkgyX3NHdEk1WVZ5LUp0N1YxUDhERGNiUF80eDZZ?oc=5",
+"summary": "Rhode Island Judiciary systems are offline after cyber attack The Boston Globe",
+"india": null
+},
+{
+"title": "Abrigo Data Breach Exposes Social Security Numbers of Customers",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54UVFUUk8yZVhNQ1l5RnlPeHIxSG1UdGFOWkRna0NzMTYtclFaUG5IV3hJeXZVREpXamgtVF9DSjJVazZrbWQtQ3N4NjctMWNCV1VVR2tvMEQ3NnMtTEpzRGNsOA?oc=5",
+"summary": "Abrigo Data Breach Exposes Social Security Numbers of Customers Claim Depot",
+"india": null
+},
+{
+"title": "Mistral AI’s vibe coding and productivity tools hacked",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeWpQVmdWQkt4T3VzdzNkZWY3TGQweVFCTDcxODVJcEhXU2YxNzVkQTJSMHRuTXVoQlcyaXFFc0ZrQmZqT0hkVHQxNkJBYkdOdVhVUDY0ZDg4T1JaX3Z6eWFvN3AxMXVSRzBNWFl6d0Iza3l3aFlaVGN4aVpaZGRGMHplVWZTcEFNRVE?oc=5",
+"summary": "Mistral AI’s vibe coding and productivity tools hacked SC Media",
+"india": null
+},
+{
+"title": "A hacked cloud provider: businesses threatened by a cascading cyberattack",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsVzFWZVJFMmNuTUVpenBrT0NRSnRTaUk5VWRNMXF6Rk5ZTklrRHVDcHRkc3BsVTBzdjM3X1QxNHkwUmtzbkhkUkttTmZfMzRGb2djRTJGMTBXZGVRejhULVB2cUNTTU41RFBFdE9hWnhsdGEyeC1Wak95WEw5UEE?oc=5",
+"summary": "A hacked cloud provider: businesses threatened by a cascading cyberattack French Breaches",
+"india": null
+},
+{
+"title": "Guest passport details stolen in cyberattack Utrecht-based Bastion Hotels chain",
+"source": "NL Times",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa3ozVGllOElmUWpqSURxZHoyT2NxRVNMa0JVMEUyQnY5bVl4ZHl0X25jU0J3TlJMM19kMG1nYVlRZWdpejNfV1d4Mk9aSC1CX0lJVXIyWGVMejFlMHFpX252ekU2R3oyMnRhV2FReUZDYzNia1pRX0dpS0JvVUx4amRCYjAxbjl5U3NwN09Tb0lWUDdKa1IyLWtlTE80Z2x3dGZTUkstZ3hOdw?oc=5",
+"summary": "Guest passport details stolen in cyberattack Utrecht-based Bastion Hotels chain NL Times",
+"india": null
 }
 ],
 "OT": [

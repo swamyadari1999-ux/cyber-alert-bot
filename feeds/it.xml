@@ -1,4 +1,32 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (10 new) - 29 Dec 01:12 IST</title><link>https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/</link><description>• Vite Flaw Exploited to Steal AI Coding Tool Logins (Infosecurity Magazine)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (10 new) - 29 Dec 02:03 IST</title><link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link><description>• HaloPSA urges self-hosted users to go offline amid zero-day attacks (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
+
+• Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains (Dark Reading)
+  https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains
+
+• City of Shawnee investigating ransomware attack (KOKH)
+  https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2ZsLU1abmxCV18tNlBuQm9oSHk2ZS0xT0s2cmJXekRmaEpmRzdNLTgyblQwbHUxNkRLclFVaTZKZEwtSDVPM1Zxdm5ZMGdRa2cwb2pIRDFIQUMtVVVfMkVpY2ZTX2lfWHpQZWVuZXlFV0s1cElSbVdna2VJQTU1aDFFUQ?oc=5
+
+• Ransomware group claims it's selling University Hospitals data from cybersecurity incident (Ideastream)
+  https://news.google.com/rss/articles/CBMizwFBVV95cUxONDdvTnVMZkhxdGxGTG93NEZhbGRQamY3UVNVNzRTTDh5Y1hTYjNzNlRudnF2UGNYU2o2d0k5UDNkT1RvU29mUE5GaWQ2MUxYN1JHSFRRM3pNSTZEOFdhUkZ4QjAtdUFxZXhfTHBtWDJ6bkl3VVkwZlQxMm1iZGZVWEkyQXpPSGhLTllyT2w3SE0yU2MwcTh1cFUtZTlKM0wzbmhodUtJQ0ZWWXFmNFNNd0g1a25OM3RCREp5Ni1abkN5RGF1aEpqNVJ6aWF4NFU?oc=5
+
+• Austria's data breach reports quadrupled. The watchdog's staff did not (PPC Land)
+  https://news.google.com/rss/articles/CBMijgFBVV95cUxNVjA2WjJCQTJLZUk3d1pkOWpERVlyYWhwMkRvbUh4TlMxZ192bkNkWmlnTnRTX05XMGQtOTFiLS1JWVdJT01aektRVlRtYXZhaTBWcEZtMnJOaTdFVFFVaWd4WnlCSkJBV3NPSk5icE9RaVd0WXE3bU9BSnVnbDktNXZJa2E1NjdCa0V6RC1n?oc=5
+
+• The Gentlemen claims cyberattack on Barcelona’s Sagrada Família and threatens to leak stolen data (Escudo Digital)
+  https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX09yWnpiLWthNlNMak9Fb3RQZjhWWHMzRldOWmVHeG1kYWp6a1FHWEFxZ0N5V1FTVmRiendUZWZFOUUwbDJBc3ZVOVZBakxKR0t2QjFOX0RnTGhJaEY0djlLZmtwOTdEdUxBelR5dVdTeFVjaWxyODYtLTctbFRoODhoVWc5X1FrZ0JEby0wdWxkTHZHTmZqUEFSQlM2dlRNbUloN0NzN2ZaN0dLb2c2LVllQWZRQzV0RGlSeHdKeXFJZmQtaWdkM2tHcXhMMVRtZU15bW95cXFVdHlQM3JqcFFn?oc=5
+
+• Magnolia.fr hacked: IBANs and mortgage loan data exposed (French Breaches)
+  https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWVsY243bGNad1Q1RUZPUGI4WTdXOFROS1JWcWJ3cXd0QUZsQ0pmYkRUT1RuQ29RaDBuOVZlQldIZjUtSVY4WU9QQWNtc1AyM2ROSDBlelBaU2pkTmNGdG51SHk4NTNCYTNkS1lZN0d1OV9BMnM2eERKTmxBaFdHX1dmY2c5eFJ2WnJZUWpTTkhTTmFXMFJFdWxZbzlLVFRDZXdEenY4S2pZRHM?oc=5
+
+• Actively exploited: SonicWall SMA1000 Appliances (CVE-2026-152654) - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2026-152654
+
+• Actively exploited: Six Apart Movable Type (CVE-2026-139968) - Six Apart Movable Type Code Injection Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2026-139968
+
+• Actively exploited: Rocket Software Rocket Terminal Emulator (CVE-2026-155261) - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (CISA KEV)
+  https://nvd.nist.gov/vuln/detail/CVE-2026-155261</description><guid isPermaLink="false">IT-1798490015-30</guid><pubDate>Mon, 28 Dec 2026 20:33:35 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (10 new) - 29 Dec 01:12 IST</title><link>https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/</link><description>• Vite Flaw Exploited to Steal AI Coding Tool Logins (Infosecurity Magazine)
   https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/
 
 • Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence (Infosecurity Magazine)
@@ -884,17 +912,4 @@
   https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFdBSlZkYVB6aGNpMEp2bmxaRTFYVHphaXM3NzVtckl1c01FZ2lFYzVBUm1NNTEtX0dVWGk1cnlIR1pFWS0zYm1sdk1MLUh4LW8zTTBuZ0NWVVFzY29MbGZ1SFk5NExmUHN3OV9SLXQ3WXNJSVZPZ1dzc1pqS0kwWUhHYzRxbmxSVHVhcUkwcDI5OGd1aFR2VU9oMlM1djQtdHhLMFlCU0VVcFZ4dGlZaw?oc=5
 
 • Hackers use AI to attack payment systems of more than 50 Chinese firms (bdglobaltimes.com)
-  https://news.google.com/rss/articles/CBMidEFVX3lxTE9zOGNQZFpKcHgyd3RlenJKSW9GMHA1YnRWY2ZtMEx2ODFnM0ZPV0JrRE5hZFhVSFd5M2hqNHE2YlFocWdMV0c1ZWdNMlNsU3ZiX2dtdTBScjMxUV9PRzRGUWZCWjlpQVAwVlZLUC1jR1I2d2lZ?oc=5</description><guid isPermaLink="false">IT-1798388980-30</guid><pubDate>Sun, 27 Dec 2026 16:29:40 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (5 new) - 27 Dec 21:04 IST</title><link>https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWFqeFVfR1c5WnhMb3NiMmRVRzdwaC16dG80ZHF3d1ZMT2RwRkg1WlBweURCbmdFLV90cTBCTnk3NG44SWhtdVpWaE5rU3VqdnY0T0hIb0Q2SkNkZG1SM0ZkaVhobnFfaHU3dW10U3FsYmJnenU5U3hMYWRyOUw5LTZFWHY?oc=5</link><description>• Vodafone hacked: bank details of thousands of customers potentially compromised (French Breaches)
-  https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWFqeFVfR1c5WnhMb3NiMmRVRzdwaC16dG80ZHF3d1ZMT2RwRkg1WlBweURCbmdFLV90cTBCTnk3NG44SWhtdVpWaE5rU3VqdnY0T0hIb0Q2SkNkZG1SM0ZkaVhobnFfaHU3dW10U3FsYmJnenU5U3hMYWRyOUw5LTZFWHY?oc=5
-
-• Telecoms giant Vodafone hit by cyber attack before Christmas (The Independent)
-  https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZVdKVE5sOFNQRk5nMEhuY2RTc3AxcnFycU5qRE42bnpHcDl5ckRldlAzZkJPUVBSdnFPVHBOeXNJbEpHYmt1N3pha1h5YUpsMndZRHk2WDV3VjNqQWVRRUppaVlSXzdaRExUMjZXUnBNZXZaYmdqdnV3QUQzQjNuZDQ4cHFaNlVvdm9lbF9RX1NqcnNPVjFENjFBWkNtOHp1RWJuck9xU0hDZw?oc=5
-
-• Vodafone hit by cyber attack - as thousands of customers told of information breach (Sky News)
-  https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVE9xRkE3MU5mS29JeFpTbTBNT2ZvZmlSSmdvWXVralhEUGxXa2FUdmpOemRoR3hpT1NxbTlNVzd6ZFN1OUFrdEJPNUhIQUU2NVRtU0Z5Y1VVRnRJSHRSQlVoS1JfWUItTzdGekJGTERLYjk4SndZYTQ0V1FkQXk5MXdxQXh0Q3N3RXhPdTdGUmN1Sk1kTzBVMzJHWW9YVWNJNjJ6R1lVeUttUkZ5cGlheDZXX1Q5dWpu?oc=5
-
-• Vodafone cyber attack: what it means for customers whose details were accessed (Around Prague)
-  https://news.google.com/rss/articles/CBMisgFBVV95cUxNb0FHWXdwMm1QN1pzWlNUQUpWdWlMbHN3V3BkN0xrN2pQVHF0VmMtZzJBTGI5SUwwdWpFLWZETkpCVEduREdPRnlONTMtaVItUGFDUnBWOXc4dnRGS1pBdDc0V1pJQ0ZxaFhNeVpwTDk2d3hseFFuTWZNelluWWVNa2xoeVBrTnM1S08ydnlvVDZoaW81Ym15b29WYWVuQ3RYZVhCbTJJVXJMN3Bsckx4LWdR?oc=5
-
-• Cybersecurity: West African Development Bank BOAD confirms ransomware attack and data leak (Socialnetlink)
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFBtRGVSX1VhMVNDaXRxRG5RR0dkSU9RVkxqUmhPR25yZXVGRk1TWWpkMjluc2dKc3dCQ2hKSUVwNXdhc3BSM21FNUpSV0VaaUF4cEVWbUhkTzNOSm44bjJ3UjlvWGVrX2lybkx4REczTkZSb1BXVUNqUnlMWDV6QmM?oc=5</description><guid isPermaLink="false">IT-1798385675-30</guid><pubDate>Sun, 27 Dec 2026 15:34:35 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE9zOGNQZFpKcHgyd3RlenJKSW9GMHA1YnRWY2ZtMEx2ODFnM0ZPV0JrRE5hZFhVSFd5M2hqNHE2YlFocWdMV0c1ZWdNMlNsU3ZiX2dtdTBScjMxUV9PRzRGUWZCWjlpQVAwVlZLUC1jR1I2d2lZ?oc=5</description><guid isPermaLink="false">IT-1798388980-30</guid><pubDate>Sun, 27 Dec 2026 16:29:40 +0000</pubDate></item></channel></rss>

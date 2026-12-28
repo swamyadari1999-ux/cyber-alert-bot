@@ -48,6 +48,97 @@
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRlOHp2WWF5V0VDSkJqOC0tdDNBT3B0Y3ZLUzE4SG1qdmVCY25GYTdzQTUxU1FwV3oxbjJ4bmcza2ZoeUh3aU16U18zLUc0WTBianZRNE9NWUlYc0M3a3lMcF9DR09DNGtwc3luSUo4NTF1V2phMUZIdzYxNlNHQlhOaFZOUWF0LTZpMFEydGdNUWxlQUh1dXFldzQ4U1BQUG8tY3JzQmNkbWRTZkNzT3DSAbwBQVVfeXFMTXNiYTJGaGRhZnY1TzBqbjNrR1F6dGJIMU1RZm1FMEs0VlkxMXpVcC1ZYmNGdWxyYU9valRFSV9ZYjlydllwQnN1ei1SUlc4X1hYVGhWTjhBMzZLYldjWGg0U1V5YTUtSGhFU09zTk5mNEVUSVZTTGZnNkVtZ29uczdmUXZSNDJoYUhmdUlmSFo2VFpUb2t5bGJXRWF2NXNYNDI1TTRKQ0pmR192RWtWVGNEMjZEV1BKTndzLWY?oc=5",
 "summary": "SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On? NDTV",
 "india": true
+},
+{
+"title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+"summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+"india": null
+},
+{
+"title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+"summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+"india": null
+},
+{
+"title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+"summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Zero-day",
+"source": "PPC Land",
+"link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE00aDRQbTkwRE93NzJuWS1tYURUTm5aN2s4TkZJN2lvdExWam9hSGVSLTZEWFRkaE9GdTJfb1BzRQ?oc=5",
+"summary": "Zero-day PPC Land",
+"india": null
+},
+{
+"title": "South Korea probes Samsung Electronics over contractor-linked data breach",
+"source": "MLex",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOFVsdWFsc1l4SzRUa05xaGcwekkxWUdodndXVWwwdmtMVGdsSTdzdVlHR1pLTnJuUHY3SHZSXzZMQnJQLWpyZ1otUnAxdkdHbkF3bDZDeHROUXlSdzlrdWp5OHlRS1hydnpnLWpVeW1tWlVCam5remV5Sjl3LTMzb1lYOFJOS1hQY1phaEs1SF80eHlHeVZmYmRlcUxLbGxqWlFVbVk4YTNlTmt2cGJCYTdWd3JTYWZxQkR3WVhVZEpmMGtDU2pNSThvM1BNdTZ2b1Z2TNIBWkFVX3lxTE15N3lzRTlZaXdxbm1TX3pLcDhOZ1p4cVNrQzFHS1JwQzFkNS1ueXZoTk9WRzRMQld2SHZOMTUwRkNmTURNQ3VxWURWS0kyYnJ5WXMwaHFTY0ZwZw?oc=5",
+"summary": "South Korea probes Samsung Electronics over contractor-linked data breach MLex",
+"india": null
+},
+{
+"title": "Crossbows instead of assaults – \"ATESH\" hacked a Russian officer's phone and exposed the situation in a brigade awarded by the Kremlin",
+"source": "Українські Національні Новини (УНН)",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRi1vV0NvM2FXUmUwaUg5NnRDT1FLeFp6bldjRFR5RGpKT0pEdnFjSVU3NHliZWN4dUdNMzBlWWlMZ3B6cEZmTmJpd296aDNEX3V4bl9VYk5mX1Vtc1o1Q254SGNsZWRadm5wMzdaYnZkdFF5dlY2M3AwTjU4TFpPTVgxS0UzMFIwXzRUVUxsZUQ2a1pUTXNmbVZVa1RwaEtQbEdFdkpqdEgyUDRjYUVMVTB2S0VUTXFVMUpzNWFBT1BqUEEwbXFDczRVRjRxcGNHa0JKYkYtYmRDVlhINmNQVnhIWWhlbzDSAeYBQVVfeXFMT2h5UkhUSmV2ZWZIeTFBSm1iVlF2eURTdU42OVAxYXlrbXJLWXpya2NuS05acTZWNkxIcHlWTkNBamdtODJsS19NYzcxbkpiLXBaYk5lOXlVVDUtUkVlR2FiNUs5RTZIcHhKR0V1UlY2MFo5THBWTmJRN3NrTVZWNWhoRXppdzFhNk5YaW5KNmZESVd3OGpuWU0wSGpMSFdwdkZYaHRwYng1SUgzU2tOMUh4RTFTM0RUeXdfNG1tYkZoaUJsZkRLWUxJTE1mZmZ1SHVDXzYybkFYOW8zYzhCNzNaMExzZnc?oc=5",
+"summary": "Crossbows instead of assaults – \"ATESH\" hacked a Russian officer's phone and exposed the situation in a brigade awarded by the Kremlin Українські Національні Новини (УНН)",
+"india": null
+},
+{
+"title": "WalletConnect Discloses Data Breach, Warns Users of Phishing Attacks",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWNRM1o4QlhFYUMzai02TjkwdmNEU1FWNWdNUzlPSjkwRHRMOEhVYUdpYkZfS1QySklpY1RweUZMMEVSTXRHVkhhQlFWZWRFLUxfcEozdmhjTXlYXzIwcENySzNfSGlpeDFxdWljZThaV29udnVaYlpxZ3FIZHl4NXJDczlRQ3EwTXc1YlZ1cHFDRzBYd0xNMGJVOHZ2dVlNWTE1OW9Sc2ZWRXM2dExGc3pCYjRjT3A2NlJHbG13VEtyR3haOHlZUlpB?oc=5",
+"summary": "WalletConnect Discloses Data Breach, Warns Users of Phishing Attacks TradingView",
+"india": null
+},
+{
+"title": "CU's Second Data Breach in a Month Exposes Data of 48,469 People",
+"source": "매일경제",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vRE5Da05CdDNpakNjOEJsNXNuQS1EcE5rRHJMbHZmVmFLbTJScV9wQ2VGLXFKbTRkZzQzMnhvRnZnUGotNUNkSDlBYUt2SDhkMGc?oc=5",
+"summary": "CU's Second Data Breach in a Month Exposes Data of 48,469 People 매일경제",
+"india": null
+},
+{
+"title": "France's Mistral AI startup gets hit by cyberattack, hackers may have stolen customer credentials",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQczY2YkdYLXVjaWh4MEtMSFhSbk1Xakw2UFVsc0dmZkZUQ0RBV0ZfdUtQenJqX2p2UGhZRjVpa1pTeEZLMm5UY0ZOLXluTUxPSGJkWmNSN0tYa0pyYWNta01fb2lYVTdOZ0hOY2NaR210ajRmRHZ6UDQzYVBYaHdXWG10QnNYczl5N1lzQ1RBVS0ySFFEZWRYbFJuN09xRTZpckZOd3hXR0EtT1hicXJNUjhvTUhRODlFb1hVMVMzN19nWGs0YXN1QjhzSTRQS1k4b2hzRnp6SG5UX2h0aDdQVDEtbG1NOXFaRGZtMlpMYjlzX3I10gH6AUFVX3lxTE50dE92WjYzbEJKWWUwSVM0c3lIWklZMFhWVFIwdGFDeVZvMmg3THcwdENGc0VLQkpzcE43ZVBzT2xtQkRHcm9mRkVKTjlWY1FYLWMzU3RSNXBlUmxONUtPN2ZETWdFQ2lYYzJYRVN6eFhVbFR2dG82Yi01WWFSTVBwVEdSX2tsa0RnNzA2MDBMMHg0STY3bGF1eWx6dEZETXRzZHlYbU5lZFowdVg4UUlNVndaMGhoMGEzTVc4bFFOb2U2M0pJTU4ybWdKQ19EVU5JQnlEemJsNHU0aV9nYlU2Qmp4Q1lUVHg2akVhaVd0REk1WThCYkVuTVE?oc=5",
+"summary": "France's Mistral AI startup gets hit by cyberattack, hackers may have stolen customer credentials India Today",
+"india": true
+},
+{
+"title": "Top 10 Best Ransomware Protection Software In India In 2027",
+"source": "Inventiva",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNczZ4MUN6NlBUYm1temgxVWpybmZaMTlVMGk1YV9kMU9KaWdFMGJNYVQzVm80LUlxMGFNUlVDMHRKVUxLYkhsTjhLRmNWcHlCMy1EajJhRHVwVTRzcjIzY1A1RjZvT1FOZVc2TThiY1c1VkpNcGw5YzV1QzFJTUU0WkNDNnppTEJEYmd6VkhhUEpHZEVFRld2bzBnTQ?oc=5",
+"summary": "Top 10 Best Ransomware Protection Software In India In 2027 Inventiva",
+"india": true
+},
+{
+"title": "As AI Agents-led hacking attacks go up in number, government shares six Dos and Don'ts to protect your ba",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORW9zYnUtdlljOWlTSHlJSXlIdFVZeVVPd1FreEl6dVlEYjZ4OGotcGpoTlRHRmg1Smd1b1pHUHpZbTFCOUZEM21DTGVuWUxVRGkxd1lTZjNFUEZQZVN4VDF4UnN2cnpXMGdFY21CeWFnSXBqYTlaX29rTC1VWjZIUzUyVzl4VTNSTzVxWUpQTEZYZ2dUWkhfVnJjZjRUeDVXTGlrVnBuNENEU3ZYNnRJT05FLXhKdTJkM3ZzSENtMlZlWjVTUGJKM1g1T0lRVEdtRjlWU01SME8tQ0pPY2U1Z3EzTG81U096QmdaV2ZCT0ViMVNnTDJ3SGI4UUg2aTNLMzVGSzNnQnlpR2lUWlFXbDUtTVhoQ0tfemczOGhGajVjd9IBpwJBVV95cUxPX2ZnV0ItMkpLc1JOQTNPMkJ5NDVvUUpIRERuMFdkM1ExUF9LQlZ6ckJnYmw3OWFJdkQtVWlaanJmUGxpT1lHbElRNnItNXZWVlZhMjJxSlF2ZUw3TEpYNWctZnZnY1BDdTk4OVdQcDlNMEdvc21jQlhIUXVaSDNyQkhZdzRLTmhBckttMndQUzBQcDc0cjMtV2VrQ3dGSGFESXJQRUw2Q0lMeWR2OGRCSWxNSkx3eklmNFNKakN0ckNtZDdlWGhaSm1EUFFxUWRMcDdPdmNiRlk2YUhhRm9wb0hmZUFPUEUyQUZGV3hyU2o3U3o2NkxZSUh1eXp6U19XRGtoTmJiSF92OW5SOWl2X2RmVDNxSFVnd1ZSemV4MFgwQjdDMmxR?oc=5",
+"summary": "As AI Agents-led hacking attacks go up in number, government shares six Dos and Don'ts to protect your ba The Times of India",
+"india": true
+},
+{
+"title": "How nations were hacked in 2026",
+"source": "The Hindu",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2RTRDlBLWpkNl9EZWhRZk1JUjR1cVlOSUl5dllneWpMcmdORGoySDN3cGhNVGlMakNFREZrd3J0UFY0OVVZWC1sbjk2LThONjg3YVF6VEJITElPVllPV1ZZeUJfNUJsbXZWZWlSLUotXzBCbXJYUlNtZlFSVGNHbm9KMWRram9mS3FHU19oc0VCR1hfSmVxeWFJc0zSAaMBQVVfeXFMTzJENENMWEprMTRfTW9NdnBwT1RuMndLNk4xNkdjTDhnQlBfMlRycmRIbVpvV3RMZTVGUHR3N1djeXBiUDhfM1JTN0pmaWE0TGhyR3JqZjl3TXQ5UmZrazJfOWJHcGRFMmdZT1JzUVhRVTBsMVVsbmFVQXM1R0haMUxCc2pJdjJERXhrNWtUUko0c09UbzVMSWExZG1SRlRad1dpcw?oc=5",
+"summary": "How nations were hacked in 2026 The Hindu",
+"india": true
+},
+{
+"title": "CERT-In Issues Six Safety Rules as AI-Powered Phishing Attacks Grow",
+"source": "The 420.in",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HT0lJc3AzODllZ3VyeXo5TUxtdTZ4QThFSFA4OUs5aUdVS3d3R2tmTXZGM1IyYUROUy1vUkh3Tlc1WTN2bDIwOTJ1NEV2S2VkbjdjcE5RbmpyNWNRRDE1emZlUjI?oc=5",
+"summary": "CERT-In Issues Six Safety Rules as AI-Powered Phishing Attacks Grow The 420.in",
+"india": true
 }
 ],
 "OT": [
@@ -57,6 +148,20 @@
 "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yVFJFTlM4MVVjNXNUcjMtSXhGMEU5aEx2c1R4QV9rTWQ3WGJhNzZ0SEtGdzlzMVEtLWtQbVF3U240bnBjWmNreXJDSlpkWVBGM2x2M3RfQjRGcXVJMk1GblVWSQ?oc=5",
 "summary": "Banking Breaches and AI Attacks Expose India’s Digital Vulnerabilities The 420.in",
 "india": true
+},
+{
+"title": "Researchers Uncover HYFLOCK Ransomware Tools Targeting Mexico’s Energy Infrastructure",
+"source": "GBHackers News",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTMm9HdFFDcWUxRWliblotaHN3WXVPc0pTYkt5LVg1ZG9kbGZERXFrY3hRNENldHdTTzMwOUQzUnFmVG5TcEgxQjlkRHVmT0VvNHZDUUlB0gFbQVVfeXFMTTN4U0c0VXBBR1lDTVdybVVkZzhleXVXeWI4NXRmZHhnSHpiZ0wyVVg3dDg0SkM1c3BQdWtLcnJjYlJBQVZjSWVQczFQc1p3YXpCOFBMOEYtSjVDYw?oc=5",
+"summary": "Researchers Uncover HYFLOCK Ransomware Tools Targeting Mexico’s Energy Infrastructure GBHackers News",
+"india": null
+},
+{
+"title": "Vodafone reports cyber attack on digital systems",
+"source": "newstodaynet.com",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGlxdW0xTkZxbkVTYXRYZ0dQWlVqRFJ2SmtiNktiVkEzN3hjeWswa3NCams2QzQ2eTRRYTV5ZmNWUzNEZWRkY1MyNm5aekpmMUFDN0FOMF9oLW1meDhEWE1MOVhmT0tTOENDQmFXVzMxaklHYWtjU3JQRnNlVWIyWTJyMjdpSHpBUTdtODdR?oc=5",
+"summary": "Vodafone reports cyber attack on digital systems newstodaynet.com",
+"india": null
 }
 ],
 "last_digest": "2026-12-28"

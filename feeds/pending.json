@@ -1,27 +1,6 @@
 {
 "IT": [
 {
-"title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-"summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-"india": null
-},
-{
-"title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-"summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
-"india": null
-},
-{
-"title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-"summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
-"india": null
-},
-{
 "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
 "source": "The Hacker News",
 "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
@@ -1329,6 +1308,97 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
 "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
 "india": null
+},
+{
+"title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+"summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+"india": null
+},
+{
+"title": "LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/",
+"summary": "Jamf found Mac malware posing as TradingView that can secretly drive a victim's logged-in browser",
+"india": null
+},
+{
+"title": "Australia Post Breach Hits Five Million Customers and Staff",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+"summary": "Australia Post said details on about five million customers and 335,000 staff were accessed",
+"india": null
+},
+{
+"title": "Google says attacker stole code of Gemini AI models in cyber breach",
+"source": "CNBC",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
+"summary": "Google says attacker stole code of Gemini AI models in cyber breach CNBC",
+"india": null
+},
+{
+"title": "ND AARP Members May Have Had Information Leaked in a Data Breach",
+"source": "News Dakota",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0tOXzd1SVZZbUt5MmhQRDd4UVJDVXV6REhjekdPNjlnODVUS0RQUHlhTFpVX1dla3Y0a3NMLURFeUVFeUt3WWM2UHFyc1czVTBzZ1N3aURLTW1qYVJyOGdpYk5DWDhDU2tIdVN6THN3WGxaTlE4OURJU3hTRWUtY3lwWGsycGVJZFhzVW1OcV9HeG0wUmFYcmdxeEctSlNtMmVmQ1ZR?oc=5",
+"summary": "ND AARP Members May Have Had Information Leaked in a Data Breach News Dakota",
+"india": null
+},
+{
+"title": "Tennessee Wildlife Resources Agency reports customer data breach involving licensing platform",
+"source": "News Channel 5 Nashville",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSHZ5YWJoYVZCLTBxZ0Q4ZHdpRDNSMGZWcks3LWdMNHdORVQ5U1N4eC1RcHgwVTdGZ3Z4Q3BoMHBnWHRVcjFJb3RDZVZBeXAtX2lvNWRma3diNm5PR2ZXcjh1SnlwZWVUaXFFeXlkZTZ2RWR1bnYyRHBTYkFqZDFYNWoyVTBZQkZJaWk3bndSVlAxTGFCV1JHUFRWdWVhZUdwc0U3dWxMMUI4UVJrNVNPYzdXTTQzNFg1SjduVVZ6VTB5bDllRHQ3aGNlVTFhdw?oc=5",
+"summary": "Tennessee Wildlife Resources Agency reports customer data breach involving licensing platform News Channel 5 Nashville",
+"india": null
+},
+{
+"title": "Google’s AI Models Got Hacked on Christmas",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOellFVHVQQTltVUxhdDRfOHh4bTdtYVVwdUZvbnMxbl83VVZ2cndrdXg0YlhqWkJFVzBqOEFITjExelVIR29vSFlWaF9oaG5zbEpEa3lzTTlXUEdIQkRHYXE2eXNha2preFpaVllzZW9DWTJiQmdwU25WRVM2M2hsQURXWUEtdWtPZnRoWl9JWQ?oc=5",
+"summary": "Google’s AI Models Got Hacked on Christmas Yahoo",
+"india": null
+},
+{
+"title": "Shogakukan ID breach may affect 2.28 million customers",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PaURRdHBGaU56R3dDUjhycVpRLVJEUUhmdjNhYVBBLUtBTWJHZEN6WlFLYThLR2tjTHUzLXl1dVowdFVITlJXWjhsZGo2VlhDMVVmUEZPR0VhQTZZSElmUEh3QzU1Vk9lLVYw?oc=5",
+"summary": "Shogakukan ID breach may affect 2.28 million customers Hacked.com",
+"india": null
+},
+{
+"title": "NetOnNet warns of scams after Nordic gift card breach",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EeUhuVFBRWWVOdU9BWHgzVXNqLU5kcEZKSWdRMVlwXy0taDhCbnlCbWJiNy02YmtBeUdHSVVWcm8tcnR1R1o5UTZtMUxKWGVCUmJpMUhnSDJzekJxMmxWMHFIZFNSVE5tMkgwbnUyX3I0dw?oc=5",
+"summary": "NetOnNet warns of scams after Nordic gift card breach Hacked.com",
+"india": null
+},
+{
+"title": "Oscar Health Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDUjI1ZHJDLVV2X2NiRWJsRzlKdVhrM0NGV0pGeFRGbE1halBoS3BrcEJ0MEY5MkNxamIzRnNkbTNZQzRZejMyMEdGTjJ5R01nelR1eEVGMk1JUmhlYXVraFAyUF9kLUZGU18wM2N0NkpocHotOVVrLUJaaw?oc=5",
+"summary": "Oscar Health Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Cass voids unauthorized payments after TouchPoint church software intrusion",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zZ2E0ektrY2NVYThfMksxTWxxSjFFQ2tDNFVFUUJFQ3RiVHZob1dvQzBOQ0pJN09lVDRQVWM2dzFKblU5T1VqMmR1eHkwaUpiNlJQTjZkaXdtM0JqRlBybDJ0WEM1TnFPUl9KQk4wa0Fac2xQMlFxVlpPSjlnQTQ?oc=5",
+"summary": "Cass voids unauthorized payments after TouchPoint church software intrusion Hacked.com",
+"india": null
+},
+{
+"title": "School Assembly News Headlines for December 29, 2026: Al Nassr vs Al Wasl, Sheikh Hasina, Axis Bank Cyber Attack and Other News",
+"source": "Jagran Josh",
+"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLUU1bHJTTHM3UDBydTM1dVdldWNucnpsM2EyZVVuZ2w2TE5ETGllaEdVOVBKbWlzbG92azlpMHNXUTM2UHdRLVVnbUcyVGFmTmZEYk1aUTNaNlgyZGYzdF9SdDRNNW1IdzJjbzhkMVIxdzZQRlFjM1otbl9vckRMODllbHJITlpIcm8zcEptdDlLbFNqNUpWYWdKWjZXVnkwazhJbExRU2pBSnI0ZjlKZGJTdFJQNU5VcFNiek5ONFJCSVM2eVNVQVM4Zm1rZlVWS2xzZXR3TU4xdkhDVm41ZXB2SDF3WTlfeEJEN092eklQRm10Zm5KellYSXVJeDY4dlHSAYgCQVVfeXFMT3plSHdsR2JkZzVVbE02UExmUXdNUVI4aFplbTNGZmMybkdXQlEwRnpzTkFvTTlRazd1VG1DbllMTzhuWllLNG9fajlXZGo1YmNMYkFpcGFxUUIwel92R2xQc3JDTThBMDlEQTJ2YkFwSzBDVkYybk9wOWFBVlkweGFacVBXbEx3WS1xdDlRUGZwRDZiUVJZR3ZmbnJMLWpPbU5fMFhVQmtFNy04UFBvV05xSDhFM2YybmZHaS1zVjZPN21uRGg5ZFBGVXlWSEVqXzd2R0dYQV9kMzdUREZKOHFXT1JLSktiaEV4ZFNWN0ZaMnFjbEM3WFdaWXZDVjg2WVJLa1FPRWJT?oc=5",
+"summary": "School Assembly News Headlines for December 29, 2026: Al Nassr vs Al Wasl, Sheikh Hasina, Axis Bank Cyber Attack and Other News Jagran Josh",
+"india": true
+},
+{
+"title": "King Controversy: SRK's Red Chillies website allegedly hacked, message warns Bollywood filmmakers",
+"source": "India.com",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdXc0UDZkSWZoTDkyMDNyX2djMVFSV3hfNTdySkZSVDNFTTY4c3Y0V3NsZ0VydWRRMVNJVFlDS2NiLWtWc01ud2Y2WjBab2xKQ0NXcVhDUUdIRUxUU1A3Z0hlQjI3Tl92NHlPbXFPNWl1THUtTFlXVUhIRWdMQWVGeEhhaDVWQVo0TzJfZkdHNXRFeEoxMm1FOFRLaTZKc05ka2plR0FpRlU4QURKVUVmVnhYaEwzQ1plMFJZTWh3LXI0Q2xHVk5BUmNaRzFFTjNpT0NXellvRThvdmkwcWx6cFRPTdIB6AFBVV95cUxQSjlFbnRyTklpeUNQM0ZtZ00tNDV2V2FkWHprSFotWGdZcXBSWEhrLWNuUnpyLXBuTEFKZzlMZXQzMTBvY2FMN2hUeVpLNnNBRk1VWktkNnlCRlRnMFpGYUhOdXphM1FGeXJrZjZTWWVjdWxHc3RpaFZ5YUdsNVJNeG9JYXpXbmxGcEczVFNJVWJBTm9VNmdMM21VaDA0aVJUSWVqYnlQN21hN3Z3dHJRZlU5Vnl2bHlRYkxMUjRtVjNYSFA3b2l1S0w1Rm9jZGwwczNPbmNOUU0wSjk3bGQxaW1KbE9aUFZn?oc=5",
+"summary": "King Controversy: SRK's Red Chillies website allegedly hacked, message warns Bollywood filmmakers India.com",
+"india": true
 }
 ],
 "OT": [
@@ -1386,6 +1456,20 @@
 "source": "Claim Depot",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQb2xiX0FaRXJjSnVEQU1XdWkweFl1WGc3dm05dmJtM0MyMW4wUFUtOHg4LTFZcDZrQU1CdVlmaFlQQkNyazhaR1B1REV6NHJVZTg2VUZkRm5GR3VIX2ZaTXJFUzNwM3JRSjlMYktYTVFzdw?oc=5",
 "summary": "Enbridge Gas Ohio Data Breach Exposed Social Security Numbers Claim Depot",
+"india": null
+},
+{
+"title": "Enbridge Gas Ohio Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEFSMVExa2tNTF9ibVRvM2dZTzBWQUJFb29IUTQ0YUpzNE5nSXRCUEdxYzQxN01QVE50V2FRLXBQU2Iyb3pqelVnT2pQdUtlel9EM1VGNnBWc2k1YVpKOWpWaGVWSG5KSldHdjdnUWZJWlMzMVMzVERtbEE0bzdIb0hB?oc=5",
+"summary": "Enbridge Gas Ohio Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "North Korea's Virtual Asset Theft Hits Record High This Year: $6.95 Billion Stolen as AI Helps Hackers Upgrade",
+"source": "finance.biggo.com",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56ZDNVeDBsdkgwTDVXWDlEcDhFMkhWMkhDbWI3bHR4QkVhaGRRWVFZVkpBV00yT0V2UmViaHo3Umw1Wno0c2ZsTTBJTHlhYzcxUGw1RGZTS2c1T1doa09sMmJYeEZRVHpCWklpRWZzZXhhd0lUVGc?oc=5",
+"summary": "North Korea's Virtual Asset Theft Hits Record High This Year: $6.95 Billion Stolen as AI Helps Hackers Upgrade finance.biggo.com",
 "india": null
 }
 ],

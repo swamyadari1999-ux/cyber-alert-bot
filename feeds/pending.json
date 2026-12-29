@@ -419,6 +419,139 @@
 "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNazNmOU5sQTJUSzN5S3pMaDJpMmNybkt3VTFNaWZiMGZRR1hmeGFhZk91Qk1FVnlpWXZFMWhaU0FmLV9aQXEtTC1BeFVDcVB4UHp5OTk2Z1Yyc0JvV3lmS1VLeGh2MmZsSGZobG1vS2pjaEl1eFZFLVRoM3ZhWjhRMzJ0enJRUUI5dWl0UTIyRlpGeDJtRXFhUDVTamtyM3F4MER2dmRDdG1QSEU1LWhxcXFGcm5xWHhzR0NNNEFSeDNQbW9kMFdHcEhKN1lleXJ5NVZ5VVJYU2trRWs4eHlKa3BmbGdSTFRKd2ZGWjJmb9IB9AFBVV95cUxOTTIyOFlRdTdqZjJubTI0aUlERmlRR3QzT28ySFUwZmVxWVcwWXZhd3pobTlHekRSNHhaMVpxSHlHQzVlc25OZVpyY3ZyQTZ3d0JTZ2dlTHh2dXFGUWx3N0tScjVnMkp2a2JkTzZuVVhoaFBiMUdTMjJNNkloYmN1V3RzaVJCOHI1RTlKb2RsdWhoRGZDaGMzamJ2RkZ6YTJQQ1A1ekJKWElrV0tIdHJ1RV9qMTdWWFRHYUViQjhrX1V2ZldqY1VxRjF2UzFyVEVVRnpFT2JSWlJTU3IxajFpMFRaN1ZBMDFXLUppajJmeU1NWnRS?oc=5",
 "summary": "Shah Rukh Khan's Red Chillies Entertainment website hacked amid King controversy India Today",
 "india": true
+},
+{
+"title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+"summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+"summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+"summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-1526",
+"india": null
+},
+{
+"title": "Vim Flaw Allows Command Execution When Opening Text Files",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html",
+"summary": "Vim flaw CVE-2026-160591 lets attackers execute commands through malicious text files. Update to version 9.2.1608 or later. Vim (Vi Improved) is a free, open-source text editor widely used by developers and system administrators. It is an enhanced version of the older Unix editor Vi and is available on Linux, Unix, macOS and Windows. A Vim […]",
+"india": null
+},
+{
+"title": "AMCA Data Breach Settlement: Who Can Claim by January 4",
+"source": "Digital Boom",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81MkFYRVZvNGhRNDlxY0Z4MnBSdVZwSHVPVzdfQmJyckRsa1gwbU1GRlNxckdqeXROTGd2MDFmSFQwSUN4Mms0UUpjS3JQOUJyU0NCYXJ6NUNWM01UOG4wSmg5MF9SM3FGZ1E?oc=5",
+"summary": "AMCA Data Breach Settlement: Who Can Claim by January 4 Digital Boom",
+"india": null
+},
+{
+"title": "Yale New Haven Health to pay over $4 million after data breach exposed millions of patients",
+"source": "News12 | Connecticut",
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb1VoUzZ6eWt0RWowQXZ5UkdUNUYtcjl0MkNfQVhmZnFlb0dTd0J0ckdwV2E1ZGsxMnl5b3VHWUVpdHdyd2hBYk1LNjBrVmtod2tiZEFLak9HUmZ2ZFVJLW1kXzVzQVJEQ08wVG5Ga25jNV9OYjBTczBkZ1RYU1J5Z291YnV1bkpUZm5YVnVYdWIwOWpfSXJvSWNoY01hdndVN043cXljY2tCWTY1SUhtd2VFNDRDV3Zvel8tak5qT3p4U1JSQzF1LXUwOEx4dzFxaldMakRLUG5oLXVJbkwwczZuZ1U5anNCMzNF?oc=5",
+"summary": "Yale New Haven Health to pay over $4 million after data breach exposed millions of patients News12 | Connecticut",
+"india": null
+},
+{
+"title": "What to rotate after the Citrix Endpoint Management breach",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWFlKOF9TVmNBTWlKZkh1QzA2ZFpqR1Z6cXJxTWdveEZ5dzBFamdTbE1kajZ0WFZING9vM0o1WXVuNVoxaTlDNUd3eFM0Tk0zamdZdzF6eXFJR2RPY3RYd0hUNkRCNldXS2wzRmZYbXc1OWNESWMtZGwwdFFFY2NGemVZWlNZUQ?oc=5",
+"summary": "What to rotate after the Citrix Endpoint Management breach Hacked.com",
+"india": null
+},
+{
+"title": "Sodiparc hacked in Réunion: a ransomware cyberattack",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaTlDU2tsdTdXampIcUIzSWllY2s5cGFZMHNLRzZ5alBtbEFCV2NVVTgwSmpWU0dSM2JhSTdSbG96V2ZOZTVqeVp4REktcHBiaXVvVjByTnRmQURqUHN1SERia2N6cktFV3EwRTJ4T0lKS05GVVdUcnM3YmgwUkZtX1g4QUkzQURDRzF3SWdWaWMzVWk1aHQ5bEJuTm1wOTRFaEljRXNUSQ?oc=5",
+"summary": "Sodiparc hacked in Réunion: a ransomware cyberattack French Breaches",
+"india": null
+},
+{
+"title": "'Hacked by Clara': Shah Rukh Khan's Red Chillies Entertainment targeted in alleged cyberattack, viral mess",
+"source": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQZXhNS1ZVZXlkZjdyOHVGUXc0WnJ4bjA3c0xkQmxfcXVPSWthaVlMdzNETDFfMG9Qd05GWTJWRnBGTWtGY1BrWGhZY1pCbDR2cTA3N2hGazRDcmFTUHcwNnQzQmVSRkNyRnNSaFJ1NFJmR21fZVFBZWMxVjBRLTcyd2xTVU9xcDNDelJQNnlWM3NTTUY5LXhhUUYwdS1DeVBFbHBXTWZ6NWx0WXg2TWxtS2FneDJLVG1WQUo5Z29uUTNmXzFFaEhxd3hxelVza0hFX1Y1ak9SWHdsVnI3TkdOd3puQV8zaFpVQmR4Y0hKclpfQkJxa2kwLXhzeHN2Q3hWcEFoQ0pwTnMxQ1JMNTZPZlA5R2xDSnFWQUJNelFIejQ0T2hTUEhMazhEaVhwQdIBswJBVV95cUxNT2ZkaFlPamU3MmYzTmsxMDNLU3ZUVDYwX1BWdnQ4N3VoU2tjM3IxYlludWJLTnYteF9UM0Rac1FnUUxEZ1hXR3Vrc0ltWnFwZ2pua0tMLXN5NXU5T2pmYVBBVzlpdHNod2xpaDRzU3ZGbDdVaUl6NEEySGdORlRPdzIyWTdrY2ZtX25jQVJ1OXFvRmhySF96cllBSUEwREsxR0dMdmlxa2xjYmgzV3hENjQ2Qk5uT3J6WGpxUk9uY0tfQTVnV014QmkwQnFWTFFzZEtRZ0p5dEVORkFxMXVMSEhBX1RZa3BqbXF4allKQnFJRWVTMlh6WGlDT0JOM2hDUjJpOVM0dU5jRkUzUHJIVGgtU25BRkNZZ2F0QWk0QWtMcXhGdC1Mc1FSSTQyM0tBWDVn?oc=5",
+"summary": "'Hacked by Clara': Shah Rukh Khan's Red Chillies Entertainment targeted in alleged cyberattack, viral mess The Economic Times",
+"india": null
+},
+{
+"title": "Personal data of about 398,000 foreigners leaked in cyberattack on justice ministry websites",
+"source": "Yonhap News Agency",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtT1dXaERhU3NESU9oNmM1YUJsS293VWc5anRkamNndFY1TnVnbW1ETkhWVzBuU1ZiMGtfMzAxM1E2YWlWS01LaHhsNmd2NUc1eEFvbUJhdVVYdw?oc=5",
+"summary": "Personal data of about 398,000 foreigners leaked in cyberattack on justice ministry websites Yonhap News Agency",
+"india": null
+},
+{
+"title": "Indian Express warns users after data breach",
+"source": "MediaNama",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2J5M25LYWNyZHRZc2htTFNodnFNMmFVT1VreGp6MnM1M3hmSjlYZmN6VDFOYnVYVlMtMDlqSzVCaDdfeEk4ZkFrSG9ycGRpMUJyZjA5RDRfdGdwNlJIbmlPd2xLYV91dGU5YmJkb1lWREdMVmlhNGp0VFo3Q3g5MEVwT1RjQQ?oc=5",
+"summary": "Indian Express warns users after data breach MediaNama",
+"india": true
+},
+{
+"title": "Shah Rukh Khan’s Red Chillies Entertainment website reportedly hacked amid King controversy",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNazNmOU5sQTJUSzN5S3pMaDJpMmNybkt3VTFNaWZiMGZRR1hmeGFhZk91Qk1FVnlpWXZFMWhaU0FmLV9aQXEtTC1BeFVDcVB4UHp5OTk2Z1Yyc0JvV3lmS1VLeGh2MmZsSGZobG1vS2pjaEl1eFZFLVRoM3ZhWjhRMzJ0enJRUUI5dWl0UTIyRlpGeDJtRXFhUDVTamtyM3F4MER2dmRDdG1QSEU1LWhxcXFGcm5xWHhzR0NNNEFSeDNQbW9kMFdHcEhKN1lleXJ5NVZ5VVJYU2trRWs4eHlKa3BmbGdSTFRKd2ZGWjJmbw?oc=5",
+"summary": "Shah Rukh Khan’s Red Chillies Entertainment website reportedly hacked amid King controversy India Today",
+"india": true
+},
+{
+"title": "SBI confirms data breach from October 2026 affecting 4,280 customers, says Finance Ministry official report",
+"source": "Erithazhal News",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44bmtKYzRQZ2FJRlJjQUllUXpOc0gwdDZTYmJ0Z1c3YnhBX0piT0tLM0N0ZHFzcUVMWklqWkhvU1lFeHRFSlpXVWxBSmppaFBidHFj?oc=5",
+"summary": "SBI confirms data breach from October 2026 affecting 4,280 customers, says Finance Ministry official report Erithazhal News",
+"india": true
+},
+{
+"title": "Axis Bank becomes 11th financial institution to be impacted by cyber attack",
+"source": "Rediff.com",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYkd3S0VSdzZhYlVNQXZUOHduZUpaR1FGNVFYZlNkV2VLc1NSSUx6NXdXbWduRThROGdlRWMzSGxLOEEyT2pFVHMydGQxNndJa1U0SGRSemxVcFBnQWFudkZPemtRWVhoSWR2Snp0azJvYzlOMkZQUmtTeE9YM0pweTNFQTBrbGM1NFZJMFBlWF9KeUVtcXJSekpmQ2k5QWNBZTlmeXg0dmxvLTIxbDh3OTMtRk5NdkhqcTJxcmx3amZRTFQ4dGhiNWpERkhWZ21WeEN2THJuMi1MTTVfVldRT1JuT2thTUFtaTE1emtrSzY?oc=5",
+"summary": "Axis Bank becomes 11th financial institution to be impacted by cyber attack Rediff.com",
+"india": true
+},
+{
+"title": "CERT-In flags multiple vulnerabilities in Apple products, Apache Tomcat, & ServiceNow platform",
+"source": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1hRaVR4c055b25FMkxkN1dmRUpsRWVQeExpYmFNYzF3R2FPelhPTFBYSGhHRl8zX3J1anJuaGEtbXlUazR3LV9kU0hlZjNSeFczUzg4VC16WnJsOU10cXFGRWVuaGtkdGstcU1oTjM2c2NsRzNFVTJWcUEwMkpsLUlQM0k5enBnTHRadXlqdHRSdlNudWpTTEFLNzBtaHFlWVNzT1pNRmRSS2F2bFBpUG9yZkNSWFhWdDFPc2loNnFnSWtyWlNEVWt6NG1mb09EaUQ4V2VyWjFsQndNelN3eDRMbGVvUXI3ZE9jWk40MkdXZ9IB9wFBVV95cUxOVHcyS0hVTkFiNENDdzg5Q01UeXpLdGFfRklLQ1FFTkJVZjFKZFljRGpkMTg4dmdCbURucmVrdENHZG5XaldLY29XUHVqcW56bzZXTTc1QjlNR0lDUDJrekV2MDBOeS1sSGhXV1lsTW84MGFCNmJYZHo4OWZXT1IxMWtRMEFCbDY2d1NTSHp4WWhuNUFMYVV1a3Y0bnNyNG9EVXlLbWdpVk9ZQ2VaT1g5Y2x2UFBJUTVJMFpHQTRPOFQwRVNVVW5OaExVemhKR01jWG0zbmRRa29tSXNTRUxpLVNrZXdHWDJNUFZMMVJXWHB4UzhUaEkw?oc=5",
+"summary": "CERT-In flags multiple vulnerabilities in Apple products, Apache Tomcat, & ServiceNow platform The Economic Times",
+"india": true
+},
+{
+"title": "CERT-In Flags Actively Exploited Apple Flaw In Second Alert",
+"source": "BW Businessworld",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWhnRFQwX2lkMjBtY3dCWmx2Nm9uU1JpVlFhMzIzUEVRNktQRkY1c0VDYnJwM3hHcXhmYVBwUlA4QTBjdmlEY3ExeDVKd01BQW16TkJjV3V2NzhhbFIyVlplZVUwekVvdnY3NGlDaGdLQWNLeWFwa0g2MVZUNVA1aFA2d1FyUEtmRHFfUS1zbnZnQ25mU0lENW9MckFGWGFNVy0wcHNB?oc=5",
+"summary": "CERT-In Flags Actively Exploited Apple Flaw In Second Alert BW Businessworld",
+"india": true
+},
+{
+"title": "Is your iPhone, iPad or Apple watch being hacked? CERT-In issues high-security warning",
+"source": "DNA India",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUGxZTXNyX00yVU05OWlINHlsMHV3bVFoRTBRT0xUTXdrTzhhWUM5bVFqdUIwUnlhbnNkeXhSNHdQR3BSZ2JjTEd5dllyNXZScW1kTENoRWVjX0VPUlFBSWRZSC1CNzNxWlpxWnVVYzlGUkNJWElXWks5b2NMcXVmQ1RBLTVsbXZrWTI2RThKNmtUQnNfZzB0ZEc0ZTZNal9tYlJLek5pZXl0dy1mSk56TXZ4czZDM0ZnYVFGVC03RWJpZUtXVTRmR2dfR0NnaHJZ0gHWAUFVX3lxTE9MNFFneXNEdE1GQXV3MGJOS2ExZ0ZtWWVWbXEzbUFCbEZ6NG8wbjJXYUFFTkpKcjZSRFE0MVdrN2VVbmhOVTJpTUxSMzZjVzFIRHpoYVpmQnN1cHVmWmdFeVVTaWg3M2xweHNHX0ZMMVIyM0hjQ045MjBvUnRrcl8zekRtZ08wVEZ0WWtQd3RNRU5nSjEwZUNMb1ZZYzFHSVNFaHl1ZGpIZXh2czM4VUFyT0xRalhVVFZ3ZjFwX0R1Q0ZhVzJFc2VWNnFNZnZVdVpZcUtJOUE?oc=5",
+"summary": "Is your iPhone, iPad or Apple watch being hacked? CERT-In issues high-security warning DNA India",
+"india": true
+},
+{
+"title": "CERT-In Flags Apple Security Flaws, Urges Users To Update Devices",
+"source": "News Mobile",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTF8tcHJHZ01nRTdFeklMQzhMV1lIUEhDOEpiQ2J4M3E0ZzF5cV9lcXlDZXR2X08ycV94V3htbjBKY3BpRjBRbmJhX25jNlpzTHl4ZTBUckRZc01VbWhrUzN4dkV4d0hCVmtMVE1zeEhSTDhHZzJJa3l4c2dwUEVXcHFSNmtHcU5JempSZVpDcUU4dG5mVXpaZWRkY256NVdM?oc=5",
+"summary": "CERT-In Flags Apple Security Flaws, Urges Users To Update Devices News Mobile",
+"india": true
+},
+{
+"title": "Apple Users Alert! Government Issues High-Severity Warning For iPhones, iPads And Watches, Hackers Could Access Sensitive Data - Is Your Device At Risk?",
+"source": "Dailyhunt",
+"link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOT2lDRW13T1IwQ1ktclFRZHhZdVYzbXZjQUZhRWVNWVlxY01PanJEcFRxSFJnTExhVy1GY0RmeUZBc0pSZ1dKbGRCeDl1a0RDZGNpNk9XOWdCZzZteVgyQ2JlWWJnU1VOY0pEV3VsZVVsclZNNkpLLWV0NEpSMGFZWFVMenhlZHVVRjFoMkQyWHBUSUhBZjNWMXdVRkI1dWM3N2NDNC1ZbWsyeC16UGoyeDNzelVDdkN1VWlVV1JjaWN5M09xNVUyLXVyVXJ0RHNjaFVZNFlqMkREemdTZmtrYmdiOUlxX2FNQS1JVExNQUJycmJsellnYUt0RzJWaU0yVEZaVDZMc1A1YVNUazluZVZ0QXl4N3h6RkNRXzVmclFNUnFobHdYTE15bGMzVFZMTWRuXzFhVmV2SFpzdml4VjMwOEV3dmIwSTFDbVNvb0NJMXhh?oc=5",
+"summary": "Apple Users Alert! Government Issues High-Severity Warning For iPhones, iPads And Watches, Hackers Could Access Sensitive Data - Is Your Device At Risk? Dailyhunt",
+"india": true
 }
 ],
 "OT": [

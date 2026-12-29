@@ -244,6 +244,118 @@
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1dkTWpQd1RLZmxMX3NqakJORmQ2aEd3cHI3a3Q0Mm03RnVoeE9iZlFOOUtkX3ItOUZsRVk0V2xRWE54ZjVGa19HQW9QU1dndERpTzV3WXV5V2xHS0Q3TFhnWXBNbzdhZUYxclRETDNFMkEyMVd3OXNXZGpJVVNvZFp4dnVhaVhDamNCMkt5V3pKOVRISWw4cWx6emVjWG5qczB4c0JKNW9NbzlHRDhPVVR2alo1azjSAbwBQVVfeXFMTXFMb2dsTTNid1RqUkg5QUYyblBUS3FwTUExaDduMDhsVVVEZlZ1NmhROWQ1N1lnSF9sNnR5ZDQ3UGtLTmdja0NWVTlaYkxOQVVnbFVwdHVvRHgzLTZDYTV5Y3dFQUx1dWE5R09yREtTLTRLQ3Y0ZlRHY2NIVjhVeVpqa1laNUNZMVUtcFhwQXV1Nm8tbXgxZnlRYzVhRUhPZWRRVm8yZXRrUERHZUNaZkMzNUxMNmRVSDhveEY?oc=5",
 "summary": "CERT-In issues second high-severity alert over active Apple exploit TechGig",
 "india": true
+},
+{
+"title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+"summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+"india": null
+},
+{
+"title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+"summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+"india": null
+},
+{
+"title": "Citrix discloses breach, urges customers to rotate credentials",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+"summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+"india": null
+},
+{
+"title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+"summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
+"summary": "Hackers reportedly breached Samsung through a compromised vendor certificate, exposing 1,600+ phone numbers and 145 employee names. A South Korean lawmaker just confirmed what cybersecurity people have been warning about for years: even a company with the biggest security budget in the country can get hit through the back door. Member of Parliament Kim Hyung-yun […]",
+"india": null
+},
+{
+"title": "Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/",
+"summary": "Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets",
+"india": null
+},
+{
+"title": "Abu Dhabi National Takaful Discloses Potential Customer Data Breach After Cyberattack",
+"source": "Yahoo Finance UK",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGdwVlc3TjJ6REV2VkZXNV9ndUxQTU80M2ZETTBSVExiUGVZUUVQeWIzb2lZU1Z1OW1vTW80UVdLYU1vRWJHYk1UbUxOc3ZFc21hRHcwbi1FYTVOOXpYWXZFTUd1S2NwTm1BbUpkUHBrQ2NReEllNGhyU184NlV5aHhxb1Z5anlPSnRrSjV3?oc=5",
+"summary": "Abu Dhabi National Takaful Discloses Potential Customer Data Breach After Cyberattack Yahoo Finance UK",
+"india": null
+},
+{
+"title": "Blackboard data breach disrupts LMS access worldwide",
+"source": "Cybernews",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56d1hrMXk1cWxmSWdtZEJCMlBMWHdSRUlCY3pxc2oyblJ0M1k2TFhCejZjYWhCeERwZVlpbW5UeVV0Q1VxRWFNRF82SGZfM3E0aW9rSngxZW4wTFlDY09vNEsyQXQ?oc=5",
+"summary": "Blackboard data breach disrupts LMS access worldwide Cybernews",
+"india": null
+},
+{
+"title": "Samsung suffers Data Breach in Cyberattack, exposing Employee Data",
+"source": "Cybersecurity Insiders",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFhlZWRuWUVpMTh1ckh3Ulh2YzhoeEkzMkFzMy1DWHJLd1JmN2pnN3piUEVNMGRBYTc0bEIxVkxESmRZdExjajc3aVBEeE5BeUNzT2w5Qmdmbjl1SW1UUjNIajhsR1V0ekdPRkZfdHZHaU9qNVJJTl80MUV4aHdmekJBTDZJdHFVcUN5TTM4TktVNV83RjdJbkl4MldwSXNvRHZELTVMM2w?oc=5",
+"summary": "Samsung suffers Data Breach in Cyberattack, exposing Employee Data Cybersecurity Insiders",
+"india": null
+},
+{
+"title": "Lava warns on Ansible Galaxy breach after zero-day",
+"source": "SecurityBrief Asia",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXNxZU9YSGRqNElSUXpfT2s3eW1mdW9OUkNLd3ZtTWNpdEd0S3V4ZnQxYkJJODBxNE5aVWU3RXpmZTE4bkh5UDdMejJTNzJ1d0d3MGZKd01uQUZ0U1RwU29hdmx1N3piMDc5Vk9fNi0wM1ZET3hvdVhjSjFzSDVydkZXV2tUdk1NR0tn?oc=5",
+"summary": "Lava warns on Ansible Galaxy breach after zero-day SecurityBrief Asia",
+"india": null
+},
+{
+"title": "Datasport hacked: data of a million athletes stolen",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQczVrQ29sVm94S2tHOVpPQjVrWW5EbzU0dDlEck5KZldfLVMyc0tFeG1mbGxiV1lJemdsRlk2SU13dU1vbkFqdHlTZnM5STQ5YURselJER0ItVm5vVndvYlhZTElGeDRoSGVraEUybVpjUlRqOWo5VnN3alJQTm13Q0VTMC16bHVJclRaN1hwOFdVamJxSU5mN2JhTl9GXzRjdFZnN3RPMA?oc=5",
+"summary": "Datasport hacked: data of a million athletes stolen FrenchBreaches",
+"india": null
+},
+{
+"title": "Red Chillies Entertainment Website Reportedly Hacked Amid King Controversy; Chilling Warning Surfaced",
+"source": "IMDb",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VYUp3Yk1QWkN4MVRyZ3VGWC1ZaGZDTUJhRVctWWJjYjJQNjRmdjdWcVhONEMxWDg0dzl2Qy02NVJLbTVXc3l6YV9wX0k4cHl0eVZZQ1d1dk1YY3RNUjJMWVVfb2RSWTQ?oc=5",
+"summary": "Red Chillies Entertainment Website Reportedly Hacked Amid King Controversy; Chilling Warning Surfaced IMDb",
+"india": null
+},
+{
+"title": "Government updates Lok Sabha on SBI data breach; shares all that bank shares with impacted customers",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaWFBS25PdGxDWkdRRHpWajdKaHJ2S0doVG5zVWhIX3lPTnczSFhTMXhoMTYtOFJNUkNDTjRwb2plZjFwUjdabGFfNFRISkdBRVZJNGNTSGxjNWtGRkhMU0JrUENoMHFnTGdNLVpWUGNobDhWSUF0NkNCQlhGcm1vT2xudVpSYkVJTE1iMzV0QmpnWThwQ0RyMGFCOHFkY1JhN0xXVkxiM0RmdGxfdzZ0Q003TmRTVUZpOTNIaVBNUVpIQ3pFS3FoS2FLWGtFRVRudThqQkJhX05RMjFGcjQ4ZWFwQjN4eVF5QU5Sd1JBU0YyanctczEwNmZMbGRIWVBHelFhTEVFc1Y5WGZwaGNZ0gGUAkFVX3lxTFB2NUMwaENFNzVreW9OTjR0NlBadzRsODNXN2R4SHIxYXB6bjdnbkp5LWVlSVBJV2t3d2tjWnNFWWt2TWNHOXdhTUV1LUhjeXRNOUZaTU1PZkFGVmdLbGhnU0huR2N6V1BTT3NZZmstU3prVGd4MWpsUGpiYnlpRGNNUjNtR2lFYXhjMThjSzlzQXk5dU15RmF4YkhlNFRjZTZyMFNMV0R6N1h6SzlYQk95T3I4Yk5wSWd5TlZGUHpyRXdWXzk0SlNRenJoSERybFFJTUlfVTNRVGxQa3JzUU9vV3lQOWlFVExwWW1FUXFMSUZ0enlncVo1cUJTMjl1VEhyaXhyV0V5WDRram5CeFBtTVczTw?oc=5",
+"summary": "Government updates Lok Sabha on SBI data breach; shares all that bank shares with impacted customers The Times of India",
+"india": true
+},
+{
+"title": "SBI Data Breach Exposes Cybersecurity Gaps as Government Confirms 4,280 Customers Affected.",
+"source": "CXO Digitalpulse",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUZlVVlCQ201M2k3X1daUEpnbGpHMk1WZzhURHJLNWtCS2lsSlVWUlZlY09LemRrOFBCUm9ET1FOXzBwQ1hqdkMwZllzZXJReE1EWUpDcFZESUxPYlNzNFIxTVcwWDFtelZYVEpfd3JmZkREM0hWOEowaDRiTF9oZnFHTVB1aGpEdkVzUUF5MW9qcmRzLWRRVnczWGZGSjhMdzFGZ3Zzd2ZtcktobnhzZlB4WHpuVmRscEJaclVBVQ?oc=5",
+"summary": "SBI Data Breach Exposes Cybersecurity Gaps as Government Confirms 4,280 Customers Affected. CXO Digitalpulse",
+"india": true
+},
+{
+"title": "Raj cyber attack: e-Panjiyan first target; FIR registered",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFVmUkVNRW1zSEUwTjBnM2t1TnlHUUN6ZXhhMzkybXF4VDc4Yjg2aVQxUDFPb0FTcFZ2YlJ6X0VoRTFuTjhZR0dKR1loaElYQ3pRMDlhWkxrX0pnVDRGVWpvWmw5OUJNWXExYS1ZRldCSThoZEU4Z3BPbzJQZjM5V1ZOM083RVJBa1lvV1lJSmR4c245cUkwX3JrZU5oaUFUbnQ5eXlJcDBISzltSkJiYmxEcFhtNjMwN0NsR096aVAyVEdZcTc5Q9IBzgFBVV95cUxNelhDajJjbTN0VnBudTRzVGhQbmFRelBLajc1bUtSSlhWdGdoWXNWa0YxZGk5MmtSNkw2cmxLNGlDRUdQNXl4MXlnd21iVWtpZURuVHlvMWxjUDE4Y25qN0hzX29TVGNUQnNiR2dYQ2tSTmwxNVVETWR2LThOdFJrU21jNFFpSFZmSnRxa3dYTzFyazlWQU5zeUZBNllLeS1qUDhGQ3R5TTNOeERTSHZ6ejVlOVd0dUdINXhZSHQ1Z1B0TjFDSkFLbFBYMFZ2QQ?oc=5",
+"summary": "Raj cyber attack: e-Panjiyan first target; FIR registered The Times of India",
+"india": true
+},
+{
+"title": "India's cyber agency flags an actively exploited Apple flaw and tells users to update",
+"source": "Business Upturn",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmhKTTF4dmZWVFlJdnRSakZxZ2RBc3l5YXJ4SFdaRFVmVkl4VnRGcUI2RHphamwxeUxvZC1rZExfVjk3VUtoaEt5ZWRNQ2xMbXZiT2JtMlZiM0pWeDFqZUdGdllBY1ExelF2dG8tQzE3Y2dsVmhGbTBzcWNDNVEwNEUzY1lQcG5adzl0NktWRlh5R3ZRVTkwSzdYUmFZN3VZWkZKR18wdk4yaTh3c3pnLVFvRlhHR25NVDAzMHllWmE?oc=5",
+"summary": "India's cyber agency flags an actively exploited Apple flaw and tells users to update Business Upturn",
+"india": true
 }
 ],
 "OT": [],

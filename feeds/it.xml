@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (7 new) - 29 Dec 13:37 IST</title><link>https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1pKX2FWQklqSkwzSGhvaEdKZkxjaWR5ZFJRajFxd2ZDTEM5RlozZFpGZ3R5Zm90OElRNE9TbFF4cVFWYTVMbjVqZWI3YnRySFE1emN5RGFqaWtlSlhHOWtpb0dyanM1N1dWNzdxdXNtQ3dIajN0bHpLaVJlclF6cQ?oc=5</link><description>• 🇮🇳 CERT-In issues second high-severity alert over active Apple exploit (TechGig)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (16 new) - 29 Dec 14:53 IST</title><link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link><description>• 🇮🇳 India's cyber agency flags an actively exploited Apple flaw and tells users to update (Business Upturn)
+  https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmhKTTF4dmZWVFlJdnRSakZxZ2RBc3l5YXJ4SFdaRFVmVkl4VnRGcUI2RHphamwxeUxvZC1rZExfVjk3VUtoaEt5ZWRNQ2xMbXZiT2JtMlZiM0pWeDFqZUdGdllBY1ExelF2dG8tQzE3Y2dsVmhGbTBzcWNDNVEwNEUzY1lQcG5adzl0NktWRlh5R3ZRVTkwSzdYUmFZN3VZWkZKR18wdk4yaTh3c3pnLVFvRlhHR25NVDAzMHllWmE?oc=5
+
+• Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages (The Hacker News)
+  https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html
+
+• CISA confirms SonicWall auth bypass now exploited in attacks (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/
+
+• Citrix discloses breach, urges customers to rotate credentials (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/
+
+• PaperCut Rolls Out Patches for Exploited Zero-Days (SecurityWeek)
+  https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/
+
+• Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says (Security Affairs)
+  https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html
+
+• Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities (Infosecurity Magazine)
+  https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/
+
+• Abu Dhabi National Takaful Discloses Potential Customer Data Breach After Cyberattack (Yahoo Finance UK)
+  https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGdwVlc3TjJ6REV2VkZXNV9ndUxQTU80M2ZETTBSVExiUGVZUUVQeWIzb2lZU1Z1OW1vTW80UVdLYU1vRWJHYk1UbUxOc3ZFc21hRHcwbi1FYTVOOXpYWXZFTUd1S2NwTm1BbUpkUHBrQ2NReEllNGhyU184NlV5aHhxb1Z5anlPSnRrSjV3?oc=5
+
+• Blackboard data breach disrupts LMS access worldwide (Cybernews)
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTE56d1hrMXk1cWxmSWdtZEJCMlBMWHdSRUlCY3pxc2oyblJ0M1k2TFhCejZjYWhCeERwZVlpbW5UeVV0Q1VxRWFNRF82SGZfM3E0aW9rSngxZW4wTFlDY09vNEsyQXQ?oc=5
+
+• Samsung suffers Data Breach in Cyberattack, exposing Employee Data (Cybersecurity Insiders)
+  https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFhlZWRuWUVpMTh1ckh3Ulh2YzhoeEkzMkFzMy1DWHJLd1JmN2pnN3piUEVNMGRBYTc0bEIxVkxESmRZdExjajc3aVBEeE5BeUNzT2w5Qmdmbjl1SW1UUjNIajhsR1V0ekdPRkZfdHZHaU9qNVJJTl80MUV4aHdmekJBTDZJdHFVcUN5TTM4TktVNV83RjdJbkl4MldwSXNvRHZELTVMM2w?oc=5
+
+• Lava warns on Ansible Galaxy breach after zero-day (SecurityBrief Asia)
+  https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXNxZU9YSGRqNElSUXpfT2s3eW1mdW9OUkNLd3ZtTWNpdEd0S3V4ZnQxYkJJODBxNE5aVWU3RXpmZTE4bkh5UDdMejJTNzJ1d0d3MGZKd01uQUZ0U1RwU29hdmx1N3piMDc5Vk9fNi0wM1ZET3hvdVhjSjFzSDVydkZXV2tUdk1NR0tn?oc=5
+
+• Datasport hacked: data of a million athletes stolen (FrenchBreaches)
+  https://news.google.com/rss/articles/CBMipwFBVV95cUxQczVrQ29sVm94S2tHOVpPQjVrWW5EbzU0dDlEck5KZldfLVMyc0tFeG1mbGxiV1lJemdsRlk2SU13dU1vbkFqdHlTZnM5STQ5YURselJER0ItVm5vVndvYlhZTElGeDRoSGVraEUybVpjUlRqOWo5VnN3alJQTm13Q0VTMC16bHVJclRaN1hwOFdVamJxSU5mN2JhTl9GXzRjdFZnN3RPMA?oc=5
+
+• Red Chillies Entertainment Website Reportedly Hacked Amid King Controversy; Chilling Warning Surfaced (IMDb)
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VYUp3Yk1QWkN4MVRyZ3VGWC1ZaGZDTUJhRVctWWJjYjJQNjRmdjdWcVhONEMxWDg0dzl2Qy02NVJLbTVXc3l6YV9wX0k4cHl0eVZZQ1d1dk1YY3RNUjJMWVVfb2RSWTQ?oc=5
+
+• Government updates Lok Sabha on SBI data breach; shares all that bank shares with impacted customers (The Times of India)
+  https://news.google.com/rss/articles/CBMijwJBVV95cUxQaWFBS25PdGxDWkdRRHpWajdKaHJ2S0doVG5zVWhIX3lPTnczSFhTMXhoMTYtOFJNUkNDTjRwb2plZjFwUjdabGFfNFRISkdBRVZJNGNTSGxjNWtGRkhMU0JrUENoMHFnTGdNLVpWUGNobDhWSUF0NkNCQlhGcm1vT2xudVpSYkVJTE1iMzV0QmpnWThwQ0RyMGFCOHFkY1JhN0xXVkxiM0RmdGxfdzZ0Q003TmRTVUZpOTNIaVBNUVpIQ3pFS3FoS2FLWGtFRVRudThqQkJhX05RMjFGcjQ4ZWFwQjN4eVF5QU5Sd1JBU0YyanctczEwNmZMbGRIWVBHelFhTEVFc1Y5WGZwaGNZ0gGUAkFVX3lxTFB2NUMwaENFNzVreW9OTjR0NlBadzRsODNXN2R4SHIxYXB6bjdnbkp5LWVlSVBJV2t3d2tjWnNFWWt2TWNHOXdhTUV1LUhjeXRNOUZaTU1PZkFGVmdLbGhnU0huR2N6V1BTT3NZZmstU3prVGd4MWpsUGpiYnlpRGNNUjNtR2lFYXhjMThjSzlzQXk5dU15RmF4YkhlNFRjZTZyMFNMV0R6N1h6SzlYQk95T3I4Yk5wSWd5TlZGUHpyRXdWXzk0SlNRenJoSERybFFJTUlfVTNRVGxQa3JzUU9vV3lQOWlFVExwWW1FUXFMSUZ0enlncVo1cUJTMjl1VEhyaXhyV0V5WDRram5CeFBtTVczTw?oc=5
+
+• SBI Data Breach Exposes Cybersecurity Gaps as Government Confirms 4,280 Customers Affected. (CXO Digitalpulse)
+  https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUZlVVlCQ201M2k3X1daUEpnbGpHMk1WZzhURHJLNWtCS2lsSlVWUlZlY09LemRrOFBCUm9ET1FOXzBwQ1hqdkMwZllzZXJReE1EWUpDcFZESUxPYlNzNFIxTVcwWDFtelZYVEpfd3JmZkREM0hWOEowaDRiTF9oZnFHTVB1aGpEdkVzUUF5MW9qcmRzLWRRVnczWGZGSjhMdzFGZ3Zzd2ZtcktobnhzZlB4WHpuVmRscEJaclVBVQ?oc=5
+
+…and 1 more.</description><guid isPermaLink="false">IT-1798536204-30</guid><pubDate>Tue, 29 Dec 2026 09:23:24 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (7 new) - 29 Dec 13:37 IST</title><link>https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1pKX2FWQklqSkwzSGhvaEdKZkxjaWR5ZFJRajFxd2ZDTEM5RlozZFpGZ3R5Zm90OElRNE9TbFF4cVFWYTVMbjVqZWI3YnRySFE1emN5RGFqaWtlSlhHOWtpb0dyanM1N1dWNzdxdXNtQ3dIajN0bHpLaVJlclF6cQ?oc=5</link><description>• 🇮🇳 CERT-In issues second high-severity alert over active Apple exploit (TechGig)
   https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1dkTWpQd1RLZmxMX3NqakJORmQ2aEd3cHI3a3Q0Mm03RnVoeE9iZlFOOUtkX3ItOUZsRVk0V2xRWE54ZjVGa19HQW9QU1dndERpTzV3WXV5V2xHS0Q3TFhnWXBNbzdhZUYxclRETDNFMkEyMVd3OXNXZGpJVVNvZFp4dnVhaVhDamNCMkt5V3pKOVRISWw4cWx6emVjWG5qczB4c0JKNW9NbzlHRDhPVVR2alo1azjSAbwBQVVfeXFMTXFMb2dsTTNid1RqUkg5QUYyblBUS3FwTUExaDduMDhsVVVEZlZ1NmhROWQ1N1lnSF9sNnR5ZDQ3UGtLTmdja0NWVTlaYkxOQVVnbFVwdHVvRHgzLTZDYTV5Y3dFQUx1dWE5R09yREtTLTRLQ3Y0ZlRHY2NIVjhVeVpqa1laNUNZMVUtcFhwQXV1Nm8tbXgxZnlRYzVhRUhPZWRRVm8yZXRrUERHZUNaZkMzNUxMNmRVSDhveEY?oc=5
 
 • Several Swedish municipalities affected by data breach (Latest news from Azerbaijan)
@@ -811,26 +856,4 @@
   https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYmxGTVBpWHJoS3R2c0ZXendLRXBIR2ZLNUhZcEVnNHFxOHBVRm16bEp2dlZMU3J5M295czFNUmZ5NmxNdklnNUt5RFZhalF4clBERW5peHUzc3IyX3JQMnpkUS1naFRYcVF5Z0NNZXp2b1hRMks1TW92Y2RMTmM?oc=5
 
 • Suspected ransomware attack knocks out 100-plus Rajasthan government websites for a third day (CEO Economy)
-  https://news.google.com/rss/articles/CBMiowFBVV95cUxNNzVZcHZJZlduczEyOUR5Y2tpSEhMaUp4eXpxUmJOWFozLUdRSnZyenpYV1BDUmdHWUxrTk10TFlkd3dwQWhBRDF0THFWSGl5bDdZN1kzVTMzUjVwdEpGekJmdVQ0Wk1fSjhnblFTbF9HZ2x4d1ZFdmEzdzVNM0JKTHBnV2hzTFpPR2x6bzBVUU5VSEMzdk1yd2wzNGRuWVhFVlJn?oc=5</description><guid isPermaLink="false">IT-1798414029-30</guid><pubDate>Sun, 27 Dec 2026 23:27:09 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (8 new) - 28 Dec 04:07 IST</title><link>https://www.infosecurity-magazine.com/news/php2shell-exploitation-attempt/</link><description>• PHP2Shell Exploitation Attempt Detected by Amazon Four Days Before Vulnerability Disclosure (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/php2shell-exploitation-attempt/
-
-• New PhaaS Platform Uses AI to Craft Phishing Lures and Mask Malicious Activity (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/new-phaas-uses-ai-phishing-lures/
-
-• Ransomware Attacks Rise as Rival Gangs Vie For Market Supremacy (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/rival-gangs-vie-for-market/
-
-• Critical PHP Vulnerabilities Leaked Ahead of Scheduled Security Patches (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/critical-php-vulnerabilities-leaked/
-
-• Children’s Data Stolen After Ransomware Attack Compromises ‘Password1’ Account (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/children-data-stolen-password1/
-
-• Ransomware group WhiteArmor claims attack on chemical giant LyondellBasell, trackers report (CEO Economy)
-  https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnJQQWVoMXVNVzlJTzJhZjZOckg4anp0Uks1Qk9DV3VfdkwtMmZ5b0JnUUNzMWxWZWJ3bE5mVjVKX05YY291VjZMTkVwUXhQNkJBeThkcVBJMHpOcnFXQkJRaWJSZktHMFhlSEdqZUlnVW1LS3p5SV9NTmRFRE5pREkydU5PY19HX0xvVHdPY3AyVTRMY0ItNWdLS19wOUxOT1BJ?oc=5
-
-• Vodafone Data Breach: Am I Affected and What to Do (Digital Boom)
-  https://news.google.com/rss/articles/CBMiZEFVX3lxTE13a253eDFUbEZqbHJBUXE1QzBxU2pGR3RjbndoVjhXRDhIS3ZxcFVvdjFya3NNcHVxWl9ENjVfRjduc0FPUThtS1AtRkVCUEhQR1pHemlfQWR4dkVyTElUcnNESW0?oc=5
-
-• Vodafone got hacked just before Christmas, and customer banking details may be compromised (Digital Trends)
-  https://news.google.com/rss/articles/CBMijwFBVV95cUxPR3UwalpNMHlQMzlsWjVUMFZEUFE2SF9Qc2V0X1NURXdSWmZYVEtRenJnMjM2RnJiOHUzN0FkbDNlcnNsXzRUaFQ1MHBhTmhVX3ZhRC1FOU5CZlBxRTBCLVByWHhtWUZsSUVkeUlJU01OVDUtYWdaYURZQ1pfck80b1czVHhqUXl2dF9ub3Nwaw?oc=5</description><guid isPermaLink="false">IT-1798411058-30</guid><pubDate>Sun, 27 Dec 2026 22:37:38 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMiowFBVV95cUxNNzVZcHZJZlduczEyOUR5Y2tpSEhMaUp4eXpxUmJOWFozLUdRSnZyenpYV1BDUmdHWUxrTk10TFlkd3dwQWhBRDF0THFWSGl5bDdZN1kzVTMzUjVwdEpGekJmdVQ0Wk1fSjhnblFTbF9HZ2x4d1ZFdmEzdzVNM0JKTHBnV2hzTFpPR2x6bzBVUU5VSEMzdk1yd2wzNGRuWVhFVlJn?oc=5</description><guid isPermaLink="false">IT-1798414029-30</guid><pubDate>Sun, 27 Dec 2026 23:27:09 +0000</pubDate></item></channel></rss>

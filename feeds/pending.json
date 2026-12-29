@@ -1,62 +1,6 @@
 {
 "IT": [
 {
-"title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-"summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
-"india": null
-},
-{
-"title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-"summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
-"india": null
-},
-{
-"title": "AZ: CYBER ATTACK AFFECTS U OF A CLASSES",
-"source": "Local 3 News",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSFNSeXlvM3NDbkttNkw5eEF1Y0xaWjJIMXpNZkdsNkxTOFBEa1BKVUNyNGFqSmNGdldZTjBqTjQwVjVubW1WazNCeV9rQmRyd19MUTJHTUZnUUZrV0Q3VkQ0TGNWM0gxelRyY1BzRnpHQUlfbnpadnUyS0JQNVdxZnptTTVCYmM3bXhpbUVHaFQ3UTZleXYya05UT2s0YUQ2WUx4WmdicUJKYWk1d1VxajgtT3FBNEYxVlVYNi1WTVozN3AxQ0M1V3VjVQ?oc=5",
-"summary": "AZ: CYBER ATTACK AFFECTS U OF A CLASSES Local 3 News",
-"india": null
-},
-{
-"title": "DaVita Data Breach Settlement: Who Can Claim by January 19",
-"source": "Digital Boom",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pY3o1cUV3b2h6aWFNSDEzYzVNdVBTUGZRSGppazhHZXdGUXlYU04teTBCZHMtUllLUThsMHhzXzBULS1YU2hQMzA1eFU0NnhKVnFvMmFHcjhpYm5WS0NBX2tIYVd4aWNBQjFsTg?oc=5",
-"summary": "DaVita Data Breach Settlement: Who Can Claim by January 19 Digital Boom",
-"india": null
-},
-{
-"title": "Yale New Haven Health to Pay $7 Million Over Data Breach Affecting 5.8 Million Patients",
-"source": "Law Commentary",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV1lOSkI1R0JGMDNnMThPRTdlcERHZzVyY2RNS2V6ajhUZnVvZ2htQy1PMGxpRDNtNVpQT3JXWHdHMEs5RV9GTnBDZ2ZlTmk4ZmFMaEUtc3lhMWFHbWFyUVV3UFI1VTBMUC1naTYxSFBGZWwxVWgwb3VpbkhzcGlYeXhyU2tDcFFQUVhjRVRfbHd2SllmYXhGTA?oc=5",
-"summary": "Yale New Haven Health to Pay $7 Million Over Data Breach Affecting 5.8 Million Patients Law Commentary",
-"india": null
-},
-{
-"title": "Endowus hit by data breach after security incident involving third-party vendor",
-"source": "Yahoo News Singapore",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aRmlMeTZYU3QxUmJ3VGRsTDF0WFpkcTJ3T3NORTdEQ1VrMjFyVHpfajkzUG83VWViUXNQYXctWXVtNWR6dWtFVnh4MEljbUZ1UWRMckZma05QWXV6ZS13SXBKd09iLU95UkZrQ0hFZFhHSHBVWWtiRHlUSXhZZw?oc=5",
-"summary": "Endowus hit by data breach after security incident involving third-party vendor Yahoo News Singapore",
-"india": null
-},
-{
-"title": "Close the ransomware recovery loop",
-"source": "NetApp",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVENKTTdQdHFTREhwZmlWNzhPU1lNVzJIZ0V5V2xSUFRlOVo4dHVIeVZ2RUhYRW1kdFpNSmJoQ2x4QnBxdEcxMzN2THN0T3RwNHlKYnl0MDVxeERibmFJSzlNUTU2Q0pTUm00TUNzYl9ZTHl3Z0ZQb2hROFZnN2pnSDAyY09CQQ?oc=5",
-"summary": "Close the ransomware recovery loop NetApp",
-"india": null
-},
-{
-"title": "Tennessee Wildlife Resources Agency says customer information compromised in vendor security breach",
-"source": "WSMV",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTnl0U3dDU21pblE1UThjZi1DZWNweEh4UElOTWc0akZrYTR0OWl4MFp1blNza3VTYXBCcWRHQ0VQV2lISEVlUGliTl9hdVhiZ194MjFoZ2ZZV0hfWG1sbm43SVoxMWt0Z0g2SU9LVUJPcWZwTFdtUTNJczd5QUVxU3BXeGg5MTFUWDlUZ0hVZGNkVWJRRG9uelFoOUxQZHhteG9aNEZndVEyR3lFUC16U2RweHk0dkxHRTZZM3I0S1JicDZzUkZwYg?oc=5",
-"summary": "Tennessee Wildlife Resources Agency says customer information compromised in vendor security breach WSMV",
-"india": null
-},
-{
 "title": "‘Wyoming takes these attacks seriously’: Gov. Gordon declares state of emergency following data breach",
 "source": "WyomingNews.com",
 "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNeWFuTlJtdTctTGd5QWZpbDU3M0Z3ejlsS3gwUWR5WWx4cDlIWDZNRGhOZTgwZmxGYklXRWZqeU5sdE5ZMi1rSlJfZWhtaXp5SmVZSi1ZREtoYU02WUo4Mmc4WE1sRm9WMFZiQTJtT08wMzE0WWZmQS16eHZCaXJ1emEtTkZLWmZZbEZleW84dWozUmtPNDB0QXYzQU9ERlBjc2RKZU1qZUVjMWJEdm4tMzI4VVVpN01BeXBnOThNYUEwdGxhOWVVbjNUN1dPME05MUZyZmlKbHVSNVhrN2tmdnlzY2Zmc1dKM0dZR2o5eGxLNy1KNlRFaF9PM243S0p1MDQyU2NPTExLZW1iM1E0SVpFd2Jvd00?oc=5",
@@ -1399,6 +1343,62 @@
 "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdXc0UDZkSWZoTDkyMDNyX2djMVFSV3hfNTdySkZSVDNFTTY4c3Y0V3NsZ0VydWRRMVNJVFlDS2NiLWtWc01ud2Y2WjBab2xKQ0NXcVhDUUdIRUxUU1A3Z0hlQjI3Tl92NHlPbXFPNWl1THUtTFlXVUhIRWdMQWVGeEhhaDVWQVo0TzJfZkdHNXRFeEoxMm1FOFRLaTZKc05ka2plR0FpRlU4QURKVUVmVnhYaEwzQ1plMFJZTWh3LXI0Q2xHVk5BUmNaRzFFTjNpT0NXellvRThvdmkwcWx6cFRPTdIB6AFBVV95cUxQSjlFbnRyTklpeUNQM0ZtZ00tNDV2V2FkWHprSFotWGdZcXBSWEhrLWNuUnpyLXBuTEFKZzlMZXQzMTBvY2FMN2hUeVpLNnNBRk1VWktkNnlCRlRnMFpGYUhOdXphM1FGeXJrZjZTWWVjdWxHc3RpaFZ5YUdsNVJNeG9JYXpXbmxGcEczVFNJVWJBTm9VNmdMM21VaDA0aVJUSWVqYnlQN21hN3Z3dHJRZlU5Vnl2bHlRYkxMUjRtVjNYSFA3b2l1S0w1Rm9jZGwwczNPbmNOUU0wSjk3bGQxaW1KbE9aUFZn?oc=5",
 "summary": "King Controversy: SRK's Red Chillies website allegedly hacked, message warns Bollywood filmmakers India.com",
 "india": true
+},
+{
+"title": "PaperCut patches seven flaws exploited in zero-day attacks",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+"summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+"india": null
+},
+{
+"title": "Two more patients sue East Tennessee hospital over alleged data breach",
+"source": "WVLT",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUtWbGZkeTZvd1UyWkIxMGdPeDJwbUxNUWdTd2ZtMWVKUVpGLUxFWkNKTVJIdzRUZHFzalV6UEdUN2M3SnJDem1UZExjcVc4d1NzYXMwczZtR1dWVVpvYjhZdnVWdWVUMzJnbGtJZHNsQWk5aVh0NjJobWpQMEpUUE1RQ1Qzb2ZZZUl6ektxb3d6MWdxT0JOMmszaVUwMVQ3SUJabA?oc=5",
+"summary": "Two more patients sue East Tennessee hospital over alleged data breach WVLT",
+"india": null
+},
+{
+"title": "Shields Health to Pay $500,000 to Settle Massachusetts AG Data Breach Investigation",
+"source": "The HIPAA Journal",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wVTZiTDQ1NlJwVTJNVFBBb01SXzBHOUlYeGhKVjdoVnJQMmJkckptNTVFbXloZThWMjFYX3k4V0lWXzRqa19EajdYQ19yc19DLWVMb3BfT2c1aGl1bWJxaFZoN2JQbmgzdV81TVB2aXpuNFdzTks4YXJ6ME0?oc=5",
+"summary": "Shields Health to Pay $500,000 to Settle Massachusetts AG Data Breach Investigation The HIPAA Journal",
+"india": null
+},
+{
+"title": "Ransomware Is Inevitable. A Healthcare Crisis Doesn’t Have to Be in 2027 -",
+"source": "HIT Consultant",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdvZXJyZC1HbTdOT3ZWSEtKcjNwZHpyUGg5OTJQYkhzeHFQWF9QdTVHWnlzengyWGwzYlQ3UlZuVjJvZXllM1VJeTVZd0M0WU9TUHZYczN5cXFtczRtekpfUFBrNVVDeE5wVDhUVmxIcWV0TTdEMEFZeTgwSFZxRWxIZFlyRm9kUl9XeXN1Y1NTS3lHMy13SEpPNWw4Tnlyd2c?oc=5",
+"summary": "Ransomware Is Inevitable. A Healthcare Crisis Doesn’t Have to Be in 2027 - HIT Consultant",
+"india": null
+},
+{
+"title": "Hosts of Korea’s State AI Chips Were All Hacked",
+"source": "CASRAI",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTW16eGgzeGdFVkNCZnFtMzdJdGkwdl8xTXFKbU5MZDVLTDR5d3EwM2FZdmU4Ujk3TjRuRldyMVR3MGRIb1ZiVGt4U1BocnFlYWRtU1o3YWY4VHpfRnVJTGtPcExYd1dibzh0azZTNE5DZjV0YXp4LUZqX2FXS3lJRlE0WGw0TlF0ZVpSa2o4Sjk?oc=5",
+"summary": "Hosts of Korea’s State AI Chips Were All Hacked CASRAI",
+"india": null
+},
+{
+"title": "Wyoming Cyberattack Emergency Dec 28: Personal Data Stolen, Sites Offline",
+"source": "www.mcgoo.com.au",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFQ3aTFmblNXSWhvQjdBb2hLTENZWU8zOEpvbUhDT3dVWU9kUkE0TG5mcjRRcWJiVnFFTG54T1BucThzMllxTG0teVp1Tm0zUW1sQ2JUVEwtUzdmYVVHWVM0dUtMQ0otd3IzQ0pQZnhPazhicHc4M0JrYVpJX055UFN3SlFNQk83M3pfM0VyZEdhRllXQzZLd2lmZ29BUQ?oc=5",
+"summary": "Wyoming Cyberattack Emergency Dec 28: Personal Data Stolen, Sites Offline www.mcgoo.com.au",
+"india": null
+},
+{
+"title": "Fidelity's U.K. data breach calls for steps to guard against scams",
+"source": "qz.com",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTXQ1VGRUX1dXZHlJRF9kMDZiWVhVNFdoVHpnY3JXM0R5LVA0R2tfVFE3dUxfakRXbkQxOTVxOHVLYThlQTVzc2RWUm9sdllrRkNGYkh0aEJYY1ZhbTB2am9ZOHd6T0o4TkVOZ1pDNHIxRmtFMWRiT2p4OVRvakVzNTlnYVN4T2F5V1lV?oc=5",
+"summary": "Fidelity's U.K. data breach calls for steps to guard against scams qz.com",
+"india": null
+},
+{
+"title": "Sharp confirms COCORO STORE form data leaked on 198,466 people · Dec 29, 2026",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBucWFGcTRoTTJKeTd4UG9TQy1iZ1BLQ2xJOXJtX2N2VWFCNXdvWFpQR3hNQVNOSWhTT01FbDUzSXJXV0pPbWF2dUI4ODA0ekFnWG9GcVkxV1ZRNmxTelNwYnN4TTFqb1FxajBFWk52M3J1dw?oc=5",
+"summary": "Sharp confirms COCORO STORE form data leaked on 198,466 people · Dec 29, 2026 Hacked.com",
+"india": null
 }
 ],
 "OT": [
@@ -1470,6 +1470,13 @@
 "source": "finance.biggo.com",
 "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56ZDNVeDBsdkgwTDVXWDlEcDhFMkhWMkhDbWI3bHR4QkVhaGRRWVFZVkpBV00yT0V2UmViaHo3Umw1Wno0c2ZsTTBJTHlhYzcxUGw1RGZTS2c1T1doa09sMmJYeEZRVHpCWklpRWZzZXhhd0lUVGc?oc=5",
 "summary": "North Korea's Virtual Asset Theft Hits Record High This Year: $6.95 Billion Stolen as AI Helps Hackers Upgrade finance.biggo.com",
+"india": null
+},
+{
+"title": "CISA Malcolm",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+"summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, CVE-",
 "india": null
 }
 ],

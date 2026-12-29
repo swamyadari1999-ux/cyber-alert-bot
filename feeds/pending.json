@@ -1189,6 +1189,146 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
 "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
 "india": null
+},
+{
+"title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+"summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+"india": null
+},
+{
+"title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+"summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+"india": null
+},
+{
+"title": "November's Threat Data Points to Attacks Built to Scale",
+"source": "Halcyon.AI",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qRnp4c2pFMXFLZkpUOU9Gd25qWHlwTHdieURLNG5CdVJ4R1hzT1ZmeEg5cHFCbzdLcFktQmhlaTFTOW0zcHc5MllnS3IyM1BqVWh5alpJSkY2Ums3azFwYjU4eDh1RGFFU3ZFUVFoTWQtTEJEMDBxOTFZaw?oc=5",
+"summary": "November's Threat Data Points to Attacks Built to Scale Halcyon.AI",
+"india": null
+},
+{
+"title": "Google says hacker stole code of two widely available Gemini AI models in data breach",
+"source": "New York Post",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0p4T2hDekUzOG1mTXNQUVhDMkpKVWtrY2hZM3U5bUdnRl9PSG9GTHpaQmlTY1FhY0lxRHpILVdENGhISTZlay10WVRXS2hmWEZmc0dvQUZ5bmNSREE5LWl1SjJpWDdnd1BfQTlhRl9CRm50TFY5VndhUng0TE0zcWphc2JWNzNLb2h2a1V3enFoWHpxM2lhRzQ0b0VzVUVzNW5rWS1QdXRSZHh4?oc=5",
+"summary": "Google says hacker stole code of two widely available Gemini AI models in data breach New York Post",
+"india": null
+},
+{
+"title": "Gemini 4 Code Stolen in Christmas Cyberattack",
+"source": "CNET",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CT3pBdG5FbXdPUkVneG5nM3lCMi1GQnd2My1EVzd0SUNmdl9ldXhRTUVldzFVOXgyUzQteTFvQl9aSkJtZWI2bEw2Nk5STjdWUHUzMm40bUl0RnljZjJQREhyM29ZRk9lRGxQbGFkWHN2SDFDd3hSSg?oc=5",
+"summary": "Gemini 4 Code Stolen in Christmas Cyberattack CNET",
+"india": null
+},
+{
+"title": "Pincho Nation booking attack may affect 27,600 in Norway",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXVmdsR3ZNQTBRbURNZGhmRk8xdWdoNjlaaXRETzBYbHJ4RENpMFMyc3pCMVRfWnFsZDJ0U1hxeWJSVXpBRGstdGFnQjd0UExIMEVBdVZnRDFJZEppSmNQVktUQjVWdXg5MFE?oc=5",
+"summary": "Pincho Nation booking attack may affect 27,600 in Norway Hacked.com",
+"india": null
+},
+{
+"title": "MN Department of Revenue: Data breach could impact 20,000 taxpayers",
+"source": "Pioneer Press",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWl9CWHFIU1UwaU9lRkw0alpYMDYxUjdvdkEyQ1p0blNicjhhbktuaDBlUVE5M3hUN19wTGNldlJhSXB1cHlGS3MwUXUxS1VqMVViMld2YUV2VXZsS1V2NW9teHZUTHJscDdYbE5HR19WanEwV3Z4TXJjSUdsVDBUNkhHMjg?oc=5",
+"summary": "MN Department of Revenue: Data breach could impact 20,000 taxpayers Pioneer Press",
+"india": null
+},
+{
+"title": "Oscar Health Data Breach Impacts At Least 1.58M",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GZzZySXJLc1hNblVyVFVXYnVvSHJ1d0w4UDZvanV2TklfV1p3TXdlMTJ5SlpEMWZickR3dnRlcGpscENFUlM0RmxlYlIyVnBRQVNwTjBvNlVUV0UzbjliVVhKOFJwbDVIMnNB?oc=5",
+"summary": "Oscar Health Data Breach Impacts At Least 1.58M Claim Depot",
+"india": null
+},
+{
+"title": "KFC Japan Data Breach May Affect Up to 17 Million",
+"source": "Bitdefender",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnp1bTRsb0VCWVcwMnV4S0RSdEp5M1c5ZlExOUJFelhMWXNOZmJCNzhCV21zNkpoenB1R0pGbFQ5djFadzhBS2xvVUdMRXBVcWhqNVVrVHNCbWRuaXY5MEp1OEwzNEE0bGNPYXRLZXI0V2ctV21sQk1zUWZFaTN2ZDFyYUwwWFdiaFFQdEIyUV9IWXltdlhzNl84OFFDWXlYY1NlYUtR?oc=5",
+"summary": "KFC Japan Data Breach May Affect Up to 17 Million Bitdefender",
+"india": null
+},
+{
+"title": "Wyoming cyber attacks prompt state of emergency, governor says",
+"source": "USA Today",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0FYWENYbk96eEFMZGx6UFBTcGdvVnNvZk5sRlJrZXE3ZkY2VlZYdkpMaU5GYkFmNWZhV2RyUUwwUlNxaFlHUmxJWDhvYXRYdXJuXy1tb0FPY3NSRkV5bmVUeWRBSVdNbEtzcDlSTkYtbkZOWjNvdjBwNlh4RWl3aE9Jc0Z5bnVTbk5qRXlvNDBYRTBWaENtcTJuaU1mOEJIbll0RkV5ODU2Y3NaSGRwZm5NY3lkZkRVM1NzeE4yZDM?oc=5",
+"summary": "Wyoming cyber attacks prompt state of emergency, governor says USA Today",
+"india": null
+},
+{
+"title": "Monoprix hacked: customer data exposed",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFRPVTJRRXgycEhycThqM2pYSmx5Q2R4NkV1NDRXd2M1R0JRdmJzSTZNZi1LclNoQ2tvUmZnX0llM0JiQmlieG55aU1kT0ZHaHd2WXp1WExKUi1uaHhsVUI0OVI4dGJJNEtHVEp6dTlsbUtGWnJ5aW1tSWtDQ2lYb1pzQkxnTlItSEhmckFhSGppMkZ6T1RCUE9WS0o2NG1UUUZIVmFZWjE?oc=5",
+"summary": "Monoprix hacked: customer data exposed French Breaches",
+"india": null
+},
+{
+"title": "New cyberattack on Google in the middle of Christmas: hackers steal the code of two of its Gemini artificial intelligence models",
+"source": "El Constitucional",
+"link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOC1ONW5uYzlJVHBZcWtOblBIRWxJamU4VjJjLVNySnhvb2lEUFJNbER1SXZuMWZPMmJRMjd3RHBZSkZKNGJuZjFGMjg4dVBrYlRlMDh6bVRjdEMyMzdCMER0UFBPdVBXcTNQbV9zV3E1OWdfblhhdmk3SXBBWEZ3NWJlRURkYk1LVnJrZ2JzTGdTa2EtUTlCWTMzaERDRkhUQTdQWXVqZGwtU19UekNuM3gtMzNkYjRqRGZJSjluTE10RUJYYk9LbmlNd0IwaTFqV1BSZ2VKSEFGYXRYdGt3Uzk5dzdjMUxFa0t2aFUwT1lPeUx1bEt1UWs2YzlXY3VGSG1DZWY0R2wxRnh3QXlDZ0IxbEM?oc=5",
+"summary": "New cyberattack on Google in the middle of Christmas: hackers steal the code of two of its Gemini artificial intelligence models El Constitucional",
+"india": null
+},
+{
+"title": "BNG Bank outage delays Dutch benefits as Amsterdam reroutes payments",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XNFNBS2htVklabUdJYTBhMTJwZTJCRjdzQklDZlhzUjJSb05jNHV1V3J6QldnM2MySV9nSXFXbDVqOW5URnNvUU9Vb09FQVEyWFh3d3hFVERYNDhJSnpWYmNUdnJ5UDA?oc=5",
+"summary": "BNG Bank outage delays Dutch benefits as Amsterdam reroutes payments Hacked.com",
+"india": null
+},
+{
+"title": "FWC reports security breach involving Florida fishing, hunting license platform",
+"source": "WPTV",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakR6QjdLMXVwTUpERXN6bk1oVXY5bkdHeW9vdk1HbWV6eVNNUkJLVXJPYkVHZTlqZmRLZ3JJREd2M1ktQWxoeGtJbk5iR192Wmh6TnhLTUpQZjBuRHpQZGpwSldqdEQtRHA4RjB5UlI2MWpab2wwZEdNbXo5OVNncHA1RUJLd2FQbnNFcXpvQ2pKc29DVG1SenRic3FydXNIMHExWGwtV3ZxcGJjcENB?oc=5",
+"summary": "FWC reports security breach involving Florida fishing, hunting license platform WPTV",
+"india": null
+},
+{
+"title": "Indian Express data breach: Subscribers informed nearly four weeks after users' details exposed",
+"source": "ET Now",
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTNnZDdrOWJYc29ORC1kN0sxdGdHWFRXTlFLVUJLYXZobW04Uy1DeFNkQnJrbl95SWZtZHd3ZUxzUDM0R0kteWQ4S21UNUxCeHhZbS1RNjZheDFvcVR6NThSQks2cDl4LTUyYjJRdkEtcDhpUm1HaHFpd1ZxSEFZcHhSaXJIZU50aGEtVTVnaXNqMlJuaVlyR3JlWENPQ2JhcHlVNnNlRVl2X0xBb0ZQNERYbUUzd290Nzd6eDdVQVQzNGYyTW5DU2dQa3Z6RnRWeTZ4TUlTbkkyMVF4MUFVV3NR0gHnAUFVX3lxTE9ZeXVQMkV4d21kcFBkdjgycjBxTkxpMEJMRE9kS0dRX0JvWGhid0xmSHRGWm5jQ01HWkF5TzF0ejBXR2h1MHY4alBKbzE3OTdmcll0N0pDMkdVOXc4Vnc4OWN5LVM3ejk5X0taVXJ4dUQ3WlplNmZKWndaejZtQlZQdlV2b3p5RDc3dEtreTlGT3NreTd0aHBsbWlWaEdqcGlXMFJWUDFOZVlramFKM29BdDhTbDVlZWtVRmlqSDZiNHdCV0ZCc1dsOVBhaThBaEFQUEc0Umx3ZlFqWk1Sb1ppd1JOOTFzWQ?oc=5",
+"summary": "Indian Express data breach: Subscribers informed nearly four weeks after users' details exposed ET Now",
+"india": true
+},
+{
+"title": "Apple users in India issued second high-security alert in one week by CERT-In over vulnerabilities",
+"source": "Erithazhal News",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11RjZDX0huRHZGVWZsZHpHZDV1N01TUlF1YUxYM2dHa0dfTXNJSE14MHM2NGFMTnFxQ0dSRkh5NDg2MWRXTjFMNWlIS0RMQWRuclZ3?oc=5",
+"summary": "Apple users in India issued second high-security alert in one week by CERT-In over vulnerabilities Erithazhal News",
+"india": true
+},
+{
+"title": "Actively exploited: Validator Nu.Validator (CVE-2026-161211) - Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+"summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+"india": null
+},
+{
+"title": "Actively exploited: pluginsGLPI GenericObject (CVE-2026-52728) - pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+"summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+"india": null
+},
+{
+"title": "Actively exploited: GLPI Project / Teclib GLPI (CVE-2020-15175) - Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+"summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+"india": null
+},
+{
+"title": "Actively exploited: CAREL boss Supervisors (CVE-2026-149358) - CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+"summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+"india": null
 }
 ],
 "OT": [
@@ -1239,6 +1379,13 @@
 "source": "CISA ICS Advisories",
 "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
 "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and pot",
+"india": null
+},
+{
+"title": "Enbridge Gas Ohio Data Breach Exposed Social Security Numbers",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQb2xiX0FaRXJjSnVEQU1XdWkweFl1WGc3dm05dmJtM0MyMW4wUFUtOHg4LTFZcDZrQU1CdVlmaFlQQkNyazhaR1B1REV6NHJVZTg2VUZkRm5GR3VIX2ZaTXJFUzNwM3JRSjlMYktYTVFzdw?oc=5",
+"summary": "Enbridge Gas Ohio Data Breach Exposed Social Security Numbers Claim Depot",
 "india": null
 }
 ],

@@ -1,34 +1,6 @@
 {
 "IT": [
 {
-"title": "Attack after attack! Info Edge shares in focus after firm becomes latest to report cyberattack",
-"source": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQN0VRcHUzTzZMdDkycFA0STRvbi1PTVpIVHdzUlhKWDVqY1BabEItcFZmcUdOeHYxc0QtbEpTdlRuREVCNGJfeW5IYWs2S2o0VjNBQ2ZXdjZUYXlZNTZhZE9tQl9BekwzbzV5dnNsWXJTSW9WN2JrbDhJbVVfbk5xbmZQWE1HVGRpVTdPeHNYVHc0UmFZbzZsLXF5bDF6dmhTX0JQOXZPcHllRTRBWHJZTHZMZnRMRG84WUF3a3BxSUw2cG9IYjAwQm1FWU9kT2pfOG44c2NsT21DQXU2TjZsNmo0LXJ5NWdSbUVhQ2g5Y05IaHhnRHZpN2JxY9IBgAJBVV95cUxPM1BMdGZFcFBNTi1kdUxYY04tcGZ0Q1VWQ0duWVE5S3p0YVNFa3JySi11ZzBZWnVPTVBydEI0aEE3VUIxZTFIN1VzektZeXpxSkp6OXkxaEFNSkdtNks5ZVdiVnV1c1RGcm5FVkdiZkE2SGYxVlZrV1hYS0FiOUdvUDllVi1uQ3BMWTBjWTh6ZElyRmJaR0wyaU1hUGZTQ29YOERWMnk4ektRclR6bkR5QTc1R3hqTVZMZTdFQUk1ZkU4cTR2MFFiZW0zaU12dFExQmY0dXc1NkFrSXFma3RVVnNRS3F1eFlHOTY1OWZKLWF1NDVOeUVKZG1hSl9jcWR2?oc=5",
-"summary": "Attack after attack! Info Edge shares in focus after firm becomes latest to report cyberattack The Economic Times",
-"india": true
-},
-{
-"title": "Jeevansathi Hit By Cyberattack, Info Edge Confirms Data Breach",
-"source": "The Hans India",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSWprNXIzNktGdzAwTTQyRWlfcTJGNXVBQnpnVlBDaFdkVVktUXZ5SWNNeWtCdXpndlZJUGs1NVRxRlM0VllNMFdxRjdJMWFDRmpJV1o1NmVGb0d1dmhwZmlMamZwdFFsRlNMSmhhR0VYWk1QVllPdFYweGh6Z1FlajNBc0RNQ0xpWTZ6enBDdkRTVVczdzVOMkV5aTUyc0VBS2N5V3lB0gGrAUFVX3lxTFAzaFR2bWc3eEZDMkx4aWVVVUp1LUlzUWpENjRMNUl0OUt4SzZsWTA4MTBYMkd1Wi1sOUZHdG80RVdnUUVfbGxJZndPZ2Vucm9RVzBRTFRRb1dGbTlRc18xSjNoWExiQlRsSXo2ajllTEVtbHhxdkFsTnM4WEpCTmxhemNsNktiOGx0aHc3ZjFpbTY3QlV2YUtsc2I3ckR3QnN0MktEUjNvX0hOUQ?oc=5",
-"summary": "Jeevansathi Hit By Cyberattack, Info Edge Confirms Data Breach The Hans India",
-"india": true
-},
-{
-"title": "CERT-In issues second high-severity alert over active Apple exploit",
-"source": "TechGig",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1dkTWpQd1RLZmxMX3NqakJORmQ2aEd3cHI3a3Q0Mm03RnVoeE9iZlFOOUtkX3ItOUZsRVk0V2xRWE54ZjVGa19HQW9QU1dndERpTzV3WXV5V2xHS0Q3TFhnWXBNbzdhZUYxclRETDNFMkEyMVd3OXNXZGpJVVNvZFp4dnVhaVhDamNCMkt5V3pKOVRISWw4cWx6emVjWG5qczB4c0JKNW9NbzlHRDhPVVR2alo1azjSAbwBQVVfeXFMTXFMb2dsTTNid1RqUkg5QUYyblBUS3FwTUExaDduMDhsVVVEZlZ1NmhROWQ1N1lnSF9sNnR5ZDQ3UGtLTmdja0NWVTlaYkxOQVVnbFVwdHVvRHgzLTZDYTV5Y3dFQUx1dWE5R09yREtTLTRLQ3Y0ZlRHY2NIVjhVeVpqa1laNUNZMVUtcFhwQXV1Nm8tbXgxZnlRYzVhRUhPZWRRVm8yZXRrUERHZUNaZkMzNUxMNmRVSDhveEY?oc=5",
-"summary": "CERT-In issues second high-severity alert over active Apple exploit TechGig",
-"india": true
-},
-{
-"title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-"summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
-"india": null
-},
-{
 "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
 "source": "BleepingComputer",
 "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
@@ -1399,6 +1371,34 @@
 "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXFDdTFlUFhiT2pjRF9zT3BBQWk4dlpQbWxVZ1FGM1gzcjF5andXUHo2ZjlDYkpPMG5OR1RzYmN6UXhBWmdBX1ZRMGNMVEVRQm9na3VPbnlNLUp5WnZVUWNCY2ZMWDA4N2N4b05IZ0Y4RVp0RDhTek9Wa3JoRl9kNm5QR1DSAYoBQVVfeXFMTjkyUmw4MHFJSmJVbFBzcVJzbC1yeWZ1QzROYS14V2Fad0Z1TktkQTdLTVVNZ0pWb2VpQ01QQ1B4ZEtYX2xTTGw3eWxJYTU5U1BqUUxDa3FidVB6TVdzeUxLRXlmcUNyMTRaMGF4UW1NaFZhZzdfbmplenFBSS1IUWtseFpOVERaSGZ3?oc=5",
 "summary": "SBI data leak hit 4,280 customers The Hans India",
 "india": true
+},
+{
+"title": "Vendor Data Breach Early Detection Guide | Recorded Future​​ ​",
+"source": "Recorded Future",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oeDlYYVZUU2puU2VwM29xb25MZzNSVTk5UmlneHpXTS1wellnOXZUcURVV2c0ZFJZNzQ1ZTlSWW9fUThxcDlnTGQ3T2xoQ011VzVUb2N1c0tSc0RJQUlDSmt1cjRWamF3?oc=5",
+"summary": "Vendor Data Breach Early Detection Guide | Recorded Future​​ ​ Recorded Future",
+"india": null
+},
+{
+"title": "After cyber attack, Orlando Health systems to go back online amid patient privacy concerns",
+"source": "Orlando Sentinel",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZlZQR1pjNEdDTUQyQzlncFRTLWROdEgwT2J1ZVhZS29vSjZMeEV3WWZvSjZTRlhFUzFnQ3VrZjRzUVp1SXg5S3h3eGg4eVdmanlwUHdQSllQU1FZV2x2bHB0Ml9hNF9wV0hXNG9lRFZkd1JaUllrRjZrcUhQc2wtdFdaMUNnRzNDN2JiV0wtbnd4Y0FuaThmYU0xbjJ6V2g1aGsxR2tvM1pzeWNGQjdMeDNlaEtIaUNVLUh0ZWFRY3B6VjZTMHhGQ3pISTFVZw?oc=5",
+"summary": "After cyber attack, Orlando Health systems to go back online amid patient privacy concerns Orlando Sentinel",
+"india": null
+},
+{
+"title": "Pawhuska’s Payment Processing System Has Data Breach",
+"source": "Bartlesville Radio",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNG1ZVG4xQWExc25NdFJ3SFZtR1FJVzVDZENSZW9FbzdGUzlKYXFpd1YxQUZXYUNsejRYTTAyLUlXOWloTWdUVXBQWjZKcjYtQlBnR09RazJEYWdxUDA3TTU4YWR2MnZyX2VGcFVneVNEREFGNEdEOFMxRmk3d0R1aTZRZXBiVmExczJJYXlZd1lBaTJBVV9FMFBSUHVPUV9XMjQycjlIRklON09fcF9fOG9rYVYwLTZMX2IwYjJvS3h5TF9kenBYTVJUM3Q4S3VyRmZGRFBISlc?oc=5",
+"summary": "Pawhuska’s Payment Processing System Has Data Breach Bartlesville Radio",
+"india": null
+},
+{
+"title": "Google's Gemini AI models hit by cyberattack, versions of code stolen",
+"source": "Rediff.com",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjNqRnJnak5hMThJWTJZbmhVUWdacWl4bW5wSFZYdXRiVGxGRS04UTlZY2EwaHlFVG96Mm9HZmVjRHpOcG5hWEo0d2ZxQ1AzYXB5OUt4SkctTGNRMVBkdUhLYmdNMVNFYWpyTmk3dVF0dWRKNWs3N3pCMDQ2ejhwaHktcFZkdDFPcmZlQmpWT3RFdERFQzRWcWpIOGxVbzhEcGpaYTJFdGpROXBWV2RFMGRRN3M5UdIBuAFBVV95cUxQVGhaTzIxeG54UGRZcWdVY3ZveEYzOW5wS1B6cnVYRXdlNlplVDFxWVNwMVVCTTVuZnVWYjh0MlNISGFTSFk2eXB2UnBlSTVCMmJTS0NCQ25KSDczUzZST3dwdGx4M0RreTJQV1BMbzg5bmZjLTExNEs1TUNDMmFtU25aZmVMdE9SVERGb0t1dmRrQkJFekp0b0V2UTllX1ZZX0tSQTYyZUw5bTN0ZF9UdVpsMEVJejEy?oc=5",
+"summary": "Google's Gemini AI models hit by cyberattack, versions of code stolen Rediff.com",
+"india": null
 }
 ],
 "OT": [

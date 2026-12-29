@@ -1035,6 +1035,160 @@
 "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNdm5GOUlNQjVfNnB0SEQ3Z3E4Y25Hd3lFU2thSXJGUTBNUFJrN25DV3ZCWEk1d3pBalFzNTRLcGhZaW5RTHEzd0dNc09jT2VDcXhSSHY5c1g1WnlzOEdDNXUxSE9XOXBOOEFzS3pLQUtmMHdzU294YWJrSGFaVGpFS241dk9qRTVsSTdJYWhnTEM4Z0JUajhsR29hWk9JUE9yZUlxUlFqSFQ2bklhU3p4SXNKV05uOFJKSXN4QnZ1QXctMVVXVzVBZHR3a1ZXR1ZVNEV6c2x4Qnd3MG5tdzZubndtOEJtUkl0alVaQk56T3kybzRhVWp5U0NyUFZaTVhiMTlYNmdsd1hiSlFPSjBXd19DaDdJZlRCclhXaUJubjA4UHRTOS1HWU4zOTlwVXc4R1RvZm1GWEtucE9BWUxmS1dSOFdOVU5MNkFxNXZVdko4Vjhvbm56VWRaT01IcERXSmYwWTdDZXlrQlnSAfACQVVfeXFMTkZVTDRJNXFpMHlRdTJWckNfOVBtLXFLMGljTlJXQXRGZDZQNGxkSERNN19FejBCXzhxbzdTbmEtc25KS0p5R3RjZ2NVcTRFbUg3MWhHcTJwb25pWDNuUGQ4SU1BS1pBMFF2YlZuYUVidU9TNHpPckdNY3c5b251Y3JoN3FsQThaRTJZOXV2UnlzMWNkZDJfc0N3ZW9GVUR4eTAxUUYtaWYwcF9TSVBiZnZoMlZaYnd1UzRzYktvY0FrdzRKNHRkNVdVQngtdTFsWEI4Ym95OWMxZzBqcWhKVmF1bUtlN1p3RVdaOElxNXQwN0dMVVFJVkloWFM4a01YSFlzcmhob1loUjVwMThoV2hsSjJjLUpzdGFfQkYyNTFfNkpvMjJGdjhHbERSMUV0NjVQRklSZUpIaW5KMkZ4YWZjMWtLWWdrSUNnY0VCVVJNSTdDX2FiTXhKVjNSWjBRZzBIcGF4N0F3TlFFd0pkRzQ?oc=5",
 "summary": "Shah Rukh Khan’s production house Red Chillies Entertainment's website gets allegedly hacked, showcasing The Times of India",
 "india": true
+},
+{
+"title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+"summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+"india": null
+},
+{
+"title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+"summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+"india": null
+},
+{
+"title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+"source": "The Record",
+"link": "https://therecord.media/starlink-hack-vienna-students",
+"summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+"india": null
+},
+{
+"title": "South African Port Giant Transnet Reboots After Malware Incident",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/",
+"summary": "Transnet declared a major incident impacting its NAVIS terminal operating system",
+"india": null
+},
+{
+"title": "OhioHealth Data Breach Affects 3 Million Individuals",
+"source": "The HIPAA Journal",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BTjFpVExwWVpYN1pTQkJpVTA4Nk41STc2eEFLNjN5WUh2ZlRNNU5uRVZaZnA3ZnIwNVpScFA1T2gtclduaTdMc0Y1czFFZUp1S3pOcnVCR041cFJma1ZCMktR?oc=5",
+"summary": "OhioHealth Data Breach Affects 3 Million Individuals The HIPAA Journal",
+"india": null
+},
+{
+"title": "Online hacker group claims to attack Tennessee Aquarium with ransomware",
+"source": "Chattanooga Times Free Press",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT3ZLa0g0UVBKZjJqZmVlcElXcUFqaWNjOGl4R2JTR3JmSDB4Q0xWTWNqWXo5S015Z2VSMjV5LTUyemhJQnU1eG9Xc3JFYUZYU2NtSk5JbjhScnNBUDg0RkVYRDY1YkcyakxpQjUyeC13Sk0ybHVtUlBlZkpPMUo3VG1oakFXdzlvR0M2c3h4QTNyaGt1ZTVpaDlFZU9qbkJnNXk5SFByS1NXbktVdmcxTjNNUUxoOGZwdTJvNQ?oc=5",
+"summary": "Online hacker group claims to attack Tennessee Aquarium with ransomware Chattanooga Times Free Press",
+"india": null
+},
+{
+"title": "Berry Bros. $325,000 Data Breach Class Action Settlement",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDLVVYNXB1UzJHdmM2NjMtRlNDb1kwQ0J3cnRoV0w4RG4tRDNFekJjTXNIc1FseXd1VGxBUGRyc0FWYXh5ampsM0xKbnl6MTJ0YWUtUWVGZGRZMlkzMVJ5UHYwNHBxLWtOOXB3ejVzVjdFNlJVWjhrWnhLajM?oc=5",
+"summary": "Berry Bros. $325,000 Data Breach Class Action Settlement Claim Depot",
+"india": null
+},
+{
+"title": "Empower FCU Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LSEhDcDJyYVV4WWlYNWt0WG1FLWx5d0lGUk5XeGtEeE8xZ2FENWdzM3JXNXZyRTlkX3ZEeERkemgzOXNrTzNfYzlpTkV3YnZ1cWR0S1h2bUhRZl84YnBtVXZJSmYwQ2pSYk13MkZMYUdWOVgtYS1MeU53?oc=5",
+"summary": "Empower FCU Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Google hackers steal code linked to Gemini AI in cyber attack",
+"source": "The Independent",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTJMblkyM09fbWZPakZtUDY0QkYzMDJyeDdHUFp4TmU1cUE5eVlEdkhZSXdZd1NGaVNwNzVtNXFtbWZPMDBQWE5NXzhVV09Va01VV2xSNS1fZ1hBeFJUUDJWTlFRWHpiVnJkcDJWVUlGaVY4NnFReTl3emxNcFhLX2lmRUsxdzRsMDJOUWVzSUlhNkJfZV81c2N3?oc=5",
+"summary": "Google hackers steal code linked to Gemini AI in cyber attack The Independent",
+"india": null
+},
+{
+"title": "Rexel USA Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QclZZX2dpemUwNy1ISDEtdFVfanVXVXpMWVV6Z2kxVXJ4cmUwUG40d0RRdXVxZ0o1VFZGTWMyYVI5ZE1hSDBwZnN5clpScURkMFVaT1dYTWlPZWRIaE10VllWN0ZXdVBGaFJUOE1KTU1JT0dudjVv?oc=5",
+"summary": "Rexel USA Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Empower Federal Credit Union Data Breach Exposed Personal and Financial Info",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94dkFrcm9DS2Z5VjJjWVduUHBCclpQQ1RiWlBjci1SQ1RSOHJLbEhLdGhTeHNJSk42dGNyajEtaGMtWVlGanRRc3hjXzJjTWZOUmh0X1ktcDRwZ2lnM1BRbHlwR3NLaGtLUnc?oc=5",
+"summary": "Empower Federal Credit Union Data Breach Exposed Personal and Financial Info Claim Depot",
+"india": null
+},
+{
+"title": "Endowus says vendor breach exposed client data, no sign of account access",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORFVMMkcweFhHNFZaVHk3SV9zSllsYnlLY2NBU3QwTGt5cktURXpEYmlDZTRYQ0paQVRXRGtLWEdNTjZpdEZ2Nk56M3VaQXY2amZlemJaTm43TmlFdDM2b3R5c1RHTUU2MTc1SFNLQTZxa1N2Rm1vcmZlb1pOUmhuSU05Q20xTTFDenBHYVJLSlJfS0k4M3d3cDhtaTM0NjEzX3MzX3dON0ZSUTlvNnVibmtNS0ZUbkZXM3VIdHh4Vm5Sdw?oc=5",
+"summary": "Endowus says vendor breach exposed client data, no sign of account access Reuters",
+"india": null
+},
+{
+"title": "Rexel Data Breach: SSNs Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mZC13RG84VUthOU9YM3VvMjVrZ0Itd3ZsazdJR2RnYnlYVVlhYnJVRC1hRm94UzlvdHlsalVrQkhaY0xEZ1A1M3dZbHlmdWlBMGRBNDRCZ2FXMFF1cHdwRW00TFkxN0U?oc=5",
+"summary": "Rexel Data Breach: SSNs Exposed Claim Depot",
+"india": null
+},
+{
+"title": "Google hacked at Christmas: a hacker steals code from two Gemini models",
+"source": "French Breaches",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFNvMWhWaW1IUlJtM2NjYWQyS2lMS1RHUkw4bm5sWVNYdUpHeHRBZjhXeWl5WkdmWl82SDd5aDFVX01ldXhSRmktR0kxNi1WWWR1NUhvRmNvYldkbnNocGI4TVh0ZjBuM2JXb2sxOXROMG8xQlBhUVFRaE5FZm4zNVRMWG9TakE4cHZneFVoUQ?oc=5",
+"summary": "Google hacked at Christmas: a hacker steals code from two Gemini models French Breaches",
+"india": null
+},
+{
+"title": "High-tech military comms at risk of being hacked? Then it's time to go old school",
+"source": "Forces News",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTlYzanZPeGR1U2NLOEVHLWZadEhDMnhhc3JmNEJiX0xpNFRNYVMyZ3ZOeUJ0SzFwRllIQ1FlSUdxVk82TnM0OXVWMklWMF9kS1l6OFg5Ukx5X1k4ckt3d0l0RHNUTERidXIwOTNDMFZaUDJZamU2STVfWnlhTTR3VFJwanE1b0JiRXIyRkdmTTZ1enp2TEE4eUo3dUJRT25JNzd2QU9vMlhXSGo5aDVYeERCUngwRXFfQXc?oc=5",
+"summary": "High-tech military comms at risk of being hacked? Then it's time to go old school Forces News",
+"india": null
+},
+{
+"title": "Google says hacker stole code of two Gemini AI models in data breach By Reuters",
+"source": "Investing.com",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaF92MmVld2VLSEo2TG9GMWE2S2ZzMlphNlAyNnFEWFNseGVLa2FobXpZeFVCOUV1U2kyXzRjOVNHRXVNSHFjYTdEdlI2STVubU1NeDM4cEtUc2hIY1Y4ajluRWZCcjVsNkQ4YUQ1OGdsd0hYWG1pemRxWl92dU1LbkNtb1BYYlVvaUtJcmRoZ3UyWHpHSk1CNF81Wl8xenpseDdySHBUYVFUc1BhdUg1c1hWYldIaU51aXZvTUE3R1dvNWhwTjFyRE00bVNTN0ZKbHZTMFhVcUxWUQ?oc=5",
+"summary": "Google says hacker stole code of two Gemini AI models in data breach By Reuters Investing.com",
+"india": null
+},
+{
+"title": "Southern Farm Bureau Life Insurance investigates recent data breach",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaXl3ZWRMLU1USTZmUEV3R3A2ejJSOGgweER0S29uR2diMXBYUk9DOW1xS2t2Z0NFdllrZkJiTFlJVjNmVDZfbmJtSFNPal8taWFHeGx5SzgyWVc0M1lqVjBFNW1vUml2RHVPMGdSR0Jxd0hhSnRsZDZXbnZ2N2RmcGxnSVAtLU5JZ3dDS3VadjhVVlE?oc=5",
+"summary": "Southern Farm Bureau Life Insurance investigates recent data breach Yahoo",
+"india": null
+},
+{
+"title": "Google suffers cyberattack, hackers steal code of Gemini 4 Hydrogen and Carbon AI models",
+"source": "The Statesman",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmdmTWFGQTYyRXBzOU1GLUdZZVdnWjFvck96cU43eWlEUlEyVEJoYkJsN1ZDTUplVnFpLVRDNXdybzZBRF9leURhX1BBcVVwVEZuX0lVWVRxQTd4VV9CZGtOYWZmTFU1VUduNGdKel81eWFULWdqTmo3dEpBVE13WlF1MUdtb0dWRVAzZmJvRU5FQjlQSnZ5M09UMmVTZ0pSc19XMl9PR1BnVlZXaVVPaWtHSS10VnYzR2N3WXBvejMtTU9XVkRCQ1NySl84VlpwaElCaNIB2gFBVV95cUxOVzVSSmZ6eHo3Vk1uZ1pzVTljbDJ5Nk9DTkR4b05WSFl2R1Z2aUk1ZExLQ2ktSk5ZWTVBdjRBc2o2d05yZGJOaGNaeGkwU0RnNERDQ1FiZVAwYTktbVJ4YmFaNmJldXJ5SWU5T290N1c0R1M1REVjZS1rYU5kVWxoLVNrTXI5VDhlMWtseldRYlhlbjZGT05OeFVZMHUzd1VTQ0otTG5qdFFiZ3ZMbmI5SDJIQXVHUmItYVBHblVZanREbHRQTHJ0Qm9renllUi1rWG1NYVJDZnY3Zw?oc=5",
+"summary": "Google suffers cyberattack, hackers steal code of Gemini 4 Hydrogen and Carbon AI models The Statesman",
+"india": null
+},
+{
+"title": "Starlink Dish Hacked by Two Students Through an Ordinary Ethernet Cable",
+"source": "Yahoo Tech",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGN4b3p6SmVqWVlmS09CTURxMl90N2xwV1pRRFUzUnB1eHVkR2JoVkFHaVhxWGxKVkRNNDJ5RUlWLU5YRmF6eE0yejVVajFYb0RBWHF0dFBHaEdjYnVfUk96WVpZcmtPSWRrVlplR1gyZm1ub1lqYjJtRjRHVnVIMjM2Y2dBc18wa2JRX245YVB0Uk5iaU9vVXVB?oc=5",
+"summary": "Starlink Dish Hacked by Two Students Through an Ordinary Ethernet Cable Yahoo Tech",
+"india": null
+},
+{
+"title": "Jeevansathi hit by cyberattack, Info Edge says hackers gained unauthorised access",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORXM2b0pvM01tZlc0LVZicFctQUdveVFJWDRLZVZSZVpjb0laWE1jV0NZZlk5UTB5OTFSNFEtRDlmY2pBNW1SakRrdHJpZWE1MC1QV3hVc081T25wVEZmM2tkUTFFdTB2WGliUEhwRnM1Zi1uR2ZYXy0xX2hrQ2EyMnRRU0dBYUNoS2hYOVltNXpfS2ltdkRmRUo4bWlQWWdTSENUNTZHVzhJMm8tTk1OYUJWOFdrZktEM1JyOFVyMkY3MHA1UERIT3YzRnlLWlNUWEx2MWw3N0VHQkZWNTMzX9IB5gFBVV95cUxQb2F1NGYwTWtPbWhaczBYM0hZdEphak9WVGpaSFZoNjR2YlBBMlFESHdXMUl4cVBWOWVNQzRvaXZEazF3MTlVLWpaaFh1TjRFNDF4cEt2LTJBV01NN2VFeGlvbmRvUzl5Qm5UQURzRFdTWndSQWg5ZDlFS3hmQjBNUGV5NklxODg0bGVBbjd3bE9IbUdTdnZNeUR2NExka2NXaEZfWGFiTEswRVFfQURxNHdhX2VUOTRrTXJXZmNJZ1FmOHZPVWVVdk9yT0lnLThLQWtEbWhNZTZoNFdsaVJUZDF4M0Q4dw?oc=5",
+"summary": "Jeevansathi hit by cyberattack, Info Edge says hackers gained unauthorised access India Today",
+"india": true
+},
+{
+"title": "Actively exploited: ServiceNow ServiceNow AI Platform (CVE-2026-138442) - ServiceNow AI Platform Unsafe Reflection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+"summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+"india": null
+},
+{
+"title": "Actively exploited: Apple iOS and iPadOS (CVE-2026-145459) - Apple iOS and iPadOS SQL Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+"summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+"india": null
 }
 ],
 "OT": [

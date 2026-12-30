@@ -531,6 +531,104 @@
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHFwNllNZVlCbk5OeENVdEhCS3pTdnBFYTNjRXRrdGFWaW1RTVRjbm1KSEllOHF1Umo5TFRFckZvbld2V29wYjM1bUl6RlpqM0ZqLTNvdFVmd2huMjlQNEtCMTZic2tXNzF6alQtTWdyWDY2RGF4LVFWZXJVNjJDejZVbWtrcE44MW4zLXhXeU1PejU2R0piSTZyRUlvcUN5M05rM2J5WEFZeHR2akpzODNiRQ?oc=5",
 "summary": "Bank of India Cyberattack: 67 Accounts Compromised KarloBag.eu",
 "india": true
+},
+{
+"title": "Apache Software Foundation discloses breach, resets credentials",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+"summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+"india": null
+},
+{
+"title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+"india": null
+},
+{
+"title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
+"summary": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers",
+"india": null
+},
+{
+"title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+"source": "UK NCSC",
+"link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+"summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+"india": null
+},
+{
+"title": "TWRA Data Breach: 3 Steps for Go Outdoors TN Users",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0lwY1dRRDRKblNyMXBaX29yTU5MRGctNTdSbVIzWHQ4Y0VWSXcwdTFMbkoxaEZPSGtNRlYwSDlLVkN0dThYLWJvSE5YcW40cnBpajFaZ3dVR0R1dEF2SGNNT0k4RF9MMXhQSEUtX0RtTkUzVG5fdnZ4TjI5UDQ4ZXhLODRaT1hRNzF6VlNnLXhNeHlMS3EzcmNjUQ?oc=5",
+"summary": "TWRA Data Breach: 3 Steps for Go Outdoors TN Users shattered.io",
+"india": null
+},
+{
+"title": "More than 200K Texans affected by Quest Diagnostics data breach",
+"source": "The Business Journals",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzB6VjZNSU9JVExUSmNuTXc3MGpzbDVmLU9KV2pkY3JhR01XajVocV9MQmR3NWVNQjRyM3hBU0JmVXFtTDJzZG01RUppeWUtUERhUG5RejRVaGpkejVhWEFEYzNzczJkUlZ0bkhZSjhvQi1oQXl5TFZXWF9sTlRldzVzckFuMERmR3Z3MmhkWQ?oc=5",
+"summary": "More than 200K Texans affected by Quest Diagnostics data breach The Business Journals",
+"india": null
+},
+{
+"title": "Two French parliament websites hacked days after massive land registry data breach",
+"source": "Beinsure",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JeG9vQ3hpNlppWFNzZk1faFpScnQ0STZ0U3dlT3NkOWFuUUJfQldSTXhPNEhFcjhhQUxUa1RMMGR1UnBWRFYxaktwcFJEc3VyRWNrRTVPcTdSN0dTQVJXdzhPYVlSNWhfSVJfd2tUVVVOQQ?oc=5",
+"summary": "Two French parliament websites hacked days after massive land registry data breach Beinsure",
+"india": null
+},
+{
+"title": "Backloggd Data Breach Impacts 1.07M: Login Credentials Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LZU50OVV3NmJ0SFZncTZjRkJ4eFZxMHBwdHhianViaHU1RFM2WVN1c3Izei1sTjlTM2JPSDVjd21ERTBtOWlQczRuVTJzRTRzSGgtVmhqTGFWZFZWMWdxMmdhMlZ5SGM?oc=5",
+"summary": "Backloggd Data Breach Impacts 1.07M: Login Credentials Exposed Claim Depot",
+"india": null
+},
+{
+"title": "Coinbase Thwarts Major Cyber Attack Amid Reported $87.5 Million Loss of Corporate Funds",
+"source": "FF News",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZYjdkd2FQU0pISktKX2czZXg2YmRCbDRDQmFRa2h0VHpXSXVNWUdUeHRlZnZYTU91QTczc1k5dVZ5M3c5Q1BlMERpR20xX2p2eWNGajZ1SUpLMF8xelJ0UThDZ1hITUU4cm1WMHRibmV0QQ?oc=5",
+"summary": "Coinbase Thwarts Major Cyber Attack Amid Reported $87.5 Million Loss of Corporate Funds FF News",
+"india": null
+},
+{
+"title": "Bert Enchères hacked: data theft and fake Amazon emails",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWdMV3FuaFZPVzhsVS0wd3E5MTY4akpfeTAtTWZ6a2ZJdGY5bG5RcUVWVWxZR2xZdHJUUnBZMFhVWGN0dVk4X3BRdTQ1aU9wTUlyOW9wbEdBX2hKdWl3dEFKOHBnTU1EWnU4bFMxX0w0OFJUa2JldWZWLWVPbEVBYnhIeXlfZG5QX0phNUx4dFJpYnVEV3B3YTBkU2VtdkNYc1BFZ0NGSmlZdw?oc=5",
+"summary": "Bert Enchères hacked: data theft and fake Amazon emails FrenchBreaches",
+"india": null
+},
+{
+"title": "Apple Users Alert: CERT-In Flags Exploited Flaw, Urges Updates",
+"source": "India Business Trade",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRU9VRzNwalRId1U2bjEyLVM4aTJDcnM1MGkzdGZtZmZ3OGNTUC1VV1B2UjBDeTBrWldkOUc5dzNUdGhtN1U4LTJIMVFNb3Z4UTRyUHFIUi00akZla2lvN1ZCYW0zTWZ6c2plMmNxaDRLR2R1eVlnS3hwSDB1cGFxYWsyZEU5aERmYVh0SVFHbmYwYjJXN1BnNXd3?oc=5",
+"summary": "Apple Users Alert: CERT-In Flags Exploited Flaw, Urges Updates India Business Trade",
+"india": true
+},
+{
+"title": "Actively exploited: Quantum CatDV (CVE-2026-156442) - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+"summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+"india": null
+},
+{
+"title": "Actively exploited: Quantum CatDV (CVE-2026-156441) - Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+"summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+"india": null
+},
+{
+"title": "Actively exploited: Six Apart Movable Type (CVE-2026-125615) - Six Apart Movable Type OS Command Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+"summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+"india": null
 }
 ],
 "OT": [
@@ -561,6 +659,13 @@
 "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGhqMDJYUWt2eE9jenBZUHBoYXp2Wm1pR3RDaFhWOFBrVmlpM2VkVFJhSWl1ZFlWVXpzMW1RbmNEb195R0k5emlBbzZxMEYzYlVnaXBwaHJZb1Jvb3RRVDhGR2c3VVdqMlFFd1Z0MmdnV0Z1dUZoRGNHT00wR0VmNFUxeGw1UjRJdlNUYk5rNElTYUtoSWpvd1NwN0dkSHZHMkdWaHltLW5kTFBzYXBHY2RpN04tcW5mWnlJYTY2YldNRGF0R041RXphQkF2R0hNbmc?oc=5",
 "summary": "Cybersecurity News: Gemini 4 model code stolen, Wyoming declares cyber emergency, Dutch banks take services offline CISO Series",
 "india": null
+},
+{
+"title": "China: Financial System Under Cyberattack as Hackers Use Companies' ERP Links to Drain Bank Accounts, Prompting Police and Bank Warnings",
+"source": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yeE55OXhCSGpfbV9CUlJZUVUtS0pjd3F5clJUMlFCc3pnTFVIOGw1QWNoZk1pQWVvRDJj?oc=5",
+"summary": "China: Financial System Under Cyberattack as Hackers Use Companies' ERP Links to Drain Bank Accounts, Prompting Police and Bank Warnings Howl.Link",
+"india": true
 }
 ],
 "last_digest": "2026-12-30"

@@ -433,6 +433,104 @@
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXJqRXFXdF9NZ0RJVm5jQ3ZGUWhocm5RV0hibWEwaUhlT2l6dDduZVk1eVpRUEdyOWMxb0ppcFFXMG1xdzFsdDhaeUl5cDI5eDQtZE1VY1RYUGhqNHlZeUQ1TnE1ano1VWhfVXE4a3lJUXIxRW5xb285YU1wVVZQSFBtejRKRWhXS2wtWERoMC1GeU9ZMS12b3JEMU5tNXBYZ25WU2ttUnNteVZvaWdZ?oc=5",
 "summary": "Lausanne confirms personal data stolen in cyberattack SWI swissinfo.ch",
 "india": null
+},
+{
+"title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+"summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+"india": null
+},
+{
+"title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+"summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+"india": null
+},
+{
+"title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+"summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+"india": null
+},
+{
+"title": "Two Students Hack Starlink Dishes Without Physical Access",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html",
+"summary": "Two Austrian students remotely took full control of Starlink dishes by exploiting a flaw that earned them a $100,000 SpaceX bounty. Two students in Vienna have found a way to take control of SpaceX ‘s Starlink satellite dishes without physically touching them. Georg Felber and Johannes Berndorfer, working with the Gerfalk research group at TU […]",
+"india": null
+},
+{
+"title": "Empower FCU Discloses Data Breach; 345,000 Reportedly Affected",
+"source": "CU Today",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanN6VHpmbTJiUGxMT3c2NTN5NndVZm9WNENIQXRkdG5DY1RkSmFILTJVRzRNRVB5VWhvVTloWU9JdzVYMDV5V0wwUlNKVUxLX2xUWTNBNTZVX0NZRWdGbTB2Y29xZnA2SHljZk0tS2FNZ3ZKc2xkajJIRERJa21yWUp0QWFnWGRSRDFDT0E4QWhvOF9PLUxabXAtZVdISWs?oc=5",
+"summary": "Empower FCU Discloses Data Breach; 345,000 Reportedly Affected CU Today",
+"india": null
+},
+{
+"title": "Lantern VPN data breach leaves Android downloads at risk",
+"source": "Bitdefender",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRkNEcUdSeXV6WkkweWVwaFJ3ai1YUngzLXRiREJ6Tl83Zi15aVAzdFZTckZPeV9BZVFFRlY3MFNOaUlwcmthWlkzRFAxRWNwVEE1bXhRMUk0c3FzaUp5YlBfQTM2U1JyUVkxQklwU3BpdlpQQ3FpU2JBRy0yR003eFZENA?oc=5",
+"summary": "Lantern VPN data breach leaves Android downloads at risk Bitdefender",
+"india": null
+},
+{
+"title": "Justice Ministry to overhaul immigration websites after data breach",
+"source": "The Korea Herald",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jdDUydHRnQTROYlJKNkVLeXVDOXdmZVdLQ3BFaGZJMG9xNkg5YWVNYjBWbFdkdEZ4SUxuMFNRTTV6NjlWaFZyTnRJVFBDcVp2WERXUGNnNA?oc=5",
+"summary": "Justice Ministry to overhaul immigration websites after data breach The Korea Herald",
+"india": null
+},
+{
+"title": "Riverside Resort Data Breach Settlement: Claim About $50 Without Receipts by January 4",
+"source": "Digital Boom",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vSjA2aVNJUENRdlFTbFNFNkFtenh5ckpOZ1REdkEzaUNocTNXcldKdFNfbUwwLS1WMjlNZW13OEEzaFNzVVZXcU1Ra1pDQmxEWGxoMGpIemZ5bXVVWGNuLXlzMXZmOXJScWFsZ01OUkYtekg1d24tZ2E0c1o?oc=5",
+"summary": "Riverside Resort Data Breach Settlement: Claim About $50 Without Receipts by January 4 Digital Boom",
+"india": null
+},
+{
+"title": "Libertic hacked: sexual orientation and private messages at risk",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMDR6Z2I5M3FhX0pNWEFweEJEUHFFa2FZYzJHVWxvbWtOTDI2X1UzNS1nYkdvTTRrbGMxRGx3cnNuU3cyQUlqZ3I5V3ctOW5Sdm4yWmV2bVl0U2x1dzlOSDQwYnZ0RlhsR1o4Z1lTdXpLNWl1UGFXUVB0X3hCbkhkRmdRckdhREp6clQ1bHQ2MUNocUFrODBzR2N0eXlveWd3Zlo5N0xXTGo4eU0?oc=5",
+"summary": "Libertic hacked: sexual orientation and private messages at risk FrenchBreaches",
+"india": null
+},
+{
+"title": "Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely",
+"source": "GBHackers News",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQS0zMWRaaFJkbDh5WkxtRV9feV82R2kzeHJ4bkx3aUUwZlNHUVJLQVJ1aWlEUmNMaVlWcjk2UlZ6QkhEUHA5UTYwMUxkRGpydTIzS25kSGhUaVRSYnlHSE1PUEdJUkxhc0JrNGN2MzBqQ3V6SXRXbGlFVWttc1NNSG9zQkRRWVI30gGOAUFVX3lxTE0tRU1TWHhZZHhtdHhKdlhkQm00OUVBU1RhOWpqQ3g3Yk1WdmhqZ3dicHhScVh4aHJNM2xDV3lVSHpfM2RqUmdYTU80VURlbk9UMHFyVmsyQllvX1N1dmUtTkotd01oUE1LV1dxSWQ1V0dHSVgzZHEzRTlTbzlMeVNSTFdFZjFVLVlDcHhHMHc?oc=5",
+"summary": "Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely GBHackers News",
+"india": null
+},
+{
+"title": "Wyoming Declares State of Emergency Over Cyberattack, Activates National Guard — Fourth U.S. State; Personal Data Also Compromised",
+"source": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WZkJZc0pIZTBFeEQ5b3FxRDhQTlJQMWoxamF3WnROeWlGSnczdXBLTFgtQS1fdDF1b1JMVHJla0hPTVA4QmU4OXktYXRmX29hNkFEY01pNVQ5OGZmb21iODJEcjZ6X1RnTFdSV1JyYXJ6NmxBbXc?oc=5",
+"summary": "Wyoming Declares State of Emergency Over Cyberattack, Activates National Guard — Fourth U.S. State; Personal Data Also Compromised BigGo Finance",
+"india": null
+},
+{
+"title": "Ministry of Justice to Overhaul Immigration Website Following Data Breach",
+"source": "Aju Press",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETTJVRWtfQl8ydmpEdE1ZUmhQYzBQd3FqWGFrRVZTVkJpSHdwTDBYNktYQlZiTzBzTTR6QXhvb0E4Tk0zMG1Ma05wdG9kUmtaOGNyMjRZdk42anc?oc=5",
+"summary": "Ministry of Justice to Overhaul Immigration Website Following Data Breach Aju Press",
+"india": null
+},
+{
+"title": "Endowus Nightfall Data Breach: Were Accounts Accessed?",
+"source": "Gridinsoft",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OZ1FycDZsQWNMX0k3QS1fUjNaRFo5LTZhaF9Mc2s4N0VKUXM4ZG1WZk1HQXg4OUc3Mk9DVkNHOUloNnRKeGViUTlrQ2J6dVplV0JRczJ1azRZX1JNUUxWcnVsR0xsR3VVRkE?oc=5",
+"summary": "Endowus Nightfall Data Breach: Were Accounts Accessed? Gridinsoft",
+"india": null
+},
+{
+"title": "Bank of India Cyberattack: 67 Accounts Compromised",
+"source": "KarloBag.eu",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHFwNllNZVlCbk5OeENVdEhCS3pTdnBFYTNjRXRrdGFWaW1RTVRjbm1KSEllOHF1Umo5TFRFckZvbld2V29wYjM1bUl6RlpqM0ZqLTNvdFVmd2huMjlQNEtCMTZic2tXNzF6alQtTWdyWDY2RGF4LVFWZXJVNjJDejZVbWtrcE44MW4zLXhXeU1PejU2R0piSTZyRUlvcUN5M05rM2J5WEFZeHR2akpzODNiRQ?oc=5",
+"summary": "Bank of India Cyberattack: 67 Accounts Compromised KarloBag.eu",
+"india": true
 }
 ],
 "OT": [
@@ -456,6 +554,13 @@
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0V4V0IzSkJfejlkZVh6SnB4Z2VQV1BlQzBxVWZONEVLZHdVU0FPNEdLUE40WkpPLWp1SWQ2dkRPZ2QwYjQ3UmthZmN1S19UZFplZ201TnpPcW9jQWxzLVBubUgzUmtrUWNSTzRWR3psZDE0UGJSVnJXbzZ3QjQzT0ZjMnd4andPNDlOQzRYSHlTd0JVX0FPcmQ4VXBhNU10RXF2ZnVMM0M1cmdXb04zT1pYb2TSAcIBQVVfeXFMTlRnTktJU2JwVW9zNUYzWmJtRzVqWmRqSlVCcU5VZmpkV1N1czdnT0NIX0pxZ05KQUN6SFJxTTM3U19WZTRseW5nNUtwRHpRMi1hUXA2WEpNOGd4amFjbFpWMnVRN3ZkSVN2WlhlS3pVMUpHTFBzR1VHb2w5cUtPTzBtWDR6ako5eWdZa2dIdWk0MVdweS1OM3ZhTXFUc1dhOXNVVVpvWnljVm5QRjlQNzBLUlBRSWE0Zndnc0JkZkVWVGc?oc=5",
 "summary": "Google Hit By Christmas Cyberattack, Code Of Two Gemini AI Models Stolen Outlook India",
 "india": true
+},
+{
+"title": "Cybersecurity News: Gemini 4 model code stolen, Wyoming declares cyber emergency, Dutch banks take services offline",
+"source": "CISO Series",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGhqMDJYUWt2eE9jenBZUHBoYXp2Wm1pR3RDaFhWOFBrVmlpM2VkVFJhSWl1ZFlWVXpzMW1RbmNEb195R0k5emlBbzZxMEYzYlVnaXBwaHJZb1Jvb3RRVDhGR2c3VVdqMlFFd1Z0MmdnV0Z1dUZoRGNHT00wR0VmNFUxeGw1UjRJdlNUYk5rNElTYUtoSWpvd1NwN0dkSHZHMkdWaHltLW5kTFBzYXBHY2RpN04tcW5mWnlJYTY2YldNRGF0R041RXphQkF2R0hNbmc?oc=5",
+"summary": "Cybersecurity News: Gemini 4 model code stolen, Wyoming declares cyber emergency, Dutch banks take services offline CISO Series",
+"india": null
 }
 ],
 "last_digest": "2026-12-30"

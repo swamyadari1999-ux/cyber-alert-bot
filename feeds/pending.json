@@ -1,62 +1,6 @@
 {
 "IT": [
 {
-"title": "Samsung suffers Data Breach in Cyberattack, exposing Employee Data",
-"source": "Cybersecurity Insiders",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFhlZWRuWUVpMTh1ckh3Ulh2YzhoeEkzMkFzMy1DWHJLd1JmN2pnN3piUEVNMGRBYTc0bEIxVkxESmRZdExjajc3aVBEeE5BeUNzT2w5Qmdmbjl1SW1UUjNIajhsR1V0ekdPRkZfdHZHaU9qNVJJTl80MUV4aHdmekJBTDZJdHFVcUN5TTM4TktVNV83RjdJbkl4MldwSXNvRHZELTVMM2w?oc=5",
-"summary": "Samsung suffers Data Breach in Cyberattack, exposing Employee Data Cybersecurity Insiders",
-"india": null
-},
-{
-"title": "Lava warns on Ansible Galaxy breach after zero-day",
-"source": "SecurityBrief Asia",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXNxZU9YSGRqNElSUXpfT2s3eW1mdW9OUkNLd3ZtTWNpdEd0S3V4ZnQxYkJJODBxNE5aVWU3RXpmZTE4bkh5UDdMejJTNzJ1d0d3MGZKd01uQUZ0U1RwU29hdmx1N3piMDc5Vk9fNi0wM1ZET3hvdVhjSjFzSDVydkZXV2tUdk1NR0tn?oc=5",
-"summary": "Lava warns on Ansible Galaxy breach after zero-day SecurityBrief Asia",
-"india": null
-},
-{
-"title": "Datasport hacked: data of a million athletes stolen",
-"source": "FrenchBreaches",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQczVrQ29sVm94S2tHOVpPQjVrWW5EbzU0dDlEck5KZldfLVMyc0tFeG1mbGxiV1lJemdsRlk2SU13dU1vbkFqdHlTZnM5STQ5YURselJER0ItVm5vVndvYlhZTElGeDRoSGVraEUybVpjUlRqOWo5VnN3alJQTm13Q0VTMC16bHVJclRaN1hwOFdVamJxSU5mN2JhTl9GXzRjdFZnN3RPMA?oc=5",
-"summary": "Datasport hacked: data of a million athletes stolen FrenchBreaches",
-"india": null
-},
-{
-"title": "Red Chillies Entertainment Website Reportedly Hacked Amid King Controversy; Chilling Warning Surfaced",
-"source": "IMDb",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VYUp3Yk1QWkN4MVRyZ3VGWC1ZaGZDTUJhRVctWWJjYjJQNjRmdjdWcVhONEMxWDg0dzl2Qy02NVJLbTVXc3l6YV9wX0k4cHl0eVZZQ1d1dk1YY3RNUjJMWVVfb2RSWTQ?oc=5",
-"summary": "Red Chillies Entertainment Website Reportedly Hacked Amid King Controversy; Chilling Warning Surfaced IMDb",
-"india": null
-},
-{
-"title": "Government updates Lok Sabha on SBI data breach; shares all that bank shares with impacted customers",
-"source": "The Times of India",
-"link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaWFBS25PdGxDWkdRRHpWajdKaHJ2S0doVG5zVWhIX3lPTnczSFhTMXhoMTYtOFJNUkNDTjRwb2plZjFwUjdabGFfNFRISkdBRVZJNGNTSGxjNWtGRkhMU0JrUENoMHFnTGdNLVpWUGNobDhWSUF0NkNCQlhGcm1vT2xudVpSYkVJTE1iMzV0QmpnWThwQ0RyMGFCOHFkY1JhN0xXVkxiM0RmdGxfdzZ0Q003TmRTVUZpOTNIaVBNUVpIQ3pFS3FoS2FLWGtFRVRudThqQkJhX05RMjFGcjQ4ZWFwQjN4eVF5QU5Sd1JBU0YyanctczEwNmZMbGRIWVBHelFhTEVFc1Y5WGZwaGNZ0gGUAkFVX3lxTFB2NUMwaENFNzVreW9OTjR0NlBadzRsODNXN2R4SHIxYXB6bjdnbkp5LWVlSVBJV2t3d2tjWnNFWWt2TWNHOXdhTUV1LUhjeXRNOUZaTU1PZkFGVmdLbGhnU0huR2N6V1BTT3NZZmstU3prVGd4MWpsUGpiYnlpRGNNUjNtR2lFYXhjMThjSzlzQXk5dU15RmF4YkhlNFRjZTZyMFNMV0R6N1h6SzlYQk95T3I4Yk5wSWd5TlZGUHpyRXdWXzk0SlNRenJoSERybFFJTUlfVTNRVGxQa3JzUU9vV3lQOWlFVExwWW1FUXFMSUZ0enlncVo1cUJTMjl1VEhyaXhyV0V5WDRram5CeFBtTVczTw?oc=5",
-"summary": "Government updates Lok Sabha on SBI data breach; shares all that bank shares with impacted customers The Times of India",
-"india": true
-},
-{
-"title": "SBI Data Breach Exposes Cybersecurity Gaps as Government Confirms 4,280 Customers Affected.",
-"source": "CXO Digitalpulse",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUZlVVlCQ201M2k3X1daUEpnbGpHMk1WZzhURHJLNWtCS2lsSlVWUlZlY09LemRrOFBCUm9ET1FOXzBwQ1hqdkMwZllzZXJReE1EWUpDcFZESUxPYlNzNFIxTVcwWDFtelZYVEpfd3JmZkREM0hWOEowaDRiTF9oZnFHTVB1aGpEdkVzUUF5MW9qcmRzLWRRVnczWGZGSjhMdzFGZ3Zzd2ZtcktobnhzZlB4WHpuVmRscEJaclVBVQ?oc=5",
-"summary": "SBI Data Breach Exposes Cybersecurity Gaps as Government Confirms 4,280 Customers Affected. CXO Digitalpulse",
-"india": true
-},
-{
-"title": "Raj cyber attack: e-Panjiyan first target; FIR registered",
-"source": "The Times of India",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFVmUkVNRW1zSEUwTjBnM2t1TnlHUUN6ZXhhMzkybXF4VDc4Yjg2aVQxUDFPb0FTcFZ2YlJ6X0VoRTFuTjhZR0dKR1loaElYQ3pRMDlhWkxrX0pnVDRGVWpvWmw5OUJNWXExYS1ZRldCSThoZEU4Z3BPbzJQZjM5V1ZOM083RVJBa1lvV1lJSmR4c245cUkwX3JrZU5oaUFUbnQ5eXlJcDBISzltSkJiYmxEcFhtNjMwN0NsR096aVAyVEdZcTc5Q9IBzgFBVV95cUxNelhDajJjbTN0VnBudTRzVGhQbmFRelBLajc1bUtSSlhWdGdoWXNWa0YxZGk5MmtSNkw2cmxLNGlDRUdQNXl4MXlnd21iVWtpZURuVHlvMWxjUDE4Y25qN0hzX29TVGNUQnNiR2dYQ2tSTmwxNVVETWR2LThOdFJrU21jNFFpSFZmSnRxa3dYTzFyazlWQU5zeUZBNllLeS1qUDhGQ3R5TTNOeERTSHZ6ejVlOVd0dUdINXhZSHQ1Z1B0TjFDSkFLbFBYMFZ2QQ?oc=5",
-"summary": "Raj cyber attack: e-Panjiyan first target; FIR registered The Times of India",
-"india": true
-},
-{
-"title": "India's cyber agency flags an actively exploited Apple flaw and tells users to update",
-"source": "Business Upturn",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmhKTTF4dmZWVFlJdnRSakZxZ2RBc3l5YXJ4SFdaRFVmVkl4VnRGcUI2RHphamwxeUxvZC1rZExfVjk3VUtoaEt5ZWRNQ2xMbXZiT2JtMlZiM0pWeDFqZUdGdllBY1ExelF2dG8tQzE3Y2dsVmhGbTBzcWNDNVEwNEUzY1lQcG5adzl0NktWRlh5R3ZRVTkwSzdYUmFZN3VZWkZKR18wdk4yaTh3c3pnLVFvRlhHR25NVDAzMHllWmE?oc=5",
-"summary": "India's cyber agency flags an actively exploited Apple flaw and tells users to update Business Upturn",
-"india": true
-},
-{
 "title": "Nexi data breach exposes card details from 42,000 transactions",
 "source": "Bitdefender",
 "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KNW4xUS02N2dobXg3Q0RiMEJuRkt5alozNEtjZFJYUUtHOGhrdHpWVUJGODZpa0RjVG9hbHg2bEFXRjBLaUIzdkxYLURhbndXcUlmeHhjZGpRSlNfRlNWcXZhUkpxNWs1ak94MkVGbmdWbjZpemJhQktR?oc=5",
@@ -1398,6 +1342,62 @@
 "source": "ET CISO",
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOW1oa3Vnb3d1cVBoZlN6MGtreWdyY25iNTAtVVMxbXgtbldKY0tudDlaQTBZci1HeHdDVGd6NVZYcGZ2VE91VXhrcHVhbGQ0NHVTQlNvcWF6MThzNHNPdFRlTW9WOXEzWENCSQ?oc=5",
 "summary": "Phishing+fraud ET CISO",
+"india": true
+},
+{
+"title": "What AI-driven ransomware threats mean for Florida's small businesses",
+"source": "Spectrum News 13",
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ1ZhcGlkQVpqMXVQSzIyRlpiM0s2STh2d25Kc2h5dzR6bFdTZnBqcW1RUEI0RDRUUXRQZndnSWlMbVRCMzk0WG16QVJHRFlNd1RKYzRtS2hJbWVuRHRuODM0LU9nNTVSM3pmSzlhYkJqZF8wOUJnc1E3VDROeHpNT002eHpDOEpObEFLLWk1YmoxSDVwdUN0MWdSbVVpRnhaa2J1SGhkRzAzQ2kxTEEzSnVtbm5MQjRxN0JaNDZJS28zcWtpd3NLSGU0b2tadlFsQ25zNGc0VHRXVnpLNVdLUUtpU09xV1A2dTZkaQ?oc=5",
+"summary": "What AI-driven ransomware threats mean for Florida's small businesses Spectrum News 13",
+"india": null
+},
+{
+"title": "Minnesota Department of Revenue says data breach notices are coming; experts share ways to protect yourself now",
+"source": "5 EYEWITNESS NEWS",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenRJQUdBTG5UZ0pvUDlrWVNjSXB3a29HcFg0UUpCQUNGWHpVNThxZnZOQVAtdUNBUHM0SzlZZzl1eWxVb195OFZWOXYycmhubVk1emdlZmZZakcxaTVkTDhCSnB3dW12V3g4OXY4WEVqUDU2aEZBYlZfM0lLYzJHdWlJQzlXSGpYdGRmdGhPZ1ZQSHlzeXFWUXZEUXFyYnpWOWhBdkUwVFpGSXFUaGxPNUdiZ2tjNWFqaFpPVjczQ3k0eXVXemVrRzNsMVJEbXNuWUZWMmJpaFJCSWU3NmhEQQ?oc=5",
+"summary": "Minnesota Department of Revenue says data breach notices are coming; experts share ways to protect yourself now 5 EYEWITNESS NEWS",
+"india": null
+},
+{
+"title": "Social Security Numbers at Risk? Minnesota Investigates Potential Data Breach",
+"source": "WDIO News",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcnFib1I2RHdfWS1RMlBsVHJnbDljcDU3ZDhadElxQlVzcXhLOE90MWJYU0xjU3c4NGE3T0dBSmJLVUZiSV9wTS1RcG9vTVZha2xsRkN4MllPNFFuQjFIUHUwSWJwSkI3UnExSWpCbGRERWdpZ1dxMnZNNnp2V1FSVERqN0lmWTFuWEJlZ0FUQ0daS2tlbGp1eWRWbVdmd3VSc1NzeHZiRy1pTjFZRkRv?oc=5",
+"summary": "Social Security Numbers at Risk? Minnesota Investigates Potential Data Breach WDIO News",
+"india": null
+},
+{
+"title": "Market Take | Google Got Hacked. Is Wall Street Betting on the Wrong Cybersecurity Stocks?",
+"source": "Moomoo",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR05KRFVHb1RmelAwVmhZdVVULWdWalBBeG42WUlnNFZJaWl2UU9Tc1ZEeTRMR3hMUENKc3c3RlhwRUR5bmp3ZVQxaVlTYTE1U2tyRkpKeGlSTk9lSFdCWFYzZm5nUHFuQzhIMkJJdV9lSlJKMVMwbEI3b2t3QWp0YldTaUs1OU1Gb3ZqY1pWbVNCYlRUMXBLN0xGRHMzUG8wMnpJdzN1T1dSUGNwbFE?oc=5",
+"summary": "Market Take | Google Got Hacked. Is Wall Street Betting on the Wrong Cybersecurity Stocks? Moomoo",
+"india": null
+},
+{
+"title": "Google says a holiday intrusion exposed code from two Gemini AI models, but customer data was not accessed",
+"source": "Latin Times",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYllJWFRJclBsMFRHVkdLVXk4d1lHZ3o2QTkyWm52ZFRXYjlrTmVPWUYyOHZ6cUJNcjZVRmJwWDZJUk05X0ZlTDNwbWNPdDc1TmZNMkxLY05ReHRKNS1WbTBRS0o4TG9yTGxWN1ppZ2lKMGxEOWFPWGk0SlhWcDljbi1rNEk2TS1za21WMw?oc=5",
+"summary": "Google says a holiday intrusion exposed code from two Gemini AI models, but customer data was not accessed Latin Times",
+"india": null
+},
+{
+"title": "Google Gemini AI Code Stolen In Cyberattack: What Happened, What Was Exposed And What It Means | Explained",
+"source": "NDTV Profit",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcWs0bk9fMjFYcnFyOWJrMkx2RnBldWF0SEFtQlVGN21RYVR5SlowUGNsWkFYNy1UN0hsMEdtUDRtajhCd1Y2ZzBwTG5kNHVNVjRFeWZ5NVRfdWM2Xzg0MFdpeXU2VE9veHBuTF9wMmRvS3BlYktqNHI1cEJYN1lfTlIzUXA2dDNEdXJHWUhaZzBRV0hvZHNwM2NpTVpHYTNtQmZDNHQ2QkFzRFdqd29wZnAydkFIbHpWLV9YdUxNVlJJSWp4WnJjeVFIZjNZRERlaUdCUHZlTTNmRXdTTjhjMXhPcw?oc=5",
+"summary": "Google Gemini AI Code Stolen In Cyberattack: What Happened, What Was Exposed And What It Means | Explained NDTV Profit",
+"india": null
+},
+{
+"title": "South Korean Cloud Providers Hacked in Succession",
+"source": "조선일보",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDNtak9keW1ER2pONjRSZ2tNbkhDWVVrU2hSRUF1WG5GS3pJTEU2cWpaUXpZUE5tRDdtYjM2UjZkN3E4SjJTb3Y0ZGZORjhrM0VsMC1rMWRiQmJjZVg2bVVIaXB1eFQyVUxPYXUxVHE3Wml1djQ4TGtId2g4YmJoNlpCRVJ5ZE10?oc=5",
+"summary": "South Korean Cloud Providers Hacked in Succession 조선일보",
+"india": null
+},
+{
+"title": "SRK’s Red Chillies Website Reportedly Hacked",
+"source": "varindia",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY1hEaFdGNmQtN1R6OTN6Q1dzaS1JX20tSDVEemxBQWpYVnFfa00welQ0Yy1vdWJXUHJ2eVp2VkxFVUZPWlJVU3EwdU9tYm9rNWtpbk4wUGxhYlZWVVY5R0ZsNkJzVjRLcDl6MWVZXzRhQXhXRkkzX2ExbVdMMHZ0cVJsdHFYakdVaUE?oc=5",
+"summary": "SRK’s Red Chillies Website Reportedly Hacked varindia",
 "india": true
 }
 ],

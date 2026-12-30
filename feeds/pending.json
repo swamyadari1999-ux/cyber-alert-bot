@@ -1,55 +1,6 @@
 {
 "IT": [
 {
-"title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-"source": "BleepingComputer",
-"link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-"summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-"india": null
-},
-{
-"title": "Citrix discloses breach, urges customers to rotate credentials",
-"source": "BleepingComputer",
-"link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-"summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-"india": null
-},
-{
-"title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-"source": "SecurityWeek",
-"link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-"summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
-"india": null
-},
-{
-"title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
-"source": "Security Affairs",
-"link": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
-"summary": "Hackers reportedly breached Samsung through a compromised vendor certificate, exposing 1,600+ phone numbers and 145 employee names. A South Korean lawmaker just confirmed what cybersecurity people have been warning about for years: even a company with the biggest security budget in the country can get hit through the back door. Member of Parliament Kim Hyung-yun […]",
-"india": null
-},
-{
-"title": "Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities",
-"source": "Infosecurity Magazine",
-"link": "https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/",
-"summary": "Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets",
-"india": null
-},
-{
-"title": "Abu Dhabi National Takaful Discloses Potential Customer Data Breach After Cyberattack",
-"source": "Yahoo Finance UK",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGdwVlc3TjJ6REV2VkZXNV9ndUxQTU80M2ZETTBSVExiUGVZUUVQeWIzb2lZU1Z1OW1vTW80UVdLYU1vRWJHYk1UbUxOc3ZFc21hRHcwbi1FYTVOOXpYWXZFTUd1S2NwTm1BbUpkUHBrQ2NReEllNGhyU184NlV5aHhxb1Z5anlPSnRrSjV3?oc=5",
-"summary": "Abu Dhabi National Takaful Discloses Potential Customer Data Breach After Cyberattack Yahoo Finance UK",
-"india": null
-},
-{
-"title": "Blackboard data breach disrupts LMS access worldwide",
-"source": "Cybernews",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56d1hrMXk1cWxmSWdtZEJCMlBMWHdSRUlCY3pxc2oyblJ0M1k2TFhCejZjYWhCeERwZVlpbW5UeVV0Q1VxRWFNRF82SGZfM3E0aW9rSngxZW4wTFlDY09vNEsyQXQ?oc=5",
-"summary": "Blackboard data breach disrupts LMS access worldwide Cybernews",
-"india": null
-},
-{
 "title": "Samsung suffers Data Breach in Cyberattack, exposing Employee Data",
 "source": "Cybersecurity Insiders",
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFhlZWRuWUVpMTh1ckh3Ulh2YzhoeEkzMkFzMy1DWHJLd1JmN2pnN3piUEVNMGRBYTc0bEIxVkxESmRZdExjajc3aVBEeE5BeUNzT2w5Qmdmbjl1SW1UUjNIajhsR1V0ekdPRkZfdHZHaU9qNVJJTl80MUV4aHdmekJBTDZJdHFVcUN5TTM4TktVNV83RjdJbkl4MldwSXNvRHZELTVMM2w?oc=5",
@@ -1399,6 +1350,55 @@
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjNqRnJnak5hMThJWTJZbmhVUWdacWl4bW5wSFZYdXRiVGxGRS04UTlZY2EwaHlFVG96Mm9HZmVjRHpOcG5hWEo0d2ZxQ1AzYXB5OUt4SkctTGNRMVBkdUhLYmdNMVNFYWpyTmk3dVF0dWRKNWs3N3pCMDQ2ejhwaHktcFZkdDFPcmZlQmpWT3RFdERFQzRWcWpIOGxVbzhEcGpaYTJFdGpROXBWV2RFMGRRN3M5UdIBuAFBVV95cUxQVGhaTzIxeG54UGRZcWdVY3ZveEYzOW5wS1B6cnVYRXdlNlplVDFxWVNwMVVCTTVuZnVWYjh0MlNISGFTSFk2eXB2UnBlSTVCMmJTS0NCQ25KSDczUzZST3dwdGx4M0RreTJQV1BMbzg5bmZjLTExNEs1TUNDMmFtU25aZmVMdE9SVERGb0t1dmRrQkJFekp0b0V2UTllX1ZZX0tSQTYyZUw5bTN0ZF9UdVpsMEVJejEy?oc=5",
 "summary": "Google's Gemini AI models hit by cyberattack, versions of code stolen Rediff.com",
 "india": null
+},
+{
+"title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+"source": "Krebs on Security",
+"link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+"summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+"india": null
+},
+{
+"title": "Ransomware Group Hyflock Claims Theft of 1TB of Samsung Data",
+"source": "THE ELEC, Korea Electronics Industry Media",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RLUdoZ2dESlpVS3p6eW1YWXlTQ0JvQWRIM2hlRFlIWV9OSzhwTnJiUEc2SXNob3BKR2FHOFFhdjJlYlNTQ0FlYk9ObXJ1bHE1R0VjSmQtelR4MkJLY0pDM0J6R1FIZzQ?oc=5",
+"summary": "Ransomware Group Hyflock Claims Theft of 1TB of Samsung Data THE ELEC, Korea Electronics Industry Media",
+"india": null
+},
+{
+"title": "Minnesota Department of Revenue: Data breach could impact 20,000 taxpayers",
+"source": "InForum",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdm56czhIQnRXZXRCT1ZWOUVwaHdMYVFfQmZ2QU1RQkk2YVZaSlE1NnNVaC1rX19tY2tEZVdHUk9mY0JoUmgxMmJXVzVXS2tUN2FoYVg4TTkyMGFEM3A1X0VXNTNTUEM0Vy1sQmdMd1RDVkVVNEhfWVc3YmRGTERtNzNJSHRObkE1WGZpVFBtY1JHN0c1N2VYc3lvLTJ0OElDRkxOMWRLNTI0MXN5NDZ1Vm9B?oc=5",
+"summary": "Minnesota Department of Revenue: Data breach could impact 20,000 taxpayers InForum",
+"india": null
+},
+{
+"title": "South Korea's Personal Data Breach Reports Surge 3.4-Fold",
+"source": "THE ELEC, Korea Electronics Industry Media",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52T1RjY2RiVm10WDJ3Q0ktRDMyNFI2OHhCQVE3UFpyMlB6WDJBYm5QUjZ0MUNyX2xwSkp3TUQtX2h1TUp4THl5NWJ0M2hMRnRkbVZEaDh6ZmpacmVlTVAxTk1GOFZ0VFU?oc=5",
+"summary": "South Korea's Personal Data Breach Reports Surge 3.4-Fold THE ELEC, Korea Electronics Industry Media",
+"india": null
+},
+{
+"title": "Gemini AI code stolen by hacker, Google says",
+"source": "ABC News & Headlines – Australian Broadcasting Corporation",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmdEMEhCWkZhSlBhR1pJNnF5b2VSbTY3ZkxvQ3M0YVM1UEpoaW9fRkhGQTA4UTUtVnVoOVFQa2dYbGM4UklPakJlMUQ3VlRiQnplMjdhSlJVVTRtNWpyT0MzeHp4dGJZSVZYUzNKcW44bktya2FNamwyTWFaTVg5QnpGelU4Zw?oc=5",
+"summary": "Gemini AI code stolen by hacker, Google says ABC News & Headlines – Australian Broadcasting Corporation",
+"india": null
+},
+{
+"title": "What to know as Dept. of Revenue responds to data breach",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVVlWU1hZU0RmNGRCX0Jfd3d6Y2xFbHZuLWp6R0laZGRmZEpOTVpEeDUwMnBRRXZHMlhEWmFiTVlNQkRwQ1g2X24yUTdPWm1MeS1jU2JaaFd2SzU1R0NCbkhaVFpxQXBTOXNxZnhvdi1WUG9NUi1SdFBBYWQtbDEzY3NnYmRNam8?oc=5",
+"summary": "What to know as Dept. of Revenue responds to data breach Yahoo",
+"india": null
+},
+{
+"title": "Phishing+fraud",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOW1oa3Vnb3d1cVBoZlN6MGtreWdyY25iNTAtVVMxbXgtbldKY0tudDlaQTBZci1HeHdDVGd6NVZYcGZ2VE91VXhrcHVhbGQ0NHVTQlNvcWF6MThzNHNPdFRlTW9WOXEzWENCSQ?oc=5",
+"summary": "Phishing+fraud ET CISO",
+"india": true
 }
 ],
 "OT": [

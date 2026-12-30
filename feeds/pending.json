@@ -1,5 +1,27 @@
 {
-"IT": [],
+"IT": [
+{
+"title": "Duke University and CMU Restrict Online Access After AI Attacks",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/",
+"summary": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
+"india": null
+},
+{
+"title": "Skyline Pines Assisted Living Confirms Cyberattack, Hackers Target Staff and Families",
+"source": "KOTA",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTFLeUxpTjRPVTVxRWJhY3J1bTJiUmVPdFkzLXlJdV9XazduTHdIdGZURl8zUVl2ZGFzRlpSWWNXbDg5QUhScElRY0I1NzBicV8ydzgyZ21pUk9WcWVrREVua0V2TXpDa2VZb1hUTjFXM0JBaGFXRWw2MUE0QkYyVlFTcDdrWkdyLW9odnNlYWZVZ1ZRYnV2b21HMFFHb3pnak5kbmZSOUJLM2dfVDRRVmJ6ZEQ4MzFpT04ycnJTcw?oc=5",
+"summary": "Skyline Pines Assisted Living Confirms Cyberattack, Hackers Target Staff and Families KOTA",
+"india": null
+},
+{
+"title": "Google Gemini AI Hacked During Christmas Holiday; Hacker Steals Code From Two Models, Company Launches Probe",
+"source": "The Daily Jagran",
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZUZZLURhX29RRExFVFA3RkNHZGZCNDNPeWlnanhva0lKMlowYUZuTHlmTTdVT25DczVyUFcwYTFwR25NZ3JJWnhaWDNYbi1FTG1DOFVWNmNwUmszeFEwVU04aEZOYThTVUhHZlZjVFU2SXJBT3BLWkk0dFItR1lLNjZIXzFUcXhLQm9FSTM0ZGNQdy1saERsNDFIRV9mYXhQd1VmU2tjODZ4Y0c3NkJidEt3bHV6TXdmT1NUb2c2WlFNZEN2WXJmTnczVElHcjRweUt6OTZQSDNIRzMxcVk2ZXpqd1dudHBHN3BsMmxB0gH0AUFVX3lxTE8xLVhQMkMyS0Y4azFKc1dFMnkxN3VROHFlRVZMYjJmaUlMM2RYc3R4TEZQWG9qNndjSlFZa2J6TmtLRjdQbXl6cjh0ZjVHUVJtZDFTSU5GXzJScGstazlBbThDbjVzUjR1S2UxVm1RUVlLOWhUV3FjTFUwX2lkN2kxR2Y3QWZqYWtkN3lXNUNfYS1vX3hiQWg3LXIxMl9GSEZFdHhDb3VrSG5XWUFFN0VmOUIwYVVVWHUtRGRubUdHd0VLZXMxTmZrUEtWeHJNUTZzYkltblh5b3J0RTY2Mzc1bTktNUtnOHpnczRFUzR3UkNaZko?oc=5",
+"summary": "Google Gemini AI Hacked During Christmas Holiday; Hacker Steals Code From Two Models, Company Launches Probe The Daily Jagran",
+"india": true
+}
+],
 "OT": [],
 "last_digest": "2026-12-30"
 }

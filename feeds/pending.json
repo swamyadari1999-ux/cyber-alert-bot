@@ -1245,6 +1245,41 @@
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41Y1NyUk1ub2ltd2R6Q01IVFZpdzNabjVsNjlCQmdmR3NyRVI3ZWNIYVlxZGIyT3hHSVo3cHZSc213ZVRIcENmTXRHLVNZZXVRcFFjSFdTdWx2TkE?oc=5",
 "summary": "Cyber attacks are a question of 'when, not if', expert warns BBC",
 "india": null
+},
+{
+"title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+"summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+"india": null
+},
+{
+"title": "Greater Oregon Behavioral Health reports data breach of client information",
+"source": "La Grande Observer",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0k4M1hmSU5CYmZneldVNFFIT3U4a3JtMWJCWDFESk54WnktMVpRM0VuWHJNZ1lpajZLT25NOWlFMlZCU3h5dVktcExJTkQ5UU5xSl9taW84UHJrZnZwMkQ5aHo3S0JTajJaUFZVZjhUNVVDZGp1QnlDR0Q4NWxGSGFYelU2M2tfWFNBdmtnSWNGSmNXVmpqcHJMTmVhVEtMWjNhMkpyRjczSi1DUEk1b0VDOS1kZw?oc=5",
+"summary": "Greater Oregon Behavioral Health reports data breach of client information La Grande Observer",
+"india": null
+},
+{
+"title": "Baylor Scott and White announces data breach impacting 7.9 million Texans",
+"source": "WFAA",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaFlQczc2WjF4WFVkYWZzeW0xWGJnM2ctNDU1MC0tUE9tODFSVDYtYlh5WHhqS1ZNeTZlY054X1FCMXIyX3QtaGNMOFpVOU5lek5FQkxFVFFsYk16R1c4TXNnWkc5X0hDTnhkLUpzUXpJdFEyM3NpNnZWVVc3NXlLZ0IyT013dFYxVGNhYlpNenI1THBaaUJ5WVI4OUNNMmszQy1sY2ZnQW10VTdweHZ2ZFMya3VUVmZINlBZOVkzd1NWUWZDZktxZXIzVTNtT19GdWFjLXpiQl8wbWZRVEU1QlU4TQ?oc=5",
+"summary": "Baylor Scott and White announces data breach impacting 7.9 million Texans WFAA",
+"india": null
+},
+{
+"title": "Were Rhode Island Judiciary’s Sealed Files Compromised in Cyberattack?",
+"source": "Go Local Prov",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmVrLXVzYjlmd18yb2FBUFdISmRwaUI2N0Q4Ukwwb3dBSDdneGRRazM0WkE2TWtHdWlweDdtUENheG5lQkEwR0c5Yl96c0xqa3cyYk1KbHN2dHAwcVNwNGlrcVhpZ1NTNGdLZllteDlfcGhLQUV6T0VtTUVtZlBNckExNGZadkpObWp4eTZOT0RjWE04LXppdGgzbTNxZ1c4YnlJ?oc=5",
+"summary": "Were Rhode Island Judiciary’s Sealed Files Compromised in Cyberattack? Go Local Prov",
+"india": null
+},
+{
+"title": "Taiwan MyData Data Breach: How to Check Your Household Records",
+"source": "Gridinsoft",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHSXlHT2RzeG0ycTFXWkxKamVlc2N5N2c3RjdyR0RybERYUTN4UEVPVzI4NVJMTWVPNXVNOVBVa1hUTHlRdm92MW8waDgwbElUMHBsc0oxWXdGRjJKemZmWElqbC0?oc=5",
+"summary": "Taiwan MyData Data Breach: How to Check Your Household Records Gridinsoft",
+"india": null
 }
 ],
 "OT": [

@@ -937,6 +937,69 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
 "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
 "india": null
+},
+{
+"title": "Princess Cruises phishing emails use real customer booking data",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+"summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+"india": null
+},
+{
+"title": "Google reveals AI cyberattack: Hackers stole code from two Gemini models in December breach",
+"source": "The American Bazaar",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkEyNmtQdXEzY3lIbS05OXNFUnB2a1o0cUIzQWpOdWtWeHVGeFR4WUFWRk1uUXVlOUZCakR1ZkRxdGN5MlJHdWtTVzNzT3JMN0dyWnM3a2lNcXBZTzRvbXBJR3ZKaENZU0loX3ZVQkZWNldZZTBoOXl3d2Yzd1AwNVhwQWlSXy1m?oc=5",
+"summary": "Google reveals AI cyberattack: Hackers stole code from two Gemini models in December breach The American Bazaar",
+"india": null
+},
+{
+"title": "Highmark separates cloud intrusion from provider outage",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoOWt6OHNLelowbDg0M2J5azVXSWhtX29xRlBJSk5DSFJ0cEJ5TFhEODBEdDBFdWxlMFNHb1dodkxrckw4WUd2TDF3R051d3JIVGdlcVAzZVloVnZCbXFkZ3RPX05XUllfQ3FqN1dlNWhDNnhYUzRfX3dmZw?oc=5",
+"summary": "Highmark separates cloud intrusion from provider outage Hacked.com",
+"india": null
+},
+{
+"title": "Google says hackers stole code from two Gemini AI models in cyberattack",
+"source": "Qazinform",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXR0Nl9LOC1jOXRUYVNKTUVyWHZaUHdXUURQZjZLNlRjcVhHdjRZZGVvWGEzajBubjhUMVZ3LTdSal9TUnZrajM4bXFQOGo1allzdnFhd1FpWjRXVW1sNjhfdkUxY21OY00ySkZUc0w0aWRXWFBraThkQnBINk90RW9PT1VsR1FiempHWW1oUVRGNUN1NUFNXy1rNy14Nk5nOThqWXE3RGPSAagBQVVfeXFMTWlfdzlXclFoUmVVdmZSOG9JeGJpT3RxOVRDVlBlX0l4QWJJNGRCamh5MkFoNXdHZThjdGZjSUpNaXdMaDd5Z1hDQVhFcDFNaV85RFlqS1Bvdlliak1YUmJYRDFHX3BYbVV6MGU2c1pXZm0wMEZXTUFPZ2MyNTd4eGkzZFRjV2I4YzdWV3RBbmlwdXFwZW50X1doTGNvcmYxNWllQk9jeGsz?oc=5",
+"summary": "Google says hackers stole code from two Gemini AI models in cyberattack Qazinform",
+"india": null
+},
+{
+"title": "Pixmania hacked: customers' personal data exposed",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFhvMVRUUDA5cURYdGhic2dSOEtjNF9jaDhfTjM2OHRrOUlkUEVtcUl1MW5VR2V6WkxqVldYN2hxd1NEUmwtLTZsaUxYZl8zVlVhUFlOUmdHY05lMU9BV2xPd1g1dE4yWG9qeU5OM2N5aVVNWTlza0swNTEwMUlNWVJFQmxudTJES1FzUXZCZXFUbTRfazk0ZnRRd2M?oc=5",
+"summary": "Pixmania hacked: customers' personal data exposed FrenchBreaches",
+"india": null
+},
+{
+"title": "Ultra Premium Direct hacked: new customer data leak",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0VtNDhKRVppMm9HWGRlM25XTmx2bUJHS2Z6MzRPNVVpYk5HUWlVNHFtNGhrVzdwd1dIeG0wZHRobUtRUkkxRnBNNzZ3M2kzNFl0UDdHU3U2cEdXWk9BNTIzdUdIdThGeWZiWU84eGVZMXZ2NEhyMVcxWnAyZFlvYVlINjB6X3VMM01SR29yWF9aU2JOUUhfQ1U4TTJZYl9jcUt3REFubHA5MU93NnlQUDZUUHlKMGpl?oc=5",
+"summary": "Ultra Premium Direct hacked: new customer data leak FrenchBreaches",
+"india": null
+},
+{
+"title": "NTUC Health Data Breach: About 4,000 Nursing Home Clients, Visitors and Staff May Be Affected",
+"source": "https://www.misslobang.com/",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnFQc2pybzA1eXFWRHlwZDZFTHd6RkdVd0l3amJ3NmlWWDJzcHpoQm1faFo1Zms2aFRSZHhVb0tNTGJGR1Jra2ZJdmxwcDZ2MnV2WGJRcW1YenpxRW5ZTU1zNWFWemRKeXpnVnlTNldkMWVxYmk4dUtkTTdSU0Z6TUgxOHQ1S3BiS2h1Z0xUQUdoQVE?oc=5",
+"summary": "NTUC Health Data Breach: About 4,000 Nursing Home Clients, Visitors and Staff May Be Affected https://www.misslobang.com/",
+"india": null
+},
+{
+"title": "Thousands of iPhones hacked in more than 90 countries, including France: passwords in the crosshairs",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDJpbEZLV3VkVEd0YzRmSnR3NkM0cUVBNzlvcFpNcEVqZVdhMDNaYVIxS2wtOTBkYlgzWjlrRWl2aDBlM0YyZWQxS05WV05GOVJxcEZ0WGFhczJEWHJBdlRpY3FUUHY5UXFGRnpIZ1Vmckh3cW5RWlMxSS1DRHI3S09XQ0JGdXZxZVBXNFpSSWg?oc=5",
+"summary": "Thousands of iPhones hacked in more than 90 countries, including France: passwords in the crosshairs FrenchBreaches",
+"india": null
+},
+{
+"title": "CERT-In Apple Zero-Day Alert 2026: Actively Exploited Security Vulnerability in iPhones, iPads & Macs | Legal Implications Under IT Act",
+"source": "Legal Maestros",
+"link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNdWJtRmdOVFN5U3EtQXpUc1dZU3NBSXNIeEdFR2hYWmhHVVhsOWRJaWJqWXNfakV3cU82LU0zZjFrOGdwYS1OUkhTdlZGUk13cEpTNUNGT3VoM0RIelNZSGNGRnJvVVdvN2RKSVZXTUF6Ykw2VnNOcWdId2hPSWRFV0xFMTRncHVSWFJROUJBUlBOY2lXS0xERkwwazByOF82NllKeDFpam9wR3p3U0lydlRKcmRUd3JNZ2wwWVFWc3hFMWNweXVZYm9RUFRzYldRLVduTkN6Ql9zS3ZaMjYxbXo2YUFrb1RMeXBpb2VwcEc2SVprYUFUYmlWM0ViTHM5RXZQSzg0S0ZuOWd6TEUzbUExMDMwUFVqN2M3RXdIaThrb2tT?oc=5",
+"summary": "CERT-In Apple Zero-Day Alert 2026: Actively Exploited Security Vulnerability in iPhones, iPads & Macs | Legal Implications Under IT Act Legal Maestros",
+"india": true
 }
 ],
 "OT": [

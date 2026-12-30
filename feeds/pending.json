@@ -748,6 +748,195 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
 "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
 "india": null
+},
+{
+"title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+"summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+"india": null
+},
+{
+"title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+"summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+"india": null
+},
+{
+"title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+"summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+"india": null
+},
+{
+"title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+"summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+"india": null
+},
+{
+"title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0VYZENWNjNZRWUtalZIQXFyRHh1VGItZ0lhaDUyY2gxenE2QTJtOEV0UTYzOWVFc0swUGJOZmV2MEVSSDhlQldyVzdEdDRPWVlDRG9iY2dHaEp0OW54bWhmcVhaQm5WYS1SS21xWTlYQXczSTg3Y3BwSlpDZXBMay14dW1JRS1DdzN1S3RvVXo0UldmanE5TWgtZ1EydnZhc29RVVFFb21CSV9NSWdjLTNETkh4U0lIMVBWZ2c4SUl2T2Z2NWhfbmNtTQ?oc=5",
+"summary": "Maybank Singapore cyberattack caused by authentication flaws, central bank says Reuters",
+"india": null
+},
+{
+"title": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
+"source": "Fortune",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1A5dG05bzVCRDZ5VFdwT0IwRnQxX0w4MFRBWUxmLW1JZk5Tb19Jbm80R183UWRjQW1VTFEwbE54UEZlMnNJYzRFSzdqTXc4Yi0yVXd6T0d5OE1qN2dsZDNQT3ZaajhFN0VOSXpldlpxTFJvQTRBZUllM2pIZTREbEhrWWJWc0EyWk1WLXI1c2x1QzJzenF3SE01TnllOW9KRDc4TDdyZ2s?oc=5",
+"summary": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack Fortune",
+"india": null
+},
+{
+"title": "TWRA Investigating Data Breach Involving Licensing Vendor",
+"source": "The McKenzie Banner",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2c0dqQnI0VVJDV2V6Qko5SFM3RVVrV2dWRDZTOURFZmRaOHZVMlAyc1prd1p4QkFqbzE5amRMd214T2NJOE9hR1FCdTlKUG9IamFCc1hpN3VNVE1odTNuRmpYVTNGN1ZHaTZqcmdUemtiUHVlQVE?oc=5",
+"summary": "TWRA Investigating Data Breach Involving Licensing Vendor The McKenzie Banner",
+"india": null
+},
+{
+"title": "Kane's Furniture Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wdGpkaDZULVI5b0tCMVVscVRkRktoblpUclpISWY2X0ZkWVNBNTRRXy12Q1BTM2s4TkpQbUVVM3I1NjVwMVd1UjlBUUJObEtydWg2Q3JIQjhXZV9kd2dSSGRiWGVObmh5UWFJUFQ5TVEzakEzSlVQQ0RNYWF2UUE?oc=5",
+"summary": "Kane's Furniture Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "ezTaxReturn Data Breach Impacts 2.6M Individuals",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdDVyMmFqdG9NaW54cFo3NGJVVkIxcFE0YlVmSUZ1blFFa2pHaTlPWkVGb2lIZTNNbHUtY2pEc2xlMlBNWXZ2am0xSFM1WlBReEVDWGVBa3BBMWVEcGlTNkJ4cjdzdmtGTEE?oc=5",
+"summary": "ezTaxReturn Data Breach Impacts 2.6M Individuals Claim Depot",
+"india": null
+},
+{
+"title": "Coinbase Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HR2xKdmM4SkVnN0VtTUxKQnloMHJYQ1J6V00zN004aElMcV9uamhmWDYwQS1UR0pwVnRNMkd4em1rb3JibjQwT1o4SGRSTF9wVU82SkFCY1VBYktJa0FYTVFpTDRzbEctQVVuTnNtaVR5T3UyUXc?oc=5",
+"summary": "Coinbase Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Kane's Furniture Data Breach Exposed SSNs",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sdlJDaDVENzZZTXZrdGFJSkZaektIYWxDTDlIZkZvbGpyS25hc3V3R3hYQXliaXZnLVFsck10aDhKS2Y5N19WVzlGRUNCWVhhSk9hT3d6UnZmdjR1dEVBRWQ4MXllbzZra0M5WnFhRQ?oc=5",
+"summary": "Kane's Furniture Data Breach Exposed SSNs Claim Depot",
+"india": null
+},
+{
+"title": "Coinbase Data Breach: Driver's License Numbers Exposed",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WZzR5YXhRT19FLUJHYk54aGJzbzFZZFVCdG04U0F2bVJlNFBuSW5CdkZYaHpxTHJSemZPc19rYS1zVFZHYjFYa0RMaTd5Ukh6NksyZ0lJNDRfX0dVODNqYTBJNFppdw?oc=5",
+"summary": "Coinbase Data Breach: Driver's License Numbers Exposed Claim Depot",
+"india": null
+},
+{
+"title": "ezTaxReturn Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aSnJlbjRqdWlaY2xxOGlfSy13ZWJtRmhNQ0d2LW01dXk0ZjBzbThSRzMtR3dNYzhRV055N0hvMmNONENzb3p4aVVEcDhHQ1JRNkJPSlRJTGtoNDRPM2VVaDBkbDlaQ0s2eVdPY3FtS1c3alVKcW10WUN3?oc=5",
+"summary": "ezTaxReturn Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Gain Servicing Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44bHJmWjBZTnhoMTZjdDRkZkpZazcwcEhqREFIVnFEX2xOczFlRHR4RkN6RktPeFJub3oxQUdSbWpFZGxpTlBsWGlmWTlPbVhqckJsLTI1akZkRmlzclA1d1NoN3NVdmpWRFJoWnRwOGI0SEF4VmRiNHdGcEFlQQ?oc=5",
+"summary": "Gain Servicing Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Gain Servicing Data Breach Impacts 15K",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLWXc1YzdKWm5RT01DTDRXTUsybFppSnRfdlZSVlZELTl0NUN6bS1UNU5pY2ZxUks5eTN5WGsxcHkwSkpCS0YyVWtDOENUblJQRTRpd2N0Tmh5V3VsdE9LRkFLQUk4Mk5XNmVqREpn?oc=5",
+"summary": "Gain Servicing Data Breach Impacts 15K Claim Depot",
+"india": null
+},
+{
+"title": "Mazda resets work passwords after login server intrusion",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdnVWOTZ6Z29ReFcyWDZ0Mng4anFhWEZyT3dOaEEtTnNaN1JpYk5HQlVweFh5MHNCeW0tTnhMLW5uNlk1V1hiMHBDUTdWN1JiRWpESWpxX1NSQXQxTjZxcXRaRjVKV2JjTGxuLWs1ZFpkUG9od3lF?oc=5",
+"summary": "Mazda resets work passwords after login server intrusion Hacked.com",
+"india": null
+},
+{
+"title": "Major Wealth Manager Warns Clients After Data Breach Exposes Personal Information",
+"source": "www.thewealthadvisor.com",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFd1MG9ydkJTbklPRlRJdTczTHhPbGZsMHB1c3gwaFBlUEhSdmRIZ3FJa3hWUjNpLWE2Ml90YVdsSFA5QUUtdlpVOGYtMFZ5RkREaDFGYkgxT2w0aHk0UUFJekRpSzVPemV1a1FpY2stV1gyNzVOczgxc0NTbGUwVWNxS2dySWlYNEZEX2V2ODhqbEpFLXhPaE5SMXJXSE8zWUVacGV0UXoyZVB4N2JJT0J5UTBQSHpaeTdySkpjRQ?oc=5",
+"summary": "Major Wealth Manager Warns Clients After Data Breach Exposes Personal Information www.thewealthadvisor.com",
+"india": null
+},
+{
+"title": "Google says Gemini 4 AI code was stolen in Christmas Eve cyberattack",
+"source": "NewsNation",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUxlT3BmQzZKTEdGOFpwUUhmMGVlczFIYzF1SEdQdGg0emNvbmlucXNZMWYtVzhncG5uNVdwTTV5NlUyX0Z4ZmNMSWpMOU9uYUEwOE0zS0gyNVA3NHFMOFRDUlF2NVI3bXA3V1ZyUnlCQlBGWjNqYUJDTUdiSEUycW94NjNFaVVWcktOTDhoWk01bXI2UGxXckgtUzNwRGI5MlR1VjY4TlpZT0FlRXZtSVo1YkNZQdIBuwFBVV95cUxNcHFLZlNncmpOZDlRd2FONE9HRm5LbVdPMnBnd1BUU3U4U0dYR1Ffalp4Q3dQWmZ5YkNyWXZaQ0lUWnU3VmxYNGhIaEpfUHZ4STViazFab1ktVWtQVlZnM1I4VTdDUDk4dEFHdDQzaVVteGdTenlEZkpOZ29weW1OY3k1Q3NCRWZzVWpQVUZOOXc4LXN0d2s4WmpGWVJhVjUyQzVrODU0UlFiQTE3a1EwQXJPZElOZGNCdkNR?oc=5",
+"summary": "Google says Gemini 4 AI code was stolen in Christmas Eve cyberattack NewsNation",
+"india": null
+},
+{
+"title": "BOI Hit By Second Cyber Attack After Axis Bank, Others Face Intrusion: What's Behind Surge, How To Keep Money Safe",
+"source": "The Daily Jagran",
+"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNM2pOYlZJTkM5aXIzNlFHdzNUcnVKTGJIZDN5Y3YxRU1vclg0Q3ZQSzY0Ukd2X0U1ZmdwemJGcklVekJ5THZ4WVVuOU51TGE4YWtfT0JkUHBUcDNXMEtfTUMxbkVCTkJZdVhocjZjMnduSzBiSVdrb0J1UFdqMzVSTlI2YUJIVVBQWWI0R2V3a0pIZnZHbG10VGZzdHBmeEdtdVo4NTFHWFRSMUo1anNKY0xCbnNTU19vU2FRcFlsQVBxakZHVExDaHc1YjdIN2x4dFZsYnctWm02VHlpNHBBZGZ5RS1nUWpxak90NTZTYU1WZ2RJd3fSAfwBQVVfeXFMTlF3OTVKbVlGTktUTEpDR25PVXBkZkI2dl92R2VKX3VnSmE0VjFmOG9HemhwV2Y3RXBOdU1TTTNQVl9kQWdkYUxWWFpIQVdycTVpRUlWQjhOeDJUeWxKMEhraC1JblVaYjkxYkpoRzVVWE1CZDhYODhJaWl3b05oYXd1Q3dhSEszM250MTNRbkwtenJadU54YmlWU1JWSFVwWjJKWGpkQjZEODR6S3MxR2ZZSE1nZEVPVm9zMWJ6SkhSOExjNHFUTHgtUlExWlFKN2xkY0RoZ0I5dXlDTGRGU2trbDkwYzRjM1FFYkp2WVktQmhqZFBoa2ZxanpS?oc=5",
+"summary": "BOI Hit By Second Cyber Attack After Axis Bank, Others Face Intrusion: What's Behind Surge, How To Keep Money Safe The Daily Jagran",
+"india": true
+},
+{
+"title": "Actively exploited: Trellix Trellix HX Console (CVE-2026-107105) - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+"summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+"india": null
+},
+{
+"title": "Actively exploited: Broadcom VMware vCenter (CVE-2026-149566) - Broadcom VMware vCenter OS Command Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+"summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+"india": null
+},
+{
+"title": "Actively exploited: Trellix Trellix HX Console (CVE-2026-13403) - Trellix HX Console Server-Side Request Forgery Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+"summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+"india": null
+},
+{
+"title": "Actively exploited: Trellix Trellix HX Console (CVE-2026-107101) - Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+"summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+"india": null
+},
+{
+"title": "Actively exploited: PaperCut PaperCut NG/MF (CVE-2026-94182) - PaperCut NG/MF Weak Authentication Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+"summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+"india": null
+},
+{
+"title": "Actively exploited: PaperCut PaperCut NG/MF (CVE-2026-160616) - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+"summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+"india": null
+},
+{
+"title": "Actively exploited: PaperCut NG/MF (CVE-2026-160618) - PaperCut MF External Control of File Name or Path Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+"summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+"india": null
+},
+{
+"title": "Actively exploited: PaperCut MF (CVE-2026-160619) - PaperCut MF Deserialization of Untrusted Data Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+"summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+"india": null
 }
 ],
 "OT": [
@@ -785,6 +974,13 @@
 "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yeE55OXhCSGpfbV9CUlJZUVUtS0pjd3F5clJUMlFCc3pnTFVIOGw1QWNoZk1pQWVvRDJj?oc=5",
 "summary": "China: Financial System Under Cyberattack as Hackers Use Companies' ERP Links to Drain Bank Accounts, Prompting Police and Bank Warnings Howl.Link",
 "india": true
+},
+{
+"title": "Caselle utility billing outage reaches nine US communities",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WYUhRLXNZSDM2Z0pmMWo0cS0tRDJZVVdfODF1U0V0LW9kMVU1c1R1dElPSWVQMUxSeHMySmJ6aU1BNUpsSFNPZWFkNVRtMUhMUFBybkUxblMxWWs4Z2hxTTVIV3dNcmdUTXMzWjhWUQ?oc=5",
+"summary": "Caselle utility billing outage reaches nine US communities Hacked.com",
+"india": null
 }
 ],
 "last_digest": "2026-12-30"

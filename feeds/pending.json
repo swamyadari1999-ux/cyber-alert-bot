@@ -41,6 +41,41 @@
 "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM2hzYjdaNUxyUW5YYmY4YVpfVVUyU0w2NlVlUmNpM0hTTnBCYlU3TTQydVNqMTlURUwzbGpKaFUtZnJfaTN3WTZsRERaQjdIeVo3TlRwM1N6MWt2ZUVRTWxSQ2ViRHZreHowUVZjSFF2cnV2ZEJNb3FldXpDcU43ejFILWxnWm4xSEFUVkpzcHlGZXJaMVIzYWRPa0RpcDk3S0NES0NMbTZ0MmQ2Y25QU3d1MF9fRkJ1dVMybEIwR2JDRk9VNWdhTmRUdVV5ZFY2dnRzYkZYZGFGTThHUExRQUQteGJkcFZr0gHuAUFVX3lxTE1taVVmY29nZjgtckVoR0xyRUVIMEhHS3pNREFMbVFCUmVqdlBENXpWa3ZxbFg2UUtxMnc4M3lDRDRjVHl2WVdJazB5TFBsSHhFc3hPMEhreWZraVpackxvdlkxV1dEZ1VIYkgwc0h1d3VDSHVvZlFUaWdwNXQ0bjRGT0lRLThFaUZGYUgtOWhhMXJnTFA2Z096ZlNNNWVxMm5UNmtPaktIOHNjd2UzVE5xUmNEMnZkMnJycnZQQm11Z2V0ZjlGY1ptdF9mTFFDcUVxbTRobzRLWjFybm1NN3NfT0ZCeTNsc0R6bTUzLWc?oc=5",
 "summary": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models ET CISO",
 "india": true
+},
+{
+"title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+"india": null
+},
+{
+"title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
+"summary": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack",
+"india": null
+},
+{
+"title": "Over 1 million athletes hit by new Datasport data breach",
+"source": "Escudo Digital",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXpwSGVEQkt6WjN6RDVrai1CVUpKUWJyV0x2Y3kzMDZYN1VqTFJSa1A5Nk9ETXRETkV4Sl9VdlBJXzR2VlE4TVBoX21hMnh3RXUwWkJJVGN6N3ljT01BM28xd3JzQjQzNmtVSTV0RkhPZDZxYy1kbUk1amtIVHNzUF9VX3FKYWQ5cmx1TGhZTE9sTWJ0M3NGdUszRUNod3phS0NCTXhNQ25IR1pU?oc=5",
+"summary": "Over 1 million athletes hit by new Datasport data breach Escudo Digital",
+"india": null
+},
+{
+"title": "What Google told SEC on getting hacked on Christmas and biggest ‘unknown’ in ‘theft’ of the company’s ‘mo",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQa05JbEdIcWhSaTltczhZZVliLXZBUmVkekVERDNiNGpCSC1tSlBVQ1VJeHRyQkk5VmhsUjlhbm8ybHRXc2hfanBhX2w0OS0wTDRGVElaMEtQT0JqX0hBS1lPWTBBWGZPV0Vwa1FYM1FWUk12ZHViYmdISGZoTFpsOGVYeHZTa0tkZlF1NUx0b01DRGNWakprTjFiVndwaU5pNEM5ajR6OHVYeXVkc0N3dGpCNHY2UnByUkNPaUxTYmpkT0tua3JrbWNPWW5QQnlxbzRrWUZPeHpFVlNjbG13bE5OOUxyNzN5N1NLMm0yLW1CRFRrdDNhbXc1SW9fc1g1a05uSGc5OWlHREVXOFN0enVHOFBKa3B2SmFvb2Y4WlVBWkRLZkN0X3Z30gGvAkFVX3lxTE9ZTG9Ja0JLNFY2YTctUktXcDJCUXNHQXlSQThJMmpUclRWWHpvWVhvWm5GM1RqOE5Fazh1cTBxbVE0RzVNemg0dGV6VlZZMVNwcXpwUmpoZGZlVDhtZzVMcktZaVNaS1dYazdQQnRrcGxVMEV0Y1B1WTNxUjMybXRCVktKTlpvWjRJTXphWG14TGRsSFZ2NEp0ZmpyaERkSnNkMlRfSk9uaTVUMFRPc281MllseUFSbmh5djdUdDdiZnJPOWhnQ182S3luSXJGWlpkMVVaY1B2T3RxZ3QtVzl1dzNkdEJmTXhqd2JSbkNKeEVOcmdCYi02TWt1V1hmQnhLZ3Fsa05mUC1JdURnTS0xamNyYVNULUV4cTJVeHlvbU5ZTldyRGNuZXN4MUFycw?oc=5",
+"summary": "What Google told SEC on getting hacked on Christmas and biggest ‘unknown’ in ‘theft’ of the company’s ‘mo The Times of India",
+"india": null
+},
+{
+"title": "France property registry hit by cyberattack, millions of records stolen",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOF92bGpRcjcxX2tjMjVXTUt1RXMzSFFQQ0l5ZkhTWTRtQzRETHB3OWxIbFRTekxKQjBrT2NBRGxLVDFyY3lQUlYzbV8tU2xRWF92YmdPMTdRT2ZZdi03NHRhNkt4b2VWMDhodDUwbHl5MGRucEtSWDNKbU5jdDhHOV9oQ05lM3otT052blJaQ2ZyZzd4WXNVR08yajJZTWw2RU02NE9henlIQTIwSXZOSUZiNjduVU5OcjZpVmVuMHJyTjRPZTZuN2prb3VkSGtUR2NCM29FVnVKeGRRMDVwcXpn0gHnAUFVX3lxTFA1SF9YZy04QnBBZnRWcWQyZDFicjNGMlo1RmFQY0R6QlVjd2VDSE0wRXk3TlFiQXAzVDJ4VG5iUE5wam4tYXhpbGlZakRsWGdQYkVtNGJtTWhsNUl3ZGVoNmVsQ2YxTmU0LVlDZHZ2MTBRakNrRmt6eHY3TkxUWjVtcS1ZQXItQlpQZk93VnVoazB6blRWYjFNS1F3MXFxMTdKanNGYTd5TWhleUFxM0gwYUtLVm8zNjBrUllxQmFJMGtGR2FMUDhjcU5LYU9kSEhZWU95TDVnck1sc0dOckNiOEs2OUpBVQ?oc=5",
+"summary": "France property registry hit by cyberattack, millions of records stolen The Times of India",
+"india": null
 }
 ],
 "OT": [],

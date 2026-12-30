@@ -1000,6 +1000,76 @@
 "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNdWJtRmdOVFN5U3EtQXpUc1dZU3NBSXNIeEdFR2hYWmhHVVhsOWRJaWJqWXNfakV3cU82LU0zZjFrOGdwYS1OUkhTdlZGUk13cEpTNUNGT3VoM0RIelNZSGNGRnJvVVdvN2RKSVZXTUF6Ykw2VnNOcWdId2hPSWRFV0xFMTRncHVSWFJROUJBUlBOY2lXS0xERkwwazByOF82NllKeDFpam9wR3p3U0lydlRKcmRUd3JNZ2wwWVFWc3hFMWNweXVZYm9RUFRzYldRLVduTkN6Ql9zS3ZaMjYxbXo2YUFrb1RMeXBpb2VwcEc2SVprYUFUYmlWM0ViTHM5RXZQSzg0S0ZuOWd6TEUzbUExMDMwUFVqN2M3RXdIaThrb2tT?oc=5",
 "summary": "CERT-In Apple Zero-Day Alert 2026: Actively Exploited Security Vulnerability in iPhones, iPads & Macs | Legal Implications Under IT Act Legal Maestros",
 "india": true
+},
+{
+"title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+"summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+"source": "CISA Advisories",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Inpu",
+"india": null
+},
+{
+"title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+"summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+"india": null
+},
+{
+"title": "Ransomware Attack Hits Henderson County Sheriff’s Office",
+"source": "Lexington Progress",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFJITGRpZjBiM0phMThScnBVRV82LVZDcU9UdmtsXy1HTS1VRGp0WlI3T0hXcjA2MlV3QTBUS2VhMFlFSE1JNXBsQTVHanE4eDlFYkNjdHNiT0tDZEJtcDV0dG9IVDNNQ0MycE5SS1d1TmNUa0Y3TnNLUGpsNHVBWkxHbWVNcFEzR3ZlT3JwYjdETndHSHpaejBBR3VDZGNXVktR?oc=5",
+"summary": "Ransomware Attack Hits Henderson County Sheriff’s Office Lexington Progress",
+"india": null
+},
+{
+"title": "A Data Breach May Have Exposed Sensitive Test Results for More Than 2 Million Patients—Here’s What to Know",
+"source": "Reader's Digest",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JREZMYTlSREhOSEx6YUVzbm5hdEZFVHdrQlBzcXBwcGlvdUVPcFpFSmhWNGM3VjN3aFRFQllQQTMtZDktLWtfYUl5ZUZPZTFOUXFMVnpzWGI1c2l4N3VEeUl3RktqamRQRTBFbg?oc=5",
+"summary": "A Data Breach May Have Exposed Sensitive Test Results for More Than 2 Million Patients—Here’s What to Know Reader's Digest",
+"india": null
+},
+{
+"title": "Google’s Gemini AI platform hacked over Christmas",
+"source": "SDxCentral",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORElVYVlrSmNZdDRCLXlFWGRYdWVPY1pZOEc2Y184SzVDNm4xeEFsZTM2dFU4ODh0ZTJPY0JwbkQ2UThfTkdvZXpNSnRtODZNZnBzdW0wNWo1dWNjbnFNU3RiS2d6YTg3cjF4VHJOam9jbXlZOWFKaHRhNV9ZeHBxcXFpZUZPRmJn?oc=5",
+"summary": "Google’s Gemini AI platform hacked over Christmas SDxCentral",
+"india": null
+},
+{
+"title": "Baylor Scott & White Data Breach Lawsuit Investigation",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDlWanNKWVdOVm8tcnAwUnI5STUzMVNSblNVcEpFV2VJSS00UGlYUzJ5NEZuTVcxUHotcU5vU0Z5QXF2NHJHR29xYlNNRGtlZkdPOHFYRGFVZnZORmJrcXg0WnY2TGY4LUo4MERCcnRfdlBldW5ocFRwMzF3N28xSjZhMA?oc=5",
+"summary": "Baylor Scott & White Data Breach Lawsuit Investigation Claim Depot",
+"india": null
+},
+{
+"title": "Baylor Scott & White Health Data Breach Impacts 7.97M",
+"source": "Claim Depot",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJeEhYN1dQenI1Q2ZXVUFBYzhXNWJ4amtnNG5VYURES3oyWTdVelBEM2ZsdVh5QzVyVnZaNjhmVXplZ285M3E1YWNvNkd6NzF1cjh5REpySWlXRzhyLXZObzhzajFPbG9ZbDlqSlJxSVotZFE?oc=5",
+"summary": "Baylor Scott & White Health Data Breach Impacts 7.97M Claim Depot",
+"india": null
+},
+{
+"title": "School will remain closed due to cyber attack",
+"source": "Yahoo News Canada",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMWm9BNFRTLV82NXlROFlvV3JpVXBpNlRxVlBfUGtxZzF2QUVYZnRocEdJV29nSFJ2dXhGaWFYODVZa0FHVFlHcFZfZlpQcUM2V3BCa3M0MlM5SERySERsaTFOOEMtbG96Q2V5N3JOMEJuYnN0M3JSRzNqVQ?oc=5",
+"summary": "School will remain closed due to cyber attack Yahoo News Canada",
+"india": null
+},
+{
+"title": "Current and former Vail Resorts’ employees should be on high alert following data breach",
+"source": "TahoeDailyTribune.com",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdEpjYTJaQTRrV09yOXU0dzd0NjdGMzdYa3RGTWNUdVdaUVF6WjhHVG5sRzBMeFFjR3NtQmpsVkFqYWliMnplcFVVVkM2SGtMZkRFQnRkTDFXYXZBRFYzUDN5Vi1DQkZ6LTBuSFc5cU40S2p0YnRsRnl5LWhhUmFvZ2UySGQxTTNTOHFHdVhlMjZzZHN2NUpMdE9NckdyUkxQVWRWaG13N1JmYnBId2NFU0tvRVhwbkFZMk9TLXlEUnRwSjFjanc?oc=5",
+"summary": "Current and former Vail Resorts’ employees should be on high alert following data breach TahoeDailyTribune.com",
+"india": null
 }
 ],
 "OT": [

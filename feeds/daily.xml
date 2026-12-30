@@ -1,4 +1,57 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts Daily</title><link>https://github.com</link><description>Daily cyber incident digest</description><item><title>🛡️ Daily Cyber Incident Digest - 29 Dec 2026 (200 IT, 9 OT)</title><link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ma3JNWDFZUHNxR3U0SGtuRzRoVGhBN1pQVjUzZG5SNF9LUWxxUHFlSS1Nbjk3VS0tMXFOWTZaUGcySUNkTUx2aHhKLURFbzJZTjlXM2x0a1VlMGdicXdVYWVxcS0?oc=5</link><description>🔥 TOP STORIES (most reported)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts Daily</title><link>https://github.com</link><description>Daily cyber incident digest</description><item><title>🛡️ Daily Cyber Incident Digest - 30 Dec 2026 (200 IT, 12 OT)</title><link>https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1YWnhCWXZCZEk5amlxM0x2QzQ2ZHhHb2k5WUJjQkU1MXNQVzQyLXdETHpfdVJHd3ZGbkZQcjZ6bTdENnhKSEp3bnBGS2h6bmNFUmgxa255MGhuMk1fMXk4MmxmU0JHQUJNa2NENE1BNjRMX2t2Sm4wNXdMMXhaVWhZbW11cXR1X2JNWk81Q2ZUdVl4UVNIUnhFMUZlSlhDNmVDdEhzNElRZ0N1dW13U2pjQU11UQ?oc=5</link><description>🔥 TOP STORIES (most reported)
+
+• 💻 Google confirms hackers stole Gemini 4 AI model code in breach (BleepingComputer) - 📰 28 reports
+  https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+
+• 💻 🇮🇳 Actively exploited: ServiceNow ServiceNow AI Platform (CVE-2026-138442) - ServiceNow AI Platform Unsafe Reflection Vulnerability (CISA KEV) - 📰 11 reports
+  https://nvd.nist.gov/vuln/detail/CVE-2026-138442
+
+• 💻 Shah Rukh Khan's Red Chillies Entertainment Website Allegedly Hacked Amid 'King' Controversy (Gujarat Samachar) - 📰 9 reports
+
+• 💻 Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach (The Record) - 📰 8 reports
+  https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach
+
+• 💻 Citrix Cloud Service Hacked via Known Apache Vulnerability (SecurityWeek) - 📰 7 reports
+  https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
+
+━━━━━━━━━━
+
+💻 IT INCIDENTS
+
+• Minnesota Revenue Investigating Potential Data Breach (Fergus Now) - 📰 7 reports
+
+• Singapore wealthtech Endowus reports data breach after vendor hack (Private Banker International) - 📰 6 reports
+
+• Ransomware Group Claims to Have CU's Data; Wyoming Declares State of Emergency Following Cyberattacks (Credit Union Daily) - 📰 6 reports
+
+• Actively exploited: Apple iOS and iPadOS (CVE-2026-145459) - Apple iOS and iPadOS SQL Injection Vulnerability (CISA KEV) - 📰 4 reports
+  https://nvd.nist.gov/vuln/detail/CVE-2026-145459
+
+• TWRA warns data breach exposed personal info on licensing platform (WKRN News 2) - 📰 4 reports
+
+• 🇮🇳 Indian Express warns users after data breach (MediaNama) - 📰 3 reports
+
+• CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws (The Hacker News) - 📰 3 reports
+  https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html
+
+• Axis Bank becomes 11th financial institution to be impacted by cyber attack (Rediff.com) - 📰 3 reports
+
+…and 76 more stories.
+
+━━━━━━━━━━
+
+🏭 OT / INDUSTRIAL INCIDENTS
+
+• Siemens Private Mendix Platform (CISA ICS Advisories) - 📰 4 reports
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09
+
+• Siemens COMOS (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07
+
+• Mitsubishi Electric GX Works3 (CISA ICS Advisories)
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02
+
+• Enbridge Gas Ohio Data Breach Exposed Social Security Numbers (Claim Depot)</description><guid isPermaLink="false">daily-1798598737</guid><pubDate>Wed, 30 Dec 2026 02:45:37 +0000</pubDate></item><item><title>🛡️ Daily Cyber Incident Digest - 29 Dec 2026 (200 IT, 9 OT)</title><link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ma3JNWDFZUHNxR3U0SGtuRzRoVGhBN1pQVjUzZG5SNF9LUWxxUHFlSS1Nbjk3VS0tMXFOWTZaUGcySUNkTUx2aHhKLURFbzJZTjlXM2x0a1VlMGdicXdVYWVxcS0?oc=5</link><description>🔥 TOP STORIES (most reported)
 
 • 💻 🇮🇳 Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence (Infosecurity Magazine) - 📰 14 reports
   https://www.infosecurity-magazine.com/news/microsoft-exchange-server/
@@ -808,62 +861,4 @@
 • AI Set to Revolutionize Ransomware Following “Stagnant” Few Years (Infosecurity Magazine) - 📰 2 reports
   https://www.infosecurity-magazine.com/news/ai-revolutionize-ransomware/
 
-…and 24 more stories.</description><guid isPermaLink="false">daily-1797221525</guid><pubDate>Mon, 14 Dec 2026 04:12:05 +0000</pubDate></item><item><title>🛡️ Daily Cyber Incident Digest - 12 Dec 2026 (200 IT, 21 OT)</title><link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSVBtcXpvX1RCUmhHd3Roa056LUtPSkhfck1oZ1NMdHhhUWhNVEVILXlWUUNaLVBKODQyTGhjbWl5QnE5M2FDWXd5Ni1RT21HTnJnQkxJclAtd1dzRHdvTWlZV001cWlLUEwzd3hOSGRMVlRoQlEyUndLbXVfcVVickt4VFpvd1AzS2xzTlB5T1NfZlMzYmU0VC1RbjB5ems2emliVmVmTV9BckNlT2dnb1lvUXhNZTJSTUVLZk5UNzlyNHhHUjFDaVhMeFY1bThvTWc?oc=5</link><description>🔥 TOP STORIES (most reported)
-
-• 💻 🇮🇳 Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw (SecurityWeek) - 📰 14 reports
-  https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/
-
-• 💻 🇮🇳 Passport details of PM Modi, Prince Harry, Macron exposed in data breach across six countries (Vartha Bharati) - 📰 12 reports
-
-• 💻 Harry, Meghan and ex-PMs' passports appear to have been exposed in breach (BBC) - 📰 9 reports
-
-• 💻 Ryanair data breach at payment provider impacts 500,000 passengers (BleepingComputer) - 📰 8 reports
-  https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
-
-• 💻 Hackers reportedly breach US Cyber Command, target Pentagon (BleepingComputer) - 📰 7 reports
-  https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/
-
-━━━━━━━━━━
-
-💻 IT INCIDENTS
-
-• GitHub says hackers breached 4,300 internal repos in May incident (BleepingComputer) - 📰 6 reports
-  https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/
-
-• Labour Party launches probe in wake of alleged data breach (IT Pro) - 📰 6 reports
-
-• Authorities Dismantle Chaos Ransomware Infrastructure (SecurityWeek) - 📰 5 reports
-  https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/
-
-• South Portland targeted by cybercriminal group in attempted ransomware attack (WGME) - 📰 5 reports
-
-• Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass (The Hacker News) - 📰 4 reports
-  https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html
-
-• Nestlé Data Breach Confirmed: 2 Groups, $80M Claim (shattered.io) - 📰 4 reports
-
-• SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit (The Hacker News) - 📰 4 reports
-  https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
-
-• 🇮🇳 SBI Website Hacked? Pakistani Hacker Group Claims Cyberattack, Bank Calls It Fake News; Are Customers’ Details Safe? (PUNE PULSE) - 📰 3 reports
-
-…and 62 more stories.
-
-━━━━━━━━━━
-
-🏭 OT / INDUSTRIAL INCIDENTS
-
-• Singapore's Changi says flights unaffected by data breach (India's News.Net) - 📰 4 reports
-
-• AI attacks hit at least 17 states' unemployment systems and 7 take portals offline (ET CISO) - 📰 2 reports
-
-• AI Infrastructure Poses New Kind of Data Breach Risk (Law.com) - 📰 2 reports
-
-• Suspected AI-Written Malware Used in Attacks on More Than 100 US Water Utilities (www.techtimes.co.uk) - 📰 2 reports
-
-• rasotec warns legacy OT systems, flat networks, Active Directory weaknesses raise manufacturing ransomware risks (Industrial Cyber)
-  https://industrialcyber.co/news/rasotec-warns-legacy-ot-systems-flat-networks-active-directory-weaknesses-raise-manufacturing-ransomware-risks/
-
-• Hack a supermarket, hurt the farm (The Strategist | ASPI's analysis and commentary site)
-
-…and 7 more stories.</description><guid isPermaLink="false">daily-1797047920</guid><pubDate>Sat, 12 Dec 2026 03:58:40 +0000</pubDate></item></channel></rss>
+…and 24 more stories.</description><guid isPermaLink="false">daily-1797221525</guid><pubDate>Mon, 14 Dec 2026 04:12:05 +0000</pubDate></item></channel></rss>

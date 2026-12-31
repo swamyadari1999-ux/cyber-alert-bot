@@ -762,6 +762,132 @@
 "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BQ2lPcUFoLUJJQ2VpR1pUYmdkSUxzS2c2Qk43Q2ZTUU1PZ01yMm9PaEpxdFlta3RCNFJQRnNqMGJhWDlMRWZta0tielNaRGJIcHZkNC10QQ?oc=5",
 "summary": "Zoho Data Breach Exposes Customer Records, Passwords Safe informeia.com",
 "india": true
+},
+{
+"title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+"summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+"india": null
+},
+{
+"title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+"summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+"india": null
+},
+{
+"title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+"summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+"india": null
+},
+{
+"title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+"summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+"india": null
+},
+{
+"title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+"summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperC",
+"india": null
+},
+{
+"title": "MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit",
+"source": "The HIPAA Journal",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2UUVaWlIwTC1JWXNoNmZzeUxEbllYRTJxVlhpUGhFVG1XTWFaUV9IQTd2VFBSdnVXUjJsNThtZG5TQ2M4YzBMX0FjMkxSX0JFY3BUdXNVUVU2MFp4QkhJTVlrX2wxeHNt?oc=5",
+"summary": "MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit The HIPAA Journal",
+"india": null
+},
+{
+"title": "Lehigh Valley cement maker blamed for data breach affecting 21K people: lawsuit",
+"source": "LehighValleyLive.com",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdlA5d2VfV21Wbi1Zd1ByVVJWMVI3X0NteXNua1JYbGlMOGtZVjNsdnJLVDdUOThqMEdud3JHaDFoQjJVczA4WThtZFljQVJlcHNhbVlJZDFZYnNXbmtsRFNRV3o1R1ZDNWY5RlZMUXpBZHR2bFEzT1ViNzdWLXpsbExGLXN5cGtvZGFlS2t6SmFzU3RXUm54V2xYbXlUOWNQNENlZjJOZ0trYlFrc0U2anhwc0VFTEltN0N5ZFpWamtLRnR3VWN0RzRIMA?oc=5",
+"summary": "Lehigh Valley cement maker blamed for data breach affecting 21K people: lawsuit LehighValleyLive.com",
+"india": null
+},
+{
+"title": "France’s ID agency suspends services after data breach",
+"source": "93.3 The Drive",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSGhsTFpTN2JMMkxyb1RMN3JRRWdVcUZFZE9MX2IyOU1RbU9WNWlsMlYyb2FPRXFWMFFuNjdlaFYyTHRjQlRWVkthbTkxODBwWHZmZm5wU0ktSHRfY2xzbXpncXVBV3RPWjY1V3g3dE1kTEtWbWExVDlQVTNQZE5WOGhBa0ZhUkp3ZkdNeUw1V1pWS1RYeXpDOQ?oc=5",
+"summary": "France’s ID agency suspends services after data breach 93.3 The Drive",
+"india": null
+},
+{
+"title": "US jobless claims of 188,000 lean on estimates after states were hacked",
+"source": "Startup Fortune",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXhoTUZJcDNnY1FKY29JY2lyQXVaVS1BZ2JPRFZvLUY2WTA3NHhaLTk0b2hNUXdndUR1Vy1HV3RONmlUUER4anRSR0pKMFhWSERyRFZqMXdnT1FKc20xTFRZbkFiN0h6Vjk4Z1hnQlhyaXdrV1pIdnJWbVEtRHFNbnRGeTRPVGRuNmF1OWJFcUlZc3ZQUFFiN1dYYkJVdVE?oc=5",
+"summary": "US jobless claims of 188,000 lean on estimates after states were hacked Startup Fortune",
+"india": null
+},
+{
+"title": "NSA Identifies Four Weaknesses That Could Be Exploited In AI Cyberattack",
+"source": "Newsweek",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUI3ZWpKUVNsVWtYc0stYWFZQXlNSS1MV2U5b2NpZ09XTGxTTEcwb25PdzBOZlNGaGVGVklPMlp2RGdaX0R4SW9VaXNOY09LS0dQWFJkZnZ4N1FkcWRZcDRGd2RoYWRkeHJaa2UzWTlUNURyV3lIUkJ5VDh4VVcwQW9hLVB0Z1p2aUthWk5leEJGTDJyeEhjLVNLbWx1aEpwNndGekZfdlRydw?oc=5",
+"summary": "NSA Identifies Four Weaknesses That Could Be Exploited In AI Cyberattack Newsweek",
+"india": null
+},
+{
+"title": "University of Nicosia Hacked, State Team Helps",
+"source": "CASRAI",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaFRVcHRpR0pxTkJJZnBVZERfTUEyUmtHV25wYWJ3NzhIdTBxbGJ0aTV2NnNKaUkyclBRZ2c4enYwTzItV1ljTTRCUzF2WGx2ZmlzbDhxT29YSUpqLThSaXB1emtBU1pfeFdobUZLdEVXb0x4UDBrb2I3anVGNXBpMElRNWxuUTh2YTBKck00cmxiVUNlaGpuVU9vUTdvdw?oc=5",
+"summary": "University of Nicosia Hacked, State Team Helps CASRAI",
+"india": null
+},
+{
+"title": "Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups",
+"source": "TechRadar",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMFN2MzJDdEZvNE40bWtObk5Rel85bnllbU5LWC03V29KVlppRzBxNzZzVDhWZENfb2pmWldpQVRtRnZRUU55NUQ3VlFiTVVyYVNPZDZ0ODE3dEF5cjE1MkR0V3RyZHVxZEZUbTZSTDVfeklUQ3l1eXFjUnhNX1VLV211dVp6UVJMbWdGQ3c0dTBOckhBcHZFdEozNWpTdm1Ld1NGVGdzLXE2eDVmc3hiWkN5UUF0OTJRTzJ4ZE9WTDZoNElTeFMydjFIMGpRTW45QlNFQ1NjRVRHZHVZc0Jz?oc=5",
+"summary": "Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups TechRadar",
+"india": null
+},
+{
+"title": "Hospital and clinic hit by cyber attack",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnpjekJQWWJrYmpvN1NvRUNnbGVkYUdzZnRsbmdZcnNVcVpMRExvZ1NvYUFtTndyeFJ3RkVzbWtfcXJJRkVEME5iSHRFcEJWbEJPXzl2eFU3ZS1vX0xtaXpfWEdGc2lfWXVmS0hJYVQ2bVdGd3lWUjVfYXFHTE1Hb0pvZ2FLY3BKbGtnQWRmdUhWSkU3Vnc?oc=5",
+"summary": "Hospital and clinic hit by cyber attack Yahoo",
+"india": null
+},
+{
+"title": "MHC Medical Network Data Breach: Income Insurance Customers' NRIC, Bank and Claims Details May Be Exposed",
+"source": "https://www.misslobang.com/",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaENyUFVuV2V1UHVwa1Rnc3VjZ29BaEx3c1duOVpNSnNxZk1namc3R3Z4andZWHdoV24yb3RpQ09GYW9kcW16QlVDaUFFYU5oVWd5WWhXSXdfd1M1NmhiMDVhbzQ1eF9tQXVzaXZkVHA0TE9sanA5a19FOEFtdmd3SVZsR3FUQzBqNE9VbVZxd0Z4RWF0V0F3?oc=5",
+"summary": "MHC Medical Network Data Breach: Income Insurance Customers' NRIC, Bank and Claims Details May Be Exposed https://www.misslobang.com/",
+"india": null
+},
+{
+"title": "France Halts National ID Issuance Website After Cyberattack Sparks Data Leak Fears",
+"source": "bloomingbit",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84SXJfLUZWUzFBTXBFR1hvd1lFb3F2RjB1SGJIUEFzb0JaWnlkZDcxRlBYakV3SDhDcXhsWnlhNERIRDA1Vk0yQ2lDdE4zYWZ4b1V6UA?oc=5",
+"summary": "France Halts National ID Issuance Website After Cyberattack Sparks Data Leak Fears bloomingbit",
+"india": null
+},
+{
+"title": "ICICI Bank Outage Sparks Cyberattack Fears, Bank Blames Technical Glitch",
+"source": "varindia",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTNCaUFfYzFNenlwU2N1SG0xNEluMnkyaFdmeUp2OU5XYnpXQnNSZEF4WUU3aFJ0c0lJbWZub19VZ3lpNFhCcFk0RGk3cnhUMXhEbUlRM1lGYXBiaVJHOHNRVFdWQlN4ODFPc0VYMHhUbXVMNTBRZ0J1MThDNUV1dEtMM2ZfWVRJUUVUd01ISEFEWlpiRXRTRVpheGoyNS1oNkpF?oc=5",
+"summary": "ICICI Bank Outage Sparks Cyberattack Fears, Bank Blames Technical Glitch varindia",
+"india": true
+},
+{
+"title": "Mazda Data Breach: Up To 10,831 Employee And Business Partner Records At Risk",
+"source": "Sahyadri Startups",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tWTZxakphRGdkdGlkWUoweDM4Z0FMeURRRmhySUlKTTUyVlZYVUtPaGpMRjYzQndyRFlOSmFJNlJjaU5FWVNlcWhJVkJxR2FEQW5lTEJ1LS1nb1dmX3hJUVJlVVJ0Q3djUzVhOW8wNm9PTk9TQ1ZtX3BnSkRzZw?oc=5",
+"summary": "Mazda Data Breach: Up To 10,831 Employee And Business Partner Records At Risk Sahyadri Startups",
+"india": true
+},
+{
+"title": "Actively exploited: Halo Service Solutions HaloPSA (CVE-2026-160777) - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+"summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+"india": null
 }
 ],
 "OT": [

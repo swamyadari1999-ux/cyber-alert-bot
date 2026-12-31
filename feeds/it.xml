@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (8 new) - 31 Dec 20:48 IST</title><link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</link><description>• Zoho confirms data breach after hackers compromise employee accounts (BleepingComputer)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts IT</title><link>https://github.com</link><description>IT cyber incident alerts</description><item><title>💻 IT Cyber Incident Alert (18 new) - 31 Dec 21:47 IST</title><link>https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</link><description>• ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks (The Hacker News)
+  https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+
+• Anthropic confirms failed cyberattacks amid Google AI breach (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
+
+• Vail Resorts data breach exposed personal info of 8.9 million guests (BleepingComputer)
+  https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
+
+• Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall (Dark Reading)
+  https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall
+
+• U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog (Security Affairs)
+  https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+
+• MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit (The HIPAA Journal)
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2UUVaWlIwTC1JWXNoNmZzeUxEbllYRTJxVlhpUGhFVG1XTWFaUV9IQTd2VFBSdnVXUjJsNThtZG5TQ2M4YzBMX0FjMkxSX0JFY3BUdXNVUVU2MFp4QkhJTVlrX2wxeHNt?oc=5
+
+• Lehigh Valley cement maker blamed for data breach affecting 21K people: lawsuit (LehighValleyLive.com)
+  https://news.google.com/rss/articles/CBMiywFBVV95cUxOdlA5d2VfV21Wbi1Zd1ByVVJWMVI3X0NteXNua1JYbGlMOGtZVjNsdnJLVDdUOThqMEdud3JHaDFoQjJVczA4WThtZFljQVJlcHNhbVlJZDFZYnNXbmtsRFNRV3o1R1ZDNWY5RlZMUXpBZHR2bFEzT1ViNzdWLXpsbExGLXN5cGtvZGFlS2t6SmFzU3RXUm54V2xYbXlUOWNQNENlZjJOZ0trYlFrc0U2anhwc0VFTEltN0N5ZFpWamtLRnR3VWN0RzRIMA?oc=5
+
+• France’s ID agency suspends services after data breach (93.3 The Drive)
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxNSGhsTFpTN2JMMkxyb1RMN3JRRWdVcUZFZE9MX2IyOU1RbU9WNWlsMlYyb2FPRXFWMFFuNjdlaFYyTHRjQlRWVkthbTkxODBwWHZmZm5wU0ktSHRfY2xzbXpncXVBV3RPWjY1V3g3dE1kTEtWbWExVDlQVTNQZE5WOGhBa0ZhUkp3ZkdNeUw1V1pWS1RYeXpDOQ?oc=5
+
+• US jobless claims of 188,000 lean on estimates after states were hacked (Startup Fortune)
+  https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXhoTUZJcDNnY1FKY29JY2lyQXVaVS1BZ2JPRFZvLUY2WTA3NHhaLTk0b2hNUXdndUR1Vy1HV3RONmlUUER4anRSR0pKMFhWSERyRFZqMXdnT1FKc20xTFRZbkFiN0h6Vjk4Z1hnQlhyaXdrV1pIdnJWbVEtRHFNbnRGeTRPVGRuNmF1OWJFcUlZc3ZQUFFiN1dYYkJVdVE?oc=5
+
+• NSA Identifies Four Weaknesses That Could Be Exploited In AI Cyberattack (Newsweek)
+  https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUI3ZWpKUVNsVWtYc0stYWFZQXlNSS1MV2U5b2NpZ09XTGxTTEcwb25PdzBOZlNGaGVGVklPMlp2RGdaX0R4SW9VaXNOY09LS0dQWFJkZnZ4N1FkcWRZcDRGd2RoYWRkeHJaa2UzWTlUNURyV3lIUkJ5VDh4VVcwQW9hLVB0Z1p2aUthWk5leEJGTDJyeEhjLVNLbWx1aEpwNndGekZfdlRydw?oc=5
+
+• University of Nicosia Hacked, State Team Helps (CASRAI)
+  https://news.google.com/rss/articles/CBMingFBVV95cUxOaFRVcHRpR0pxTkJJZnBVZERfTUEyUmtHV25wYWJ3NzhIdTBxbGJ0aTV2NnNKaUkyclBRZ2c4enYwTzItV1ljTTRCUzF2WGx2ZmlzbDhxT29YSUpqLThSaXB1emtBU1pfeFdobUZLdEVXb0x4UDBrb2I3anVGNXBpMElRNWxuUTh2YTBKck00cmxiVUNlaGpuVU9vUTdvdw?oc=5
+
+• Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups (TechRadar)
+  https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMFN2MzJDdEZvNE40bWtObk5Rel85bnllbU5LWC03V29KVlppRzBxNzZzVDhWZENfb2pmWldpQVRtRnZRUU55NUQ3VlFiTVVyYVNPZDZ0ODE3dEF5cjE1MkR0V3RyZHVxZEZUbTZSTDVfeklUQ3l1eXFjUnhNX1VLV211dVp6UVJMbWdGQ3c0dTBOckhBcHZFdEozNWpTdm1Ld1NGVGdzLXE2eDVmc3hiWkN5UUF0OTJRTzJ4ZE9WTDZoNElTeFMydjFIMGpRTW45QlNFQ1NjRVRHZHVZc0Jz?oc=5
+
+• Hospital and clinic hit by cyber attack (Yahoo)
+  https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnpjekJQWWJrYmpvN1NvRUNnbGVkYUdzZnRsbmdZcnNVcVpMRExvZ1NvYUFtTndyeFJ3RkVzbWtfcXJJRkVEME5iSHRFcEJWbEJPXzl2eFU3ZS1vX0xtaXpfWEdGc2lfWXVmS0hJYVQ2bVdGd3lWUjVfYXFHTE1Hb0pvZ2FLY3BKbGtnQWRmdUhWSkU3Vnc?oc=5
+
+• MHC Medical Network Data Breach: Income Insurance Customers' NRIC, Bank and Claims Details May Be Exposed (https://www.misslobang.com/)
+  https://news.google.com/rss/articles/CBMilwFBVV95cUxQaENyUFVuV2V1UHVwa1Rnc3VjZ29BaEx3c1duOVpNSnNxZk1namc3R3Z4andZWHdoV24yb3RpQ09GYW9kcW16QlVDaUFFYU5oVWd5WWhXSXdfd1M1NmhiMDVhbzQ1eF9tQXVzaXZkVHA0TE9sanA5a19FOEFtdmd3SVZsR3FUQzBqNE9VbVZxd0Z4RWF0V0F3?oc=5
+
+• France Halts National ID Issuance Website After Cyberattack Sparks Data Leak Fears (bloomingbit)
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE84SXJfLUZWUzFBTXBFR1hvd1lFb3F2RjB1SGJIUEFzb0JaWnlkZDcxRlBYakV3SDhDcXhsWnlhNERIRDA1Vk0yQ2lDdE4zYWZ4b1V6UA?oc=5
+
+…and 3 more.</description><guid isPermaLink="false">IT-1798733850-30</guid><pubDate>Thu, 31 Dec 2026 16:17:29 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (8 new) - 31 Dec 20:48 IST</title><link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</link><description>• Zoho confirms data breach after hackers compromise employee accounts (BleepingComputer)
   https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/
 
 • They Hacked the Tech Guy (The Jewish Link)
@@ -770,26 +815,4 @@
   https://news.google.com/rss/articles/CBMia0FVX3lxTFB0VUpsVVR0N2kteUg1UTV2Qm1EMTF4ZE9BSTg4TjhxM3NjX01ITFR0Z01rRmNRaGdhdnlDMkZTZG5kRFZGN0lkbVY2NmxVblhTR1pDMGczQl9UUE9NOFRMTnBpb2RGbzJBU2g00gFwQVVfeXFMTTVHb0QtUGtYcWJPVVZTc3ItajJYWjBBYkcyanhzNlV1RzVLa3Q5R3I3V0xVbEZXWHhKRVJSbUFpaU5ZVTdPdm1pVXFRWU1NUm9rWlZUZ3Y5UlRLTjdBaXhIYXpPc0VPOEVJcmN0NkNyMg?oc=5
 
 • Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials (CyberSecurityNews)
-  https://news.google.com/rss/articles/CBMickFVX3lxTE9qenNEUERFRmhVdTN3anB4djE4clVqR1EwbUNLd09nZWxZQThrb0tqcktjMW9OWVZkTFRORHNwQ0liY0pQLXdZVFFBMko4Y1BFYmwtRl81U1pWU3RUMEdCQXZvaDFHcXczZDB3UDVGSV9rQdIBd0FVX3lxTE02Tldhd1BTX3pqWWNpWHZEZUM2Mm0wd3Z5Q3ZwVzhpLS1BRWtBZXZya1hVMUNsUG1RNFlKWGxRbHVIMVFGejBnSEQ3a3JzSmktVHhGbjlTUTA2TXBEQTZ2ZDJQM2RzNmhJTVJudFh6Nm5USHZYaFdV?oc=5</description><guid isPermaLink="false">IT-1798629053-30</guid><pubDate>Wed, 30 Dec 2026 11:10:53 +0000</pubDate></item><item><title>💻 IT Cyber Incident Alert (8 new) - 30 Dec 15:45 IST</title><link>https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/</link><description>• Coinbase says Christmas Day hack didn't affect customer funds (BleepingComputer)
-  https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/
-
-• CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix (Infosecurity Magazine)
-  https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/
-
-• Vendor Data Breach Early Detection Guide (Recorded Future)
-  https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nMDBQRHNZNFRsTnlvZU9EWThzUWI1aFgwNk9tRVRyU1lCZTZlNEVkcDRBcTdvZ0c2akJ3bzNOemNwQU1kUlV1SVF4dktZaUJHVkhSQTl0UFBjZktPeXJCSGNGM0E?oc=5
-
-• Google confirms Gemini 4 code stolen in Christmas cyberattack (Bitdefender)
-  https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGIxOHR0WjNxS1ZDUHMzbjM2ZXBqVllBakt5NHJZRy1OS0ZST2Y0U2dSVFRtcXowWk1WVXJ6cnJTaWFndlh0ZjdBSHZHTzBiUlR0djY3RllfbjFtYzRaMXJjaFA4cnlZVzdhS2pRa3RCSFRfRHlxT2RwNEVEVTFreUx3SDhBdWlSc2pSWEpwSkRMaG1wVlY0NHFhYk1RSUxhaWhBZzB3?oc=5
-
-• Google says AI code stolen in Christmas cyber attack (RTE.ie)
-  https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjQ1T0NodGpmQ1gyRGtxOWNLejAwd1FuYXdQR3RDbU9HajR2RXhyUk9jUVlweEZKQXV0OFA4RW5ON0haV05EaWtRaWV3YzFVQWpCZlZXNkJsZTQ0Zk1ub01pSm5UTEZZZnVDY2JiMXZEbnNiSFlXaW9oeW9aR3UyaEQxWTg5QW5wYUs3VEVfMGVVcWlMc3pOdzZwSzNUdXRQNWl5S1VR?oc=5
-
-• WINNERS &amp; LOSERS: Reckitt settles claims, RS warns of cyber attack hit (marketscreener.com)
-  https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWG1mRjBjR3hZblB6cVhOSHp5OEN0RUtsY3JZalMxNHB0NE42Z0UtS1A0ak5DSV9lWnJoQ0hXeWE1N2tMWTBEa1d5VUtIMXhnTlZsLXp3TjVONV9ZOUd3M1ZmSzgybzE4djhCUVN4a1FQNEJLT0R1N29NbTJPdmExWmktMWNnaDdnRXdXbjdHNEdfcDI0ZWVwX2V0TTZKVzUxY0J2TjNHMzk5OGFXVFlkRUVIcF9tanpVMTl3?oc=5
-
-• Data of millions of property-owners in France stolen in cyberattack (The Local France)
-  https://news.google.com/rss/articles/CBMingFBVV95cUxOVEh4YkE3LWVqTDJaU21YZVktNUxmU3hySlM1aW4tellWR29vdDItNXFJVGl0X3ByTDRJVkdIR1NpcGdIcUxsZWZXUUppMDc0elFZQlRHS0o0Q0RGZ253T3FBbllITFNCOW1aOHlJR0JjSTk0OGJibDNEUW45ZkJhNUN6SVpMZF92S2wxRWMwYTBRQmdQSk5YX2wycFVSQQ?oc=5
-
-• 3.75 lakh records claimed, 4,280 impacted: Govt details October SBI dark web leak (India Today)
-  https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMnRqOWlMMVNVd2pNWDRET3k3aU9zbmFlNm1QOVc1T2FpWFk1MnhNTDhfdEZxSUsyMV9HNmREaG1nN2lMY09uWnVqWV83cUZGMVBZVUdPcHdQM1RPT05PbG1oVDdXcVRLZHlCTDcyRzFsektPSHhjbWxxOGhKQzFYa3BBRTAwSXFvZG1LRkItZ2ZSb0xELWdLM1F1blBpeVNTN3BNS0ZRRkd4d3E1eklwc2NTUkdzbkVrWS1PcURTM2lva2ZZTFV1Q3BIMWotWVZGSVVhV2h6TGd0Szlj0gHiAUFVX3lxTFBWOUFfazFEQ1g0SEt1UlBwbUJtY2RTS19DUVNEZ3hkLWFjU2JZSGFSY21zVmMyS3hQc29WRFRvMGNqS28weUQ1MlRHMFU3SEdOT0FfdzFNdmZ1R3k1TVpkZ0ZlUlNNNGpobGNZZVpsR1RXUGd5SnZxYTdtQ0tPaUN0a2QwMUV0enRFWGQ4UjFHOE0tUXpVZ2xmTkhJNk85RG50YktrMHo4NEM4SjVqOVFzUjdzeUVEanI4T3o5VnRwVEo5VXlaMXNFOE1IRTdkWl9GT2Ntd1VfcjJmcnUwS24zSlE?oc=5</description><guid isPermaLink="false">IT-1798625714-30</guid><pubDate>Wed, 30 Dec 2026 10:15:14 +0000</pubDate></item></channel></rss>
+  https://news.google.com/rss/articles/CBMickFVX3lxTE9qenNEUERFRmhVdTN3anB4djE4clVqR1EwbUNLd09nZWxZQThrb0tqcktjMW9OWVZkTFRORHNwQ0liY0pQLXdZVFFBMko4Y1BFYmwtRl81U1pWU3RUMEdCQXZvaDFHcXczZDB3UDVGSV9rQdIBd0FVX3lxTE02Tldhd1BTX3pqWWNpWHZEZUM2Mm0wd3Z5Q3ZwVzhpLS1BRWtBZXZya1hVMUNsUG1RNFlKWGxRbHVIMVFGejBnSEQ3a3JzSmktVHhGbjlTUTA2TXBEQTZ2ZDJQM2RzNmhJTVJudFh6Nm5USHZYaFdV?oc=5</description><guid isPermaLink="false">IT-1798629053-30</guid><pubDate>Wed, 30 Dec 2026 11:10:53 +0000</pubDate></item></channel></rss>

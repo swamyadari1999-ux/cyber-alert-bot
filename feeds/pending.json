@@ -251,6 +251,90 @@
 "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSEJaeGt3R3hHNkZwNFdlejh1TVgtdVdpQXhuV1dMSmtlZDlNZ0Y5d3lZVkR2Q2lJVlhpX1dxcUZ5T3Q3ejVxX2xwMS12V0dsbERLN0lCQV9Zd0xOZWdSTjUxNlJWV0wzUlRGVXQtMXRfOEx2SzJtbUxaZ1ZXeVF1bE9n?oc=5",
 "summary": "Anthropic+cybersecurity+attack ET CISO",
 "india": true
+},
+{
+"title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+"india": null
+},
+{
+"title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+"summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+"india": null
+},
+{
+"title": "Vim flaw lets a crafted text file run commands when opened",
+"source": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+"summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+"india": null
+},
+{
+"title": "Redis Swaps Signing Key After Attack on Its Build Systems",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
+"summary": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
+"india": null
+},
+{
+"title": "Hacked pharmacies: nearly 565,000 customer profiles and their personal data exposed",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbG9VREJpYkljYlpkVHJpazhmSXpWMEJHQmhnNWY3TEwyaVI5N1VrNERnM1VPQWZQcWxDTzNLWFJmZDN5MmhCaExZTjkxNjF3OWxVRHFJRTRjOHpiRFNRZE9IRXdWenBxdjl2bWpmU1NjekFjMGNMZVZaWVNRZS1iVHp1a04?oc=5",
+"summary": "Hacked pharmacies: nearly 565,000 customer profiles and their personal data exposed FrenchBreaches",
+"india": null
+},
+{
+"title": "Linktree Hack: Platform with 70 Million Users Discovers Breach Five Months Later",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nMzNueldfZ2hKUUNsVnhHS0tGbndQSjg0d1RKRUVNcDR5TkRuakhXdXVjeGRMTElQcHZKX21qeXh1ODY4SWllX1BPY01YZHFNWGdqUE92aHcycU4zQ3MwN0p0X1gzb3htSjJkWDhfcmFJZDhMUjhTYQ?oc=5",
+"summary": "Linktree Hack: Platform with 70 Million Users Discovers Breach Five Months Later FrenchBreaches",
+"india": null
+},
+{
+"title": "Fram Skandinavien AB (publ) (FRAM_B) Reports EveHR Data Breach; Financial Impact Unquantified",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcVFLWHdnQ1VNZTdCN3VReVF5alMxR2RERDQ1Z2otbVlXUFczY2VDQ3h0Vlg2RHM5engzazZlMUN2cDVwbmFORXlnbENsUGVmb1Vja2x6WmwtQ0p6Ni12WEpDcVlBUGNiT3puSTFUdndDMWFhMkZicWVKYlIxdkdIRU5KOWJ2VFNjWjY4cXdTMEowSEc2RWhmd0ZtMlJzLW0zb2tHbWt1X2lOR0M4bWI2cVU5WDl0WTNFT1NDMHZjWkdRN24yUWJGWkNzQ2R5VkE2OHF4MFE2TkhTeW5GX2RtZ0UyS0o?oc=5",
+"summary": "Fram Skandinavien AB (publ) (FRAM_B) Reports EveHR Data Breach; Financial Impact Unquantified TradingView",
+"india": null
+},
+{
+"title": "Travel giant TUI hit by cyber attack with customers told to stay alert as bank and passport details accessed",
+"source": "The Sun",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT1dGYVJnd2hoUi1TbVlxMUtkdlE1Mk5xbFZQOFpwajQxMnY0WWh2TzFyU1NzRFNlX3czcVp2b0ZTclJzSmFjWkpnb0xWaGJyQnBVcklrVUVEM0hUeVlTaUdTOER3RWEtaG9IbHNEQThNU3Z5MW5KQ0tzWFZiSWhBcUF5R24yMlk5NHA0Nl9DWQ?oc=5",
+"summary": "Travel giant TUI hit by cyber attack with customers told to stay alert as bank and passport details accessed The Sun",
+"india": null
+},
+{
+"title": "Zoho data breach: Hackers access customer records through employee accounts",
+"source": "The News Minute",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkZ2aEZDUzB2ZUdsYUwzNXlnOXJBN3REcXhnQXJRWm9KWnppclhZYV80aTVuRHNZNVQxZEJSd2hHYjBKcmg5bGpvT1RYbDM1cGU2XzhidlNneVhOZUZZM0UyU0MxalRzUzVuX3VhZHFmNnM1dVlsZFF4Ymt6ek01YXR0UnA3OEJxM1ZuNk1zNXl1SS1Fc1RrU0doZ1RFVGsza3hMOUlfb2ZybDBCTXc?oc=5",
+"summary": "Zoho data breach: Hackers access customer records through employee accounts The News Minute",
+"india": null
+},
+{
+"title": "Basecamp and HEY data breach exposes details of 76,000 accounts",
+"source": "Pasquale Pillitteri",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWpJT0E3M04zMkk4aVF3ejFCYkg5bG52SWRGRDRhUEdnMUg5SWNpTXcxLXRBeHRxNTFoNHpDM3BEbXNfcDNUb1BWWDNmUGZVazJkLVU4YWh1bXBYR3l4WEhjZEw2N1hqREZqNjZrRUNfeXpQaVNNQUdhN1F0T2p0bk45eTBpaFhSa3Rz?oc=5",
+"summary": "Basecamp and HEY data breach exposes details of 76,000 accounts Pasquale Pillitteri",
+"india": null
+},
+{
+"title": "After Zoho data breach, Sridhar Vembu says AI will never replace resilient humans",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVTVvUjhBamZRRTVQbWd6Z1E4enM0SGs1aGtPZ1p3TUlud1ZvaDk4VWliS2NtQ25uVU03SjVrYjdfNlB6R05jUzJ4TmViekpkeGZoc0w0bDZueU1nSjdYUGVqYnp6RXlkWGJQSEI1Q2tRcElpczEyVlh0QUpFMlluS1I4RWpKS3NSUGtUMENhVnVOSlNLOWZYcWx0OFNxbWF0aktNeXpBaXFueHVxaWNTQmJ3TTJ2U3hHd2VSYUdUa2ozS0pzZG1ibDF5Umc5QmVrTFZkbjhXMlE0WER5LVhQZNIB5gFBVV95cUxOWGh3YkdDUndCeTAzYTNYd3JYeFZ6OERERlJDVE5vMzBFSERZRGMwdDh1Y0Q1MXJoY3loNktsNzBCV0VaZTd1R2JzY2VseE85LVhWSlAyclExRXFiSFZzRV9yaVpNdjB2TzVGUWlQa1ZWckNSSFg4YUNwNDNzcnpxWlgzMWNyOWlsYXFnWHdzRTRRdDBMRVNfTDAtOVNmcVQ3S0RCNlhBQS1RTVVvLUdQUlAxUTZlN0xza0Zac2tnVnNUQTF4VzJtQnBKTWNMVjItNzZKOFpxYnNMS2REQXR1N0UyVnlSUQ?oc=5",
+"summary": "After Zoho data breach, Sridhar Vembu says AI will never replace resilient humans India Today",
+"india": true
+},
+{
+"title": "Zoho+social+engineering+attack",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajM1UFdER0hMVFUtM1ZFQmt1WFl4azE2RmI0d3N4QnZuUjdKNmFRY3djR3Z4S3RvdHV2b1AyZmlmc25USHJMbkhjZDVESWxGclRna1FTSXhTNUlvaWlsbnhjcXFMelFuOEZEbHFHaVMxNlMzZjlrOHVDZll1UUVtYUJ3?oc=5",
+"summary": "Zoho+social+engineering+attack ET CISO",
+"india": true
 }
 ],
 "OT": [

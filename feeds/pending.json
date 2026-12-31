@@ -1,13 +1,6 @@
 {
 "IT": [
 {
-"title": "Duke University and CMU Restrict Online Access After AI Attacks",
-"source": "Infosecurity Magazine",
-"link": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/",
-"summary": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
-"india": null
-},
-{
 "title": "Skyline Pines Assisted Living Confirms Cyberattack, Hackers Target Staff and Families",
 "source": "KOTA",
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTFLeUxpTjRPVTVxRWJhY3J1bTJiUmVPdFkzLXlJdV9XazduTHdIdGZURl8zUVl2ZGFzRlpSWWNXbDg5QUhScElRY0I1NzBicV8ydzgyZ21pUk9WcWVrREVua0V2TXpDa2VZb1hUTjFXM0JBaGFXRWw2MUE0QkYyVlFTcDdrWkdyLW9odnNlYWZVZ1ZRYnV2b21HMFFHb3pnak5kbmZSOUJLM2dfVDRRVmJ6ZEQ4MzFpT04ycnJTcw?oc=5",
@@ -1342,6 +1335,69 @@
 "source": "ColombiaOne.com",
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXlhS3NmWXBRZ0Zrc0o2a2hGWVcwdTRrbE90ejYzOTV2aEh5ZnlqREh6bUJhZFduSmlJelNrSVk3bjRIVVNqUGEwbTRnV3ZpdlZHd1pEYm9BbXQwNmlFVEx3X2FydXJyYjlFcVlIWjk3SWw0UVFocnpQaEhhaWt0bVNleXhBbG9tUTRfV1Z4X1N2UmNDT09iSk5kdVJpTjlJeHlxZGkzMWo?oc=5",
 "summary": "Colombia Ranks Fifth in Latin America for Companies Hit by Ransomware ColombiaOne.com",
+"india": null
+},
+{
+"title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+"summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+"india": null
+},
+{
+"title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+"summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+"india": null
+},
+{
+"title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog",
+"source": "Security Affairs",
+"link": "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+"summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2020-15175 Teclib GLPI Files or Directories Accessibl",
+"india": null
+},
+{
+"title": "Nearly 8M Texans' personal info exposed in Baylor Scott & White data breach",
+"source": "Dallas News",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2k1eGszajFvOU5HWVV2bDNpblYxeHJoY3ZtdmR5cjBlcXJsUU5uTGVhaUw3ZTVmRTJhNF9FMXQzeDVuU3VERFpzTkVYYlhHdnFBXzNhRldFWU9BbzRVUVJYOXRsREJ3ZXZQbk5LQkZTSGc2MzhPcmxrX3Y4U1B0N2ZHNXNTbnV5VHVnMTMwcmJVdGxuSXc?oc=5",
+"summary": "Nearly 8M Texans' personal info exposed in Baylor Scott & White data breach Dallas News",
+"india": null
+},
+{
+"title": "Baylor Scott and White announces data breach impacting nearly 8M Texans",
+"source": "KVUE",
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnA4Nm9VQWM4SnEwdUxHSDUwYVY1dlB5bUgtbmZxeTduUXMyYUY0UVlZdWx1UlFyMlhFUFZzSlJYNDMxT2Jxb1JjOVgzSDNObVZSY3hsQVViVXNVWHljbm0yRWtLWmpXRDNoLTdXSE43WVFWTnRnejBJMllKQTNRMC1xWkdCX0ZhSzlQMnFVSnB1UUF3NzAtTjlNY0FlQ1hsQjZGSU10eUE0cUQ4QUx3M0ZxNkZBVmRObW80YUJkUDRlR2pQNHkxX0dnMVVmcHg2MGxuX3RVNzBEVi1ITDJXM0xKX3FQNVZhUTNOdg?oc=5",
+"summary": "Baylor Scott and White announces data breach impacting nearly 8M Texans KVUE",
+"india": null
+},
+{
+"title": "GOBHI reports data breach involving foster care and behavioral health records",
+"source": "Columbia Community Connection",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOXNjZ0d2WXYtRkQtT0JtdS0yM0tpQ2dNcmZkLUZBYU9FLUdjcExJdzhYazczNmppbE5xN2JPVkZpVUdIeURDek8wSThZYzA5Q0ZOWkNVTVNxV1A4c0VsNjhDa2tyV2dCa1JmUHVfZEFxWHROVzhIMV95QWpWUmI3czhJdWViMWVTRmtmaWFkVGotUlI3MHlXWVhYX3g3SGs3UXBENXlzWHVBVzNEeXI2ZUcyYUM1SUFlZUZScU5Ma1RrbFdZck5Z?oc=5",
+"summary": "GOBHI reports data breach involving foster care and behavioral health records Columbia Community Connection",
+"india": null
+},
+{
+"title": "Baylor Scott & White revealing data breach",
+"source": "WFAA",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTkwSE9jcE01SXZINFBxLUNxNXhuUjRBZ3RZZUV5VVhoQllQWTV3UjhzamZnWC1mS2RPcUpXbnE5aW16cGhDbm9VTk5xVGswOFp5WmVxdEp6WUZ3a1pRM01fdlpjOUJ1dDViTDA2aF9sQ2dSWjlxU0Y2RmFMWDlwSU9XNHByT2NmRVkyeE5fMENDQVpSWkJEenJyWjZwd3BCRUdQQm44YlBoX0lJcXlQSFJZTGwtakhseWZZ?oc=5",
+"summary": "Baylor Scott & White revealing data breach WFAA",
+"india": null
+},
+{
+"title": "CBS Texas: Personal information of nearly 8 million Texans exposed in Baylor Scott & White data breach",
+"source": "KWTX",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNS1Mbk1NUTJRRXI1eEJ4SktpQU9ITTFSVFpnUjEyODk1WkFDOTRwSGdRSWV1cmE2ajNqTVRzYXp0QzRwM2NXNE5QNUZiZ0xCZ1dCUkVtd0dvbUhwX0NwVXlJSXNodFN2VFFheU5XNWpod0hPZmI3V3kxS25iX3FwV1RTenZvMW9qemZSLS0ydG1QU2JyTGIyTUlvcEFsVWlpdGIyb3pHR0hrOVZ5eWViMDIxMXJJTzdnYjdjOGJSeWd3eWt0?oc=5",
+"summary": "CBS Texas: Personal information of nearly 8 million Texans exposed in Baylor Scott & White data breach KWTX",
+"india": null
+},
+{
+"title": "‼️ Apache Software Foundation Hacked Via Identity Management Vulnerability",
+"source": "LinkedIn",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSTB3UjI3VGFremxfbzlaeTk4WjJSUFdZa3RZREQyanFoUlhEell6OGVjalEzTkRVaDRGblRnN0laLWV0WnBBckZ6MVdCamdnSzEtQzVLdGo3NEFXQTYxS0loM0dueTBPZjZ5V1VLSEo4ZjdSa0Nwdm4tUWxraG5HWFBTSkZ0aXNCdjdZ?oc=5",
+"summary": "‼️ Apache Software Foundation Hacked Via Identity Management Vulnerability LinkedIn",
 "india": null
 }
 ],

@@ -888,6 +888,132 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
 "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
 "india": null
+},
+{
+"title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+"summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+"india": null
+},
+{
+"title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+"summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+"india": null
+},
+{
+"title": "New York attorney general secures $1.2 million settlement over PowerSchool data breach",
+"source": "WPTZ",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ3NYWnVJV0xoRVZpekpDZkJiR2ZnMGJjbVE3QXZ6dk5QcUtHZ09pV0UyaEQ5cXQ1eHFjY29LQXc3YlFiWEVYOUxBLW91dlMtY2Y2RGJ3SEhCbDcyYnNpSElFejh2R29USy1XMFVwdWEyRU5wZVE3T1R1dGVkejBpd0lFTlp0dS1teEZ0NDlkMWdXaHpQQnBLWUwxQ19ZcVAza1RmYUh4Z0J1d3d6bTRWUlFmaWpleHN3UDR3ek1fMHIwdw?oc=5",
+"summary": "New York attorney general secures $1.2 million settlement over PowerSchool data breach WPTZ",
+"india": null
+},
+{
+"title": "France Titres data breach shuts the national passport and ID site",
+"source": "The Next Web",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZV01LeXZrRGNxczRJVTdkTmU1OGtoeGk4LU5EaTN6Yk5QbHE1SUtLX1pmSkVGcXA1aTZPd3dpcjJVZ04yNG9BRjc0UjRHb04wdkpIcGo2X2xIU2l1aGFrNkJ4eFVyWW9fT1RvbWZzSjJqNW5lbnJnRnE1UC1EZw?oc=5",
+"summary": "France Titres data breach shuts the national passport and ID site The Next Web",
+"india": null
+},
+{
+"title": "France ID card website offline after data breach: ministry",
+"source": "Arab News",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmhsVkVqRTk1R290bWxkR0tEd3FGXzZfaWoxWUt2ZzBaN3VmSTBoME4xOHcwZEF6d0E4VEZ5NG56VDcxeVVkR0Fyd3VnRUdJZGlWdjcwS2Z0dW42VzNHdm5ObFYyZHNiVFROZXNDU216MEVjZXotcVFQNWl4ekZkLTlLbFoxdkV2V1c5S0w5bk9sZTBuQWxKUERkbHQ?oc=5",
+"summary": "France ID card website offline after data breach: ministry Arab News",
+"india": null
+},
+{
+"title": "INSZoom Data Breach: Firms Face Dec. 31 Deadline on Client Notices",
+"source": "immigration-analytics.com",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjRabWx4VUJkRDJPLWllZkcyakVfTkoyZlRNUk5RR0VYLTNMc1l1dHBPQnJhSU1CRGRsc2RCNmNmcG4xVGZEeDBYNGVpNjhWMmtRSHN0azROZnRHM1VCSXczMEhxeWEwdEs5azRHU09KUGNrY1RVSnY1VGZVZGgtc2NPMEh2OTRh?oc=5",
+"summary": "INSZoom Data Breach: Firms Face Dec. 31 Deadline on Client Notices immigration-analytics.com",
+"india": null
+},
+{
+"title": "Leaked.cx shuts down after massive data breach",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNndiNmRDVnJLZFY5RTdaSVJCUjB0Q2owRmx0T09QQ25uNHBETHhidEhLbkhram1kSDRsZWprcE90NG9sc21McjYtN1pkcUdWWlRxbE9TbFlrbkNYSWlSeUUtQjVKWkMzYVl0UnBNOWU4eXFkSFVsS2hoZk5XWGlaLTZR?oc=5",
+"summary": "Leaked.cx shuts down after massive data breach SC Media",
+"india": null
+},
+{
+"title": "France suspends ID card and passport website after data breach",
+"source": "Le Monde.fr",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2VuMTg0X0swZmNiSUpYX05pTGpXdzNYeDJkRkVpLTVTRDRaRHpia1BwczVOSmFwY0tXckNRU0VXeUJrZkl3NVZuMGM1bTBsRkZ0WWZDSFdJbVpuRk0zc25EWW9tUHlDSFlEcGRyMmZiak9wSlM4VlZmTndCSmRKeEpJd2RKdlRDMy1BRE9fN1p4MXdhNExQclVJeFd6NjFKLVBIM3NqbkxUZ0NoMHJsTm0yRXJWSDFTMDRKOUpsQjNta2FCT3BseERB?oc=5",
+"summary": "France suspends ID card and passport website after data breach Le Monde.fr",
+"india": null
+},
+{
+"title": "France's identity agency suspends services after data breach, warns users against suspicious messages",
+"source": "Firstpost",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHF6QlI1N2ppUzJlS1NVMW4xdHg1aFc0TVZaT2VxWGMwMHNiQ1lLWVN6RzFJdGd0b1BsMm1yZHFJdkJKWTc5bEFIaS0tSlBOcnFxaFAxTDFlcEVCSHZ2OE5GQVdqcDIzTXdEX0MtUXBGT3JDdHR4WG5FdW1JN3lOdWRXTFE1MDU5cnRhM2tiZVozWFJ4V1ZZRmtkbzUyNFVVZ21tdTNB0gGrAUFVX3lxTE5pTjFNclltWkpkZW1VTGFoQnZjY05IbHJrOEZDRmd0b0VtNGo3Z1hzb09SelBoeU9jOEtiU0tLMm9wZndra25RUHhOcWJXTjMyeUJsYmc2UnE1eHV0UEotOXdQUTdlMldMSklnUXNXenVKMy1nSEdNZHNLMkVpM21JVGgyQW85TV9hVGxJM2R0VlBYTVJwb1hCZ19jQkZEOC1tVmlzdHZBbWhiVQ?oc=5",
+"summary": "France's identity agency suspends services after data breach, warns users against suspicious messages Firstpost",
+"india": null
+},
+{
+"title": "Italy’s Brunello Cucinelli Reports Cyberattack, Receives Ransom Demand Over Stolen Data",
+"source": "Arise News",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQenRmSXRZUTBWTC10Ri1qMElabVhJdlNCenpXMk9MeUowb0RhY3ZNRG4tdjVQaTh4VkgtTS1vMWlDc01va2o0aFZQYTd3bkQwWDFqTTJQZW9qQktaaGNhWEw0OHE2emtNX1ZsYm9qMDg0NUYzWVlPQjl4WTVZMDBNWkNDbGNpWGpZM2tfSXE0Qk1MU05MQUE0RV9HVEsyaXRQay05NU53aWxzaDg?oc=5",
+"summary": "Italy’s Brunello Cucinelli Reports Cyberattack, Receives Ransom Demand Over Stolen Data Arise News",
+"india": null
+},
+{
+"title": "Hong Kong Adventist Hospital data breach affects over 1.6 million patients",
+"source": "China Labour Bulletin",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXFjb0VVenpmT0x6dGhWTEFXaUJSUHVLU2lsM2VqdUFLR3hHTDdFN1ZoNzJwOXpoR1dJZ05Ka3V2WllLUkdzakx1cFJTMEpYVWMwX29OZmJiSkMzdE1VWjdmbk1RSHFfSEdBMVBGaFJveU1VUUM5czRXNlh3NkhsakdvaU9FZ3dvTUhza1NvVko2NjdieVdRblpleE83M21K?oc=5",
+"summary": "Hong Kong Adventist Hospital data breach affects over 1.6 million patients China Labour Bulletin",
+"india": null
+},
+{
+"title": "France suspends national ID agency services following data breach",
+"source": "Latest news from Azerbaijan",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEhJLXlHLTZUNmk2QnBNUm5HN0Jxb0JneXBBYVNCaFpWQ1psTm9FRVJhNGNBTGkydnZmS0VhQi1ZN0tqLUt0VFZfaXNscEJRcGlUdXVJcFd3YTZXOTRuc1pUeU9qS0VTUkQzU1ltbUpHNW1OSWVMZms5WEFvRnZLQXZIT19rZkMxdEZ0N21uQQ?oc=5",
+"summary": "France suspends national ID agency services following data breach Latest news from Azerbaijan",
+"india": null
+},
+{
+"title": "350 Million iPhones Could Be Hacked Without Single Click, Unless You Update iOS",
+"source": "NDTV",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0RuYWtpOGFpc3pIUDQtZlRXbHBEbjFhZ1hENlJyaGF2cWpSX1BGMHFkN3NsM3RZQ0wtbFIyNUVsT2hTYWpmUkQtcXJFdFBZLUJ5M2Exd1MzWXJFOFZVSnJKTElWMUhqckVTb1RlMmxzNlpjS2dSUEF0MFQ0VUMwZ1lDNjlvMUlQUS1NeUVPcGNfcXBtYUFVWGFyY0RKaWpMeDNqYldleElGdmppREp6SS1acFlRQ2V3OTZV0gHDAUFVX3lxTE5YanlWU09WNkYtdUt0eU1JdUpFdWdIRzYtaXdBaHhpMnFYRUVZZk9MYnF0dUlKbEJidlNydVZaUnZ4TEI5SGJUYjhVSDc2TDZYSGFSemw5NWVHZmRZNUhERXA0THNJMWh1a0U4ZG9sN045XzVwaXZteUNETzZJelVzSkVVNnVJeXpmNnFUZ1lGMW5uQUtGMnpoZ2V5amhfU1BMSzJ4bzZHUHl5UXRfYXlvNUJlS01QUnVmRWJKR1FXWEtsaw?oc=5",
+"summary": "350 Million iPhones Could Be Hacked Without Single Click, Unless You Update iOS NDTV",
+"india": null
+},
+{
+"title": "Adviser names leaked in Fundment cyberattack",
+"source": "Citywire",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVXF3NjZpY1ItOC1hLVZ5Q3pERzZIRjhSbnJRaFp6RUJSa3BKSXpJcHZOU045QTdvZE9iYXhHQzFLVFZIZ3pzWGNVY2FkbF95NmpPZHpGTDBXTllkZ0tjbEpIV2pabVNkZTh2OXFkU2RzeG9faW1iS0pzVUZYU1E3Q0xfazRKODFNWUxpRlMySUxtS3BFMnpLa3k1TDkwZw?oc=5",
+"summary": "Adviser names leaked in Fundment cyberattack Citywire",
+"india": null
+},
+{
+"title": "Hong Kong police recruitment app hacked, about 540 accounts affected",
+"source": "clb.org.hk",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnV3MHBTeGpSRTFvSFJlSnRpcUFnUGt4bkNUaUJYaHd4RWN1LTh6MFhwcW5Wd09IakQtdE9GS0pGNEQzT2kwaXBXX2hwa2JWZzlidFdERXhjZkx3d1ZvTFZfMG9oakdJeGpRY3VhYjVpYW9wdzVIWEdZbzh3VkNIellaOW9JOHBCNDJ2bUlTMEFLOEE2T1NqLXJNOG5PUmFY?oc=5",
+"summary": "Hong Kong police recruitment app hacked, about 540 accounts affected clb.org.hk",
+"india": null
+},
+{
+"title": "Zoho Data Breach 2026: Hackers Steal Customer Contact & Billing Records | What Legal Liability Does a Company Face Under DPDP Act?",
+"source": "Legal Maestros",
+"link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNOFBRUGZaMjR4Q3VxcFBQN0dMOGtNeEtaM21EdlcxSS1mZTk2R0pialFMZFZKTEEzOTlnMS1XTW5jYl8tVFBGeV9MNUw2SzBjXzB5Zm1YRHN2UHp4VzVJZGNVNlhMNDNqOEVKVUpPaGltLVNFamdXQUlaeXdVblR6NDJ3UzZZQlNMcDRDZnFPN1BBMXN0R0RSSXF5VFBldEQ2RXFacGhQWElmMVVGVWlHR1I1aV9JZHJrQVE0T25qcmU0dTdiOU1oaUJfOUhsQVNVdzRNbE1EYkRnckRicE1zMXFpQ0taYmREcFQtSkRfbWhQYXZEZ0U0VFdPQ1lBY0c3b3ZBamlmTTRPRlNjVGdGWE5EM1VXbnYwNHZ2LVhn?oc=5",
+"summary": "Zoho Data Breach 2026: Hackers Steal Customer Contact & Billing Records | What Legal Liability Does a Company Face Under DPDP Act? Legal Maestros",
+"india": true
+},
+{
+"title": "Rajasthan Police issues cybersecurity advisory over potential ransomware threat to e-registration portal",
+"source": "www.thehawk.in",
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMWhlaGFMeC0xTlFsZVc3OXkwZU42OEZNQUNPSGNBbmRqUkxMVUt4YUpyeHpqQUxyMTctRHMxd2VHVUN0aG1MQ3ZyWV96WWJrT1FLTTlSeHVKVUpFTEpmX1g5Y3Jja0JJempqY3dEejA4b1lod19WaHZ2bEpjdTZ6QU03ZlN1ZjRVMFVWSkZsR05HVEJ0X05YbktZX3JsRjF3VzE0T09od2ZGd2pIVDhSTnNua3BDU2MxN0FxYjNBNUdjYUEwODhmVURoUGZoMVRxOEZONlh2bHlJaW15SXk3X0dHTTdGOWc4bHJfTEZ3?oc=5",
+"summary": "Rajasthan Police issues cybersecurity advisory over potential ransomware threat to e-registration portal www.thehawk.in",
+"india": true
+},
+{
+"title": "New d0wnp0ur malware targets iPhones missing iOS 27.3 update",
+"source": "NewsBytes",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT2duNVVvVTRwZUUwdTlvelZVaFdpNXVfcXI5U3Y2RlBaaUhmR0wzdXpQOXBtaEo4WEpWcFJLTzUyeFBaR0V5cnVoUWFtQnJtTkdMLUVkWE9DalRWS1hfU1kyeHlndEk5dVhSLU9FMVpTRzc4WjNSd0ZzQjVBanlnbVdIVE03a2o0WllPbGt4SnY1SFUtWDVJcEZWYWlaTVJ4aVVBLU9sWHdiUQ?oc=5",
+"summary": "New d0wnp0ur malware targets iPhones missing iOS 27.3 update NewsBytes",
+"india": true
 }
 ],
 "OT": [
@@ -938,6 +1064,13 @@
 "source": "CISA ICS Advisories",
 "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
 "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) >=4.0.17|<=4.0.36, >=5.0.0|<=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) Azure Inje",
+"india": null
+},
+{
+"title": "SynkLoader malware used in fake IT support campaigns to exfiltrate data",
+"source": "SC Media",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUWxUU2hkT0xtTXV1MlVHa3RHOUZXMFpScEtaWXRKVFo5QXpjRENra1U3WEpDZ2NGNjFKM0g5RUtLNkgxWmREQjJNai1zSVpHcFRsUzlMUTJlWnZ2RzZQR095ZHFSNWNudjFEUTFCTjZqRXZicFBXZDFyTmNneWdKUjA2M2NMZnRneVhNZGR3dFc2cldBSXpodmpKdnk3OTNMUDhB?oc=5",
+"summary": "SynkLoader malware used in fake IT support campaigns to exfiltrate data SC Media",
 "india": null
 }
 ],

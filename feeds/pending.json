@@ -1,5 +1,56 @@
 {
-"IT": [],
-"OT": [],
+"IT": [
+{
+"title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+"summary": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
+"india": null
+},
+{
+"title": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
+"source": "Infosecurity Magazine",
+"link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
+"summary": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
+"india": null
+},
+{
+"title": "Empower Federal Credit Union Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Social Security Numbers and Financial Information of More Than 345,000 People Are Exposed",
+"source": "Morningstar",
+"link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQN01FcnZYMk1DTXZHTWlDeS02bG82MmsyVkVfUWRNUGo4YW83RHpOMDRZY1ZVbGlKZ1NjazVaS3hUXzJzeDZhbGpwZUxnQmJwa1J3NDk5OEllbnhTMU13WFdyN2lMYzg3bEk4TWxQSmhzMXhXZl9COEZ3RWFpT2hJRjFUbFpHanpVdk5obG1ZUjh3VnpDTmtKdWlPQjktSU5HZWZudUswN2txdlo4bkg4T1EyVlJLNTQyM0dMNWhZWThWcTRJUWQzejNKUW1STGtyNUhUeFlKM2xfcjNUbU5jZjRYb1FMbXRpM0VQamt5U3Q1S2pmN1ZTTVdUdFhKMTZSUkFSWUhuMU1XdTM3RlFoMGNma01naUpoZGo3TTVINi0waHR5RWJSdTNVWWNvRTI4amVKcmN6dkZEbHg5T0hBd2ZyYV9UNmdjZ3pkUkIybmhxTzE0Uy1HYnQwZTBDUjRZdlBLRFg4bjNPcFFraVdDZ3hueXo?oc=5",
+"summary": "Empower Federal Credit Union Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Social Security Numbers and Financial Information of More Than 345,000 People Are Exposed Morningstar",
+"india": null
+},
+{
+"title": "Zoho data breach: Customer names, emails, phone numbers and subscription details may be exposed",
+"source": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdG1oMFJXcW5nVlZiY015X3lHOXJSYUpRN3lmOU1QaHlVcTYxU3J5T3FYZ3E4WWp6NkxucThhZ05KaWZselVJYndjZWh3Ymd1REdQM1Y3MWYyQnVJa2R4T2RHeTI0aXlXV3RJWmRVcUVIZDZfVzdHLUQtNU9JS2d2RW5EN0ZBUm1reDVMdFc2UGJaeW9wU0ttNlBld2I2Z3lyQ3BFUTh0dW9OT3pLN0VoU280Y2NydzZRcmZmNXZkaEUzMk9KT2Z1UXNiaE1NNUxodnE3LXhKQTdDaERFeExDVdIB5gFBVV95cUxNMzhVNnY3dTFpSXdBbk1BNUdBNXYzT2RQZmpSamJKNWtzazJoSENEWXMwZ1lHWk1yTmZPandPVWp4UDAtZ0twVjBuUWRlMVNIal9KNVJWcGpEOTlQVV9JMmg4UnJtQk1VYThIcnFiNXY0Q3NONlhLZkhsQTc1RndwM2RVWEJsSWJQNXNjamJXM0ItaEEyUzZOWWs5ZTFBRC1YaVdjOFhFQUd3MVM3dFRQUmJHREp3NmtrLW9MRWtveHcwdGY2eTlKM1NtZGpSMWE2VHdyUVNIdTFtNVZfTFR2RGJjcml3dw?oc=5",
+"summary": "Zoho data breach: Customer names, emails, phone numbers and subscription details may be exposed Livemint",
+"india": null
+},
+{
+"title": "Ransomware Hits BESCOM, Exposing India’s Digital Infrastructure Risks",
+"source": "varindia",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmszb0VKNGVlbF9sZ3k2UkNKa0RzT3FURExMNDkwQTI3MHE5NFlwbEJEVjc4NEk1eWhzc2pJZTA5VnhTS1dydEFudnl5VEpkTXJCVHp4OUtHTEsycE9TV25pMzlRdWJjQ3dBWFNfN05FSWQ2d0RxZGlZMmxlWFQ5cHAtUlZEdjVyWEJ2Q2EyeHlUeGRzajhjMDNfS05ZblhrWTRhQk45WkNWR3BZTHc?oc=5",
+"summary": "Ransomware Hits BESCOM, Exposing India’s Digital Infrastructure Risks varindia",
+"india": true
+},
+{
+"title": "Zoho Customer Data Breach Exposes Business Records After Two Employee Accounts Compromised In Cyberattack",
+"source": "Free Press Journal",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTm5ieTV5SzRZeGRGVU1nbVF0enB1VjBteFJCbGF2Q0pfc2loeTNpUkhfcE5KS3RjRUxISHBtLWtJY29aUzhhS2xhdjJmampJWnF4S21MM3NmQmlGSnZEOGVYNjY0MDBDNE5neVRRaWpxUnZrTFh0S1MtXzliNmlJV2syYmFpSmppRWpIQVpNUzBITF9FWm5iUjJ5VV91M3BtdUtPUjlUR3FKeVVncFBfcnVVcjA5a0lBQjVzN2dHdkM4YWxvSWJ2MWtDYzhma3UtTzI2dlhWT09OUdIB3wFBVV95cUxPX3hQU2RMZDhtV0tTZkR6ZVVuTUFpRmJaano0R1QxbGFyYWs3ZWlXOG44bGVuVjhfZ0doMDVDMl9USnhzaU1lLTZVSFRwMDRtcnU4SWpOTUJYdDl1NHdCeklwTm9QdWxfOWMyajlISDktZGpWRlBSWFh4c0R0LTVOQUVlWF9GZkpiSjJvWlB4aEZmdDBJc3B1S1M5UDd3RzBOWnZNejhNRlUwSUUyV09OSmtCbm4tNDhaeFRJSEJ1OVpMeWhlenJWMzBsQ3p5cXRZb3ZWN1dpTHoyYjFFM1NF?oc=5",
+"summary": "Zoho Customer Data Breach Exposes Business Records After Two Employee Accounts Compromised In Cyberattack Free Press Journal",
+"india": true
+}
+],
+"OT": [
+{
+"title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+"source": "SecurityWeek ICS/OT",
+"link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+"summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+"india": null
+}
+],
 "last_digest": "2026-12-31"
 }

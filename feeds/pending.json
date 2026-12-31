@@ -391,6 +391,55 @@
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yTjJXdXlPZ1AtQXp6TnJkXzI3T0VRRWM5aXp4STN6ZHBqOXY4ZUNMeVBFeEJlS0tiQ3NnNFFZQVlSb25MckVSSDg0UEpTMUhSR0Ew?oc=5",
 "summary": "Zoho confirms customer data breach following social engineering attack targeting two employees, impacting contact and invoice details. Erithazhal News",
 "india": true
+},
+{
+"title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+"summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+"source": "SecurityWeek",
+"link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+"summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+"india": null
+},
+{
+"title": "Data breach at Baylor Scott & White affects 8.8 million people",
+"source": "Bitdefender",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3VZX0NtMGMxVDBocWU4TWNiVWdCeFRINjFiM1RWS0JDZVA4dXJ6dGEzZUpBS3NnMmhHdkZUb0dBa18xSnRNLXlzb1ZUSW14VF83dVdlTG53ZzZscXhuRHRhQTFqc2RBSmYxd0ZjcG5oTWp2MEpuRE5HNEpQQ09rOWU5b3dVUlpvMThQbw?oc=5",
+"summary": "Data breach at Baylor Scott & White affects 8.8 million people Bitdefender",
+"india": null
+},
+{
+"title": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yRHk5eUVkRmcwX1lBRzZnNk9NR0xRcGt2blhPQUhKM1Q0ZHVNUUNmdWJXeGFPX09DUjZBaFAyOUZQVmxLenNYY1pneVE5UWVtVXNoWWtmZzY3SHNSaXVEVlFn0gFnQVVfeXFMT0x1bm5HMXJPc0ZzSlJKcUFrTWw4WmJjWFRSVzNaWWZpYTRFMlJlMENBWmI3c3FOMXlqc0g3cWlpRUZoZjlhM2RzWWRFdzNiUXFqVFFVZHJyNVduWHcxSV9OWmFJNzA5cw?oc=5",
+"summary": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms CyberSecurityNews",
+"india": null
+},
+{
+"title": "TUI customers given warning after cyber attack - bank and passport details accessed",
+"source": "Daily Express",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVnJoWGltSWtlaXNFQlNFbW81UU1oTkNTLW92cHFqNndTQ0dXSElGUTNUbEQ4TUlFVGdRaEJpNENXSjZ3SlNDcE83QjJhamtIdVFVM01WZkUxR0tTd0pHVEEwSGpiblBtWGNMLTdiSUVpUS15MXlyd21heHhSZ1AyUlkyMW93RklRWTBDUmJCd1kwcjN4SWpnTHFtSnFncmPSAaQBQVVfeXFMT2tXOG9IWGYyU3hHM2VtamxDQ0F2Rm9sRU51d2RYaXgtYmJxS2dJX2xwZzBXd0Q3ZDZBM2tkNkh5VC01SnljSjA4c3QzczlZZW13YUhrNXFQb2lETXlJZm90OGdzbzFVblFDV3BpeXpUQ0dfS3ZRd0ZSTWdKakg1YmdhZUJBaWVjS2YySXZkTjd5Rkx4ZWgyUThfTFdpckJJbmlPSE8?oc=5",
+"summary": "TUI customers given warning after cyber attack - bank and passport details accessed Daily Express",
+"india": null
+},
+{
+"title": "CommSec Data Breach: Whose Passports and Selfies Were Stolen, and What to Do",
+"source": "Around Prague",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHNvZS1rOHh3U2hPV2VueW0zbU5lSS12cXR6ZVZvTGFoRXdxcGdEOTFOTzJNMmhoV2NlWTNXSFUwVXBmU0xKSjVmRHVRYUZsVk92U0Q5WG85VE5aSE16NXFTNXlBSnpVT3JjTHNhdjFVUDFPTER2M2xVdWZIOEwzdFRKdllZSEVFRUdkQmhPNzUxbkJJTEk2NFNWRmtYUFAtWnNDNy1hR3FLakxEVWdteFB3?oc=5",
+"summary": "CommSec Data Breach: Whose Passports and Selfies Were Stolen, and What to Do Around Prague",
+"india": null
+},
+{
+"title": "Your CISO says the vulnerability was patched within hours. How long was your company exposed?",
+"source": "Express Computer",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3hoaVR1SUJjQS1rUndPVVFDTXRDcnVRcGFoMlI4dWMwTmVBcGktWjhTWUd6dWlNano2V3BWM0RMOUlXdW9nbUZTUFMtWjhKSWxvS3A1TER6QWZYbUo2QS02WnF3Z2RpNmE4dXZ0NDNLUG40Z0FqTFhSQ0EwdXlDSkxYSTY2MEd2Z3VpRmpLWFRtS2pGcHFKSVdpUWM0LWdfZFkwWjh0VWdxZjlGT3RqUlAzX285UHE3OU5nYzVFRDlCZzljN3FwVG9YRGd1bnBCaDU3Q3l3TGZodw?oc=5",
+"summary": "Your CISO says the vulnerability was patched within hours. How long was your company exposed? Express Computer",
+"india": true
 }
 ],
 "OT": [
@@ -413,6 +462,27 @@
 "source": "Around Prague",
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWNDZ205Z3ZZUlJORG9PUHBVdloySmxhR0szNi1Hd3gzcFQ2bWZUWU9VYUZSMjJ0c2I3dGttclRoRFpBNWowQU0yZkVhemVWRXZNck9JS2phRVJ2SmM1REg3QnBla1Z2ZUhuTWtoaHYwYURNQW9BWmxkbWtLdXdnNE1ZaTgyYVNOaklDODFpWXNVTUhkYzlQNlprYkxZeWRpNk5uaEVCU2RabGdGV0lMUHYzMWZpSFM2YUE?oc=5",
 "summary": "Auckland Airport Data Breach: What The Collection Point Shoppers Should Know Around Prague",
+"india": null
+},
+{
+"title": "Dynon SkyView HDX EFIS",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+"summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 <=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930) SkyView HDX SV-HDX800",
+"india": null
+},
+{
+"title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+"source": "CISA ICS Advisories",
+"link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+"summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1 CyberPower PowerPanel Business 2 Vulnerabilities Unrestricted Upload of File with Dang",
+"india": null
+},
+{
+"title": "Hacky New Year! What would happen if cyber attack hit Britain tonight",
+"source": "Daily Mail",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXR6d2VZREFMUTRzdTJrR3Y1TC0wYjVJa1RKWGx3S1hoVF8wQ0tuVFdSaXhFbWIyUWNjZzh4aThITmplaEJEbFAxSmV0VmJ3U1ZzTVZNTE4yS0tqampLdE04RjItQzZTa0lXT0NaSnVHQ0FBM1k0S0s0OWlzRTUyOV9veWxUQ2xJeklzdkxPWHhOTTRDUU0yLUtfRU9JNHk0dEczYnBTY09WN2hzcm1BWA?oc=5",
+"summary": "Hacky New Year! What would happen if cyber attack hit Britain tonight Daily Mail",
 "india": null
 }
 ],

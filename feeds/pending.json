@@ -1,118 +1,6 @@
 {
 "IT": [
 {
-"title": "Google Gemini AI Hacked During Christmas Holiday; Hacker Steals Code From Two Models, Company Launches Probe",
-"source": "The Daily Jagran",
-"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZUZZLURhX29RRExFVFA3RkNHZGZCNDNPeWlnanhva0lKMlowYUZuTHlmTTdVT25DczVyUFcwYTFwR25NZ3JJWnhaWDNYbi1FTG1DOFVWNmNwUmszeFEwVU04aEZOYThTVUhHZlZjVFU2SXJBT3BLWkk0dFItR1lLNjZIXzFUcXhLQm9FSTM0ZGNQdy1saERsNDFIRV9mYXhQd1VmU2tjODZ4Y0c3NkJidEt3bHV6TXdmT1NUb2c2WlFNZEN2WXJmTnczVElHcjRweUt6OTZQSDNIRzMxcVk2ZXpqd1dudHBHN3BsMmxB0gH0AUFVX3lxTE8xLVhQMkMyS0Y4azFKc1dFMnkxN3VROHFlRVZMYjJmaUlMM2RYc3R4TEZQWG9qNndjSlFZa2J6TmtLRjdQbXl6cjh0ZjVHUVJtZDFTSU5GXzJScGstazlBbThDbjVzUjR1S2UxVm1RUVlLOWhUV3FjTFUwX2lkN2kxR2Y3QWZqYWtkN3lXNUNfYS1vX3hiQWg3LXIxMl9GSEZFdHhDb3VrSG5XWUFFN0VmOUIwYVVVWHUtRGRubUdHd0VLZXMxTmZrUEtWeHJNUTZzYkltblh5b3J0RTY2Mzc1bTktNUtnOHpnczRFUzR3UkNaZko?oc=5",
-"summary": "Google Gemini AI Hacked During Christmas Holiday; Hacker Steals Code From Two Models, Company Launches Probe The Daily Jagran",
-"india": true
-},
-{
-"title": "Google says A.I. model was hacked",
-"source": "news8000.com",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3N3UVl0Y1ZiZjB0WXl4a1V2VVR0OWhneGt1ck1yWmpnZGNKNGpUb0ZBOG9ibVdiVFByM0k3aE9OZGVFMmhrR1NzQUtNSC1pbTlrUzlEN3p1TXVFV0JDbE1LbHFiSEZ5N2FKTGlQV0huUU1DSFhrQjlrOUJnM1ZURmdJR1l1ajB2ZWVDaUhtQ19EbW1wNEVJUG11MHV1Zmc1RUdwYUxUZkRibG5FT2tn?oc=5",
-"summary": "Google says A.I. model was hacked news8000.com",
-"india": null
-},
-{
-"title": "Singapore Pools discloses data breach affecting 494,000 people",
-"source": "PRESS Insider",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1V0F3VU0wUXByZXVRUHdCZUFFeHNrdG9qU1RqT055QVEzcFNMZjlIRG5fZWhIQnBrVXc1WFM5NG5JM1d4MjVBS2VJZ3l3YkZjUXo1bVhGR2hZT09LTGl0OTJDaGk2WmlUd2NXNlVqdzZ1REpjZUpydXJmQQ?oc=5",
-"summary": "Singapore Pools discloses data breach affecting 494,000 people PRESS Insider",
-"india": null
-},
-{
-"title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
-"source": "ET CISO",
-"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM2hzYjdaNUxyUW5YYmY4YVpfVVUyU0w2NlVlUmNpM0hTTnBCYlU3TTQydVNqMTlURUwzbGpKaFUtZnJfaTN3WTZsRERaQjdIeVo3TlRwM1N6MWt2ZUVRTWxSQ2ViRHZreHowUVZjSFF2cnV2ZEJNb3FldXpDcU43ejFILWxnWm4xSEFUVkpzcHlGZXJaMVIzYWRPa0RpcDk3S0NES0NMbTZ0MmQ2Y25QU3d1MF9fRkJ1dVMybEIwR2JDRk9VNWdhTmRUdVV5ZFY2dnRzYkZYZGFGTThHUExRQUQteGJkcFZr0gHuAUFVX3lxTE1taVVmY29nZjgtckVoR0xyRUVIMEhHS3pNREFMbVFCUmVqdlBENXpWa3ZxbFg2UUtxMnc4M3lDRDRjVHl2WVdJazB5TFBsSHhFc3hPMEhreWZraVpackxvdlkxV1dEZ1VIYkgwc0h1d3VDSHVvZlFUaWdwNXQ0bjRGT0lRLThFaUZGYUgtOWhhMXJnTFA2Z096ZlNNNWVxMm5UNmtPaktIOHNjd2UzVE5xUmNEMnZkMnJycnZQQm11Z2V0ZjlGY1ptdF9mTFFDcUVxbTRobzRLWjFybm1NN3NfT0ZCeTNsc0R6bTUzLWc?oc=5",
-"summary": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models ET CISO",
-"india": true
-},
-{
-"title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-"source": "The Hacker News",
-"link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
-"india": null
-},
-{
-"title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
-"source": "Infosecurity Magazine",
-"link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
-"summary": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack",
-"india": null
-},
-{
-"title": "Over 1 million athletes hit by new Datasport data breach",
-"source": "Escudo Digital",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXpwSGVEQkt6WjN6RDVrai1CVUpKUWJyV0x2Y3kzMDZYN1VqTFJSa1A5Nk9ETXRETkV4Sl9VdlBJXzR2VlE4TVBoX21hMnh3RXUwWkJJVGN6N3ljT01BM28xd3JzQjQzNmtVSTV0RkhPZDZxYy1kbUk1amtIVHNzUF9VX3FKYWQ5cmx1TGhZTE9sTWJ0M3NGdUszRUNod3phS0NCTXhNQ25IR1pU?oc=5",
-"summary": "Over 1 million athletes hit by new Datasport data breach Escudo Digital",
-"india": null
-},
-{
-"title": "What Google told SEC on getting hacked on Christmas and biggest ‘unknown’ in ‘theft’ of the company’s ‘mo",
-"source": "The Times of India",
-"link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQa05JbEdIcWhSaTltczhZZVliLXZBUmVkekVERDNiNGpCSC1tSlBVQ1VJeHRyQkk5VmhsUjlhbm8ybHRXc2hfanBhX2w0OS0wTDRGVElaMEtQT0JqX0hBS1lPWTBBWGZPV0Vwa1FYM1FWUk12ZHViYmdISGZoTFpsOGVYeHZTa0tkZlF1NUx0b01DRGNWakprTjFiVndwaU5pNEM5ajR6OHVYeXVkc0N3dGpCNHY2UnByUkNPaUxTYmpkT0tua3JrbWNPWW5QQnlxbzRrWUZPeHpFVlNjbG13bE5OOUxyNzN5N1NLMm0yLW1CRFRrdDNhbXc1SW9fc1g1a05uSGc5OWlHREVXOFN0enVHOFBKa3B2SmFvb2Y4WlVBWkRLZkN0X3Z30gGvAkFVX3lxTE9ZTG9Ja0JLNFY2YTctUktXcDJCUXNHQXlSQThJMmpUclRWWHpvWVhvWm5GM1RqOE5Fazh1cTBxbVE0RzVNemg0dGV6VlZZMVNwcXpwUmpoZGZlVDhtZzVMcktZaVNaS1dYazdQQnRrcGxVMEV0Y1B1WTNxUjMybXRCVktKTlpvWjRJTXphWG14TGRsSFZ2NEp0ZmpyaERkSnNkMlRfSk9uaTVUMFRPc281MllseUFSbmh5djdUdDdiZnJPOWhnQ182S3luSXJGWlpkMVVaY1B2T3RxZ3QtVzl1dzNkdEJmTXhqd2JSbkNKeEVOcmdCYi02TWt1V1hmQnhLZ3Fsa05mUC1JdURnTS0xamNyYVNULUV4cTJVeHlvbU5ZTldyRGNuZXN4MUFycw?oc=5",
-"summary": "What Google told SEC on getting hacked on Christmas and biggest ‘unknown’ in ‘theft’ of the company’s ‘mo The Times of India",
-"india": null
-},
-{
-"title": "France property registry hit by cyberattack, millions of records stolen",
-"source": "The Times of India",
-"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOF92bGpRcjcxX2tjMjVXTUt1RXMzSFFQQ0l5ZkhTWTRtQzRETHB3OWxIbFRTekxKQjBrT2NBRGxLVDFyY3lQUlYzbV8tU2xRWF92YmdPMTdRT2ZZdi03NHRhNkt4b2VWMDhodDUwbHl5MGRucEtSWDNKbU5jdDhHOV9oQ05lM3otT052blJaQ2ZyZzd4WXNVR08yajJZTWw2RU02NE9henlIQTIwSXZOSUZiNjduVU5OcjZpVmVuMHJyTjRPZTZuN2prb3VkSGtUR2NCM29FVnVKeGRRMDVwcXpn0gHnAUFVX3lxTFA1SF9YZy04QnBBZnRWcWQyZDFicjNGMlo1RmFQY0R6QlVjd2VDSE0wRXk3TlFiQXAzVDJ4VG5iUE5wam4tYXhpbGlZakRsWGdQYkVtNGJtTWhsNUl3ZGVoNmVsQ2YxTmU0LVlDZHZ2MTBRakNrRmt6eHY3TkxUWjVtcS1ZQXItQlpQZk93VnVoazB6blRWYjFNS1F3MXFxMTdKanNGYTd5TWhleUFxM0gwYUtLVm8zNjBrUllxQmFJMGtGR2FMUDhjcU5LYU9kSEhZWU95TDVnck1sc0dOckNiOEs2OUpBVQ?oc=5",
-"summary": "France property registry hit by cyberattack, millions of records stolen The Times of India",
-"india": null
-},
-{
-"title": "Korea's immigration data breach: How to protect yourself",
-"source": "The Korea Herald",
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jQlVDNGtiNDNIaVRPalNuUndIMy1WbnlrdE5NVHV4dDlUQkpCMTh1aTBIVUlIVkN6c1NSbGxHeHlxTVhBWmpMMzZVNHAxU3Fma242eEZnUQ?oc=5",
-"summary": "Korea's immigration data breach: How to protect yourself The Korea Herald",
-"india": null
-},
-{
-"title": "Hong Kong Health Department Investigates Matilda Hospital Data Breach: 5 outlets compared",
-"source": "NewsCord",
-"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmtWSS1pME5LQVVrWmRTRklrTlQwZ3pNZmZvLTdMWkZ0UGRqdTZ6S3ZIMkNTV1BROUQ5NElGbG1GWGttOXdDLTFiVFNNRDZRZi0zaW94U0J3b3R6dXFsaXgxNjNGYUlldy1BUV82TWNIYXZKX3F6TUNDOS1zcjN2cmhqSDlUTUY2SkkyVk5ZaFRJVTdmV3JDaF90VVdiTEV5WFUwMjJobHFYMno1TlcydjBpLTBjSGF4d0dCcE9pc2NqUFRYdzEtVjdPQ1FaUjlTeXNrdVVyeDdqaFU?oc=5",
-"summary": "Hong Kong Health Department Investigates Matilda Hospital Data Breach: 5 outlets compared NewsCord",
-"india": null
-},
-{
-"title": "Bank Of India Cyber Attack: Hackers Steal Rs 5.22 Crore From Customers, Alter Multi-Factor Authentication",
-"source": "The Daily Jagran",
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN2FMNmVuYTJjbDh0eGh1NXIwUHl1dzVBbmpMcmJFSllYVXdrRU5ILVVMaWFQRlRRYkFWVllpYVR0S3lidmZ0TGpqZUFMMmh6eGlwVmFua1UyNVRyYXpMaURRVTVVZERRcW9oTG9oMVBSTU4teDE0dkJ4d0ZjUkVjTmhuUERxVXF5V0xYRFZJTjlNVWM5c2c4WHFuTklfV2JKTVV3NlhrX1FCWHlOTkpIY2hvWWdpeE9Ta1hRbkt1TUFMTUhOQ2hHUG1rbFNRY2VkRTJSM0Exb1hRTnBoa2JncEQ2MG9rSkHSAe4BQVVfeXFMUEhXQW8xS1Y4XzVyckhrREhDZm51S3VlMGJtMjVFdTZERUc5Q21OMmtxU19ORFRxa2NaRkY2RU1QazJGMnE3el9KNlR2MlVzbmhGV04tZE1KYTEzOUpSaFVoSmt6U0tLekdfcTRHUVZPbHNRaDlXV05Uc2hia083d3p3dWtuS3Z1bGNoemJROXZKcWpyV1QtcWVCYVpSSkxxSUJxYVVJeWdmWTV2YVctWTF0bFdwTGNlaGg0UzdfRUtNdVhlWFl0V3M3Q2ZpTDB4V3MxQlpXQWRFcXlUcFFjNk5zbWd4dVgwd0YtSWNqUQ?oc=5",
-"summary": "Bank Of India Cyber Attack: Hackers Steal Rs 5.22 Crore From Customers, Alter Multi-Factor Authentication The Daily Jagran",
-"india": true
-},
-{
-"title": "Security vulnerabilities found in Apple devices; CERT-In advises immediate software update",
-"source": "Udayavani",
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUjZWb3BNbTJnY0hRdmJPNUExSUZvUEZDZUlvenU4eHJ6aGY5d3FIS0RKWlMxN2FwZkphbTVmTEFnanVMSExZbHJUQ2s1QnU0NnZrWEFqTmVSRnRwYUtSY2ZlSzN6OVhTTThZVGgyMUhpX25fancxX3pZa3JJM1FXOGIwT1JXRGtFazBXTkdvdDhSa21id2F5T3RhWWdQUUlMdW5OOFYtTlUxM2pEWXQzcVowZzQ2MGF6aGROWndRNkU3ZmZ3aFpMbDdtQmNfUUxScHdDME5nN3hEVkVoeWNmdFA5elViNWc?oc=5",
-"summary": "Security vulnerabilities found in Apple devices; CERT-In advises immediate software update Udayavani",
-"india": true
-},
-{
-"title": "Hdfc+bank+merchant+app+outage",
-"source": "ET CISO",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmdvTWNaUHdGc24yb2dab2hOa1NEczBEX1RlWkw5b3VFZGdMNWdxV0FCamNHV3JCV2xiYXJhRWF3d09PM21CU3NUM2lHNEZhMlJ3WUhEX0hEM19KajNQUmpic1NGUmFGM3NVLXRBdllKRTh4LW5Ra3hIVU9VeGI3bw?oc=5",
-"summary": "Hdfc+bank+merchant+app+outage ET CISO",
-"india": true
-},
-{
-"title": "Cyber+attacks+on+indian+banks",
-"source": "ET CISO",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVVvekg4MjdNazlmbDYxNDJ6bTdiNjRIdnBxMkdDN0NNbUNKLS15SmJhSlZNQWUxVU5xOG8xSmwtRlhLdnh5VlFrZ3d0Y201TFo4eFZqeWRnQzBzc2NXZ0FqeVYxZ0hVZklfUmpFMmVCMGEwbEVlaVR0dVZGaTdTWQ?oc=5",
-"summary": "Cyber+attacks+on+indian+banks ET CISO",
-"india": true
-},
-{
-"title": "Black+basta+ransomware+group",
-"source": "ET CISO",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IS09tVzNKTGstY2ozMlh6LVRBWnlmTVU0am1yRnZDSWZZUktSRGs1WUZaUGNrdUpDLThEVF93VVhxOTNpd3RyT0dHSnpmR0d2cVFhbnd2R2Nka0lUNXBsV0xqSjFJajRqSHZacThOZWtvZHRBelNYZnFnbzVGcmc?oc=5",
-"summary": "Black+basta+ransomware+group ET CISO",
-"india": true
-},
-{
 "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
 "source": "SecurityWeek",
 "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
@@ -1399,6 +1287,118 @@
 "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
 "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
 "india": null
+},
+{
+"title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+"summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+"india": null
+},
+{
+"title": "Care New England says they're investigating potential cyber attack, no threat to care",
+"source": "WJAR",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYTQtZGxJdXBET1hVZndkc0dHSFdqdW1mMHEzaWthVDNtRGhvenVnSmJGWnNkN2VkRldidlZMUEJoMmRmWUxHcTlyOWZtSzV0cFl3b1FnM19sR3VVYWU0TEFuX1ZGcDBCS2ZDay15NVNoNTNWMkNrUjlMd2c5N3ktTEhhMndJeWsxdzlqYWpsX0JuQWpLY19Nc0RDSVM1VEVBTXUxSEYzOVFPVFJ4Q2Y4aDdCRkRLWXAtZGRpX3NyWEhYOWdDX05qZE5yMzQ?oc=5",
+"summary": "Care New England says they're investigating potential cyber attack, no threat to care WJAR",
+"india": null
+},
+{
+"title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+"source": "9to5Mac",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYWJSdXMxQjRNZWZ6V0ZUZ2RjcU9kVHpjZ3luMlR1RGItVC1veXlTZ0tvdG43eks3UXRwM1lTaXl4ZE9SQWJzNm1lZ2FEUGxYNVdhSy0wZFZaZ3hnZnhUcE9xNkQ4Z2tlYUFUVWVRc2JjbFV1aVNiNFlCZlRQR2Q1MUJZN1hMTjIxXzFNa21zcXNFcTNPSnl3emJaVVFHd0RMODEw?oc=5",
+"summary": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts 9to5Mac",
+"india": null
+},
+{
+"title": "Nearly 8 million Texans impacted by Nov. 2026 Baylor Scott & White data breach",
+"source": "KXXV",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzdDaVpBX1pvS1JJdHJkczUzd2d3UjV5Q0xWR1pBYjNPaDZEMkF4VzR2NUoweXQyeEc0bzFfcHFNdVVDNkVLeWJBc19ZRnNRSGtwUmxyeHNEWGVPRXo1emRkcW1wcDBDVzAwZUMyU2FLci1XbkI2cFRMUHJWNENILW5qNXBGdFB3S3oyUE9FNzQ0bWdhclhyZU9PNDB1dHpNVU9ja0diWG5jbHFGVDMxbm5B?oc=5",
+"summary": "Nearly 8 million Texans impacted by Nov. 2026 Baylor Scott & White data breach KXXV",
+"india": null
+},
+{
+"title": "Data breach at IT provider hits 30 Italian financial firms, including Deutsche Bank: Report",
+"source": "Firstpost",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc01QeDZfd0lFQlZxd0dtRWZMX1duQXlVSnRxQUtualpvUnZiNzRtMXVYVVZsWjFUSl91dDZ3ZDhPcXdTUGZNdV83UW9rS3hjSFRkSmhaUjBmTnJWU252NDdIdnFLZWdBQkdQY1hkSlJfOERHdVFwZkhnUTc2OUZ0ZlY2cEpkVFB0Z2RVMXJXeDNDbHZEaUZ2R1BhT3NzS3RqOVAxTEZ1RkIxZ9IBrwFBVV95cUxQOHdRcFlwZ2ItalRUa1FYU09ZSElRWjQyRU9mTXFyY3ZfTXRtdHJTY24xWkU0UTU2ZW9NdEd0NmRQdkFoT2ZLVy1iWVJVNGVuVlZXeFBOVTR4cW8xZ0IxU2pyZW1YbXE0QlZiMXJSdmEzcWgzd2lTek80OHRObmVhRERPYzRxTVcxLXBtZURKMEhfMERidFhTaHlaSzlDYnVxdTg4aEhoUC1CNGM3WGRN?oc=5",
+"summary": "Data breach at IT provider hits 30 Italian financial firms, including Deutsche Bank: Report Firstpost",
+"india": null
+},
+{
+"title": "Football: Spanish federation hacked, its licensing management system affected",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU0hnc1pOSXd5bHBoak1Vc0JCWlhsSk5obk54dHBjQWNlUWNsSUc1RlI3czIxTThMOEVqME9tOFJja01NVExkNGJadXRfNk5kTTJlQnptZmVyWmxFV01tZ0hjNkhDamdqTFdXeDZnenYwRDFzQmJuaVB3b003ckJjZjdtbVdjeExaLWZLaVVZYzU3dw?oc=5",
+"summary": "Football: Spanish federation hacked, its licensing management system affected FrenchBreaches",
+"india": null
+},
+{
+"title": "Cyberattack in Rochefort: parking data leak",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV29SeG9jMk1OQkV0UlFHd1c0NG9WNjdSLW1LYkxiMnpvWFd3R0ZIbVZnVGcyQ21rVUc5TDBZcWQ4c1pyc0dPbFBIM3NQTUtKMGd0MmI2XzNuQnYzR3hPbnRPQzJUUnVEVXRkNkphSmNBUV8xVHkwUFB1ekV1ZXl0c1N4RGtkS1I0YU5zNFJFQ0pUSjMyMGMzZHVPR2dCU0tYeTR6Zg?oc=5",
+"summary": "Cyberattack in Rochefort: parking data leak FrenchBreaches",
+"india": null
+},
+{
+"title": "Cyberattacks hit banks, Rs 419 cr lost: Is your money safe in banks and what happens to your savings when hackers strike?",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObEEtSDc4Y3plMWVvc1RFMUxTdlBkZUNEODJZWmpoOE1pQ0kxQ2hCWFJoemxNb3dkZzJacExWbzlURlV4NzByWFZaWWlKZmhqMzFQbnBaZFU3N3l1Y1pwWjhXZG9mMTZuSnNGd21lVXJQYTJmWGFXRU9PZ095OG5IdnJTRGxXZ2hQVFNWT3IwUVNEenNqRHBHTkRxWldHWkNiZFlyakJXT3JGV1RXMUluTFktUEJIbHNMNlFvak51ZEZpYkVwUUVaNVZBZFhfTWFRS0JzX3drUkJaWktOaFo5YnM4SnJoZTF4SGhMRUgxMHhEd0FRNFpBclpiRG5pSkJFTXNpdnBSNmp6dzMwTnQ4NEtoektNbHk10gGeAkFVX3lxTE1MOXF1cExlRDF5ZnUyMkNKNGRNMnQxVktDUTdobGVKbUtDUFdpX1gzOHlpdEZFWG9yX1JTZW91U21mUUt0RGYzblRQVnZ2TEMzT0Z0Sk1tOVlXYy0yc3FkaC1BMjc1WHdRMnM1SzhpeWp0UUtQLVZxZEtvUVU0aHpjLWFEcmViZm1BUXdGcUxOdGFWZjg4UTMzWlBPN2dlbUVNQ0lEUHZpTllxUHJDTXZHWlBhajdIbWFSUllpYnFLczlLQlotZmh0djhtOVdHWUc5UHJzbmlVYUdvdzMzMWMyaTBNVy01dTF6bjJ6dlMyaFc0QmVBMnltSVBfWWk0VlJqM2RZY3lrczh3a2pXclRhS19tdWRFTkJVR2NHT3c?oc=5",
+"summary": "Cyberattacks hit banks, Rs 419 cr lost: Is your money safe in banks and what happens to your savings when hackers strike? India Today",
+"india": true
+},
+{
+"title": "Your OTP may be safe, but your bank may now be in the hackers' crosshairs",
+"source": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN20zVndzREhJWmZxd1hoMmJsQ1dmLWR3TG5oY1RjYklRLTVLbnI0SG8xejNPa0RCdFRTbW80Q0o0TTdpd0hLTlViVmtPM2lidDh4NHFKWTktVlRzSEVrcGdNNTNwRHowX0JnQnFNeUxJcDdFTEhBR2dBN3BXZU9aUDhZX2RFdk5qcmVHNjFuWUlFNmNGLXQ5OWFZS01waEpJWGhZTG40SE5Sek1MWjZZOFJUY18zcWdFeTR1OEZOUUVleW1GZmszY1owQld3T1hYT3FEQW5aakk1LXlVMzUyY3dlR0xLT3M3N0pXd3h3?oc=5",
+"summary": "Your OTP may be safe, but your bank may now be in the hackers' crosshairs The Times of India",
+"india": true
+},
+{
+"title": "The Indian Express suffers data breach, readers' details exposed | Several banks, institutions hit by cyberattack | Inshorts",
+"source": "Inshorts",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVlZtRldnQTdTeWNHZ1dXMUVRdXk2dTlQeFRZaHVHMUhGSEczT1pqZF93SnBYT0tsOEJvejdSMGFtMzkxZnoyTl93QzZxMUJvRDhPaVUxUVdzN0NjSk1IUUdZN1ZzOXNHN1k3QzRIaHRnM2J5NGRMbmFGcXQxUUt4R0RBMk8yWGVHaGRJcGVxR2ZlVEoxRG5GYkllY25xY1JQY3RUV1lrclR6TnfSAbABQVVfeXFMUE9VU09ZUkZMdWc2dmhER0cybjBXZWNxaldpMXlVaUVKWExPWEZSNDhINGlLTi1aNEhmTWxPQ1FQTnRFYTdkdzFSOGpOTnNIRGMxZVNubDV0Y3FnNjdJMWhtbHRQTklQa2ZsV0FvU0VkU2N4enFwRzFlVDdtbkduX0dvd1YzTHloR2hfWHlGblBHYWp6Y0drX1Q1S09EUld2dlNjVGRnWllMZl9QMDI2SS0?oc=5",
+"summary": "The Indian Express suffers data breach, readers' details exposed | Several banks, institutions hit by cyberattack | Inshorts Inshorts",
+"india": true
+},
+{
+"title": "Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine",
+"source": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWEpKd2RBcGotTFNWZlNwR29MM1ZEVmkybXFXN2xKVjRXb2lwMkVQVXRmS2FQNUNFbm5IQUZ6SmlkamtITGZrellYeTBudk9ieDROTVJHN19WVERVTEN0WmJQNk9ySF93b3Zzd3F3ZHczVFQwUUJKNVlCOFBnb2hwY0RKTW9RZU0tcHVwd3J4Q2xzdzF6UmR1c241Z3l4cFBLOXZFY3VSNFBXdW9zRDJQNUFSdHlzeFl3TXJWQnhNUnlQVVBmVzBsQzh6Nm5vVkptTmo2Q1Vsd2N2a2FLdURHMHplZzV3R0loMGljekJIalBWZHdiSkcyNFRQWEZiS0FpTDBveVhhQXBudHhkWTYtUNIBlgJBVV95cUxOb3dUNENMVDFfdlBVWEtEZmlYNjZjd1NKcWFRSThrNDhmNk9oVFBhb0ltNEFFOWRCMDZSQjYyRnhDNUJ4RnhuWHp6MmZmdHR4T0taZnIwVzRaeTQ5OURVa2NnWXhGS1hQcFhQQl9uUVhnMVZtYm82MjNPbzJYZEMzY29tYlZyXy1HT3pzZmI3eEJhbVVHTmJGVEtMdlN5dTBCOTlxMmdBcVppYzFJbHduU2FjbFQ2djVBZjdPbXk1bXhYNWg4NXp2dXRKbktFWmpLN1R2MTdqcVBqOE51RjZ5WFhIQnV1MjNLWUM1TkQ0VTQxZXRoaVpjU29XcmNMczE4UXhwdVBzVTY5dDFYZ1RtY1pyVF9nZw?oc=5",
+"summary": "Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine Livemint",
+"india": true
+},
+{
+"title": "Massive risk: Experts react to Google Gemini Christmas hack, ask if weights were stolen",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM2t1WWJGYnFHS3NfLVRkSFB3Q2NJejZ5b2d1b0U0RE9rMUk4cmw0WnhRUnBZeGdpbFdXWXFWYjlPLUl5blRkN1Q4OVVkX2FUdlJFX0h6V1JMMG83RDM2Sml1bjZNSFZyR3BMS294S3JNd0VjZWRFQWVTQWs2TFlGdTV2ZU5tYlEzVDU2U2FHSFdzZDJ1LXZxVm1haVNZaXc1cXYtUVRtamFYUUN4V1FJdHFQUDRzdVRWb193OVNjLU80VUpPSUtsd25EbndTem9OY1B2MVdJbEpaTGxCRzU2bGJiYUdfYU1v0gHuAUFVX3lxTE0yVE8wcm9mWi1pejBEclJLblpsT0RqV2k0LVJHYUtvcmNEaTllUjNuTlB3OWhzaTVDb0QtMUxUQmswd0xQTFUxUGNkSEFLbjRDNUdpZ0M5RGMxUVFQWHVuQlpzX091eUx6QUJqN3FldU9OVkdHTFJheWZmclRDcmRKdkJ6aFFOZTBMaC1qTjR4S0tCVmxMMmFQb0UwV2ZrSVZPSkxfUndoNEFLemRPblFFNmVOWlNZazZDeV9hMUZuOVo1TWZsc2psc3d2NmV5Z0MzcUpuOGpiU2NDNUZCTlJNa1g0RWVZY1ROa2plc2c?oc=5",
+"summary": "Massive risk: Experts react to Google Gemini Christmas hack, ask if weights were stolen India Today",
+"india": true
+},
+{
+"title": "Cyber Attack on Bandhan Bank! Jeevansathi and Zwayam Also Hit by Data Breach; Is Customer Data Safe?",
+"source": "Dynamite News",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUFMU3FwOURQV1JMalVRMUVZY0RVWTNGekRndWdISDF3d2RBQ3lmVXQxMVJUcWFaVnRCLWtkbHc5dGtfQ29OR29CbjZZYzF4YllrazVXQWVDa1NvT0dZQnZyOUctZ2dlcVRxRmVyN2FBQ3FSU2JaMEJFN0RINml6dGd3NTF5TWtJNm9pTkxfSjFVS2dSaldQYmljYkV6bFdFWWMyRkNJZ2pnVDFqS20tSVR6V0wyQ2JUWDZuOHgweC1GQjU5bEw1RUphQjN6cXJy0gHWAUFVX3lxTFBWbVMtekw1U0JmZVRMN19MT09oUUFOcmROT0Y2dHk2TmhVNjB5QlVvenVXTU5CampmRjllOGl6N2hYcFM3X3RmRnBldWx2M2Q4TXBBdmxoTHRBTzFwbV9fLXhiR1FoYk1kRC14VlpOUGt4a180Ynljcy14MHpJRlJHa3NFa2l0ZDEwWURaYlNaVi1RbW10Z2l4eTgwQTg1T1NFVGhDWkdLUHhkMTgwN3p2UHpVNkxDaGZTZTRBaFZBQWxvLXhZNEUtVXRiemVveENoRjl0eWc?oc=5",
+"summary": "Cyber Attack on Bandhan Bank! Jeevansathi and Zwayam Also Hit by Data Breach; Is Customer Data Safe? Dynamite News",
+"india": true
+},
+{
+"title": "Decoding India's Banking Cyber Siege: AI Bots, Stolen Credentials And A Rs 92.54-Crore Heist",
+"source": "News18",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkJld1pzeGdHM2pqNU81ZFZ4R1ZLS2J0ZU9LWHpEdkpoWEN3N0dYelE0Tmt5Z2x3ejhZUWliY0ZKU3hjUldMc1VjZWdMTjVBSFpfRmZqQjJHd0FSR3N4VW8teWtvV201RENSSEpuRG5tZ2pVU0tKZjNnZHMwYUhtZXY3Q1RNNVlSR3FZdnBtSGhBX200amhnSy1ncnpzdjgwR3NDZW03bDEzLXZDSnNUbDBYbU55bU1wMFdPZ1Azb2k3SmRKZG9pV3JBUVVPMXlyYjFKdtIB2gFBVV95cUxPLVhocXgzc29OYnJUMk1RWW9OczczdV81bDlHcmNJR2ptVHpGT0J3Vnk3UTViR0I3UHNXWi1OVDNiS25lcUt1MGR4X2hXbVBjM2FlMXdHZnhWdUpnQUFnbnlOR2RydUhuaEJfWlloZWlidG82elExZmh3WUpKc04yVDFQN3FqTnl2dTF2OVpwRWdnXzZiT2ZoY2ZINWFHMVpBSjNXbXR6OXNFYWducldFZnh0d1BLdTB5cWQ4V1FMWWpwemlLbHpOb05YdTQ2bjZwS2I4UjdMVjhYUQ?oc=5",
+"summary": "Decoding India's Banking Cyber Siege: AI Bots, Stolen Credentials And A Rs 92.54-Crore Heist News18",
+"india": true
+},
+{
+"title": "Red Chillies Entertainment Website Allegedly Hacked Amid Shah Rukh Khan’s King Controversy",
+"source": "The Logical Indian",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPVVFsdWVMRjVTLUhxdW1TbV9CLTB6UWRFRWxTM0J2ZFNtWjRaT3NNZVowVU5IREp4ODF0TzRBZGdDbUdpRTJKc3pMZWp5NXotUVI0YlFoSkNtczVFVWx0a3NkVkc2RHJXVE5LSlQwbDJaR09yXy16aldB?oc=5",
+"summary": "Red Chillies Entertainment Website Allegedly Hacked Amid Shah Rukh Khan’s King Controversy The Logical Indian",
+"india": true
+},
+{
+"title": "Foreign+nationals+personal+information+leak",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLS1XVUtwOXZtczRFMF8xS3NUcVE0SkROREtRbWVob0dQTVI3WTUwUHlsWGFlR3c2LURWdWh1Z2xiS0ZEOW1YaXhaTEgxUzVDWERVR0d2OXNiWXpObEFvanZDXzdhOUl2VDduRHR0cnpveW5zNnJ4dTVKeG9aM01EYUxjSGx1d2Fsb0hHbWRsem5iamM?oc=5",
+"summary": "Foreign+nationals+personal+information+leak ET CISO",
+"india": true
 }
 ],
 "OT": [

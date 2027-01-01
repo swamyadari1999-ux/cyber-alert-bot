@@ -1,5 +1,35 @@
 {
-"IT": [],
-"OT": [],
+"IT": [
+{
+"title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+"summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+"india": null
+},
+{
+"title": "Xchanging Italy Hack Hits About 30 Financial Firms",
+"source": "shattered.io",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdjI5Q3JRWENCUE91YTZ6SkI2V3ZuZVpjeUYxUkdnSEdtSTE4YkljMzNKdXNqbTl2VWRjOXZSNDFaSTFmakxJcGN3X2lnTm1UU1E1UXJ1Ym9YM1RjY0NmVzBpNjRUTEt1SGtfNEEwSXVrMkVnOU5rcU1lcmhiWnhocjZyQ0lYdUU2OUs4eFNNQVVQR2dNWVc1XzhwRHI?oc=5",
+"summary": "Xchanging Italy Hack Hits About 30 Financial Firms shattered.io",
+"india": null
+},
+{
+"title": "Google Gemini AI Models Hit By Cyberattack: What Hackers Stole And What Google Says",
+"source": "The Hans India",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQURDa0tOOEZGSVFJS0RzeFFscFltSjQwanQya085a3A5UllrT2Q3RHJEd0I1SEpKRzJVN2g4alNNMC1SNFY0TTY2QVQ4bjFzb2xXTE1BTEg2cEtrQ0hxR3V6UThzY2JkeDRnZmpUYjFSallMYnM5SGtlNTJVWHRZYW85Nm9lbkhMQ1ZZdzVSb3hSVDhjUGtGVlpfMk1reHJOVmZ3NmpUNzJoczc2bDBxdkx4ZUc2WjY1NEFKSVZfNWkzd9IBxwFBVV95cUxNOW9YWGY4VGQ0dU1kbGJyUEhVc0trQW1kZUZsTW5xcm1vVVQ2czFKY18wa0VuZ3Bzdkkzb2RZdzJxdWdvQXRtWE9sbm5KemEwa2lHdVlkZDBSdm1BQmpMYmZHQ2lVRDZNX2dXbkoyS3RiZTNZVnhpc2VsZndzN3NKTGxYMzZiZnFwSERvaW55UmlXOXREczd6MEswYUhMNVJ5dXFkMWJpVVFSUnRpNDhiQWpQT1ZjcWs1SG9ab1pRV3U5T05PZW5N?oc=5",
+"summary": "Google Gemini AI Models Hit By Cyberattack: What Hackers Stole And What Google Says The Hans India",
+"india": true
+}
+],
+"OT": [
+{
+"title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+"source": "Unit 42",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlhLeGRHNW9SWlExVUJ1MFp2cC1rOFhTZ2xSb0NxTEdhMmpQa2VWaDMzdW9mTGljdi1yUU51Ty0xSlgxbFZzdTZCZWtlLTJkQ3NWdnZFeXVLMnhuR1JJSWl6UnZqWGVhTUliQ0tFUEVheHdpeXEwSTFWOXk0T0lSMW02QQ?oc=5",
+"summary": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns Unit 42",
+"india": null
+}
+],
 "last_digest": "2027-01-01"
 }

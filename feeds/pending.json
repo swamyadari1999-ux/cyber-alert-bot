@@ -454,6 +454,62 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
 "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
 "india": null
+},
+{
+"title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+"source": "9to5Mac",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTjU3Nk1DdUJJcGloMWMwXzFYMk5IbUJMZ3NVaEJ2ME5ScjV1U09kaGJCZGl4MGx3S2JqQjE1UWg1ZDdjWktmMlkxS0xYMy1odWhwVjhSQ041TThyNEdKWXI1UGc0eHZQdkd1NjlaNDNWanY4U0pBdld2WVlSd3NSR0dTYVpSSUtXc2RJdlNHcGEwYjJGYzNLM205Ny0tVVlvYTQ2THNvRUpYaU5aMU0tcmoyV2dGVVBiaWJjQ193?oc=5",
+"summary": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed 9to5Mac",
+"india": null
+},
+{
+"title": "Brunello Cucinelli confirms corporate files stolen after cyberattack; online store remains operational",
+"source": "Gizmo Times",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVlplV09HYVprN09PZEUwWVVBWjVJQTVkck1POHU3NFl2VzRTMDN1QVp2RGRfLVhMWms1dW5IMlV0OEFqazRndlJuNzJzWUZlY0ZwczhJMzlQM09lX3l0RGJ0UGRUMEtpaG5xRXY3ZVVwSHc0cERLclZkUS1vTVB4b25JcDRJbXBDdzVMN2REX2RMQ3FDQUN4ek9oV196TGs?oc=5",
+"summary": "Brunello Cucinelli confirms corporate files stolen after cyberattack; online store remains operational Gizmo Times",
+"india": null
+},
+{
+"title": "Major update on Europe supermarket freezer cyber attack as woman, 23, wanted by police",
+"source": "Daily Express",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWZpZ1pCVHl3UmpUdWhuejl3SWFEU2UwU2xXeUxIamJnWE16Vnc0VTY3Tk9ldFhwTGdzWllndnFWWHdMX0RjRVJHNjBCbmNBQU5VUVZlckZYaHh6Z1c5Y3NDLVl0UlNiZUczQk5pZGtMMHpBNXB5OTNPTmZsTmtHM2FybGg2UGZUakVXNkI2TndYdlMwUEFwNzQ5YjZrUdIBowFBVV95cUxOcHlnemZBTU8yTTR0S2xTMGpOZzNuVEZBUHdBUHVic29pS2w2UVVIZ2VsUUtzeF9VM1JiSlR4WlYtWG91cU1QQUdsRXNrWGJxU0NEdFY1b2NsOU8wNi1lUkVCOWhCSnhRdW1CSFZZM1NzM1NMMER0V0NwUF9ONEN3N0hvekZjN3E4WmU0ZkxRbG9nUGRCOTlHaVJQelpiRVlXZW9J?oc=5",
+"summary": "Major update on Europe supermarket freezer cyber attack as woman, 23, wanted by police Daily Express",
+"india": null
+},
+{
+"title": "SBI Data Leak: 20-Year-Old from Madhya Pradesh held, Telegram links under scanner",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQmdBZW1ORTZLTERVNnNKSnlsSDg2OHVOYkVEejdoZ2NpZ29kaHM5M3kzaWs4WUZtT3JveTllSnRCMDZrTDdTVTVwejR6azVyUmNMM1JuTE1CT3lJbHpzS1V0amg1dW5acmhTNTNrTjQ2N21SckI1dURKcGJuNkdOT0ctQUw3V2FsSEt6ekNPVDVmN3RmQkRYUmNfdWlMX0VMQks2ckU4bnFMMHJNX0lqU3RORG9SYTJzWnFkWkxMVDJBd9IBxwFBVV95cUxQQ2p4TTBoaUZ0NzhMd0EtZ2lCZjZjem5mM1hqTVZnTDhpQ21EdHNPb1YtdG9Wb3N5ZW11eGNER0lROTVhSVlkZGVWdFFzTzAxU3d2YlVrblZkNjRncGU1ZzhWajRJWlhzUlFQSEpOSGk3UVpBbHpyTXNCTmUxbS01NDc3bTAteExuRHBQWUl6QlI2RGRVTjZ6SUhsdnVWRW9vWUxhZEh5cmc0NWtRMkNnLV9SbkR6MkxlMDh6c05NNU8zNEllY0pJ?oc=5",
+"summary": "SBI Data Leak: 20-Year-Old from Madhya Pradesh held, Telegram links under scanner India Today",
+"india": true
+},
+{
+"title": "Zoho Confirms Data Breach After Social Engineering Attack",
+"source": "India News Network",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUTlPUER6Y3BmZk1OSkRZa2E3Q1VYUUJHNTFsTlhGUmxjeWlyQWV0ZnhPVzY3QzZvbTlqTTFwOGJCRmNjZS1lZWVkaHgxZFJwMUw0NkwzMTJoY0x2eW9HMjVzY0tuaEQzWVI0bEU1SFozWGtyTnN5N3N3RFc2dmpobGk1cnc3R01jX0NvUVJpVVRyNjY1ZmJCTDRlSm9WdWFkYXBmXw?oc=5",
+"summary": "Zoho Confirms Data Breach After Social Engineering Attack India News Network",
+"india": true
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-146879) - Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+"summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab and MiVoice (CVE-2026-146868) - Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+"summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-146859) - Mitel MiCollab OS Command Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+"summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+"india": null
 }
 ],
 "OT": [
@@ -504,6 +560,20 @@
 "source": "Dark Reading",
 "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
 "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+"india": null
+},
+{
+"title": "Italian utility company A2A says customer data stolen in AI-assisted cyberattack",
+"source": "The Straits Times",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcjl4Vl8yMW50RWRCS2JQUzRmR3JlTXpLSmxkcmZyYTlSeHdmVlNlWml5WGZKY1h1bmdUOWR3X2ZYUFBlU2R4U2Fxb0tqTzFyWEFfcVZVQlNlR3RBaFRZQ0ZHVzlFcGhaNExmNkZKT1BITFZYVHd4bzNMWGRISHZBYTU5dFhDTVRXMmhpRnJ4bE5DUTNyZHJpa3VtaUZoWGZnNzdKWGFBRGpkVmpLUS01UmxXdDRKcFhsa0hOWlg3dw?oc=5",
+"summary": "Italian utility company A2A says customer data stolen in AI-assisted cyberattack The Straits Times",
+"india": null
+},
+{
+"title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+"source": "CNA",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVhIcGJ5bWJMQ254aHhnd3gxMjBDUnhxdjQ0Vk8zOVJoUm5vLWJ1TUZtZUxqV1l6Rk92NmM5RzFKQXhRVWt4VXM0Q2VydUdZc3ZaalBqR1p5dmp3QXBMWm5ieHFkU2lGc2cxbHFNOXRZckZseWtsdmszaFd2QkJyQ0hVZ0ZDcHZzYS1Nc1UtS3FmZ2dnUWxvelZXU21ybWZySU9qR3l5NjZnWV9oZjhXc3ZPMVhMLWpjQlB3TXh3?oc=5",
+"summary": "Italian utility A2A says customer data stolen in AI-assisted cyberattack CNA",
 "india": null
 }
 ],

@@ -279,6 +279,34 @@
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSlZnNWdncWtkbHl0SFBjU2ZWMU9VdUFQVDN3MHA5ckRiRlZta1Q3Yzd5VGZySGd4TTRmaHpYVTFUdmlYZDBsYVhVVnJJME9sR3lwTkkyRFVKZWpUQTlVUmpCeEh5Zk1DZ1F3VktaUW12S3Bob2RvX21oQW10d1I5ckZQZlExTzdXMDRpb0JvWmdTb0p5SnhROA?oc=5",
 "summary": "​CERT-In flags critical flaws in CrelioHealth, KFinKart, and Acronis software The 420.in",
 "india": true
+},
+{
+"title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+"source": "Dark Reading",
+"link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+"summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+"india": null
+},
+{
+"title": "Russian woman linked to cyber attack on supermarket freezers",
+"source": "The Telegraph",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeU1tS05pQlNqTTB4UExicmVYYURxTlN6WFJBV19Ib1UtdGpQNzU4dFcyVHZNc0tiM19LTnZ3cnZXRzZ4b09yY3dkZ0FINk1YYk1zVjRQZGZ0TDM0dGdzSURNSDBOOFJpaG1VcndzNlhFa3ZIMkw4b2dMNjRmY0RpX1ZJN3hsaDhpNXp6N0RRMkw1SnY4N3RxbGZhSnNMeWFmYlNzX0NOcFJEWGlmV0M0?oc=5",
+"summary": "Russian woman linked to cyber attack on supermarket freezers The Telegraph",
+"india": null
+},
+{
+"title": "CERT-In Warns of Critical Windows and Adobe Security Flaws: Update Now",
+"source": "The Hans India",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZTM0V0tyeW1MdFItdld3NHB0RTlxOFg1Nm8zZ0NfWXNXcTUzZjc5N0FhUFB6dm40U1o1M3JsR1NoRU1feGlRNGthOFNOVXZLQ0I1WUhEOC0wT2s5cEFUc0NEcUlMVWkxMzhjM0ZKSUU1R2pLUlBKQWJMZDNvNmZFQXpScFJlcDhMRHM4YlFJWDNxRUEtbmQ4UU5qSmRVREd5bkZVelNFU0xpTEJKRTZQUA?oc=5",
+"summary": "CERT-In Warns of Critical Windows and Adobe Security Flaws: Update Now The Hans India",
+"india": true
+},
+{
+"title": "D0wnp0ur+exploit",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UeWV6SGRaX0ZWTXpfcEdfbWZSVnJHZ1J3WDlFRzVGNHAySU4tdDVRTS1tTTVhdnNGckF4a2IxOW9LTGVRM2cteEgyM1o1WjJpUUstVldxaTVQRW1fdTZGYTBJQzhXdGlnQkV5MVVVTQ?oc=5",
+"summary": "D0wnp0ur+exploit ET CISO",
+"india": true
 }
 ],
 "OT": [

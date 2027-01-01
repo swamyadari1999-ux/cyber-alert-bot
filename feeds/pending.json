@@ -573,6 +573,34 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
 "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
 "india": null
+},
+{
+"title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+"summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+"india": null
+},
+{
+"title": "EveHR breach exposed employee benefits and voucher records",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLNHdIcXpzTHRJaWYtMXZIYWZEYkZJc3JHVWJVQUVoQ203SkhEUHRQOEJXZUJnOGx0Q2JNUHpUdEpMV1h1T1N4RXI2THlINktCTzdOWXVNQTZBVzVlX2dyRXZFM3pEQ05nVmF3NA?oc=5",
+"summary": "EveHR breach exposed employee benefits and voucher records Hacked.com",
+"india": null
+},
+{
+"title": "New d0wnp0ur exploit kit targets unpatched iPhones through hacked websites",
+"source": "Arageek",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMkRhdldueW1uMzZCU0p4VTZJV3VDelRyOVV4VGxpS1dWY29NSFBhdWV2TEg0d3N2cmJzelpHazZpWVZWUGp1dWhJS2NWLXJQdU0zWUpHOWVaeU1ZT1JxeWd4a0U1SzZPeDIzUkdxUkU3R3N4ZTMtNnJFcGxPYTN4U0pXOEVheUdrX0NuckxtSWFlRDI0QjkyY2k5V0lQMVpBU1lB?oc=5",
+"summary": "New d0wnp0ur exploit kit targets unpatched iPhones through hacked websites Arageek",
+"india": null
+},
+{
+"title": "Plaud, the AI voice recorder giant, hacked: customer conversations compromised",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWw0Vmo3NXZIWGNJZ0Z6dWoyZU11YjY5QzFFSDFqR0hodi02RjlEQ1BHMVd0OXUyaWdwQ2tNb1dWYlhwY3JOLVhrOUlPUlZ1OUpuUU91Z3lNc1dIWU5BM1RYTC1TRUxuRk0tcEZoakp3dVdUcVRlWkFRY3RzOWROdFItc2pOdS00cjFr?oc=5",
+"summary": "Plaud, the AI voice recorder giant, hacked: customer conversations compromised FrenchBreaches",
+"india": null
 }
 ],
 "OT": [

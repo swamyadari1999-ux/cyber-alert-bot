@@ -510,6 +510,69 @@
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
 "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
 "india": null
+},
+{
+"title": "Michigan’s largest circuit court disrupted by cyber attack, jury trials postponed",
+"source": "NBC News",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzRQVEhlckh1c3VINVA0QlUyWmpZdzlUTl8xejdjSVpRNE1rRmRONjlNU1pjVkJiLWVWTElfR2kxeENzNUdTeGxoZVNBaEMwSHg3RnpkZnhpd3VoR1d4bGRxM2ZiU0ZRQUNtQnJSbkRQTlNJTmlWS2hPbVdWbnotNVRKWlA0N0FtU0Z5Nl9QWnhNOXlIWEdMTXRPcw?oc=5",
+"summary": "Michigan’s largest circuit court disrupted by cyber attack, jury trials postponed NBC News",
+"india": null
+},
+{
+"title": "Plaud says data breach compromised user recordings and AI transcripts",
+"source": "9to5Google",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFNVZHhtWmkwOE5CSDVPaEVtem8xdXYtaTItSlFtcHRDZktoMi0yT1BBWjE2SUI3YnBUU3R1c3NON0hHdW4wVFRQRGxHOFlxUWY5dk56NkFkeTVMdkVFeXFka0tteUlHaHhVZHA5akwtOWNCcGp0QVl1U19YVDZmWnltZ1VzZ0dVMEVTSGRlNGVTeEpVN29jbHVqY3NsNEYzelJ4dzVOcw?oc=5",
+"summary": "Plaud says data breach compromised user recordings and AI transcripts 9to5Google",
+"india": null
+},
+{
+"title": "The Notary System Gets Hacked by AI",
+"source": "KQED",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mN3pfV2ZVZ1QxN2t5b0poVGlLU0xYZWczOE9ONlduRERkMk1QTDU2dVJPQlAwcUNOZjd2azY3d25lRVZVZVRHVHF5RXZqMEtVcHdyOGQ3Z2E0bWdjY1FWNFFyZWhBUkdjVGFBUW0zM3BZMmhESzJnZlp0d1FBdw?oc=5",
+"summary": "The Notary System Gets Hacked by AI KQED",
+"india": null
+},
+{
+"title": "Texas megachurch 'not aware' of data breach affecting members after church software incident",
+"source": "Christian Post",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzNkb3ROSFJTQUt4WjJSUVVvbWF0N0JZLXZsTzhMTi1lU2Y1ODI0aHFobDRMSmk1dkhiZ0YwQldEWmltYTVVaml5bTZ2bURTM3BYdHNKZndoaTgzRDZaYlFhZVlzbDNaVDJtU1AtYlpITE1RREkzdWdhSlFIQjgwN3BMVFFUcllRQnJKdFRxY0xiaHVDNmVOeWNWUmFBWEo5MVE?oc=5",
+"summary": "Texas megachurch 'not aware' of data breach affecting members after church software incident Christian Post",
+"india": null
+},
+{
+"title": "TriHealth warns patients of data breach; unclear if personal information compromised",
+"source": "Yahoo",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYXVxUXkyTTEyQzR0SUlROUtaU1JrUWFmUnpNS3RCX0ZRalBvSHd2QkNGVkMxZGFXUDFrcHU5TWF4Wk9DdkJvTUNJTGJmSEctbzFseWtnVVduN1dzcFMyVVQyUFZpa0FsUlZLNEF2NzJWLU5GMHRVU3VFV0o5RVJ1NlozSnJqOElEc09qNTZB?oc=5",
+"summary": "TriHealth warns patients of data breach; unclear if personal information compromised Yahoo",
+"india": null
+},
+{
+"title": "Singapore Counselling Centre Data Breach: 8,700 Clients Affected, Some Passwords Copied. What to Do",
+"source": "https://www.misslobang.com/",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWG1mNkV0YXVzcW9IeW9wZk5TdVF1bWhjQ2VyZFpGdEZBLVdldnlFS012UjJ1Y1NWY0FMNUp4VEZXaEtKbzNqSUx5a2dueExMVHpUMldYeWE1RU9CNkppU3pBdjljZ0pKOHJZWjBrbnRYY3JRems5S3Y2cnRfSjlOR2h0MjU4UnRVbERua2RuSzk4WG1ycmV0bGY0RQ?oc=5",
+"summary": "Singapore Counselling Centre Data Breach: 8,700 Clients Affected, Some Passwords Copied. What to Do https://www.misslobang.com/",
+"india": null
+},
+{
+"title": "ICICI App Services Hit By Outage. 'No Cyber-Breach,' Says Bank",
+"source": "NDTV",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaW9jM2RtLVpINHFvRTJnSU1XbW5mTmd6cGljSXRlalh4SVJRaVpoa1dleklLOGFkbDFUU1FlM3VWU0V6dWRNalZWMl9kMDk2VVpFWm5zS2cwemRHdmRRam5naU5YZlVhV3cxM3hycUwyU2lhb3ppNC0wVFVWUm1sQkJmM0FweHRTQWlkV2hxb0tqVU5XZWMtZy1xOHRzck81Sk1YQ0JrMjFPZmFRdUJQdURvUDhoSnI2UHpWWU9PWnp1aHZBNXJ3Wk14VWVRblplWEJPcEdQUQ?oc=5",
+"summary": "ICICI App Services Hit By Outage. 'No Cyber-Breach,' Says Bank NDTV",
+"india": true
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-146857) - Mitel MiCollab SQL Injection Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+"summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+"india": null
+},
+{
+"title": "Actively exploited: Mitel MiCollab (CVE-2026-155117) - Mitel MiCollab Untrusted Search Path Vulnerability",
+"source": "CISA KEV",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+"summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+"india": null
 }
 ],
 "OT": [
@@ -574,6 +637,20 @@
 "source": "CNA",
 "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVhIcGJ5bWJMQ254aHhnd3gxMjBDUnhxdjQ0Vk8zOVJoUm5vLWJ1TUZtZUxqV1l6Rk92NmM5RzFKQXhRVWt4VXM0Q2VydUdZc3ZaalBqR1p5dmp3QXBMWm5ieHFkU2lGc2cxbHFNOXRZckZseWtsdmszaFd2QkJyQ0hVZ0ZDcHZzYS1Nc1UtS3FmZ2dnUWxvelZXU21ybWZySU9qR3l5NjZnWV9oZjhXc3ZPMVhMLWpjQlB3TXh3?oc=5",
 "summary": "Italian utility A2A says customer data stolen in AI-assisted cyberattack CNA",
+"india": null
+},
+{
+"title": "Italian energy supplier A2A confirms customer data stolen, online platforms still down a week later",
+"source": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMS1zYTNfS0U0N1M3V2dfUXZ1b2QzWlZncF9pSUg2MUVLZERlT3duQVhzRjhhZGlleVpXamx1ckNOaGJpQWszSkdNbVJaTWdNX045dXdnTkVKQUpROXFSU0I1VURIc1pPZC1vUXNzUDBEWUJtX01Qc3d0Vi1ScjJ3R1NiM0U4ZnhILUNVMmZwUWJFWjN5Z2sybG84bzkyem4tdWZF?oc=5",
+"summary": "Italian energy supplier A2A confirms customer data stolen, online platforms still down a week later CEO Economy",
+"india": null
+},
+{
+"title": "Can the U.S. power grid be hacked? Cyber attack, blackout risk",
+"source": "Pocono Record",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xUUdZRHM3Y0JJaVZzZ1k4MkUtWEJpcHpWVmR4emhWaTk3YWRobGdaWnR5azZVcU1FNmlUWEZuMFBUWVZpemR6ZHFobnQzVHVudFBPeFgzVE03UUhaVHhnWmFDbw?oc=5",
+"summary": "Can the U.S. power grid be hacked? Cyber attack, blackout risk Pocono Record",
 "india": null
 }
 ],

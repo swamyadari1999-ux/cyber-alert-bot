@@ -111,6 +111,69 @@
 "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6Q2pEVWxWUEl3N1R3eGt3T2JKc05nOHdhem5uUjV6aWVwSG53MHVwQmpiZDhlMkJYakpFNWEwRjdsNGVtSjhUclV5Q2drd1JvUjByazN3YkJ2aVdVUUZVMVAzZ2RyT1VrbExzdXB2NA?oc=5",
 "summary": "Zoho+data+breach ET CISO",
 "india": true
+},
+{
+"title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+"summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+"india": null
+},
+{
+"title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+"summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+"india": null
+},
+{
+"title": "Baylor Scott and White Health data breach affects almost 8 million Texans",
+"source": "Texas Public Radio | TPR",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMG9qT2JqTXJhYXZpWWVHVWZlRjZGM0g5azNrNlN0TmdvbFFrLTFzRmc5cTZwUlBmdXBseXJvSE43MTEtT2ZtN3pCVDNzNVJwQ0dJbHR2UEZNVFB6X01tcktxUEh4eVlDZnhPNGdoMHJ3OVplcVRvSkprWGlVUzg0eUlxa0hINUNaTVRmYUdCNUVEQUpZUzdsVmI3RGJhaUNOOGFfTERQM1RSemVJY1E?oc=5",
+"summary": "Baylor Scott and White Health data breach affects almost 8 million Texans Texas Public Radio | TPR",
+"india": null
+},
+{
+"title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations",
+"source": "CyberSecurityNews",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04N3hrTGoxb2VYZ0t0RFhDS2QweWNvamlmWnJsUnNvdjNBU19hNWxHOVh1OEhxcUpmX2FRa1ZiWXFOVjFXQWpGVmNKMjlvNFJVODhYSEJtc3hjbFFzWlHSAWNBVV95cUxQYjNid1BNdUZSdENuYlB4SGQtUGxSXzlYRTM5WmtQMEJUQU9ScFpWNWppZVVMNUpxYmhubGxXcHp3RTJGbWExUWNKUFVZZXNZVmE2SVNWUlBnTWFpRi1SV1NHaUE?oc=5",
+"summary": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations CyberSecurityNews",
+"india": null
+},
+{
+"title": "Brunello Cucinelli faces extortion threat following corporate cyberattack",
+"source": "FashionUnited UK",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTzE4OEtGcjFKbnliZU5ibkNyMTNkamo5alY2N0ZLbDVQODQ3NUxMTWdldThUTTc4TDBnQnBQckdvQXF1bzN2N1pDa0hPM3VXek02bG9MTmViMUttdEtvbDRCeHRlRUh6RWlSNG41eFF2ZThxOUlJX2tTcWtHVHNsYV9PMWZ4cEloM2hDY0VQQVFwOHhKVmtFbHF6TUdGREQwNlEySVduTUEteHRSa2RzVW9XWEdlVnltMzFRNkNhSE9sNmtK?oc=5",
+"summary": "Brunello Cucinelli faces extortion threat following corporate cyberattack FashionUnited UK",
+"india": null
+},
+{
+"title": "Google+ai+breach",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95MHE0QTFRWDBjZU10dHdBR3BmRzZuVHh4bm4ycWdxOTdocXIycE9QZ2pQUUR2R3lUZkNJQ05DRVQzWnNlMTNEV0ZfazBjLVk3NkJWSlRQTENfbmRSN05NZnB0Y3Z0RllsV3VDWHY1Yw?oc=5",
+"summary": "Google+ai+breach ET CISO",
+"india": true
+},
+{
+"title": "Endowus+data+breach",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ScUNibjRTWmh6UTFHTW5meG0yQU43X3RTRFhBWTN5WnFXRlpWQlJOTVJuY0lBU2xVU1NVVFltSkhSXzZEbW9UbHY1elpwLWF6MURtNzFkSlRHbEdUeHpvNjJXX2gzMExCWTZzdHlKTkh1cmc?oc=5",
+"summary": "Endowus+data+breach ET CISO",
+"india": true
+},
+{
+"title": "Xchanging+italy+data+breach",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kNXd0V3ZDaHRkWWZ3QlpWZDVIMUFXcHFocTJiWWxfUjc5bTVNUnloU1pKWk9CaVBzeHhIc25TenlXc0I4S3Y0MmhrbTR0MkRISHJYSGNiR2NqbXkwU2NLYU9GTHlLWjNQZHRTXzVaUnRxYkdhR0p2YjdpNEVxUQ?oc=5",
+"summary": "Xchanging+italy+data+breach ET CISO",
+"india": true
+},
+{
+"title": "Dxc+technology+cybersecurity+breach",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUQyUjNsSi1aaEk3SXF2TTN5dTZSeHNSMFRQZXBoNDNCaFdwT0psRWt2OENXZFgwZXlmcF8tVmo2dVVJOFdSdWl4dWN4dG5sQjVOVmZDWUU0aEk0UDZpOEJUYjYzLVF6bF8yRzFfTVVpa08yR1FtMkc0RlBlb3UxNERjWWZWZzUt?oc=5",
+"summary": "Dxc+technology+cybersecurity+breach ET CISO",
+"india": true
 }
 ],
 "OT": [
@@ -134,6 +197,20 @@
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1g1dG8wMk5GWHhCR2ZuU3pjQVBnb2V1dWNMeEFjS3dubDZCUy1WUTVFOHA5andwanpOSVJrUmVIV0JXWFhmMWxVZl9wUVFDS1lVS3JGU1RxR0EyTGdueG1Od3pWLVhFYTdKSWREaWNoMlNtb1ZaaHRIX1hDR3E5ZGtsVWpWU1ptRUMyNVRHUWY4WWpV?oc=5",
 "summary": "Jen Easterly Warns of Critical Infrastructure Attack JournalArta",
 "india": null
+},
+{
+"title": "Cyber attack affecting Hopkinsville Water Environment Authority payment systems",
+"source": "Hoptown Chronicle",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjV0LVVxM3RXTDdEMy15Z2dUMmdKbXVfNjVpaFJGeXJCWkx1eHlYQ2RmUVdueDMtTzNQT19KSDFsQjkxbnhBNEVFZkpUeWMxUjNBQVBUYTZMSmVRbVNleHdCWkxvb1JqX3liMWlvN01tRlJhbXRJYzM5QnVKWE1aaXBxcFdfWkdnSUFoTG9IUjNYOEV2bkg1LW5qakpwa3Z0ZEk1bGlnSHQ5Yld4ZHc?oc=5",
+"summary": "Cyber attack affecting Hopkinsville Water Environment Authority payment systems Hoptown Chronicle",
+"india": null
+},
+{
+"title": "Thousands of iPhones infected by malware stealing passwords, crypto wallets across 90 countries",
+"source": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZWFIN1RVbEtXNEJmRDRJUGw3X2ZrMTdjcGJOR2FOd2hvYjdqUjJjX3pRcEFrX25uMXlDbEZuY3JGS0RHTU9MY0R5V1IzQ1VzYmtNRlYwTkdFUjBIYkRHZDJKWEhjdWU1R1J0cFVvQW1qc3QzVXZQMEdEaTZ6ZENVcXRaZThQRWgzX2d4cTVETlpuWkpZQVA0RWxrY2ktSU9POGNRZlphMHUwaXlHNWg2MTZsT3pPcjNSOXZ2MmdhbEtnalhaMkF1RldPMTAxX1VXS0lYdnVILThKcVF6QmZTZlpzUFppNzY4ZnI5Y19YbFZzTVRYbVJjNNIB-AFBVV95cUxPZWFIN1RVbEtXNEJmRDRJUGw3X2ZrMTdjcGJOR2FOd2hvYjdqUjJjX3pRcEFrX25uMXlDbEZuY3JGS0RHTU9MY0R5V1IzQ1VzYmtNRlYwTkdFUjBIYkRHZDJKWEhjdWU1R1J0cFVvQW1qc3QzVXZQMEdEaTZ6ZENVcXRaZThQRWgzX2d4cTVETlpuWkpZQVA0RWxrY2ktSU9POGNRZlphMHUwaXlHNWg2MTZsT3pPcjNSOXZ2MmdhbEtnalhaMkF1RldPMTAxX1VXS0lYdnVILThKcVF6QmZTZlpzUFppNzY4ZnI5Y19YbFZzTVRYbVJjNA?oc=5",
+"summary": "Thousands of iPhones infected by malware stealing passwords, crypto wallets across 90 countries India Today",
+"india": true
 }
 ],
 "last_digest": "2027-01-01"

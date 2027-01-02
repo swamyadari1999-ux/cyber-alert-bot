@@ -314,6 +314,41 @@
 "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0dBQUhlOWwtODF1bmFOa05qWXV0OHhFQUdENkRLSjB3Tmp4ajhJUE1KeTBKdDFSRS1HOENkdGNOQkkzNDViUGc4Y1laRk9xeHE0NE0zalk1V1B6alFkbWFLS1p5NElYdEZHWkE5ZmswclBtdFdnNldLekhpRG5mbVF0SmNWcWJjaVhlMkJ1ZjkwaWR6RFEyNlYzZTRvMFBRRWM4YkN3TTdZWXpmOEdSckRMWG9jcVRxdGtlcUNwSkpFZDJERExyZXctSWoxcGczNjhfYnBB0gHcAUFVX3lxTE1PakladlV0Q2w4ZnlpXzVlX3JnUnp0Wk8tdWNsbVhvVFJEaDV4VXhra2RJaWFmWWdHRTkzajQ2UWFJZmFpRl9SM3ZZYnByM1FUNnliNG12V2RlOFN6MUtzei1OTWlPem1kUGJ5ZWZrOU5hRkg2RkZhSTN5aUppQ1V6YlhyNVJpWWpHa1hUR0pnNUxMVnd0Y2FrX2lWclBUSzdTOEczUmY2SFYzUEZpSXRHMzVFZ3ZKeG0zdGhjWEI2YmUyZ1BzcFZMTU04amtRS20yR1Z0aTFDZGhNNkQ?oc=5",
 "summary": "ICICI Bank Confirms Technical Glitch Behind Digital Banking Outage, Rules Out Cyberattack The Daily Jagran",
 "india": true
+},
+{
+"title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+"summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential lands in the customer's existing chat with that organization, under its real name and, on verified",
+"india": null
+},
+{
+"title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+"source": "The Hacker News",
+"link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+"summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those users must set a new password before they can sign in to their central AlmaLinux account again. None of the tracker's",
+"india": null
+},
+{
+"title": "Cyberattack sees 2.7 million Lithuanians’ data stolen, Vilnius says",
+"source": "TVP World",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnhBOVBBWklJMWhzb0pxVzNmQUR1VGUzWUx6UkFiTUNTR1puOHVFZHZ5R29scDFKczJQX0Z1a1JYbXJFMUdkam1kRlZQYXRHaHQtaE0xLVdDWExkUzVoZ2ZwUWZDNTZtLWxTUlgxZ3h2b21BZnN0X2MydWlleDMzUlRjZWtTWWNV?oc=5",
+"summary": "Cyberattack sees 2.7 million Lithuanians’ data stolen, Vilnius says TVP World",
+"india": null
+},
+{
+"title": "Foodpanda Hong Kong data breach may affect 61,000 couriers, applicants",
+"source": "South China Morning Post",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkw1el9FVnRmM1N6VEtxTTBsNXN5QzJES1VnSnMzZjN3anBuSHA3d2Q0czAwOU1pMlZDMVZlM1lEUzJWMVhzNzY3bFVOeVpDbXM0U3Nmdi1jR2dUMUtEdVlrd2xwNVBrd0JaZVdPcVRZWm0xbTRWbFIwR0lkV0lPMnhaaVpDNGFtSk5GMFYtVkR4eUFDNjFFM0pJWVBGTl9yamtiWjVQWXdub0s5UHpBU1pnY1oyMGRIM2VKM2c3QlV4dTBpUU400gHHAUFVX3lxTE8wT3EzdHhVaUlNNk45VE1vTWhHaTl1Zjh4QXBIRFB1UnhQaENQWEJ6SzJiS1Nab2I1ZHNrMjF0a0M3eTdrWU82bl9YWFdwYy1PeW5Gd3hkemRJaGp2QVZGS3FGdjZqNl8tTjc2cVZiRVlnMTlDaVZIaE9UTkZRU0hFUy1KYmcxbi1wbnhDT0JIbnpMUFJZNE9zWUNHWmxWSmQ2cFRJdVJyT0o2b0Z1M29kVEk2enROM0VTTFEtc2RIT0phdkRDN3M?oc=5",
+"summary": "Foodpanda Hong Kong data breach may affect 61,000 couriers, applicants South China Morning Post",
+"india": null
+},
+{
+"title": "Major UK hospital operator is hit by cyber attack as systems pulled offline",
+"source": "The Sun",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONW5hYkRYd0Nsam5USjI5VnUzc0F0b0pmaFd4TnpfR2NKbFA3UkZRT3dESW8wSVVMLWlwT1k0V2UtY3VXM0tqMGZvcTJTVXdjM1JUbXFOeFhNRGxnY3lROEJyclhYbnB5S25mbTc2OWdpZWsyNlc5aWhNXzNBWndwbXQtMldoYUZ1RFlxdkZmaw?oc=5",
+"summary": "Major UK hospital operator is hit by cyber attack as systems pulled offline The Sun",
+"india": null
 }
 ],
 "OT": [

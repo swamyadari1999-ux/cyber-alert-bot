@@ -146,8 +146,44 @@
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS01HdHhadnVRSGZNV1JqVnJyNTAyVG5oNmszRHFnRFBlZUFWZXhWNDZNY0daSFYtakpWYVpOcy0tTFRHUkFnVWJXXzZIV3R6cEQwSlU2di1MaVZuNWRzaG5lWmVWLUd0MkpfWUl4TUlLT3pPYm1rd1RiVVB3cmNNODhyX2QwVG5x?oc=5",
 "summary": "Why South African ports still faced delays after a malware shutdown ended Hacked.com",
 "india": null
+},
+{
+"title": "South Korean disability program breach exposes bank and health data of 15,888 people",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeWZwYXR4dUkwY2kyM2t5Q2pobkFwWDY2YWprYzVVM1liQzVuc0U3STlINUJaTXN2SHRaVk9fOFlrSmdyU0l4Ujh6eThxODYxem9yUXBOS0VLcDB5bWd1UVlFOG90cmlPazMtSW5Eal96U2ZoM0tsNmIxMFdkUVFJcEd0dEUwUG8?oc=5",
+"summary": "South Korean disability program breach exposes bank and health data of 15,888 people Hacked.com",
+"india": null
+},
+{
+"title": "France says land registry breach exposed property owners’ identities",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10eHRtVkRCclBFWjZ0NGpPalh1T3BGck5tVGZjRHZxRmRhWWtMdlhlMi1tdFdEUGl5RGJ5RlhSOU5aSXl6ZUZzcW9JQ2FpRHIyRTM0c2VGR3ZFazhmMkxsQUJ4QlVjaGhncXFoU29VNzJNbEs2Ni0w?oc=5",
+"summary": "France says land registry breach exposed property owners’ identities Hacked.com",
+"india": null
+},
+{
+"title": "Zendesk hacked: the customer service giant hit by an AI-assisted cyberattack",
+"source": "FrenchBreaches",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlCX1pPSHBpUEJnb3ItR3dKQ3Z0X1pibjB3eHI5RjFwb24walI0ZTRZX0p4R1NaTVNlb0JhYW51UGw3MTdtY3dyR0hPWjFwRS1lWGVMNG82bS1SRFQ4OGxhOWluaVVPNEhRU0ZFd3duWW1UQXlZUVN3R2tlN19jNkpTb2tUYTVyQWYtSHpkR1RIVWEzTlVuTUhLREhteWlTRXdkdGMxYVRFQjR1cVY4?oc=5",
+"summary": "Zendesk hacked: the customer service giant hit by an AI-assisted cyberattack FrenchBreaches",
+"india": null
+},
+{
+"title": "ICICI Bank's online service outage not linked to cyberattack | 'We sincerely regret the inconvenience caused' | Inshorts",
+"source": "Inshorts",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbjNPOVc2eUJLQ0dRWFJ4cW5UbFZ6Z2VSNXEyLUpKZzVhWUJyczE4bHplelNKWjNJbWpYNDM4UndBMGgweXBRcTZIMEpPZTJHdjNaZjFBQzI1eVJ1bUhwYnlyeVhRVzI3cGt2QWVjZ2xLQS1ZM2ZCZkxDeUcxV2JtSENsbWRjQ1VGZ3JzOFo5LVNybWNaUlhzMXg1Tmo3d0tzR0tZNnhB0gGrAUFVX3lxTFBaQ2dRNE80YklFRTNucFJJZ040YUNHeUZkQmMxNW1xREhaMnpNSXJZLVFwQng1SXMwcGJzSG1LN2pqT0NwNktYNzVsRFFJU0NCZWt1RjlKNlU5WG9rZWZaOWZFdWxwbGRZRTk5RjVHV0RYYVFKVkxCR2dIUlUtdV80czdMMEFVV1hDWDNVWHprcTE4QXk3UTYwYTFXU0NBb1g3WXNiZ09kMG9taw?oc=5",
+"summary": "ICICI Bank's online service outage not linked to cyberattack | 'We sincerely regret the inconvenience caused' | Inshorts Inshorts",
+"india": true
 }
 ],
-"OT": [],
+"OT": [
+{
+"title": "OT-ISAC warns exploited CAREL vulnerability exposes HVAC and refrigeration systems to administrative takeover",
+"source": "Industrial Cyber",
+"link": "https://industrialcyber.co/industrial-cyber-attacks/ot-isac-warns-exploited-carel-vulnerability-exposes-hvac-and-refrigeration-systems-to-administrative-takeover/",
+"summary": "The Operational Technology Information Sharing and Analysis Center (OT-ISAC) warned asset owners and operators of active exploitation of... The post OT-ISAC warns exploited CAREL vulnerability exposes HVAC and refrigeration systems to administrative takeover appeared first on Industrial Cyber .",
+"india": null
+}
+],
 "last_digest": "2027-01-02"
 }

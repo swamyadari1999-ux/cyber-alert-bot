@@ -1,4 +1,61 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts Daily</title><link>https://github.com</link><description>Daily cyber incident digest</description><item><title>🛡️ Daily Cyber Incident Digest - 01 Jan 2027 (200 IT, 9 OT)</title><link>https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/</link><description>🔥 TOP STORIES (most reported)
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Cyber Alerts Daily</title><link>https://github.com</link><description>Daily cyber incident digest</description><item><title>🛡️ Daily Cyber Incident Digest - 02 Jan 2027 (131 IT, 13 OT)</title><link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link><description>🔥 TOP STORIES (most reported)
+
+• 💻 Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed (9to5Mac) - 📰 8 reports
+
+• 💻 🇮🇳 Bank of Maharashtra cyberattack accused linked to Chinese national, converted stolen funds into cryptocurrency (India Today) - 📰 7 reports
+
+• 💻 Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website (The Guardian) - 📰 6 reports
+
+• 💻 Google Gemini AI Models Hit By Cyberattack: What Hackers Stole And What Google Says (The Hans India) - 📰 5 reports
+
+• 💻 Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens (The Hacker News) - 📰 5 reports
+  https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
+
+━━━━━━━━━━
+
+💻 IT INCIDENTS
+
+• 🇮🇳 CERT-In flags high-risk Windows &amp; Adobe flaws, asks users to update software ASAP (India Today) - 📰 4 reports
+
+• Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs (The Hacker News) - 📰 4 reports
+  https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+
+• Zoho Confirms Employee Credentials Stolen in Social Engineering Attack (Security Affairs) - 📰 4 reports
+  https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html
+
+• New iOS exploit kit &quot;d0wnp0ur&quot; targets iPhones to steal session cookies (BleepingComputer) - 📰 4 reports
+  https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/
+
+• Personal info of SNU students, faculties, staff leaked in cyberattack (Yonhap News Agency) - 📰 3 reports
+
+• Brunello Cucinelli faces extortion threat following corporate cyberattack (FashionUnited UK) - 📰 3 reports
+
+• Critical Cisco Vulnerability Under Active Exploitation (Infosecurity Magazine) - 📰 2 reports
+  https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/
+
+• China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch (Infosecurity Magazine) - 📰 2 reports
+  https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/
+
+…and 49 more stories.
+
+━━━━━━━━━━
+
+🏭 OT / INDUSTRIAL INCIDENTS
+
+• 🇮🇳 India's changing cyber threat landscape: AI-assisted attacks, banking fraud and digital security risks (Udayavani) - 📰 3 reports
+
+• Hacked websites target iPhones running iOS 27.0 through 27.2.1 with d0wnp0ur exploit kit (The Tech Buzz) - 📰 2 reports
+
+• Hackers Hit 2 Polish Energy Companies, Cause Disruption (Dark Reading) - 📰 2 reports
+  https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption
+
+• Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns (Unit 42)
+
+• Why ransomware crackdown will put focus on cyber reselience (The Scotsman)
+
+• Jen Easterly Warns of Critical Infrastructure Attack (JournalArta)
+
+…and 3 more stories.</description><guid isPermaLink="false">daily-1798857691</guid><pubDate>Sat, 02 Jan 2027 02:41:31 +0000</pubDate></item><item><title>🛡️ Daily Cyber Incident Digest - 01 Jan 2027 (200 IT, 9 OT)</title><link>https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/</link><description>🔥 TOP STORIES (most reported)
 
 • 💻 Nearly 8 million Texans affected by Baylor Scott &amp; White data breach (cbs19.tv) - 📰 16 reports
 
@@ -790,62 +847,4 @@
 
 • Trezor Data Breach Exposes Over 1.14 Lakh Customers, Raises Physical Security Concerns (The 420.in) - 📰 2 reports
 
-…and 12 more stories.</description><guid isPermaLink="false">daily-1797475209</guid><pubDate>Thu, 17 Dec 2026 02:40:09 +0000</pubDate></item><item><title>🛡️ Daily Cyber Incident Digest - 16 Dec 2026 (199 IT, 34 OT)</title><link>https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day</link><description>🔥 TOP STORIES (most reported)
-
-• 💻 Sainsbury's hit by data breach as spate of cyber incidents continues (BBC) - 📰 12 reports
-
-• 💻 AI-Assisted Supply Chain Attack Hits Hundreds of Organizations Through DEUTZ Software (Security Affairs) - 📰 10 reports
-  https://securityaffairs.com/205569/ai/ai-assisted-supply-chain-attack-hits-hundreds-of-organizations-through-deutz-software.html
-
-• 💻 Murli Manohar Joshi shares X post listing 'drawbacks' of Modi's Canada visit, later claims account was hacked (The New Indian Express) - 📰 9 reports
-
-• 💻 New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation (Security Affairs) - 📰 8 reports
-  https://securityaffairs.com/205588/cyber-crime/new-zealand-police-seize-infrastructure-in-kazu-ransomware-investigation.html
-
-• 💻 Japan, Europe and U.S. crack down on Akira ransomware group (The Japan Times) - 📰 7 reports
-
-━━━━━━━━━━
-
-💻 IT INCIDENTS
-
-• Barnes &amp; Noble discloses data breach exposing customer info (BleepingComputer) - 📰 7 reports
-  https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/
-
-• Hackers automate NemesIIS exploitation with self-spreading malware (BleepingComputer) - 📰 6 reports
-  https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
-
-• MetLife reveals data breach as cyber hacks surge (Reuters) - 📰 6 reports
-
-• Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested (SecurityWeek) - 📰 5 reports
-  https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/
-
-• Wolves TV streaming platform affected by third-party cyber attack (Howl.Link) - 📰 5 reports
-  https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHZG5oY3BUOTFiNjlNZkZoTHdnX1RnU3JvcWxFS2hRNWZUb2JWMXY1OUxDQnVWdXplWjAw?oc=5
-
-• Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw (Dark Reading) - 📰 4 reports
-  https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day
-
-• FBI, Global Law Enforcement Seize $3 Million in USDT in Massive Ransomware Crackdown (Bitcoin News) - 📰 4 reports
-
-• Officials confirm Omaha, Douglas County system outage caused by cyberattack (WOWT) - 📰 4 reports
-
-…and 78 more stories.
-
-━━━━━━━━━━
-
-🏭 OT / INDUSTRIAL INCIDENTS
-
-• DOJ filings: Akira ransomware is Conti reborn, with five names and $400M in US ransoms (Yahoo) - 📰 6 reports
-
-• Allstate blames technology outage on AI cyberattack (Crain's Chicago Business) - 📰 3 reports
-
-• 🇮🇳 Could A Cyber Attack Freeze Banks And Markets? Kotak Neo Flags It As A Big 2027 Risk (NDTV Profit) - 📰 2 reports
-
-• Cyber attack on state vendor delays paychecks for upwards of 7,500 workers (AdVantageNews.com) - 📰 2 reports
-
-• Operation Dystopia: Inside the Akira Ransomware Takedown (SOCRadar) - 📰 2 reports
-
-• Hitachi Energy RTU500 series CMU (CISA ICS Advisories) - 📰 2 reports
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03
-
-…and 12 more stories.</description><guid isPermaLink="false">daily-1797389047</guid><pubDate>Wed, 16 Dec 2026 02:44:07 +0000</pubDate></item></channel></rss>
+…and 12 more stories.</description><guid isPermaLink="false">daily-1797475209</guid><pubDate>Thu, 17 Dec 2026 02:40:09 +0000</pubDate></item></channel></rss>

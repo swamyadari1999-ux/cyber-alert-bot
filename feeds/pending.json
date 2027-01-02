@@ -1,5 +1,34 @@
 {
-"IT": [],
+"IT": [
+{
+"title": "TriHealth warns patients after recent data breach",
+"source": "WHIO TV",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlg1NWVkRm5VZ0FVMUJHbHJpeTF0M0l5SkRBMnd5RlFxZmdKRHFPQnNZZHBRQ0FHYzVwSFdEUm9taVptQUNOdVNHUDc0ZmRSM3UxNE94MDladWF2SFdaSkdPODhRRHRoWGZJZnZnMmppYTBNTnI0bEQzNGh6Yy1MVl81amVIOG9IR2FuVTBaVTI2NWRvWWZzV0pGUl93VWk2b19CNTdBTUVHV0NER0HSAcIBQVVfeXFMTS1oN0RxN0lsaWhRMTdMTEM5Yk16dm81VW9DZmJTN2lZRjlMcXhyclplVFhKMzFuT3NJcjh1cy1ZUDV4aWpVUlpIYlZjdEpKaVpKSUpTN0g2a3dKOVZIMTI1ZzFGbjBuX0xSY25WNzZoenVwUjQtT1c1aHA1cUFWN3ZQUU96SUxYVmt1anlTc0hpaHVzZUZoLXZBT2J1VWpBMXVHbmJOc1J1QS1TNWR4MFl3WWpEZld5Qld5QVF4UUZHemc?oc=5",
+"summary": "TriHealth warns patients after recent data breach WHIO TV",
+"india": null
+},
+{
+"title": "TimeChimp breach exposed timesheets and mileage records, Dutch client says",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93SDg1SDhFS1NNWVVTY29ZRFcteEphQ1g0Qlo1ZXd6SnN6TTFPMXFhVlVmSFpicURadzlEYktOZGhSMEtWNkY0TFJYUFpOM3ZHVXdYYU9yTm5BbUtGWUVhWUhtSGhvUUhRb0Z2WUZ5elFoZU9VdmpF?oc=5",
+"summary": "TimeChimp breach exposed timesheets and mileage records, Dutch client says Hacked.com",
+"india": null
+},
+{
+"title": "Wetu breach exposed up to 400,000 travel records, including trip plans",
+"source": "Hacked.com",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Vk9xSWVUdV9tTXcxWkdwN2tvWjhvTExHblJhWG9RMnBqdlRXbXk1WmxEaGd5WWViUVRsb25NSzZ3RkNHR2xqeW9sR2xGZFRELTViM1dLcklYRXBadzd2LXVBYnJlenB6UzlabDA1anBtRFp0SFBr?oc=5",
+"summary": "Wetu breach exposed up to 400,000 travel records, including trip plans Hacked.com",
+"india": null
+},
+{
+"title": "Multiple+vulnerabilities",
+"source": "ET CISO",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PTDJ3MkdqZVdMQk5ZcnAwSUNXT2I1OXRWLTFqc1hzMWgyRnhOdThJTEoxa25LNEdkWm9sb0VpN0hNYmFQa1dubkhPMi1hTjFLWHAxTF9HOFRBcXdvQXhKcWVlLWtNLUNEUkNxazFlQ2YtTktXYzQyOUNB?oc=5",
+"summary": "Multiple+vulnerabilities ET CISO",
+"india": true
+}
+],
 "OT": [],
 "last_digest": "2027-01-02"
 }
